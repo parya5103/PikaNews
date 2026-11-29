@@ -1,5 +1,19 @@
 [
   {
+    "id": "010910de133b156b8328936e7c4c766a4108de19a97409cb6260f6c9a01bae87",
+    "title": "K-beauty’s global boom draws investors — but can the growth last?",
+    "summary": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+    "published_at": "2026-11-29T06:00:02+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108559074-1795595845979-gettyimages-2206946937-ms0381_edp5lclc.jpeg?v=1795595852&w=1920&h=1080",
+    "collection_timestamp": "2026-11-29T07:53:44.725809+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "d91fede377ec90fdee9750c6ff2981fc324743da5436abacd76745c1c05f2728",
     "title": "Indonesian Film Crews, Amar Bank Tackle Cash Flow Gaps at JAFF Market",
     "summary": "Three Indonesian guilds representing editors, cinematographers and casting directors joined Amar Bank, the major sponsor of the 2026 JAFF Market, on a panel exploring how Amar Bank Bisnis, the bank’s digital accounting tool, could bring more transparency to installment payments for freelance crews and production houses. Joshua Paul, senior VP of micro, small and medium […]",
@@ -414,7 +428,7 @@
     "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
     "published_at": "2026-11-27T10:20:39+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108433898-1792439982335-gettyimages-2299248528-wm020115_ej7axcme.jpeg?v=1792440027&w=1920&h=1080",
     "collection_timestamp": "2026-11-27T17:33:05.389781+00:00",
     "thin": false,
     "classification_version": 2
@@ -2558,34 +2572,6 @@
     "date_unverified": false,
     "image_url": "https://image.cnbcfm.com/api/v1/image/108556652-1795196759983-261119_cg_32_doomsday_preppers_2.jpg?v=1795196815&w=1920&h=1080",
     "collection_timestamp": "2026-11-21T13:11:49.608245+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "2d6efe0e55b48ea574d9515ea5247d59abd174e00bf4744271e848046aa9e135",
-    "title": "International first class is over for U.S. airlines. Enter the mega business-class cabin",
-    "summary": "Airlines are opting to build giant business-class cabins with ever-more luxurious suites.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/21/us-airlines-first-class-business-class.html",
-    "published_at": "2026-11-21T12:00:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108555266-1795098920001-IMG_6917_1.jpg?v=1795099096&w=1920&h=1080",
-    "collection_timestamp": "2026-11-21T12:13:33.646932+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "220792a66752e290ccb456f742961739fbdab24d8704b6f8cc4df9cdffe9a899",
-    "title": "S&P 500 correction: Five forces behind the market sell-off",
-    "summary": "The S&P 500 and Dow Jones Industrial Average closed in correction territory, off 10% from their records. The Nasdaq Composite lost its gain for the year.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html",
-    "published_at": "2026-11-21T11:29:25+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108554307-17950192062026-11-18t162223z_189106541_rc2dqoahnid0_rtrmadp_0_usa-stocks.jpeg?v=1795019320&w=1920&h=1080",
-    "collection_timestamp": "2026-11-21T11:55:22.203392+00:00",
     "thin": false,
     "classification_version": 2
   },
