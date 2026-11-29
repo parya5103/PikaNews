@@ -1,5 +1,105 @@
 [
   {
+    "id": "e591b008250c16c90c29b18dca6d7b7a36482e7793db774e8c22fcd7c9fd033d",
+    "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
+    "summary": "The WereCleaner is the 20th highest rated game on Steam, but chances are you haven't played it. Oh, and it's also free.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/werecleaner-steam-free-stealth-game",
+    "published_at": "2026-11-28T23:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-werecleaner-rec.jpg",
+    "collection_timestamp": "2026-11-29T00:26:51.889161+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ford James",
+    "tags": [
+      "What to Play",
+      "Steam",
+      "Steam"
+    ]
+  },
+  {
+    "id": "260d39c21bc0ed9eab559128039890f7cec746ddaccebfe63ad6e81d7036427c",
+    "title": "The Nintendo Switch 2 Is Marked Down Online Ahead of the Holidays With This Black Friday Deal",
+    "summary": "Here's how to score a rare $50 discount on the newest Switch console.",
+    "category": "gaming",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/culture/product-recommendations/nintendo-switch-sale-walmart-deals-1235437178",
+    "published_at": "2026-11-28T22:51:54+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2025/04/nintendo-switch-walmart.jpg?w=942&h=623&crop=1",
+    "collection_timestamp": "2026-11-29T00:26:51.805005+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Rudie Obias",
+    "tags": [
+      "Culture",
+      "Product Recommendations",
+      "Billboard Family",
+      "Billboard Gaming",
+      "gaming",
+      "NOADS"
+    ]
+  },
+  {
+    "id": "ed67e910b26dfe72942fe880f68d4d3fad41d54676824f2bb7b19b7a85141072",
+    "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
+    "summary": "Epic Games will reveal the identity of Captain X before he performs a one-of-a-kind live show during Fortnite's Out of Time event.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal",
+    "published_at": "2026-11-28T22:15:38+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/fortnite-override-1.jpg",
+    "collection_timestamp": "2026-11-29T00:26:51.889657+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ashely Claudino",
+    "tags": [
+      "Gaming",
+      "Fortnite"
+    ]
+  },
+  {
+    "id": "88d78aadcc5d7689b58db606d973233b92a149834b2974c5104344306c57b259",
+    "title": "Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event",
+    "summary": "As Chapter 7 reaches the end, Epic Games will give Fortnite players a final chance to nab the Pirate Shop Access token with its best drop rate yet.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event",
+    "published_at": "2026-11-28T20:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fortnite-out-of-time-loading-screen.jpg",
+    "collection_timestamp": "2026-11-29T00:26:51.890150+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ashely Claudino",
+    "tags": [
+      "Gaming",
+      "Fortnite"
+    ]
+  },
+  {
+    "id": "faba5b51199b06c5024e8cf56fa9a53d3c32779249beb67e4082922f4982bc77",
+    "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
+    "summary": "Well Dweller has become one of the best Metroidvanias of 2026, and is a must-play for fans of the genre.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/well-dweller-silksong-replacement",
+    "published_at": "2026-11-28T19:12:42+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/silksong-1.jpg",
+    "collection_timestamp": "2026-11-29T00:26:51.890604+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Austin Manchester",
+    "tags": [
+      "FYI",
+      "Well Dweller"
+    ]
+  },
+  {
     "id": "121428cf06a69d0cf15fdc09b8c0458c442ffa99ccd7dbbed52559d7b1afbe51",
     "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
     "summary": "Rockstar's Rob Nelson admitted that some within studio felt like GTA 6's launch day would never come",
@@ -2551,46 +2651,6 @@
       "Grand Theft Auto",
       "Nintendo",
       "Nintendo Switch 2"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "4c4599f39f860238b834c6b3c270691c5c373baf3441fcee915422297e745f1a",
-    "title": "The game of the year is finally here",
-    "summary": "Hi, friends! Welcome to Installer No. 153, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, thank you for tearing yourself away from GTA to be here, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about nuclear radiation [&#8230;]",
-    "category": "gaming",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1039433/gta-vi-alfred-6-clockwisetv-installer",
-    "published_at": "2026-11-21T08:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Installer-153.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-21T13:11:49.588527+00:00",
-    "thin": false,
-    "author": "David Pierce",
-    "tags": [
-      "Gadgets",
-      "Installer",
-      "Streaming",
-      "Tech"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "cab256d5fd3e48f6b2bde0098f91380bb51f08eb6996f78735beff1faaf52c7d",
-    "title": "The Witcher 4 Gets Official Update on Physical Release",
-    "summary": "CD Projekt Red is planning a The Witcher 4 physical release, even though it admits it has \"no influence\" over PS5 and Xbox disc production",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/the-witcher-4-physical-release-cd-projekt-red-ps5",
-    "published_at": "2026-11-21T01:28:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/ciri-witcher-4.png",
-    "collection_timestamp": "2026-11-21T01:57:58.222371+00:00",
-    "thin": false,
-    "author": "Tomas Franzese",
-    "tags": [
-      "News",
-      "The Witcher 4"
     ],
     "classification_version": 2
   }

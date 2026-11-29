@@ -1,5 +1,39 @@
 [
   {
+    "id": "02b356bc87ac8f64df2d527508b88366e871e8b7879b1030a98326246709753f",
+    "title": "Kabayel stops injured Hysa to retain heavyweight title",
+    "summary": "Agit Kabayel retains his WBC heavyweight world title with a bizarre second-round stoppage of Nelson Hysa - who appeared to injure his elbow - in Dusseldorf.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo",
+    "published_at": "2026-11-28T23:28:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31a3/live/3cd08af0-eb7f-11f1-b171-495523faa2a9.jpg",
+    "collection_timestamp": "2026-11-29T00:26:51.798624+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "ee96bdb0e9e266c1ddbc88bad37f578698dc442b2c4ad1c03325685696b5aed5",
+    "title": "Kelly Osbourne Reveals Why She Called Off Engagement to Sid Wilson",
+    "summary": "The former couple, who share a young son, called off their engagement earlier this year.",
+    "category": "health",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531",
+    "published_at": "2026-11-28T20:26:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/07/P104EN7T-e1784729505511.jpg?w=237&h=147&crop=1",
+    "collection_timestamp": "2026-11-29T00:26:51.805517+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Mitchell Peters",
+    "tags": [
+      "Music",
+      "Music News",
+      "genre rock"
+    ]
+  },
+  {
     "id": "510a913d13959d9797a3cdebf285f66feaa616d8913cce442744ad678d2d23a4",
     "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
     "summary": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
@@ -1589,76 +1623,6 @@
       "Deals",
       "Gadgets",
       "Verge Shopping"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "02e3cb1b866162250c7fffe8bf1a6f59059cb3b31ad2c32fcf0ffddec8940f03",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "category": "health",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cjwy5d3lxvkzo",
-    "published_at": "2026-11-21T06:50:31+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "collection_timestamp": "2026-11-21T09:26:51.967254+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "0a32c8b39d389caf5c3a2f4fd8bda6c5ec28838b7de75b6ff4ec671e81ca7212",
-    "title": "Gil, '24 AL Rookie of Year, cut loose by Yankees at MLB tender deadline",
-    "summary": "Veteran starting pitcher Luis Gil, 28, a former American League Rookie of the Year, was cut loose by the New York Yankees, among 44 players who became MLB free agents when their teams declined to offer 2027 contracts by Friday's tender deadline.",
-    "category": "health",
-    "source": "ESPN",
-    "url": "https://www.espn.com/mlb/story/_/id/50545849/yankees-cut-gil-24-al-rookie-year-tender-deadline",
-    "published_at": "2026-11-21T03:58:53+00:00",
-    "date_unverified": false,
-    "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1121%2Fr1748801_1296x729_16%2D9.jpg",
-    "collection_timestamp": "2026-11-21T11:55:22.214725+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "2acc4605b86e443c941796dd3b134000bf5bac3e30ef363735c03e073e9012a2",
-    "title": "Under Pressure From Struggling Members, SAG-AFTRA Vows to Advocate for Universal Healthcare",
-    "summary": "The union has created a healthcare task force as its members talk openly about having troubles qualifying for its health plan and paying dues.",
-    "category": "health",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/business/business-news/sag-aftra-advocate-universal-healthcare-under-pressure-1236760332",
-    "published_at": "2026-11-21T01:50:09+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2021/05/HollywoodLandmarks243867Finals-H-2021.jpg?w=1296&h=730&crop=1",
-    "collection_timestamp": "2026-11-21T01:57:58.190543+00:00",
-    "thin": false,
-    "author": "Katie Kilkenny",
-    "tags": [
-      "Business",
-      "Business News",
-      "Duncan Crabtree-Ireland",
-      "SAG-AFTRA"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "3f0929ca18a100476bf02805516fc9d15bf7db7cb26e8b22bddd877f01b85551",
-    "title": "Nick Cannon Hospitalized Amid Lupus Battle: ‘Pray for Me, Y’all!’",
-    "summary": "Cannon was diagnosed with the autoimmune disease in 2012.",
-    "category": "health",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/music/rb-hip-hop/nick-cannon-hospital-lupus-prayers-1236387115",
-    "published_at": "2026-11-21T00:26:42+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.billboard.com/wp-content/uploads/stylus/1737459-nick-cannon-gma-200-133.jpg?w=200&h=133&crop=1",
-    "collection_timestamp": "2026-11-21T01:57:58.193224+00:00",
-    "thin": false,
-    "author": "Michael Saponara",
-    "tags": [
-      "Music",
-      "R&B/Hip-Hop",
-      "genre hiphop",
-      "Music News"
     ],
     "classification_version": 2
   },

@@ -8,7 +8,7 @@
     "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
     "published_at": "2026-11-28T13:46:46+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108140490-1746283733049-BUFFETT_3.jpg?v=1747341825&w=1920&h=1080",
     "collection_timestamp": "2026-11-28T18:50:13.334512+00:00",
     "thin": false,
     "classification_version": 2
@@ -836,47 +836,6 @@
     "collection_timestamp": "2026-11-22T05:51:46.639716+00:00",
     "thin": false,
     "author": "Jenna Pel",
-    "classification_version": 2
-  },
-  {
-    "id": "bee8c7d373d078bcaa997df5401e86868fc3ff85b5e6bcd4e8475b468b6a31c2",
-    "title": "APOD: 2026 November 21 – Voyager’s Neptune",
-    "summary": "APOD Science APOD APOD: 2026 November 21 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Voyager&#8217;s Neptune Explanation: [&#8230;]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune",
-    "published_at": "2026-11-21T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-21T12:13:33.661763+00:00",
-    "thin": false,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "APOD"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "c72b697a455077241fb887853f673cd0072cba42246d7f0809eafe4dc54bb696",
-    "title": "Man Found Guilty of Igniting Blaze That Became the Devastating Palisades Fire",
-    "summary": "Jonathan Rinderknecht was found guilty for his role of intentionally starting the blaze that would become the most destructive wildfire in Los Angeles history",
-    "category": "climate",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/culture/culture-news/palisades-fire-man-guilty-arson-verdict-1235662039",
-    "published_at": "2026-11-21T03:32:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/11/palisades-fire-man-found-guilty.jpg?w=1600&h=900&crop=1",
-    "collection_timestamp": "2026-11-21T09:26:51.940697+00:00",
-    "thin": false,
-    "author": "Charisma Madarang",
-    "tags": [
-      "(Sub)Culture News",
-      "Culture",
-      "controversy",
-      "courts and crime",
-      "Los Angeles Fires"
-    ],
     "classification_version": 2
   },
   {

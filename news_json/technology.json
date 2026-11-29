@@ -1,5 +1,71 @@
 [
   {
+    "id": "510eab29178befdf79198f49849cb79bdcab5b9671cd48126802dcf8be9e1c05",
+    "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+    "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+    "published_at": "2026-11-28T16:15:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-11-29T00:26:51.893793+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Sheena Vasani",
+    "tags": [
+      "Black Friday",
+      "Cyber Monday",
+      "Deals",
+      "Gadgets",
+      "Verge Shopping"
+    ]
+  },
+  {
+    "id": "7db30e825729761110c08d50172243ef8503ec2aa83b244d75c2d6a0b07aba4b",
+    "title": "A tech girlie’s Black Friday guide to fabulous nails",
+    "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+    "published_at": "2026-11-28T15:15:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25553271/247186_Tippy_Type_AKrales_0089.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-11-29T00:26:51.894508+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Victoria Song",
+    "tags": [
+      "Black Friday",
+      "Cyber Monday",
+      "Deals",
+      "Gadgets",
+      "Verge Shopping"
+    ]
+  },
+  {
+    "id": "fa3f61196764bd4c699554d22f59c924e728c21bbd35d79799797d47d4226082",
+    "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+    "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+    "published_at": "2026-11-28T14:15:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/LR6B6206-1.jpeg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-11-29T00:26:51.895820+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Brad Bourque",
+    "tags": [
+      "Black Friday",
+      "Cyber Monday",
+      "Deals",
+      "Gadgets",
+      "Verge Shopping"
+    ]
+  },
+  {
     "id": "def493503c3057b30be4fca4db2fe158876d9d9973ae3a8242d649e296bb904b",
     "title": "AI data center boom strains construction labor across the U.S.",
     "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
@@ -8,10 +74,33 @@
     "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
     "published_at": "2026-11-28T14:00:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108558526-1795538783249-gene.jpg?v=1795538827&w=1920&h=1080",
     "collection_timestamp": "2026-11-28T18:50:13.334272+00:00",
     "thin": false,
     "classification_version": 2
+  },
+  {
+    "id": "5a994ea1daa3115919d42b24965eb67b25cd3db0e4975ec6ae3da975ee3c347b",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "published_at": "2026-11-28T13:54:58-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-11-29T00:26:51.896585+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Terrence O’Brien",
+    "tags": [
+      "AI",
+      "Cameras",
+      "Gadgets",
+      "News",
+      "Samsung",
+      "Tech"
+    ]
   },
   {
     "id": "3be0387b5b4d7a25be24a9b67d85688e0fb8a1822d12a1852d583401ceb2e290",
@@ -2863,44 +2952,6 @@
       "Gadgets",
       "Verge Shopping"
     ],
-    "classification_version": 2
-  },
-  {
-    "id": "f0c6738268e813263c6ce0ce2dafb17e2f3f8fab1637f4915cf19fe488482edb",
-    "title": "The Xiaomi 18 Pro proves two screens aren’t better than one",
-    "summary": "Xiaomi introduced a second screen to its flagship phones with last year's 17 Pros, but didn't release them outside China. That means the new 18 Pro and Pro Max are the first chance I've had to find out if a screen on the back of a phone is any more useful now than it was [&#8230;]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1038562/xiaomi-18-pro-max-review",
-    "published_at": "2026-11-21T08:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/xiaomi-18-pro-max-11.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-21T13:11:49.588252+00:00",
-    "thin": false,
-    "author": "Dominic Preston",
-    "tags": [
-      "Gadgets",
-      "Mobile",
-      "Phone Reviews",
-      "Phones",
-      "Reviews",
-      "Tech",
-      "Xiaomi"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "248ece44979084dd7f9ae72d92b66518d8e3ca41a87c835f34131d4932597d05",
-    "title": "Europe's cyber weak spot is the everyday businesses nobody thought to protect",
-    "summary": "Known vulnerabilities are leaving everyday businesses increasingly exposed to cyber sabotage, as AI enables cybercriminals to work better and faster.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/21/cyber-attacks-fridges-cybersecurity.html",
-    "published_at": "2026-11-21T06:00:02+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1782781855&w=1920&h=1080",
-    "collection_timestamp": "2026-11-21T09:26:51.965404+00:00",
-    "thin": false,
     "classification_version": 2
   },
   {
