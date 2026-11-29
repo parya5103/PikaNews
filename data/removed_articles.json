@@ -719,6 +719,15 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/motorsport/articles/c68xkx9gqv89o",
       "article_id": "6ba80f2a8d83a2987084e3daebd8cf05a7c7fb16cd229ec4f8f81fe5044725c4"
+    },
+    "9b823ae5b407ce003ef82dc5be3011305e29344ae53fde920cd5500c94affc3e": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-11-29T16:53:47.746273+00:00",
+      "title": "Euro area unemployment at 6.5%",
+      "source": "Eurostat Press Releases",
+      "url": "https://ec.europa.eu/eurostat/product?code=3-30102026-bp",
+      "article_id": "9b823ae5b407ce003ef82dc5be3011305e29344ae53fde920cd5500c94affc3e"
     }
   }
 }

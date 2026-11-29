@@ -1,5 +1,84 @@
 [
   {
+    "id": "7fbb047b3a112181ccda0fe931ee03f6df86913903f77e0f8563201fe5c18f9b",
+    "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
+    "summary": "Rockstar Games' series left me cold until Grand Theft Auto 6 melted my defences and showed me what the games really are",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/patch-notes-gta-6-convert",
+    "published_at": "2026-11-29T15:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg",
+    "collection_timestamp": "2026-11-29T16:53:56.591803+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Oli Welsh",
+    "tags": [
+      "Patch Notes",
+      "Grand Theft Auto 6",
+      "Grand Theft Auto"
+    ]
+  },
+  {
+    "id": "8b4994f2af2fde7a94905ee636a9a2270879348a95db9ad056081f0a5dd5e91d",
+    "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
+    "summary": "Run Away With Me is getting a new wave of fans after being featured in GTA 6",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity",
+    "published_at": "2026-11-29T14:53:25+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_09.jpg",
+    "collection_timestamp": "2026-11-29T16:53:56.592091+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Tomas Franzese",
+    "tags": [
+      "Grand Theft Auto",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
+    "id": "24eb08c4e04ad209b024ba25f09e7810baa90ae6793eeab2c5c1d7d83c57f83f",
+    "title": "5 Switch 2 Games Releasing in December 2026 You Cannot Miss",
+    "summary": "From Xenoblade Chronicles to Professor Layton and Monster Hunter, here are Nintendo Switch 2's must-have December games",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/new-nintendo-switch-2-games-december-2026",
+    "published_at": "2026-11-29T13:00:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/switch2_xc3-ns2e_scrn_shimmer_02.png",
+    "collection_timestamp": "2026-11-29T16:53:56.592859+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Oli Welsh",
+    "tags": [
+      "What to Play",
+      "Nintendo",
+      "Nintendo Switch 2"
+    ]
+  },
+  {
+    "id": "6c5856c3b5c60e127ba9e495618ef66892b408a6f0d85b61937460dba4fa0fbc",
+    "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+    "summary": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]",
+    "category": "gaming",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+    "published_at": "2026-11-29T09:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21754fed650-screenshotUrl.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-11-29T16:53:56.599168+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Kallie Plagge",
+    "tags": [
+      "Entertainment",
+      "Gaming",
+      "Report"
+    ]
+  },
+  {
     "id": "fff1547045773266d8344598b83edc64029fa20e1939bd00c309f1c978284fc3",
     "title": "Balatro Meets Burnout in Steam's Latest 'Overwhelmingly Positive' Sleeper Hit",
     "summary": "Driving Rogue is a stunning new Steam roguelike driving game that's become one of the best-rated new Steam games.",
@@ -2551,125 +2630,6 @@
     "tags": [
       "Opinion",
       "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "985c9b014ffe90884954988ead6a95fa53a544623eab72ea028c6d00c5222274",
-    "title": "How to use auto drive in GTA 6",
-    "summary": "GTA 6's auto drive feature lets you enjoy the sights and sounds of Vice City without driving manually. Here's how to use auto drive in GTA 6.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-auto-drive-how-to",
-    "published_at": "2026-11-21T16:53:58+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-autodrive.jpg",
-    "collection_timestamp": "2026-11-21T16:54:25.937049+00:00",
-    "thin": false,
-    "author": "Josh Broadwell",
-    "tags": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "58516eb98b34f6dbdbc9239e3ca3e1b4ea273611d71045239b39c7bdb909b7d6",
-    "title": "Where to find the bowling alley safe code in GTA 6",
-    "summary": "The Kingpin Bowling Alley in GTA 6 is home to a locked safe. Here's where you can find the code and what you can find inside.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-kingpin-bowling-alley-safe-code-location-grand-theft-auto",
-    "published_at": "2026-11-21T16:07:42+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-bowling-alley-safe-code-header.jpg",
-    "collection_timestamp": "2026-11-21T16:54:25.937763+00:00",
-    "thin": false,
-    "author": "Ford James",
-    "tags": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "4850f28aab3474562c3679a395791366195db468f56eff833eee5431b5f22c86",
-    "title": "GTA 6's Impact on Steam and Roblox After Record-Breaking Launch Revealed",
-    "summary": "GTA 6 did not seem to have much of an effect on platforms it was not available on",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-impact-on-steam-roblox",
-    "published_at": "2026-11-21T16:05:15+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/gta-6-setting-vice-city.jpg",
-    "collection_timestamp": "2026-11-21T16:54:25.937927+00:00",
-    "thin": false,
-    "author": "Tomas Franzese",
-    "tags": [
-      "PC",
-      "Grand Theft Auto 6",
-      "Roblox"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "16d26e77e7ea153ab47fc36ecc39766d648e9d1c8494a6e1240df31db81d363c",
-    "title": "GTA 6 Officially Includes Unreleased Song From Music Legend D'Angelo",
-    "summary": "Players have discovered that one of GTA 6's radio stations can play an unreleased song from the late D'Angelo.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-dangelo-song-rockstar-games-radio",
-    "published_at": "2026-11-21T15:53:57+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/vintage_vice_city_pack_exclusive_looks_01-1.jpg",
-    "collection_timestamp": "2026-11-21T16:54:25.938272+00:00",
-    "thin": false,
-    "author": "Tomas Franzese",
-    "tags": [
-      "News",
-      "Grand Theft Auto 6",
-      "Red Dead Redemption 2"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "4eabdce7c604fd646d81f5f196de2b68a0b0ca8ba191275090d434121bf5bcba",
-    "title": "GTA 6 Forgot to Include the #1 Reason to Go to Actual Florida",
-    "summary": "Grand Theft Auto 6's Leonida pokes fun at almost everything, but shies away from Disney’s real-world presence in Florida",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6s-big-disney-omission",
-    "published_at": "2026-11-21T15:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_vice_city_style_04.jpg",
-    "collection_timestamp": "2026-11-21T15:13:04.428399+00:00",
-    "thin": false,
-    "author": "Willa Rowe",
-    "tags": [
-      "Opinion",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "5497adc2ba8ee0f9fe0d9e616620864a177bc7220f42b327fed55b7c441c0508",
-    "title": "Nintendo’s Long History with GTA Seems to Have Met Its End",
-    "summary": "There's no sign of GTA 6 on Switch 2, or even GTA 5, yet Rockstar has brought L.A. Noire and Red Dead Redemption to Switch",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/switchboard-nintendo-switch-2-gta-6-rockstar",
-    "published_at": "2026-11-21T13:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-3-switch.jpg",
-    "collection_timestamp": "2026-11-21T13:11:49.607906+00:00",
-    "thin": false,
-    "author": "Oli Welsh",
-    "tags": [
-      "Switchboard",
-      "Grand Theft Auto",
-      "Nintendo",
-      "Nintendo Switch 2"
     ],
     "classification_version": 2
   }
