@@ -1,5 +1,33 @@
 [
   {
+    "id": "734c8e77efe542d44ae87030d520769973e81d08d146887f02b63122f2e015d8",
+    "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+    "summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+    "published_at": "2026-11-29T21:37:56+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108549916-1794487528395-gettyimages-2212776462-_d1_0371_ey3o2xbd.jpeg?v=1795450267&w=1920&h=1080",
+    "collection_timestamp": "2026-11-29T23:04:06.597608+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "a32cb66aa44a2c90745db562748635e95adeed72d90ec2898a84cca47a339e8f",
+    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "published_at": "2026-11-29T20:10:34+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108114154-1741710289993-gettyimages-2203965898-porzycki-starlink250311_npDzQ.jpeg?v=1741710333&w=1920&h=1080",
+    "collection_timestamp": "2026-11-29T23:04:06.596465+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "4b020f1e6fee62b4ceddb7283fa80c226d911e257482fd1abcb88dc500c247c6",
     "title": "4 big things we're watching in the stock market in the week ahead",
     "summary": "Stocks will look to build on Friday's momentum as they enter the final month of 2026.",
@@ -2412,82 +2440,6 @@
       "News",
       "Russell Brand"
     ],
-    "classification_version": 2
-  },
-  {
-    "id": "94566bb8c01407597c9a3299a492d5994a08bb9ace92dc8901cc862ceb610910",
-    "title": "Russell Crowe’s Request to Shoot ‘A Beautiful Mind’ Chronologically Added $1 Million to the Budget, Says Ron Howard: ‘It Was the Right Kind of Investment’",
-    "summary": "“A Beautiful Mind” director Ron Howard recently called Russell Crowe’s suggestion to shoot the film in order, which cost the studio an additional $1 million, was “the right kind of investment.” The 2001 film follows mathematician John Forbes Nash Jr. (Crowe) through his academic career as he struggles with schizophrenia. Although many films shoot out [&#8230;]",
-    "category": "business",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/news/russell-crowe-a-beautiful-mind-sequence-ron-howard-1236955038",
-    "published_at": "2026-11-21T19:28:57+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/11/MSDBEMI_EC006.jpg",
-    "collection_timestamp": "2026-11-21T22:00:40.041368+00:00",
-    "thin": false,
-    "author": "Mya Copeland",
-    "tags": [
-      "News",
-      "Ron Howard",
-      "Russell Crowe"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "d6b2cfeab5e8702fec3a422589290e6156c6233aa9a74a9b5e951801df353687",
-    "title": "Russell Crowe’s Request to Shoot ‘A Beautiful Mind’ in Sequence Added $1 Million to the Budget, Says Ron Howard: ‘It Was the Right Kind of Investment’",
-    "summary": "“A Beautiful Mind” director Ron Howard recently called Russell Crowe’s suggestion to shoot the film in order, which cost the studio an additional $1 million, was “the right kind of investment.” The 2001 film follows mathematician John Forbes Nash Jr. (Crowe) through his academic career as he struggles with schizophrenia. Although many films shoot out [&#8230;]",
-    "category": "business",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/news/russell-crowe-a-beautiful-mind-sequence-ron-howard-1236955038",
-    "published_at": "2026-11-21T19:28:57+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/11/MSDBEMI_EC006.jpg",
-    "collection_timestamp": "2026-11-21T19:44:15.190088+00:00",
-    "thin": false,
-    "author": "Mya Copeland",
-    "tags": [
-      "News",
-      "Ron Howard",
-      "Russell Crowe"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "7b6fef6e289fa96e6d5e91767e7be3a76c8acfc9269d142b9bd4f2d5b0a9a3e6",
-    "title": "Amazon is complaining about NYC Council on shipping labels, too",
-    "summary": "Amazon is leaving no venue unexplored in its fight against the New York City Council and the Delivery Protection Act. The company is now putting labels on shipments claiming that the Council could add up to $5 to any Amazon order. The Delivery Protection Act would effectively ban the sort of third-party arrangements Amazon currently [&#8230;]",
-    "category": "business",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
-    "published_at": "2026-11-21T16:59:31-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/PXL_20261121_204528314.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-21T22:00:40.044321+00:00",
-    "thin": false,
-    "author": "Terrence O’Brien",
-    "tags": [
-      "Amazon",
-      "News",
-      "Policy",
-      "Politics",
-      "Tech"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "5cc90a102273b548f1e49a84fb337ab7d16b188ea4956f40d210ee18d395a96b",
-    "title": "Trump says there could be a 'positive spin' from the latest FBI database hack",
-    "summary": "This would make the second recent intrusion into the FBI system.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/21/trump-fbi-database-hack.html",
-    "published_at": "2026-11-21T16:57:34+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108556666-17951972432026-11-20t175115z_1355872127_rc2troappj32_rtrmadp_0_usa-trump.jpeg?v=1795197271&w=1920&h=1080",
-    "collection_timestamp": "2026-11-21T19:44:15.206693+00:00",
-    "thin": false,
     "classification_version": 2
   },
   {

@@ -1,5 +1,27 @@
 [
   {
+    "id": "d7bd2df69c5ea14d058e96ef9173780cf8fd11b12cbc0c241ad4a0e3a2fe03c3",
+    "title": "‘GTA VI’ Is Officially the Biggest Video Game Soundtrack Ever",
+    "summary": "The massive star-studded project debuted at Number One on the Billboard 200 chart",
+    "category": "gaming",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-news/gta-vi-soundtrack-number-one-billboard-200-chart-1235663951",
+    "published_at": "2026-11-29T21:43:34+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/11/GTA-VI-biggest-soundtrack.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
+    "collection_timestamp": "2026-11-29T23:04:06.692824+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Maya Georgi",
+    "tags": [
+      "Music",
+      "Music News",
+      "GTA VI",
+      "Justice",
+      "Travis Scott"
+    ]
+  },
+  {
     "id": "7fbb047b3a112181ccda0fe931ee03f6df86913903f77e0f8563201fe5c18f9b",
     "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
     "summary": "Rockstar Games' series left me cold until Grand Theft Auto 6 melted my defences and showed me what the games really are",
@@ -56,6 +78,29 @@
       "What to Play",
       "Nintendo",
       "Nintendo Switch 2"
+    ]
+  },
+  {
+    "id": "7cea2fe8115dbf2e649506549ed04ff023ad3378e64ac51e54c436dfb2143b45",
+    "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+    "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]",
+    "category": "gaming",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+    "published_at": "2026-11-29T12:17:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268675_HP_HyperX_Omen_15_gaming_laptop_ADiBenedetto_0011.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-11-29T23:04:06.704704+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Antonio G. Di Benedetto",
+    "tags": [
+      "Cyber Monday",
+      "Deals",
+      "Gadgets",
+      "Laptops",
+      "Tech",
+      "Verge Shopping"
     ]
   },
   {
@@ -2554,82 +2599,6 @@
       "Gaming",
       "Nintendo",
       "Verge Shopping"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "5d485acf1a49f8b5b35e02200318db2e03b4f449fe76492fd4a860288baedd73",
-    "title": "GTA 6 Players Are Obsessed With Finding IRL Florida in Vice City",
-    "summary": "GTA 6 fans have spent time tracking down remarkably faithful recreations of Miami locations beyond just the popular landmarks.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-players-irl-vice-city-locations",
-    "published_at": "2026-11-21T22:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vice_city_08.jpg",
-    "collection_timestamp": "2026-11-21T22:00:40.059156+00:00",
-    "thin": false,
-    "author": "Ari Notis",
-    "tags": [
-      "Culture",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "25f44cf3d9c766ff8bbac3a5db6e558fa0a26985f69d55302a4365d877080549",
-    "title": "Where to find the giant crab safe code and Crabshack VF5 SMG in GTA 6",
-    "summary": "GTA 6's giant crab event takes you through Pelican Valley Outpost and rewards you with the Crabshack VF5 SMG standout weapon.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-giant-crab-safe-code-crabshack-vf5-smg-how-to-get-pelican-valley-outpost",
-    "published_at": "2026-11-21T21:48:35+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-giant-crab-crabshack-smg.jpg",
-    "collection_timestamp": "2026-11-21T22:00:40.059297+00:00",
-    "thin": false,
-    "author": "Josh Broadwell",
-    "tags": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "cf6324b5103b95ac328563b9d12c4b69a0155e448fc3a0bc16347a8e1d2aecc6",
-    "title": "Declasse Vamos code location in GTA 6",
-    "summary": "The Declasse Vamos is inside a locked garage in GTA 6. Here's where to find the keypad code and what it is.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-declasse-vamos-code-car-location",
-    "published_at": "2026-11-21T20:54:45+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/declasse-vamos_gta6.jpg",
-    "collection_timestamp": "2026-11-21T22:00:40.059436+00:00",
-    "thin": false,
-    "author": "Johnny Yu",
-    "tags": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "c4eba77219ca6c0d87dfdecfcddda330d07b03217e967f69687b987206c9abe9",
-    "title": "It’s Official, GTA 6’s Graphics Have Broken My Brain",
-    "summary": "Grand Theft Auto's 6 realistic visuals and world are changing how I play in the crime sandbox.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-graphics-realism",
-    "published_at": "2026-11-21T19:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg",
-    "collection_timestamp": "2026-11-21T19:44:15.206404+00:00",
-    "thin": false,
-    "author": "Giovanni Colantonio",
-    "tags": [
-      "Opinion",
-      "Grand Theft Auto 6"
     ],
     "classification_version": 2
   }

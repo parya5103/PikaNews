@@ -1,5 +1,56 @@
 [
   {
+    "id": "a2f84f7bbf0a723c863f8e951de007c83bfaf2cb047dd48b12bd3aab205dadc6",
+    "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+    "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+    "published_at": "2026-11-29T22:26:45+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108559840-1795691440117-gettyimages-2306294564-AFP_D8MK768.jpeg?v=1795991946&w=1920&h=1080",
+    "collection_timestamp": "2026-11-29T23:04:06.596813+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "a6b5a373d00e13bf3df7c9f44b844134dc2285e8110a6f1bb97bf927a6f6cbd0",
+    "title": "Townsend criticises Scotland's lack of effort and physicality",
+    "summary": "Scotland head coach Gregor Townsend bemoans his side's lack of physicality as they finish their Nations Championship campaign with a drab defeat by Argentina at Twickenham.",
+    "category": "politics",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crgj31jyzwgno",
+    "published_at": "2026-11-29T17:53:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6ba/live/7e9bb130-ec1f-11f1-b11d-3991e70125bb.jpg",
+    "collection_timestamp": "2026-11-29T23:04:06.585556+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "553403e76adc1eb259783860a0de8a02d5dd074c4f5971611a2d5f96d54a23b6",
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+    "category": "politics",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "published_at": "2026-11-29T16:43:48-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-11-29T23:04:06.698026+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Terrence O’Brien",
+    "tags": [
+      "AI",
+      "News",
+      "Nvidia",
+      "Policy",
+      "Politics",
+      "Tech"
+    ]
+  },
+  {
     "id": "17899ece95a3179713cb20e6fd22fe2ff780868916ee988f0e6193a8d8f18f00",
     "title": "Chuck Schumer Should Lead the Senate — And Then Leave It",
     "summary": "The fight to lead the Democratic Senate is about a passed-over generation. There’s a way for everyone to win",
@@ -854,50 +905,6 @@
       "Policy",
       "Politics",
       "Tech"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "9da3a71cebf0da2dcd6b93e974a4a540ece4e0313e9b0b321fae0c6a223dfc5f",
-    "title": "CAA’s Bryan Lourd Urges Congress To Pass AI Legislation To Protect Americans “Famous Or Not”",
-    "summary": "CAA chief Bryan Lourd is urging the full Congress to pass the No Fakes Act and deliver it to President Trump for signature, a move Lourd says would protect everyone, famous or not, from nonconsensual digital replicas of their voices and likenesses. In a guest essay published in today&#8217;s New York Times, Lourd writes, &#8220;The [&#8230;]",
-    "category": "politics",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/11/bryan-lourd-ai-legislation-no-fakes-act-1237230979",
-    "published_at": "2026-11-21T19:34:05+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2023/10/GettyImages-1245588690.jpg",
-    "collection_timestamp": "2026-11-21T19:44:15.191542+00:00",
-    "thin": false,
-    "author": "Greg Evans",
-    "tags": [
-      "News",
-      "AI",
-      "Artificial Intelligence",
-      "Bryan Lourd",
-      "No Fakes Act"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "ba57564b4ae48b69cc14c18a480f46712b357bbf372947845d947107f40d20b4",
-    "title": "CAA’s Bryan Lourd Urges Congress to Pass NO FAKES Act to Combat AI Deepfakes: ‘Every One of Us Should Have the Right to Say No’",
-    "summary": "Creative Arts Agency CEO Bryan Lourd urged Congress on Saturday to pass the NO FAKES Act, a bill that would regulate the wave of unauthorized AI deepfakes proliferating the internet, writing in a New York Times Opinion piece that “every one of us should have the right to say no to an unwelcome use of [&#8230;]",
-    "category": "politics",
-    "source": "Variety",
-    "url": "https://variety.com/2026/biz/news/caa-bryan-lourd-congress-no-fakes-act-ai-deepfakes-1236954989",
-    "published_at": "2026-11-21T17:10:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2023/09/Bryan-Lourd.jpg",
-    "collection_timestamp": "2026-11-21T19:44:15.191046+00:00",
-    "thin": false,
-    "author": "Corbin Bolies",
-    "tags": [
-      "News",
-      "Bryan Lourd",
-      "CAA",
-      "Deepfakes",
-      "No Fakes Act"
     ],
     "classification_version": 2
   },
