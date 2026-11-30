@@ -1,5 +1,68 @@
 [
   {
+    "id": "ab893350f1c1c5c44bb0c71068c4aa0238c126754ecedbe6fa1f894042fb5a49",
+    "title": "Can Democrats Ride the Blue Wave to Meaningful Climate Action?",
+    "summary": "The party won big majorities in Congress, but Donald Trump is still in the White House",
+    "category": "climate",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/politics/politics-features/democrats-tackle-climate-crisis-congress-1235663963",
+    "published_at": "2026-11-30T15:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-11-30T16:03:08.814498+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ryan Bort",
+    "tags": [
+      "Politics",
+      "Politics Features",
+      "Clean Energy",
+      "Climate Crisis",
+      "controversy",
+      "Donald Trump",
+      "renewable energy"
+    ]
+  },
+  {
+    "id": "cf04894aac688e6ddacc41a6614ee30f05dac8e2c527f6e9849a8614c9a2f045",
+    "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+    "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster",
+    "published_at": "2026-11-30T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-11-30T16:03:08.773899+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
+    "id": "cae872da4d210024e8e6fddf32372b88be300347248f42b2e861448ec0782b1a",
+    "title": "Alpenglow Bathes Himalayas in Gold",
+    "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold",
+    "published_at": "2026-11-30T05:01:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-11-30T16:03:08.774173+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Earth Observatory",
+      "International Space Station (ISS)"
+    ]
+  },
+  {
     "id": "5d249307446c4fd4c8648bef15f18d81308481aa1fc354a5e19245b33e05b902",
     "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
     "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
@@ -786,48 +849,6 @@
     "image_policy": "none",
     "tags": [
       "APOD"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "166ea44f20e59ef3f678dc0e433c39fc6c5d393c47f04241d5f9d4204e03057c",
-    "title": "Laser Focus at the Top of the World",
-    "summary": "A next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape, has debuted in Svalbard, Norway.",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world",
-    "published_at": "2026-11-23T05:01:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-23T14:00:44.907250+00:00",
-    "thin": false,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Earth Observatory",
-      "Earth Visualization & Mapping",
-      "Landsat 9",
-      "Remote Sensing Technology"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "6e4e87cb2a5e18f5e97268ad634cf1c25800c565fd8623dfa8895da9c6cdd7ec",
-    "title": "65 Years of Human Spaceflight at NASA Johnson",
-    "summary": "For 65 years, NASA’s Johnson Space Center in Houston has helped shape human spaceflight, from the Gemini missions that demonstrated rendezvous and docking techniques needed for Apollo to the research conducted aboard the International Space Station, which has supported a continuous human presence for more than 26 years. Today, Johnson teams are preparing crews and […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson",
-    "published_at": "2026-11-22T19:13:25+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-22T23:26:23.292024+00:00",
-    "thin": false,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Sumer Loggins",
-    "tags": [
-      "Johnson Space Center"
     ],
     "classification_version": 2
   },

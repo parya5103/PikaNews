@@ -1,5 +1,159 @@
 [
   {
+    "id": "b6a2294db242035830d850e47be698755e4a8346167d5653284d530f3cc2cdad",
+    "title": "Smosh stars Angela Giarratana and Shayne Topp will find and defeat God | Shelf Quest",
+    "summary": "Smosh Games hosts Angela Giarratana and Shayne Topp are taking a break from Smosh Winter Games to tour the shelves of Videogamesnewyork. Shayne explores the JRPGs of his youth, while Angela recounts the many, many injustices that her brother heaped upon her when she was a kid just trying to keep up at video games.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/video/smosh-stars-angela-giarratana-and-shayne-topp-will-find-and-defeat-god-shelf-quest",
+    "published_at": "2026-11-30T15:21:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/smoshthumb3.jpg",
+    "collection_timestamp": "2026-11-30T16:03:08.809726+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Matt Patches",
+    "tags": [
+      "Video",
+      "Shelf Quest"
+    ]
+  },
+  {
+    "id": "2f8d4b10667764c457a701506f3bab6311eef1b87b346778bb3867f23013eee2",
+    "title": "GTA 6 Officially Gets First Major Patch to Fix Game’s Biggest Bug",
+    "summary": "Grand Theft Auto 6 just got its first major patch, and it fixes some of the game’s biggest bugs.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-first-major-patch-game-breaking-bug-fixed",
+    "published_at": "2026-11-30T15:13:15+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-motorcycles.jpg",
+    "collection_timestamp": "2026-11-30T16:03:08.810539+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Elijah Gonzalez",
+    "tags": [
+      "News",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
+    "id": "fd75d72f10d7adf2db44d5149951bf14cc3bfa79be6e13b69b771a01faba88af",
+    "title": "7 Sports Video Games With Perfect Chill Vibes",
+    "summary": "Take some of the high-stakes competition out of a sports game and sometimes you're left with something pretty special.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-cozy-sports-games",
+    "published_at": "2026-11-30T15:10:47+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9412515/wall4big.png",
+    "collection_timestamp": "2026-11-30T16:03:08.810991+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jason Venter",
+    "tags": [
+      "Polygon Lists",
+      "Golf Story",
+      "Mario Tennis",
+      "Cozy Gaming Week"
+    ]
+  },
+  {
+    "id": "6549eb8e78810f71999d5c7a1f99038232963bcc22e25eff13acd650f66df515",
+    "title": "Animal Crossing: New Horizons Shocked Me After a 6-Year Hiatus",
+    "summary": "I returned to Nintendo Switch's cozy game nearly six years after it got me through lockdown. I found a fortune and a house full of roaches.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/animal-crossing-new-horizons-cozy-gaming-return",
+    "published_at": "2026-11-30T15:08:13+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/corey-sitting-at-home.jpg",
+    "collection_timestamp": "2026-11-30T16:03:08.811460+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Corey Plante",
+    "tags": [
+      "Cozy Gaming",
+      "Animal Crossing: New Horizons",
+      "Cozy Gaming",
+      "Nintendo",
+      "Cozy Gaming Week"
+    ]
+  },
+  {
+    "id": "47b240770ca1a888c054a356191ed4428a5a5af6a815e33169c3150c3df05c84",
+    "title": "Fortnite Infinite Officially Announced with Massive Changes Teased",
+    "summary": "Epic Games has officially announced Fortnite Infinite, a new beginning for the Battle Royale.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/fortnite-infinite-season-1-announcement-reveal",
+    "published_at": "2026-11-30T15:06:35+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fortnite-infinite.jpg",
+    "collection_timestamp": "2026-11-30T16:03:08.811815+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ashely Claudino",
+    "tags": [
+      "News",
+      "Fortnite"
+    ]
+  },
+  {
+    "id": "258375c58affcd579e66f3f461b930b213276facb844211db59286ed7d8ab22d",
+    "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
+    "summary": "Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues. This week’s new GTA 6 01.003.000 update takes aim at them, but the bad news is that it also addresses some of the fun exploits that players had discovered, including how to glitch your way into first-person mode and possibly the frame rate hack on Xbox Series X|S. By default, GTA 6 is capped at 30fps on PS5 Pro, PS5, and Xbox Series X|S, but as Xbox players discovered, you c",
+    "category": "gaming",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick",
+    "published_at": "2026-11-30T14:16:53+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-28-2.jpg?w=300",
+    "collection_timestamp": "2026-11-30T16:03:08.717352+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Darryn Bonthuys",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
+    "id": "b9151e857fb511e72173516d4d5ceb6ea879399c067239b6c7e8b5f719044256",
+    "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
+    "summary": "Grand Theft Auto 6 has been breaking records since it launched earlier this month, and now the game can add a coveted world first to its list of accolades. The official GTA 6 soundtrack isn't just the first video game album to break into the Billboard 200 top 20; it's also the first video game soundtrack to hit No. 1 for the week ending November 26. According to Billboard and independent data provider Luminate, the 34-track GTA 6 album was a huge hit upon release. Available for digital streaming",
+    "category": "gaming",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done",
+    "published_at": "2026-11-30T12:07:47+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-key-art.jpg?w=300",
+    "collection_timestamp": "2026-11-30T16:03:08.718832+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Darryn Bonthuys",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
+    "id": "be88c7852f5191a96e64f69ef56ec3e8fd919f1bb03149879d1769d52808fb04",
+    "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
+    "summary": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2. The game has seen a surge in players since last week, and on Steam, it just hit a new peak concurrent-player record. According to SteamDB , Red Dead Redemption had 105,033 concurrent players on November 28, beating its previous February 2025 record of 99,993 concurrent players. Since the game is also available through the Epic Games Store, that ov",
+    "category": "gaming",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2",
+    "published_at": "2026-11-30T11:11:29+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-Squidward.jpg?w=300",
+    "collection_timestamp": "2026-11-30T16:03:08.719918+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Darryn Bonthuys",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
     "id": "d7bd2df69c5ea14d058e96ef9173780cf8fd11b12cbc0c241ad4a0e3a2fe03c3",
     "title": "‘GTA VI’ Is Officially the Biggest Video Game Soundtrack Ever",
     "summary": "The massive star-studded project debuted at Number One on the Billboard 200 chart",
@@ -2274,307 +2428,6 @@
     "tags": [
       "News",
       "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "b07659095dce224367cf3519f92442e60d5f95d4afd3f76fe6cac7234bbd5a80",
-    "title": "GTA 6 Is Getting Review Bombed in Zelda vs. GTA Troll War",
-    "summary": "Grand Theft Auto 6 and The Legend of Zelda: Ocarina of Time fans are fighting over Metacritic scores as part of a larger anti-woke culture war.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-review-bombed-legend-of-zelda",
-    "published_at": "2026-11-23T00:45:43+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/lucia_caminos_07.jpg",
-    "collection_timestamp": "2026-11-23T03:54:18.993206+00:00",
-    "thin": false,
-    "author": "Michael McWhertor",
-    "tags": [
-      "News",
-      "Grand Theft Auto 6",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "d56976b9a4cccffe80d0aae1b767092e1b99d1ee636b1b7e50e35b2ea91c675d",
-    "title": "Sorry, Vice City, but You’re the Most Boring Part of GTA 6",
-    "summary": "Grand Theft Auto 6's map is so well-designed that Vice City just might be the least exciting thing about Leonida.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-vice-city-boring",
-    "published_at": "2026-11-22T21:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-vice-city-skyline-1.jpg",
-    "collection_timestamp": "2026-11-22T23:26:23.275161+00:00",
-    "thin": false,
-    "author": "Giovanni Colantonio",
-    "tags": [
-      "Opinion",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "0d786f892b6facd566474cb89e3f1abb669c2bb9476898aacd9717280d791170",
-    "title": "GTA 6's T-shirts Are True Works of Art",
-    "summary": "Fashion can help you evade police in GTA 6, and Rockstar's design team has crafted some seriously covetable threads for the game.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-t-shirts",
-    "published_at": "2026-11-22T20:30:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason-gator.png",
-    "collection_timestamp": "2026-11-22T23:26:23.275775+00:00",
-    "thin": false,
-    "author": "Jen Glennon",
-    "tags": [
-      "Opinion",
-      "Grand Theft Auto 6",
-      "Grand Theft Auto"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "3dca9df3b44469c78b33f01687d5eaa7b89b32b646d3fa99442ce279d90d4b1e",
-    "title": "How to steal the BF Bandito in GTA 6",
-    "summary": "Here's what you need to do to steal the BF Bandito in GTA 6 and complete one of Moses's requests",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-bf-bandito-steal-how-to-moses-grand-theft-auto",
-    "published_at": "2026-11-22T20:29:44+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6_guide_bandito_lead.jpg",
-    "collection_timestamp": "2026-11-22T23:26:23.276300+00:00",
-    "thin": false,
-    "author": "Paulo Kawanishi",
-    "tags": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "f4a830b18a82e655d3dd888839774259b07d52fbf188900c802a093c1b2ccd70",
-    "title": "'GTA 6' Bombshell: Husband Melts Down After Wife Hid Her Role In Game For Years",
-    "summary": "A long-kept GTA 6 secret low-key almost destroyed comedian Amber Wallin's marriage.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-amber-wallin-comedian-instagram-npc-voice-actor-husband-secret",
-    "published_at": "2026-11-22T19:32:30+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-motorcycles.jpg",
-    "collection_timestamp": "2026-11-22T23:26:23.277052+00:00",
-    "thin": false,
-    "author": "Patricia Hernandez",
-    "tags": [
-      "News",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6",
-      "PlayStation",
-      "xbox"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "e90ceacd09f328b0e6f17d7715b2d7e28965b1bf84bed2d9a351091c1a456f30",
-    "title": "Go on a trip with Dave and Beezlebub for a sick boss fight in GTA 6",
-    "summary": "In this guide, you learn all you need to start the Hell event in GTA 6 and go fight demons in Doom style to earn a unique weapon.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-hell-event-port-hellhorn-circles-of-hell-hellspawn-comshot",
-    "published_at": "2026-11-22T18:05:11+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6_guide_hellevent_lead2.jpg",
-    "collection_timestamp": "2026-11-22T23:26:23.278191+00:00",
-    "thin": false,
-    "author": "Paulo Kawanishi",
-    "tags": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "ed1d07612a23348df293c186ec49822bfee3bd1ef8223a530d4fec959d812d9f",
-    "title": "Six Years Too Late, Next-Gen Finally Arrives with GTA 6",
-    "summary": "Grand Theft Auto 6 is the best reason to buy a PS5 or Xbox Series X, but it might be the last time a game makes us feel this way",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/patch-notes-gta-6-next-gen",
-    "published_at": "2026-11-22T18:00:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vice_city_13-1.jpg",
-    "collection_timestamp": "2026-11-22T23:26:23.278957+00:00",
-    "thin": false,
-    "author": "Oli Welsh",
-    "tags": [
-      "Patch Notes",
-      "Grand Theft Auto 6",
-      "PlayStation 5",
-      "Xbox Series X"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "a9af2628dbb6e8e0b7c121897396cb33f005011f4024c1bb3317e8492634ab55",
-    "title": "GTA 6’s Worst Feature Needs to Be Patched ASAP",
-    "summary": "Depositing and withdrawing money from your stash box and ATMs is shockingly fiddly and counterintuitive in GTA 6.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-stash-box-atm-money",
-    "published_at": "2026-11-22T16:30:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/gta6-3.jpg",
-    "collection_timestamp": "2026-11-22T17:58:21.828587+00:00",
-    "thin": false,
-    "author": "Jen Glennon",
-    "tags": [
-      "Opinion",
-      "Grand Theft Auto 6",
-      "Grand Theft Auto"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "e051ab254ee8d952fc7b4e712eecd325dfff41e3b4437111c52687bc7dcebeab",
-    "title": "All map fragment locations in the Fortnite Chapter 7 mini season",
-    "summary": "Here's where to find all the currently available map fragments in Fortnite's Chapter 7 mini season.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations",
-    "published_at": "2026-11-22T16:14:04+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261101_1001_fn_mapfragment0.jpg",
-    "collection_timestamp": "2026-11-22T17:58:21.829204+00:00",
-    "thin": false,
-    "author": "Julia Lee",
-    "tags": [
-      "Guides",
-      "Fortnite"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "f8ea59f4035f1dde883993680791c8dbd6b364f504c60e0903fd3788ff782d9a",
-    "title": "Nintendo Officially Launches Black Friday Deals on Switch 2 and Games",
-    "summary": "Switch 2 Black Friday deals officially confirmed by Nintendo on consoles, Mario Party, Mario Kart, and Kirby Air Riders.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/nintendo-black-friday-deals-2026-switch-2-mario-kart-world",
-    "published_at": "2026-11-22T16:07:38+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ns2_mariokartworld_scrn_01.jpeg",
-    "collection_timestamp": "2026-11-22T17:58:21.829759+00:00",
-    "thin": false,
-    "author": "Michael McWhertor",
-    "tags": [
-      "News",
-      "Mario Kart World"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "706990682fc104da37e52b0d35c5940fd0a87722ba31892d59e4f46d4b0eb826",
-    "title": "All sprites in the Fortnite Chapter 7 mini season",
-    "summary": "Here's a list of the currently available sprite in Fortnite's Chapter 7 \"Treasure Hunters\" mini season, along with what they do.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/fortnite-chapter-7-mini-season-all-sprites-list-abilities",
-    "published_at": "2026-11-22T15:44:45+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261101_1001_fn_sprites.jpg",
-    "collection_timestamp": "2026-11-22T17:58:21.830285+00:00",
-    "thin": false,
-    "author": "Julia Lee",
-    "tags": [
-      "Guides",
-      "Fortnite"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "950e121fff525a63a3775aa4d90db6d9140a9f7a795b3ac39faeb6a84ad295e3",
-    "title": "Where to find the Fast & Furious Mitsubishi Eclipse in GTA 6",
-    "summary": "Here's where you can find Brian O'Conner's green Mitsubishi Eclipse in GTA 6, the car owned by Paul Walker's character in the first Fast & Furious",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-mitsubishi-eclipse-fast-and-furious-brian-oconner-car",
-    "published_at": "2026-11-22T15:32:59+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6_guide_f-feclipse_lead.jpg",
-    "collection_timestamp": "2026-11-22T17:58:21.830853+00:00",
-    "thin": false,
-    "author": "Paulo Kawanishi",
-    "tags": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "03cd82f66c7e74a9bbf7110fba898b74c87082294df6caa0ef4084c8c780ee90",
-    "title": "GTA 6 Parody In Binding of Isaac Used AI Without Creator's Knowledge",
-    "summary": "The Binding of Isaac creator Edmund McMillen did not know the Repentance Plus update used AI-generated music.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-parody-binding-of-isaac-ai-use",
-    "published_at": "2026-11-22T15:29:47+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/binding-of-isaac-repentance-cropped-1.jpg",
-    "collection_timestamp": "2026-11-22T17:58:21.831658+00:00",
-    "thin": false,
-    "author": "Tomas Franzese",
-    "tags": [
-      "News",
-      "The Binding of Isaac: Repentance+",
-      "PC",
-      "PlayStation",
-      "xbox",
-      "Nintendo"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "438af453c62747ea6518a3d435c1d459a374e9893683c85d2c86034461b15b20",
-    "title": "GTA 6 Could Actually Lose at Least 3 Game Awards Categories",
-    "summary": "Grand Theft Auto 6 is favorite for GOTY, but Rockstar is unlikely to sweep every award it's up for",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-goty-game-awards-sweep",
-    "published_at": "2026-11-22T15:00:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_14-2.jpg",
-    "collection_timestamp": "2026-11-22T17:58:21.832181+00:00",
-    "thin": false,
-    "author": "Oli Welsh",
-    "tags": [
-      "GOTY Watch",
-      "Grand Theft Auto 6"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "47788233d35f393fbff1474f5b7f0a485618c55fa269030eb211ae6727958cd9",
-    "title": "Some of our favorite Switch 2 games are cheaper through Black Friday",
-    "summary": "Black Friday is a great time to expand your game library because it’s a chance to catch deals that aren’t normally happening throughout the year. That’s true for Nintendo Switch 2 games, as well. In addition to a $50 off sale on one of its console bundles, Nintendo is also knocking $20 off some of […]",
-    "category": "gaming",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1037313/nintendo-switch-2-game-black-friday-cyber-monday-deal-sale",
-    "published_at": "2026-11-22T12:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/NS2_DonkeyKongBananza_SCRN_25.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-22T17:58:21.732286+00:00",
-    "thin": false,
-    "author": "Brad Bourque",
-    "tags": [
-      "Black Friday",
-      "Cyber Monday",
-      "Deals",
-      "Gadgets",
-      "Gaming",
-      "Verge Shopping"
     ],
     "classification_version": 2
   }

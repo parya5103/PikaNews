@@ -1,17 +1,18 @@
 {
-  "timestamp": "2026-11-30T04:08:13.548694+00:00",
-  "total_fetched": 430,
-  "new_articles": 81,
-  "duplicates": 349,
+  "timestamp": "2026-11-30T16:03:00.335819+00:00",
+  "total_fetched": 436,
+  "new_articles": 169,
+  "duplicates": 267,
   "errors": 0,
   "expired_articles": 0,
   "articles_without_valid_date": 10,
   "by_source": {
-    "BBC Sport": 69,
+    "BBC Sport": 68,
     "Billboard": 10,
     "BuzzFeed World": 50,
     "CNBC": 30,
     "Deadline": 12,
+    "ESPN": 42,
     "Eurostat News": 11,
     "Eurostat Press Releases": 11,
     "GameSpot": 30,
@@ -25,18 +26,19 @@
     "The Verge": 10,
     "UN Geneva": 10,
     "Variety": 10,
-    "ESPN": 35,
     "Ars Technica Gadgets": 20
   },
   "by_category": {
-    "sports": 33,
-    "health": 7,
-    "entertainment": 19,
-    "politics": 5,
-    "business": 3,
-    "technology": 9,
-    "hollywood": 2,
-    "gaming": 1,
-    "world": 2
+    "sports": 44,
+    "entertainment": 50,
+    "politics": 7,
+    "health": 9,
+    "technology": 29,
+    "business": 13,
+    "hollywood": 3,
+    "gaming": 9,
+    "science": 2,
+    "world": 2,
+    "climate": 1
   }
 }
