@@ -1,5 +1,90 @@
 [
   {
+    "id": "e2925f6e85b3443ac29be75604006f707f1f7a410868c39adcf37af2d800983e",
+    "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+    "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+    "published_at": "2026-11-30T03:44:41+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108560460-1796008326419-gettyimages-2306700633-AFP_D8W8684.jpeg?v=1796008356&w=1920&h=1080",
+    "collection_timestamp": "2026-11-30T04:08:20.394558+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "5dbc4fdb42b9e233668f26fdc86320278f8c31d1e6091fcfd0e90f89b10a83e5",
+    "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+    "summary": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+    "published_at": "2026-11-30T03:30:44+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108194191-17569864792025-09-04t112203z_343674774_rc2ykga59jty_rtrmadp_0_china-northkorea.jpeg?v=1756986551&w=1920&h=1080",
+    "collection_timestamp": "2026-11-30T04:08:20.394788+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "955258f1ff867f1090397a7ab5b038970c483ae15d695c38fdbcbe64d08ac353",
+    "title": "‘The Gilded Age’s Carrie Coon Breaks Down “Delicious” President’s Dinner Scenes Opposite Christine Baranski: “Bertha Took Her Eye Off The Ball”",
+    "summary": "SPOILER ALERT: This post contains spoilers for the fifth episode of Season 4 of The Gilded Age. The Gilded Age viewers have another high drama episode to be thankful for post-Thanksgiving, in which Agnes van Rhijn (Christine Baranski) goes toe-to-toe against Bertha Russell (Carrie Coon) and wins the night. But let’s go back to the […]",
+    "category": "politics",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/11/the-gilded-age-presidents-dinner-carrie-coon-interview-1237233799",
+    "published_at": "2026-11-30T03:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/11/morgan-spector-carrie-coon-jim-gaffigan-e1795653872467.jpg",
+    "collection_timestamp": "2026-11-30T04:08:20.398031+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Dessi Gomez",
+    "tags": [
+      "News",
+      "Carrie Coon",
+      "HBO Max",
+      "The Gilded Age"
+    ]
+  },
+  {
+    "id": "c5dfa52890470a259b3faf74bab0a6586342785a31141ca54378d840a9a9c5ab",
+    "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death",
+    "summary": "The U.S. president paid tribute to the late Beach Boys member in a statement posted on his Truth Social platform.",
+    "category": "politics",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/music-news/donald-trump-mike-love-death-beach-boys-1236390696",
+    "published_at": "2026-11-30T00:48:58+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/11/2219856746-e1795930826229.jpg?w=237&h=147&crop=1",
+    "collection_timestamp": "2026-11-30T04:08:20.393421+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ashley Iasimone",
+    "tags": [
+      "Music",
+      "Music News",
+      "News",
+      "nsfs"
+    ]
+  },
+  {
+    "id": "9851c8603bab3ccf670f9b10000722631b31a134a2c23d80606385f0b43b2322",
+    "title": "Fed up with 'unnecessary talk,' Juszczyk confronts Seahawks after 49ers' win",
+    "summary": "After San Francisco topped Seattle 20-17 on Sunday, tensions boiled over, and 49ers fullback Kyle Juszczyk confronted some Seahawks in a direct response to what he called some \"unnecessary talk\" from the opposition that he believes \"crossed the line.\"",
+    "category": "politics",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50641049/fed-unnecessary-talk-juszczyk-49ers-confront-seahawks",
+    "published_at": "2026-11-29T22:36:25+00:00",
+    "date_unverified": false,
+    "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1130%2Fr1753404_1296x729_16%2D9.jpg",
+    "collection_timestamp": "2026-11-30T04:08:20.464600+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Nick Wagoner"
+  },
+  {
     "id": "a2f84f7bbf0a723c863f8e951de007c83bfaf2cb047dd48b12bd3aab205dadc6",
     "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
     "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
@@ -883,28 +968,6 @@
       "international",
       "Russell Brand",
       "united kingdom"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "93696dac720f48f47ccfe09551f725dbac2d0d550723c6e389b6e49b400c1a73",
-    "title": "Protesters storm Meta offices in India",
-    "summary": "Members of the opposition Congress party protested outside Meta's offices in Delhi on Friday and appear to have entered the building in a video shared by CNN. Members of the party's youth wing are demanding the company restore accounts of party leaders and warned of more protests to come. The Congress party has criticized Meta […]",
-    "category": "politics",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india",
-    "published_at": "2026-11-22T10:15:07-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK043_VRG_Illo_N_Barclay_3_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-22T17:58:21.733909+00:00",
-    "thin": false,
-    "author": "Terrence O’Brien",
-    "tags": [
-      "Meta",
-      "News",
-      "Policy",
-      "Politics",
-      "Tech"
     ],
     "classification_version": 2
   },

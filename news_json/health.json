@@ -1,5 +1,40 @@
 [
   {
+    "id": "d8da54e79d4ab7d976eb838716fb654abd34a3008722ca4cbacba8b752c93622",
+    "title": "Donald Trump Pays Tribute to the Beach Boys’ Mike Love: He Was a ‘Good Friend of Mine’ and a ‘Spectacular Person’",
+    "summary": "Donald Trump took to social media Sunday to pay tribute to Mike Love, a co-founding member of the Beach Boys and the group’s longest-standing mainstay, who died Saturday. He was 85. “The Great Mike Love, a good friend of mine, is dead at 85,” Trump wrote on Truth Social. “Mike was a spectacular person, had […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/2026/music/news/donald-trump-pays-tribute-beach-boys-mike-love-1236960538",
+    "published_at": "2026-11-29T23:08:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/11/The-Beach-Boys-And-John-Stamos-Perform-At-Fox-Friends-All-American-Summer-Concert-Series-President-Trump-Departs-Washington-For-G7-Summit-In-Canada-1000-1.jpg",
+    "collection_timestamp": "2026-11-30T04:08:20.454829+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Payton Turkeltaub",
+    "tags": [
+      "News",
+      "Mike Love",
+      "Trump"
+    ]
+  },
+  {
+    "id": "13c1bbdbc0ed2ccc500120e9e025b94f382ad9dfade8e04dd7d6cef776933622",
+    "title": "Warriors' Curry targeting Dec. 7 return, wants oblique feeling 'bulletproof'",
+    "summary": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
+    "published_at": "2026-11-29T22:36:25+00:00",
+    "date_unverified": false,
+    "image_url": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1130%2Fr1753386_1296x729_16%2D9.jpg",
+    "collection_timestamp": "2026-11-30T04:08:20.465546+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Anthony Slater"
+  },
+  {
     "id": "40c3238e054c2c06d4d350b723d33a187c3d624e70013f1ca20891c8d0f09872",
     "title": "'Serial losers to winners' - O'Kane hails Dunloy heroes",
     "summary": "Dunloy camogie manager Gary O'Kane pays tribute to his team who have transformed from \"serial losers to serial winners\" to reach their first All-Ireland Club camogie final.",
@@ -12,6 +47,21 @@
     "collection_timestamp": "2026-11-29T23:04:06.590902+00:00",
     "thin": false,
     "classification_version": 2
+  },
+  {
+    "id": "e7a0f8a5a42efc9799e6083917b151abacbf07a2ce29c35aba65b17231bde99c",
+    "title": "Cincinnati fires Scott Satterfield: Top candidates and roster priorities",
+    "summary": "After navigating a new Power 4 league, the Bearcats never broke through with Scott Satterfield, who is out after four years.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50513232/cincinnati-satterfield-candidates-roster",
+    "published_at": "2026-11-29T20:25:04+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-11-30T04:08:20.475582+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Adam Rittenberg and Eli Lederman and Max Olson"
   },
   {
     "id": "d30817a9f906646c76d345ce90407538370c2856988033a425ba11d037b39bc5",
@@ -67,6 +117,36 @@
       "Tabletop Games",
       "Interview with the Vampire"
     ]
+  },
+  {
+    "id": "c252bea500ff6b07bcce610ed38b3c50aac42d7fa63af9dafc3c2dec8ff02f37",
+    "title": "Who rose to the occasion on Rivalry Week, and who failed to deliver?",
+    "summary": "We break down what's next after flexes by the Big 12 and Georgia and faceplants by the Big Ten and Bama.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50635047/connelly-rivalry-week-georgia-alabama-michigan",
+    "published_at": "2026-11-29T17:57:37+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-11-30T04:08:20.469444+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Bill Connelly"
+  },
+  {
+    "id": "fe77aa5f74c815098b9e8d76019c4b2f612a9b31faee93ea895e00d0bbb52daa",
+    "title": "CFP top 12 projection: Who's in playoff position with one week to go?",
+    "summary": "We assess how the selection committee could stack the top teams in the country after Rivalry Week.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50624214/projecting-2026-playoff-top-12-week-13-cfp",
+    "published_at": "2026-11-29T17:57:37+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-11-30T04:08:20.469877+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Heather Dinich"
   },
   {
     "id": "6e68bdfb90f4253a3e545b887f8ba5d4b16d45d43b393b0ec35395cd55b33093",
@@ -154,6 +234,21 @@
     "collection_timestamp": "2026-11-29T16:53:56.535096+00:00",
     "thin": false,
     "classification_version": 2
+  },
+  {
+    "id": "57156548b816acc2182d293789c89a109c797f93fc9da8c991a8267b307fec59",
+    "title": "Ranking the top 10 individual offensive performances (non-QB) in Super Bowl history",
+    "summary": "We listed 10 non-QBs who changed the momentum of the game on offense. Spoiler alert: Jerry Rice makes several appearances on the list.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50573763/top-10-super-bowl-individual-offensive-performances-non-qb",
+    "published_at": "2026-11-29T13:41:24+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-11-30T04:08:20.477691+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Sarah Barshop"
   },
   {
     "id": "48cabf9f76ff05d30915d3d43e1ee3c8d02150f5da637d5cb4cc8943aacfa885",
@@ -1651,160 +1746,6 @@
       "News",
       "Obituaries",
       "90 Day Fiancé"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "cfa121a0618646d0a461b67c7c6f5ce6dc20be25c90604d8455a02397b56554a",
-    "title": "NFL player Harrell in hospital after alleged driver assault",
-    "summary": "Tennessee Titans linebacker Jaylen Harrell is in hospital after a car crash in Florida, with police investigating whether he assaulted a taxi driver.",
-    "category": "health",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/american-football/articles/c3ly71pg27wvo",
-    "published_at": "2026-11-22T10:30:36+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9356/live/dbad47c0-e64e-11f1-a563-e14cd8b02601.jpg",
-    "collection_timestamp": "2026-11-22T17:58:21.840099+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "889a68382e68efa3cc7ef9e8b0f772dbaece835d71f508412746ab611c3c1b14",
-    "title": "Neon-Backed Biopic ‘Caesar,’ About Syrian Officer Who Blew the Whistle on Assad Regime Torture, to Be Directed by Ameer Fakher Eldin",
-    "summary": "Ameer Fakher Eldin (“The Stranger,” “Yunan”) is set to direct Neon-backed biopic “Caesar.” The film centers on Syrian military officer Farid Al-Madhhan who blew the whistle on torture and killings perpetrated by the regime of Syrian president Bashar Assad. Syrian star Taim Hassan has been cast in the lead role playing the film’s titular hero, […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/global/ameer-fakher-eldin-caesar-syrian-assad-torture-1236955196",
-    "published_at": "2026-11-22T09:28:22+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/11/Caesar.jpg",
-    "collection_timestamp": "2026-11-22T10:11:21.286429+00:00",
-    "thin": false,
-    "author": "Nvivarelli",
-    "tags": [
-      "Global",
-      "News",
-      "Ameer Fakher Eldin",
-      "Doha Film Festival",
-      "Taim Hassan"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "7ed9e25198be7fb428db44eebadac00d9bb135eb2250f3e175e3706291d697ea",
-    "title": "How Tamagotchis got us hooked on digital pets",
-    "summary": "If you were are a kid in the late 1990s, there's a near-100 percent chance you either had a Tamagotchi or knew someone who did. The tiny digital pets came out of nowhere and became an overnight sensation, as millions of kids signed up to parent a crying, hungry, constantly dirty creature. Until they went […]",
-    "category": "health",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1039716/tamagotchi-history-digital-pets-anniversary",
-    "published_at": "2026-11-22T08:15:27-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/VRH_Tamagotchi_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-22T17:58:21.736281+00:00",
-    "thin": false,
-    "author": "David Pierce",
-    "tags": [
-      "Gadgets",
-      "Podcasts",
-      "Tech",
-      "Version History"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "bc4acd97d0cafec96c665e585535a9f48195ebca29f152d8b2563fac8c2fafea",
-    "title": "Katseye Brings Out Camila Cabello for ‘Gabriela’ Dance at Los Angeles Show",
-    "summary": "Roughly six songs into their performance on Saturday night, Katseye made a girl group connection with Fifth Harmony member Camila Cabello as Daniela Avanzini brought her out to be the collective’s “Gabriela” for the evening, dancing to the choreography that accompanies the song. Katseye, who performed as a quartet consisting of Avanzini alongside Lara Raj, […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/music/news/katseye-brings-out-camila-cabello-gabriela-los-angeles-1236955210",
-    "published_at": "2026-11-22T08:04:12+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/06/SA100755_2.jpg",
-    "collection_timestamp": "2026-11-22T10:11:21.287137+00:00",
-    "thin": false,
-    "author": "Steven J. Horowitz",
-    "tags": [
-      "News",
-      "Camila Cabello",
-      "KATSEYE"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "565e22edae94b0e895ebadeab4802bd51d332b6149924645d2f22c2d999dbb25",
-    "title": "Karla Sofia Gascon Says ‘Emilia Perez’ Oscar Controversy Came From People Who ‘Didn’t Want Someone Like Me to Receive an Award’",
-    "summary": "Spanish actor Karla Sofia Gascon, whose turn in “Emilia Pérez” made her the first transgender actor to land an Oscar nomination, says the controversy that consumed her awards campaign was driven by people who did not want to see someone like her win. “In reality, the controversy was generated by a great many people who […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/festivals/karla-sofia-gascon-emilia-perez-oscar-furor-trans-rights-1236955205",
-    "published_at": "2026-11-22T07:39:54+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/11/Karla-Sofia-Gascon.jpg",
-    "collection_timestamp": "2026-11-22T10:11:21.288287+00:00",
-    "thin": false,
-    "author": "Naman Ramachandran",
-    "tags": [
-      "Asia",
-      "Festivals",
-      "Global",
-      "News",
-      "Emilia Perez",
-      "International Film Festival Of India",
-      "Jacques Audiard",
-      "Karla Sofia Gascon"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "4f2a8f51395e5b95c8947edae2385bc203f9e7760cc0010e37af94ee1dfd2299",
-    "title": "Who am I? Guess WSL star No 13",
-    "summary": "Work out the identity of today's player in as few attempts as possible.",
-    "category": "health",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq770yn580j3o",
-    "published_at": "2026-11-22T07:19:58+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87e1/live/1b00e450-9afe-11f1-a291-b542ee92de7c.jpg",
-    "collection_timestamp": "2026-11-22T10:11:21.384911+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "85912d37b57a28b4e8ec991c9bd82866cdbec0580898a1d2e96cf9507ff6d814",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "category": "health",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq0l31gw1809o",
-    "published_at": "2026-11-22T07:12:55+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "collection_timestamp": "2026-11-22T10:11:21.385767+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "831c7a4db5c50e6353469a7da59abeb958c9666812be153f1583236b0ff31396",
-    "title": "Sean Astin Mobilizes SAG-AFTRA In Fight For Universal Healthcare As “Substantial Majority” Of Members Don’t Qualify For Insurance",
-    "summary": "As many SAG-AFTRA members struggle to qualify for health insurance, the union is taking the issue to the U.S. government. On Friday, Screen Actors Guild President Sean Astin announced the President’s Healthcare Task Force to address the “broken healthcare system” while several actors have faced losing their insurance under the union’s minimum eligibility requirements. “This […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/11/sean-astin-mobilizes-sag-aftra-iuniversal-healthcare-1237231076",
-    "published_at": "2026-11-22T03:09:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/02/GettyImages-1689516333-e1793327854265.jpg",
-    "collection_timestamp": "2026-11-22T05:51:46.569153+00:00",
-    "thin": false,
-    "author": "Glenn Garner",
-    "tags": [
-      "News",
-      "Politics",
-      "SAG",
-      "SAG-AFTRA",
-      "SAG-AFTRA Health Plan",
-      "Screen Actors Guild",
-      "Sean Astin"
     ],
     "classification_version": 2
   },

@@ -1,5 +1,47 @@
 [
   {
+    "id": "286e89c6c19cd1740e59a52bb13074e2510b0395a643536d6a8cffdbde1cb303",
+    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+    "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+    "published_at": "2026-11-30T03:26:34+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108243978-1766106767166-gettyimages-2247129723-JAPAN_BOJ.jpeg?v=1766106864&w=1920&h=1080",
+    "collection_timestamp": "2026-11-30T04:08:20.395040+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "a78d63a3195d52dd2c1c3a68b06221330fe1ba098761cdf391b2be12ec70061c",
+    "title": "China's factory activity contracts for a second month in November as economy falters",
+    "summary": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+    "published_at": "2026-11-30T02:47:28+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108294060-1776701454240-gettyimages-2236714582-115_20250611-chine-usines-0135.jpeg?v=1776701505&w=1920&h=1080",
+    "collection_timestamp": "2026-11-30T04:08:20.395470+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "c8d2afbaf9b1b5f21dc0ada1439f17c45d925caaee4f741a23d87140ef8f76dd",
+    "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+    "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+    "published_at": "2026-11-30T02:34:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108553240-17949333922026-11-17t163422z_8978460_rc2spoab868l_rtrmadp_0_iran-crisis-tanker.jpeg?v=1794934694&w=1920&h=1080",
+    "collection_timestamp": "2026-11-30T04:08:20.394334+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "734c8e77efe542d44ae87030d520769973e81d08d146887f02b63122f2e015d8",
     "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
     "summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
@@ -2398,48 +2440,6 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108556540-17951897842026-11-20t154510z_724308925_rc2proaof0e8_rtrmadp_0_usa-stocks.jpeg?v=1795189801&w=1920&h=1080",
     "collection_timestamp": "2026-11-22T17:58:21.834207+00:00",
     "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "f372800117ff542cd29433d58755386a9ae977da33b400f3f1fc036b6ee576b0",
-    "title": "SXSW Forges Partnership With Egypt’s UTH Festival Dedicated to Youth Culture",
-    "summary": "Austin’s South by Southwest Film and TV Festival has forged a partnership with Egypt’s UTH Festival dedicated to youth culture under which UTH will become SXSW’s partner in Egypt. The agreement is aimed at “identifying emerging talent and building opportunities for Egyptian filmmakers, musicians, creators, founders and business leaders to engage with SXSW’s international network,” […]",
-    "category": "business",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/global/sxsw-partnership-egypt-uth-festival-youth-culture-1236955220",
-    "published_at": "2026-11-22T09:41:26+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/11/SXSW.jpg",
-    "collection_timestamp": "2026-11-22T10:11:21.285588+00:00",
-    "thin": false,
-    "author": "Nvivarelli",
-    "tags": [
-      "Global",
-      "News",
-      "Egypt",
-      "SXSW",
-      "UTH Festival"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "e471b0807e0e693a5ac1322a08b6dd94475fce02195f3571e9338272930cefec",
-    "title": "Russell Brand Selling “Free Russell” Merch Via His Wellness Business While in Prison",
-    "summary": "He is also receiving backlash for sharing a message from behind bars, delivered by his wife, Laura Brand, on his YouTube channel on Nov. 15 where he claimed he was innocent.",
-    "category": "business",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/news/general-news/russell-brand-selling-free-russell-merch-in-prison-1236760597",
-    "published_at": "2026-11-22T00:16:28+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/FotoJet-2026-10-30T125207.030.jpg?w=1440&h=810&crop=1",
-    "collection_timestamp": "2026-11-22T02:30:06.482768+00:00",
-    "thin": false,
-    "author": "McKinley Franklin",
-    "tags": [
-      "General News",
-      "News",
-      "Russell Brand"
-    ],
     "classification_version": 2
   },
   {
