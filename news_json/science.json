@@ -1,5 +1,102 @@
 [
   {
+    "id": "7915b691fafe9cfa4b917c6bb004b892d419b199e5c009b6b027ef5174d2163f",
+    "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+    "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
+    "published_at": "2026-12-01T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-01T06:41:44.168798+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
+    "id": "11af282e3cb508ed77b2f28aabe1f4a880f5cc424b66734408393a6ee9472d7b",
+    "title": "Nor’easter Churns Atlantic Waters",
+    "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
+    "published_at": "2026-12-01T05:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-01T06:41:44.169153+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Earth Observatory",
+      "Extreme Weather Events",
+      "Terra",
+      "Water Quality"
+    ]
+  },
+  {
+    "id": "f2d45a305726145dccd7438eda4a597bae377da243fece48e6862330cb91dca3",
+    "title": "Dangerous Storm Set To Pound Vulnerable Areas Of L.A.; Locally Catastrophic Flooding Likely",
+    "summary": "UPDATED at 5 p.m.: The National Weather Service this evening increased the projected intensity and rainfall totals for the storm expected to arrive early tomorrow. Per the NWS, Tuesday’s front is “positioning itself in the most favorable spot to bring all sorts of trouble to Southern California.” The latest ensemble projections have trended even higher […]",
+    "category": "climate",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/11/los-angeles-rain-flooding-mud-1237235606",
+    "published_at": "2026-12-01T01:13:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2204781169-1.jpg",
+    "collection_timestamp": "2026-12-01T06:41:44.099356+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Tom Tapp",
+    "tags": [
+      "News",
+      "L.A. Local",
+      "Malibu",
+      "Weather"
+    ]
+  },
+  {
+    "id": "4913452c036eb6de097ee7d378544cd326dc4420201151bbb6b561bb2d2744a6",
+    "title": "Remedy Says A Quantum Break Sequel Is Up To Microsoft, And We Totally Deserve It",
+    "summary": "Developer Remedy Entertainment may be locked in on the Control universe , but don't forget that the narrative-shooter studio also developed the media-blending cover shooter Quantum Break --which could get a sequel if Microsoft ever decided on it. A random Remedy Entertainment fan took to X on November 22 to simply say \"Quantum Break.\" The Finnish studio responded a day later , saying, \"Everyone is always saying this.\" A different netizen then posited a question : \"Quantum Break 2 confirmed?!\" Th",
+    "category": "science",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/remedy-says-a-quantum-break-sequel-is-up-to-microsoft-and-we-totally-deserve-it",
+    "published_at": "2026-11-30T21:52:07+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/qb-image.jpg?w=300",
+    "collection_timestamp": "2026-12-01T06:41:44.107211+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Levi Winslow",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
+    "id": "d42f0e4f70a46ebf926f8ec01ee539760fab271d2cd44b988387d1b03c1dde7d",
+    "title": "Hubble Studies Galaxy Similar to Milky Way",
+    "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way",
+    "published_at": "2026-11-30T16:16:57+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-01T06:41:44.169429+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "HQ Web Team"
+  },
+  {
     "id": "ab893350f1c1c5c44bb0c71068c4aa0238c126754ecedbe6fa1f894042fb5a49",
     "title": "Can Democrats Ride the Blue Wave to Meaningful Climate Action?",
     "summary": "The party won big majorities in Congress, but Donald Trump is still in the White House",
@@ -724,131 +821,6 @@
     "author": "HQ Web Team",
     "tags": [
       "ISS Research"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "9af40f7f9ce0ba87c33d2f852271f0259b0d0a19dbf29fd1890e4d6c110f5a1b",
-    "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
-    "summary": "NASA is seeking industry partners to develop and test the first nuclear reactor designed to provide electricity on the Moon, a major step toward establishing a sustained human presence on the lunar surface. Lunar Reactor-1 (LR-1) will be a small fission power system that will generate 20 kilowatts of electricity, enough to power approximately 16 […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon",
-    "published_at": "2026-11-23T17:23:50+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-24T01:48:01.464294+00:00",
-    "thin": false,
-    "region": "us",
-    "image_policy": "none",
-    "author": "David Lam",
-    "tags": [
-      "Research and Technology Mission Directorate",
-      "Technology",
-      "Technology for Living in Space"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "b68b30cc46ddde5a66ab8c4c30707c1a9692c9404ea51eeefc8b698bb8d70c44",
-    "title": "AI data centers throw another wrench into chaotic UN climate talks",
-    "summary": "The clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging. It's a challenge delegates from all over the world had to grapple with during the United Nations climate conference, called COP31, that came to a chaotic and unsatisfying close in Antalya, Turkey, on Sunday. Each year, attendees […]",
-    "category": "climate",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-    "published_at": "2026-11-23T16:09:37-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2306098413.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-24T01:48:01.392321+00:00",
-    "thin": false,
-    "author": "Justine Calma",
-    "tags": [
-      "AI",
-      "Energy",
-      "Environment",
-      "Policy",
-      "Science"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "3bf8613bf9c982e66269206d9b598058e3b38ca27c75759a9364deaf7a1b1afe",
-    "title": "NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space",
-    "summary": "NASA invites the world behind the scenes to witness the story of Europa Clipper’s journey from a far-off vision to a cutting-edge deep space exploration mission with the release of the agency’s newest documentary, “The Europa Concept.” The documentary will air on NASA+, the NASA app, and the agency’s website starting Monday, Nov. 23, and […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/missions/europa-clipper/nasa-documentary-captures-europa-clippers-journey-into-deep-space",
-    "published_at": "2026-11-23T16:08:23+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-24T01:48:01.464877+00:00",
-    "thin": false,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Amanda Barnett",
-    "tags": [
-      "Europa Clipper",
-      "Europa"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "feded5c1434203ae087b6ff9a498022b264b09e96810a7dd5c0509653429eeb2",
-    "title": "NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution",
-    "summary": "NASA’s James Webb Space Telescope has painted a vibrant tapestry of the legendary supernova remnant Cassiopeia A (Cas A). Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and will eventually seed a new generation of stars and planets. This high-resolution, mid-infrared observation from Webb […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution",
-    "published_at": "2026-11-23T15:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-24T01:48:01.465830+00:00",
-    "thin": false,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Astrophysics",
-      "Astrophysics Division",
-      "Goddard Space Flight Center",
-      "James Webb Space Telescope (JWST)",
-      "Nebulae",
-      "Science & Research",
-      "Supernova Remnants",
-      "Supernovae",
-      "The Universe"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "bbc3c1a2468cf2e9af26a08a90bf2a14361e037decf14ca39a8d0275f8620789",
-    "title": "‘Worst COP ever’: Climate talks collapse after draft deal fails to include fossil fuels",
-    "summary": "Governments and campaigners rejected the \"cover decision\" drafted at the U.N.'s climate summit, COP31, on Sunday.",
-    "category": "climate",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/23/cop31-climate-summit-fossil-fuels.html",
-    "published_at": "2026-11-23T13:16:38+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108556441-1795183057823-gettyimages-2303993255-cm1_2267_5ajj8uug.jpeg?v=1795423139&w=1920&h=1080",
-    "collection_timestamp": "2026-11-23T14:00:44.877133+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "e038b07e1b7a6f517b67473235b46756c9a0fff98c579e8fe8fc8f7610478392",
-    "title": "APOD: 2026 November 23 – The Emergence of Dark Nebula Lynds 1251",
-    "summary": "APOD Science APOD APOD: 2026 November 23 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Emergence […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251",
-    "published_at": "2026-11-23T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-23T14:00:44.906655+00:00",
-    "thin": false,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "APOD"
     ],
     "classification_version": 2
   },

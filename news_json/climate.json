@@ -1,5 +1,26 @@
 [
   {
+    "id": "f2d45a305726145dccd7438eda4a597bae377da243fece48e6862330cb91dca3",
+    "title": "Dangerous Storm Set To Pound Vulnerable Areas Of L.A.; Locally Catastrophic Flooding Likely",
+    "summary": "UPDATED at 5 p.m.: The National Weather Service this evening increased the projected intensity and rainfall totals for the storm expected to arrive early tomorrow. Per the NWS, Tuesday’s front is “positioning itself in the most favorable spot to bring all sorts of trouble to Southern California.” The latest ensemble projections have trended even higher […]",
+    "category": "climate",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/11/los-angeles-rain-flooding-mud-1237235606",
+    "published_at": "2026-12-01T01:13:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2204781169-1.jpg",
+    "collection_timestamp": "2026-12-01T06:41:44.099356+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Tom Tapp",
+    "tags": [
+      "News",
+      "L.A. Local",
+      "Malibu",
+      "Weather"
+    ]
+  },
+  {
     "id": "ab893350f1c1c5c44bb0c71068c4aa0238c126754ecedbe6fa1f894042fb5a49",
     "title": "Can Democrats Ride the Blue Wave to Meaningful Climate Action?",
     "summary": "The party won big majorities in Congress, but Donald Trump is still in the White House",
@@ -76,42 +97,6 @@
       "Rock",
       "bbnews"
     ]
-  },
-  {
-    "id": "b68b30cc46ddde5a66ab8c4c30707c1a9692c9404ea51eeefc8b698bb8d70c44",
-    "title": "AI data centers throw another wrench into chaotic UN climate talks",
-    "summary": "The clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging. It's a challenge delegates from all over the world had to grapple with during the United Nations climate conference, called COP31, that came to a chaotic and unsatisfying close in Antalya, Turkey, on Sunday. Each year, attendees […]",
-    "category": "climate",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-    "published_at": "2026-11-23T16:09:37-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2306098413.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-24T01:48:01.392321+00:00",
-    "thin": false,
-    "author": "Justine Calma",
-    "tags": [
-      "AI",
-      "Energy",
-      "Environment",
-      "Policy",
-      "Science"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "bbc3c1a2468cf2e9af26a08a90bf2a14361e037decf14ca39a8d0275f8620789",
-    "title": "‘Worst COP ever’: Climate talks collapse after draft deal fails to include fossil fuels",
-    "summary": "Governments and campaigners rejected the \"cover decision\" drafted at the U.N.'s climate summit, COP31, on Sunday.",
-    "category": "climate",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/23/cop31-climate-summit-fossil-fuels.html",
-    "published_at": "2026-11-23T13:16:38+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108556441-1795183057823-gettyimages-2303993255-cm1_2267_5ajj8uug.jpeg?v=1795423139&w=1920&h=1080",
-    "collection_timestamp": "2026-11-23T14:00:44.877133+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "9b347aaf8c41cdb5b094b3c9e486bef9ca75823a6b198f75b00f7fa98253c611",
