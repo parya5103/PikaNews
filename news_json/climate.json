@@ -1,5 +1,46 @@
 [
   {
+    "id": "255efe7ed264bc0f48cdaa1f3b4ea6aea9bbc50b674565b81c483ef20377711e",
+    "title": "L.A. TV Stations Mobilize to Cover Destructive Storm, Just Days After Earthquakes Shake the Region",
+    "summary": "Los Angeles’ local TV stations went live most of Tuesday with wall-to-wall coverage of the torrential rainfall in Southern California, causing flooding and destruction just days after a series of earthquakes also rattled the region. On KABC-TV, reporter David Gonzalez covered the story of a man and his dog who were rescued after being trapped […]",
+    "category": "climate",
+    "source": "Variety",
+    "url": "https://variety.com/2026/tv/news/la-tv-stations-cover-rain-storm-earthquakes-1236962807",
+    "published_at": "2026-12-02T01:55:37+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-12.17.47-PM.png",
+    "collection_timestamp": "2026-12-02T04:17:36.269785+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Michael Schneider",
+    "tags": [
+      "News",
+      "CBS LA",
+      "KABC",
+      "Wendy Granato"
+    ]
+  },
+  {
+    "id": "64ac048c81481d2877c7ffa36066ef43c91ae9eb9c280629775261931408e9ca",
+    "title": "Wrapped 2026: the annual app recaps are back again",
+    "summary": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own. […]",
+    "category": "climate",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
+    "published_at": "2026-12-01T14:17:51-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-replay.png?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-02T04:17:36.250551+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Emma Roth",
+    "tags": [
+      "Apps",
+      "News",
+      "Tech"
+    ]
+  },
+  {
     "id": "f2d45a305726145dccd7438eda4a597bae377da243fece48e6862330cb91dca3",
     "title": "Dangerous Storm Set To Pound Vulnerable Areas Of L.A.; Locally Catastrophic Flooding Likely",
     "summary": "UPDATED at 5 p.m.: The National Weather Service this evening increased the projected intensity and rainfall totals for the storm expected to arrive early tomorrow. Per the NWS, Tuesday’s front is “positioning itself in the most favorable spot to bring all sorts of trouble to Southern California.” The latest ensemble projections have trended even higher […]",
