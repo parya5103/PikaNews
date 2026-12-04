@@ -1,5 +1,28 @@
 [
   {
+    "id": "1eee2061ffa0f3f25ad41b915fc2e31bce7ed2866a420d7008319b888da9e21c",
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+    "category": "climate",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "published_at": "2026-12-03T15:22:46-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-04T05:30:29.423616+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Justine Calma",
+    "tags": [
+      "AI",
+      "Energy",
+      "Environment",
+      "OpenAI",
+      "Policy",
+      "Science"
+    ]
+  },
+  {
     "id": "5aa15c2c0fa2fb01f30f9950a53e9a6e85390879052ce74d6b897aea6161ef6a",
     "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
     "summary": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
