@@ -1,5 +1,59 @@
 [
   {
+    "id": "2203700565e2516c9167de359e83caec005cf66e65432168a857c18744500249",
+    "title": "AI, quantum computing and encryption security explained",
+    "summary": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+    "category": "science",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+    "published_at": "2026-12-04T07:19:31+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-04T14:04:50.071329+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "67318cf1902d6e693223da4ba97ef0599b716d5adfe56c224ddd1a33f53e650a",
+    "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+    "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
+    "published_at": "2026-12-04T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-04T14:04:50.135579+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
+    "id": "916eecb66be0956ed98b4dbc21a77df16d497620b6fd34d25f24859bed3a4fc7",
+    "title": "Major Storm Soaks Southern California",
+    "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
+    "published_at": "2026-12-04T05:01:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-04T14:04:50.135901+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Earth Observatory",
+      "Earth's Atmosphere",
+      "Extreme Weather Events"
+    ]
+  },
+  {
     "id": "b581ec6ca0029611c26e1bedc24fe6e392f21d546e1ebd2ea372fee25a96d8d5",
     "title": "The NSA's six steps to prepare for post-quantum cryptography",
     "summary": "Preparing for quantum-safe encryption means securing today's systems.",
@@ -928,89 +982,6 @@
       "noads",
       "RS Recommends",
       "streaming"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "f677478c9b88a1b84c2a28477d3f2e67931d3a0ea779e8465705720b67c94d8f",
-    "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-    "summary": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Mentor-Protégé Agreement, this one signed between The Boeing Company and GRACE […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement",
-    "published_at": "2026-11-25T19:06:56+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-25T23:44:26.072858+00:00",
-    "thin": false,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Jennifer M. Dooren",
-    "tags": [
-      "Office of Small Business Programs (OSBP)"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "b31f06bbd77f668b73e8fb89c7fd0fad61fe2375e241b209aba2179f52ec0873",
-    "title": "NASA Eyes Crop Candidates for Future Menus",
-    "summary": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving. Recent testing points to strawberries, […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus",
-    "published_at": "2026-11-25T17:53:42+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-25T23:44:26.073345+00:00",
-    "thin": false,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Biological & Physical Sciences",
-      "International Space Station (ISS)",
-      "Science Mission Directorate"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "a2845fb3ca0e14d004aab875183ff54217233754d8cd2fb896aabf6eeb88ba63",
-    "title": "Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard",
-    "summary": "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. Her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and discussions about happenings at the agency continued even when they came home from the office. “I remember a poignant dialogue we had after the space shuttle Challenger disaster,” […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard",
-    "published_at": "2026-11-25T16:47:29+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-25T23:44:26.073789+00:00",
-    "thin": false,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Rob Garner",
-    "tags": [
-      "Goddard Space Flight Center",
-      "People of Goddard",
-      "People of NASA"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "0c8fdfb96ba7e953bb8f06d09c38894563cb2d86defedead509daa70acf6a7f5",
-    "title": "Eye of the Sahara",
-    "summary": "The Richat Structure, also known as the “Eye of the Sahara,” is seen from the International Space Station as it orbited above on Nov. 14, 2026. It is an eroded geological dome about 100 million years old created by igneous activity and uplift in the nation of Mauritania. In this type of geologic structure, rocks […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/image-article/eye-of-the-sahara",
-    "published_at": "2026-11-25T16:21:04+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-25T23:44:26.074135+00:00",
-    "thin": true,
-    "region": "us",
-    "image_policy": "none",
-    "author": "HQ Web Team",
-    "tags": [
-      "Earth"
     ],
     "classification_version": 2
   },
