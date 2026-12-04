@@ -1,5 +1,64 @@
 [
   {
+    "id": "772d1d23f9e1d91bcd34cb2acc19d1f348fa173631dbd722d45f1a68e95e7768",
+    "title": "Human Rights Council to Hold Special Session on the Rights of Rohingya Muslims in Myanmar on Monday, 7 December 2026",
+    "summary": "The United Nations Human Rights Council will hold a special session on Monday, 7 December 2026, to address the situation of human rights of Rohingya Muslims and other minorities in Myanmar following the judgment of the International Court of Justice. On 19 November 2026, the International…",
+    "category": "politics",
+    "source": "UN Geneva",
+    "url": "https://www.ungeneva.org/en/news-media/press-release/2026/12/human-rights-council-hold-special-session-rights-rohingya-muslims",
+    "published_at": "2026-12-04T19:59:42+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-04T21:57:20.063408+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "global",
+    "image_policy": "none",
+    "author": "ungeneva.org"
+  },
+  {
+    "id": "c3f4fc97fa159de065402fe416db1ef817b2438af3769ba17ded6b38ad909367",
+    "title": "Potential government shutdown could derail holiday travel",
+    "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+    "published_at": "2026-12-04T19:44:58+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-04T21:57:19.903077+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "cae02e4dc439fbb0ef572198e4a4671c397b296bcbcfc28a89766222199a792d",
+    "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+    "summary": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+    "published_at": "2026-12-04T19:08:18+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-04T21:57:19.900576+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "8b8e0eb040ad6fa722204e51b36536265423e0d48efcaeeb2d131bc4d408e6cd",
+    "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+    "summary": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was worth it.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
+    "published_at": "2026-12-04T17:20:07+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-04T21:57:19.903395+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "806d1a45f3322641c739ea8d80157f6d14262a3d106a93e18a62b614cb41dba3",
     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
     "summary": "",
@@ -12,6 +71,28 @@
     "collection_timestamp": "2026-12-04T14:04:50.068600+00:00",
     "thin": true,
     "classification_version": 2
+  },
+  {
+    "id": "e356df1d158110df0da344e0a8c57a4ddb5b9fddd9cda796b4866cd5991f4120",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+    "category": "politics",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "published_at": "2026-12-04T13:45:03-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-04T21:57:20.047460+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Gaby Del Valle",
+    "tags": [
+      "AI",
+      "Nvidia",
+      "Policy",
+      "Politics",
+      "Tech"
+    ]
   },
   {
     "id": "84d2391070545438bb633aa3f97448143a7c947a6128bc2f0476e9365db879b1",
@@ -70,6 +151,23 @@
     "classification_version": 2
   },
   {
+    "id": "4b7aae037d4889f603e8cf531d6cad57d5e29c3549ffdbaa6ee82cc86a911735",
+    "title": "Final session of the Working Group on the Strengthening of the Biological Weapons Convention",
+    "summary": "MEDIA ADVISORY 2 December 2026 UNITED NATIONS OFFICE IN GENEVA, 30 November 2026 – The tenth and final session of the Working Group on the Strengthening of the Biological Weapons Convention (BWC) will be held at the Palais des Nations in Geneva from 7 – 11 December 2026…",
+    "category": "politics",
+    "source": "UN Geneva",
+    "url": "https://www.ungeneva.org/en/news-media/press-release/2026/12/final-session-working-group-strengthening-biological-weapons",
+    "published_at": "2026-12-04T12:00:49+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-04T21:57:20.065017+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "global",
+    "image_policy": "none",
+    "author": "ungeneva.org"
+  },
+  {
     "id": "4b80de1792cbca2208ba98116f8a852f530356e66a8e577721f6486af67df556",
     "title": "Welsh rugby has chance to draw a line, says Jones",
     "summary": "Former Wales and British and Irish Lions captain Alun Wyn Jones leads Ospreys delegation to Parliament in their fight for survival.",
@@ -82,6 +180,29 @@
     "collection_timestamp": "2026-12-04T14:04:50.060637+00:00",
     "thin": false,
     "classification_version": 2
+  },
+  {
+    "id": "de7d855b32718b292557a2cf911989008fd9413326bd8739e29ff7707ac8970a",
+    "title": "Jensen Huang’s testimony does not compute",
+    "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have […]",
+    "category": "politics",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+    "published_at": "2026-12-04T10:03:43-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-04T21:57:20.050867+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "David Pierce",
+    "tags": [
+      "Nvidia",
+      "Podcasts",
+      "Policy",
+      "Politics",
+      "Tech",
+      "Vergecast"
+    ]
   },
   {
     "id": "53ea7692708fe86c416aab01056f73a4cb521c7eb395d4015fa4c2d71645c2be",
@@ -1208,50 +1329,6 @@
     "image_url": null,
     "collection_timestamp": "2026-11-26T17:09:51.915565+00:00",
     "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "099fc86982889f33b98d85003b9864a281a663aacdb99018448a1f2c9c25c43e",
-    "title": "FCC Bid Challenging ABC’s TV Licenses Halted in Major Win for Network",
-    "summary": "The ruling is a major setback for the administration in the government's campaign against ABC and national media.",
-    "category": "politics",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/business/business-news/fcc-bid-challenging-abc-tv-licenses-halted-1236763790",
-    "published_at": "2026-11-26T00:55:25+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-26T06:49:49.025752+00:00",
-    "thin": false,
-    "author": "Winston Cho",
-    "tags": [
-      "Business",
-      "Business News",
-      "ABC",
-      "business",
-      "FCC",
-      "legal"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "4dab06b41b9c4b47c4dc009f3421a96b94bd6599a238eb0338a9ebddafe8a4c0",
-    "title": "Tony Romo Lands Post-CBS Gig With Betting App Betr as “Chief Predictions Officer” (Exclusive)",
-    "summary": "Romo will produce original content and deliver sports predictions for the betting app co-founded by Jake Paul, with his debut set for a Thanksgiving Day campaign.",
-    "category": "politics",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/business/business-news/tony-romo-new-job-betr-app-chief-predictions-officer-1236762163",
-    "published_at": "2026-11-25T21:06:14+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-25T23:44:25.991699+00:00",
-    "thin": false,
-    "author": "Alex Weprin",
-    "tags": [
-      "Business",
-      "Business News",
-      "advertising",
-      "Sports"
-    ],
     "classification_version": 2
   }
 ]

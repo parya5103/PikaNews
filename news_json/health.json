@@ -1,5 +1,43 @@
 [
   {
+    "id": "5ba295f709dc1eb10f322c24f1eccbaf4126d98c49c7a915694aa564a2bc9c9a",
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+    "category": "health",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+    "published_at": "2026-12-04T20:44:17+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-04T21:57:19.898991+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "877c1e99d093896e8d4394b8bdfe4a66f5b81ccfc1f78c6cee84a48e72f70d66",
+    "title": "ESPN Shuffles Top Exec Ranks, Giving New Titles And Roles To Rosalyn Durant And Burke Magnus",
+    "summary": "ESPN has reshuffled its top executive ranks, giving Burke Magnus and Rosalyn Durant updated roles and responsibilities. Durant, who had been EVP of Programming & Acquisitions, has been named Head of Sports Integration, Optimization, and Innovation. Magnus, who had been overseeing content, has been named President, Head of Global Sports Content, Programming and Rights. Both […]",
+    "category": "health",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/espn-executives-rosalyn-durant-burke-magnus-1237240949",
+    "published_at": "2026-12-04T19:59:30+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Rosalyn-Durant-and-Burke-Magnus.jpg",
+    "collection_timestamp": "2026-12-04T21:57:19.914711+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Dade Hayes",
+    "tags": [
+      "Executives",
+      "News",
+      "Burke Magnus",
+      "Disney",
+      "ESPN",
+      "Jimmy Pitaro",
+      "Rosalyn Durant"
+    ]
+  },
+  {
     "id": "82e23f86a3d1f4660df64af213f901570cfd89a8f315e3fac21c0c1c77a2c26b",
     "title": "‘The Tiger Who Came to Tea’ Returns to London’s West End in August",
     "summary": "“The Tiger Who Came to Tea” is returning to London’s West End next summer. The Olivier Award-nominated production is based on Judith Kerr’s iconic children’s book of the same name. Adapted and directed by David Wood, Kerr’s tea-guzzling tiger comes to life at Theatre Royal Haymarket in London with sing-a-long songs, magic moments and interactive […]",
@@ -1601,96 +1639,6 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
     "collection_timestamp": "2026-11-26T17:09:51.924900+00:00",
     "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "1fc09ce07562a8752f28464bb32a80cb2caff67986a0b0a6a72688bf6aea3ee8",
-    "title": "All The Songs In Disney’s ‘Hexed’: Queen, Dua Lipa & More",
-    "summary": "Disney’s Hexed tells the story of a family trio of witches, disconnected from themselves, each other and their powers. Billie Doe (voiced by Hailee Steinfeld), a rebellious teen in Toledo, Ohio who does anything to get out from under her controlling mother’s (Rashida Jones) thumb, discovers a hidden world full of witches when her long […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/11/hexed-soundtrack-songs-queen-dua-lipa-hailee-steinfeld-1237233514",
-    "published_at": "2026-11-25T23:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/11/Hexed_Billie_and_Beef.jpg",
-    "collection_timestamp": "2026-11-25T23:44:25.981614+00:00",
-    "thin": false,
-    "author": "Dessi Gomez",
-    "tags": [
-      "News",
-      "Hailee Steinfeld",
-      "Hexed",
-      "Jodie Foster",
-      "Rashida Jones"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "b1c391179ae1ba0fe7e2b5966d1b9c377384da63afc093fbc7be764f1bf67c82",
-    "title": "Duran Duran Guitarist Andy Taylor Dead at 65",
-    "summary": "Rock & Roll Hall of Fame inductee, who co-wrote “Hungry Like the Wolf” and “Rio,” had been battling stage 4 prostate cancer",
-    "category": "health",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/music/music-news/duran-duran-guitarist-andy-taylor-dead-obituary-1234634531",
-    "published_at": "2026-11-25T21:32:48+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-25T23:44:25.999656+00:00",
-    "thin": false,
-    "author": "Andy Greene",
-    "tags": [
-      "Music",
-      "Music News",
-      "Duran Duran",
-      "obit",
-      "Obituary"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "2633a875f3b899619cbfbdd703955fbbc9f1130cdcd8093c01c9c34d49384483",
-    "title": "Thanksgiving Indie Preview: ‘Cliff Booth’ & ‘All Of A Sudden’ Aim For A Holiday Feast",
-    "summary": "With the Thanksgiving holiday upon us, here’s a special Wednesday indie outlook including a few new entrants today led by The Further Mis-Adventures of Cliff Booth with All Of A Sudden, doc Who Is Still Alive and biopic Hershey. Some buzzy films are also expanding midweek. Starting with those: A24’s Club Kid goes wide to […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/11/indie-films-opening-thanksgiving-the-further-mis-adventures-of-cliff-booth-1237233498",
-    "published_at": "2026-11-25T21:15:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/11/The-Further-Mis-Adventures-of-Cliff-Booth.jpg",
-    "collection_timestamp": "2026-11-25T23:44:25.984579+00:00",
-    "thin": false,
-    "author": "Jillg366",
-    "tags": [
-      "News",
-      "14th",
-      "All of a Sudden",
-      "Hersey",
-      "In Waves",
-      "Specialty Preview",
-      "Tangles",
-      "The Further Mis-Adventures of Cliff Booth",
-      "Who Is Still Alive"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "a72d68475514979b3b1476bb26d0bb4458f8efb50ba0db0ef627d1c53c056afc",
-    "title": "‘Steven Universe’ Star Zyri Comes Out as Trans",
-    "summary": "Zyri, who voiced the titular character in “Steven Universe” and played Brian Corbett on “The Goldbergs,” has come out as trans. In a Substack post on Wednesday, Zyri wrote about the challenges of being a child star and coming to terms with their gender identity. “Coming to terms with my dysphoria and my transness was […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/zyri-steven-universe-trans-comes-out-1236958383",
-    "published_at": "2026-11-25T21:12:35+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/11/zyri.jpg",
-    "collection_timestamp": "2026-11-25T23:44:25.979443+00:00",
-    "thin": false,
-    "author": "Jordan Moreau",
-    "tags": [
-      "News",
-      "Steven Universe",
-      "Zyri"
-    ],
     "classification_version": 2
   },
   {

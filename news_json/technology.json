@@ -1,5 +1,64 @@
 [
   {
+    "id": "b86913a604f1cc661ce478df4c8d2cdf82ee7c8d9922174f21442d971f2a3215",
+    "title": "YouTube to Add Voice Likeness Detection to Combat AI Deepfakes for Recording Artists",
+    "summary": "\"We've heard over and over and over again from the music industry that they are really focused on having controls over their content and making sure that it's being valued properly,\" YouTube's Waleed Diab told THR.",
+    "category": "technology",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/music/music-industry-news/youtube-to-add-voice-likeness-detection-tool-1236769616",
+    "published_at": "2026-12-04T21:50:39+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/01/31rep_Frost_sidebar.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-04T21:57:20.017742+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ethan Millman",
+    "tags": [
+      "Music",
+      "Music Industry News",
+      "AI",
+      "artificial intelligence",
+      "YouTube"
+    ]
+  },
+  {
+    "id": "f3659751d7fcdb2f8e1091f69a64ebcd3da251da7dec573306dcb36a118f1e12",
+    "title": "Matt Damon Says He’s ‘Not Worried’ About AI ‘Replacing’ Actors or Directors: It ‘Will Be a Tool We Use’",
+    "summary": "Matt Damon isn’t worried about AI replacing actors or directors anytime soon. During a “BAFTA: Life in Pictures” event in London on Friday night, Damon was asked by Paul Greengrass — who has directed him in four movies, including three from the Jason Bourne franchise — what he thinks AI means for the future of […]",
+    "category": "technology",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/global/matt-damon-not-worried-ai-replacing-actors-slop-1236966116",
+    "published_at": "2026-12-04T20:56:52+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/matt-damon.jpg",
+    "collection_timestamp": "2026-12-04T21:57:20.067595+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ellise Shafer",
+    "tags": [
+      "Global",
+      "News",
+      "AI",
+      "BAFTA",
+      "Matt Damon",
+      "The Odyssey"
+    ]
+  },
+  {
+    "id": "af48b98a1f8b9790cd6279a07de914ba39f32b1ed74d4ddaaf0d5afe55496c34",
+    "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+    "published_at": "2026-12-04T19:49:21+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-04T21:57:19.902751+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "f090ab1004f2c9224403cb1f16b5240e05e2b61865c498ca323c6aa3c3250c3b",
     "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
     "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
@@ -12,6 +71,46 @@
     "collection_timestamp": "2026-12-04T14:04:50.069492+00:00",
     "thin": false,
     "classification_version": 2
+  },
+  {
+    "id": "3473f5154c5df2e84f44991fb19d627ef27791709e54c9f746e680a930eddd81",
+    "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+    "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+    "published_at": "2026-12-04T12:53:03-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-04T21:57:20.048138+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Brandon Widder",
+    "tags": [
+      "Deals",
+      "Gadgets",
+      "Verge Shopping"
+    ]
+  },
+  {
+    "id": "39c823bf011d3c8aeef171113678e8c623546a706ef343032c3ac9f6387f4213",
+    "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+    "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+    "published_at": "2026-12-04T10:01:58-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-04T21:57:20.051535+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Sheena Vasani",
+    "tags": [
+      "Deals",
+      "Gadgets",
+      "Verge Shopping"
+    ]
   },
   {
     "id": "3a27692578c24b5b987c3d51bbc8142633fe213b43377a1dbf27b1577dd02675",
@@ -2979,112 +3078,6 @@
       "Transportation",
       "Waymo"
     ]
-  },
-  {
-    "id": "430be3cc4d93a668f984a58fe0388de9c28713949342ff3ec3940487f75c032b",
-    "title": "South Korea's Kospi leads gains as tech rebound lifts Asia markets",
-    "summary": "Investors appear to have looked past a fresh set of U.S. tariffs unveiled by the White House on Wednesday, targeting more than a dozen major trading partners.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-    "published_at": "2026-11-26T04:49:03+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108094148-1738167165694-gettyimages-2195902460-JAPAN_STOCKS.jpeg?v=1758691768&w=1920&h=1080",
-    "collection_timestamp": "2026-11-26T06:49:49.044856+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "56374f910a650dcd1a32bf29f4d11f5178ea68152a1418636a10682c04faf155",
-    "title": "‘South Park’ Celebrates ‘GTA VI’ But Outages, AI Data Centers & Zombie Kenny Stand In The Way In Season 29 Finale",
-    "summary": "As the long wait for Grand Theft Auto VI finally ends, South Park‘s celebration was cut short on this week’s episode. In the finale “City Endings,” outages hit the town (currently rebranded as South America for Season 29) thanks to the AI data centers of Billionaire Weenietown that moved into Butters’ backyard after Mayor McDaniels […]",
-    "category": "technology",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/11/south-park-gta-vi-outages-zombie-kenny-season-29-finale-1237233874",
-    "published_at": "2026-11-26T03:52:37+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/11/South-Park.png",
-    "collection_timestamp": "2026-11-26T06:49:49.015942+00:00",
-    "thin": false,
-    "author": "Glenn Garner",
-    "tags": [
-      "News",
-      "Comedy Central",
-      "Grand Theft Auto VI",
-      "GTA VI",
-      "South Park"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "3a1a6333a9535135ab71db2ef20d4fc9e646652dacc286ada10fe3d5a30476a3",
-    "title": "‘Baahubali,’ ‘RRR’ Tech Chief C.V. Rao, New SMPTE Fellow, on Why Indian Filmmakers Shouldn’t Depend on Overseas Facilities",
-    "summary": "C.V. Rao, who helped shape the production and post-production pipelines behind S.S. Rajamouli’s “Baahubali” films and “RRR,” has become the first technologist from South India to be named a Fellow of the Society of Motion Picture and Television Engineers (SMPTE). Rao, chief technology officer at Hyderabad-based Annapurna Studios, describes the honor as one that comes […]",
-    "category": "technology",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/news/baahubali-rrr-tech-chief-weaning-india-off-overseas-facilities-1236958697",
-    "published_at": "2026-11-26T02:57:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/11/CV-Rao.jpg",
-    "collection_timestamp": "2026-11-26T06:49:49.013106+00:00",
-    "thin": false,
-    "author": "Naman Ramachandran",
-    "tags": [
-      "Asia",
-      "Global",
-      "News",
-      "Annapurna Studios",
-      "C.V. Rao",
-      "RRR",
-      "S.S. Rajamouli"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "644bfe9ab18662cd7980e9a693ad6fa244e6546b8d1def0f4c98ba59d4270cc8",
-    "title": "From Abercrombie to Zappos, These Are the Best Black Friday Sales to Shop Right Now",
-    "summary": "These are all the Black Friday sales (actually) worth shopping right now, whether you’re looking for tech, clothing, furniture, or anything else",
-    "category": "technology",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/product-recommendations/lifestyle/best-black-friday-sales-2026-deals-discounts-worth-it-1235664811",
-    "published_at": "2026-11-26T00:42:54+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-26T06:49:49.029996+00:00",
-    "thin": false,
-    "author": "Oscar Hartzog",
-    "tags": [
-      "Lifestyle",
-      "RS Recommends",
-      "black friday",
-      "Deals",
-      "noads"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "5c3ddaad0c574548cbabc2b9c8c18143295302a38bee3ceb50751a00047b6eb3",
-    "title": "Google search alternative Kagi launches Gmail rival",
-    "summary": "The pitch is an unusual combination of privacy promises and AI features.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival",
-    "published_at": "2026-11-25T20:57:09+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kagi-mail-announcement-1152x648.jpg",
-    "collection_timestamp": "2026-11-25T23:44:26.008183+00:00",
-    "thin": false,
-    "author": "Samuel Axon",
-    "tags": [
-      "Tech",
-      "email",
-      "gmail",
-      "kagi",
-      "Kagi Mail",
-      "proton",
-      "search engines"
-    ],
-    "classification_version": 2
   },
   {
     "id": "9218d56aaa602dbaa8cbf100c72a614224ba76862e22c2ce190d8040a832131d",
