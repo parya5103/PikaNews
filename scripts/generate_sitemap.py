@@ -35,6 +35,7 @@ STATIC_PAGES = [
     {"url": "contact.html", "priority": 0.5, "changefreq": "monthly"},
     {"url": "sources.html", "priority": 0.5, "changefreq": "monthly"},
     {"url": "editorial-policy.html", "priority": 0.5, "changefreq": "monthly"},
+    {"url": "verify-news-online-india.html", "priority": 0.7, "changefreq": "monthly"},
     {"url": "privacy.html", "priority": 0.3, "changefreq": "yearly"},
     {"url": "terms.html", "priority": 0.3, "changefreq": "yearly"},
 ]
