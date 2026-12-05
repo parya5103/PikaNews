@@ -4,6 +4,12 @@ on:
   pull_request:
     paths:
       - 'frontend/index.html'
+      - 'frontend/verify-news-online.html'
+      - 'scripts/generate_sitemap.py'
+      - 'tests/test_reader_guide.py'
+      - 'frontend/verify-news-online.html'
+      - 'scripts/generate_sitemap.py'
+      - 'tests/test_reader_guide.py'
       - 'tests/test_generators.py'
       - '.github/workflows/seo-validation.yml'
   push:
@@ -29,5 +35,5 @@ jobs:
           python-version: '3.11'
       - name: Install test runner
         run: python -m pip install pytest
-      - name: Run homepage SEO regression test
-        run: python -m pytest tests/test_generators.py::test_homepage_has_clear_source_context_and_no_meta_keywords -q
+      - name: Run PikaNews reader-guide SEO regression tests
+        run: python -m pytest tests/test_reader_guide.py tests/test_generators.py::test_homepage_has_clear_source_context_and_no_meta_keywords -q
