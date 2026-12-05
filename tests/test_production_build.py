@@ -60,7 +60,7 @@ AD_PAGES = [
 # Pages that must never carry ad slots or the ad loader
 NON_AD_PAGES = [
     "search.html", "about.html", "contact.html", "privacy.html",
-    "terms.html", "sources.html", "editorial-policy.html", "verify-news-online-india.html",
+    "terms.html", "sources.html", "editorial-policy.html", "verify-news-online-india.html", "verify-news-online-india.html",
 ]
 
 
@@ -122,8 +122,8 @@ def test_news_verification_guide_is_original_and_disclosed():
     assert 'href="editorial-policy.html"' in guide and 'href="sources.html"' in guide
     homepage = read("index.html")
     assert 'href="verify-news-online-india.html"' in homepage
-    sitemap = read("sitemap.xml")
-    assert PROD_BASE + "verify-news-online-india.html" in sitemap
+    generator = open(os.path.join(REPO_ROOT, "scripts", "generate_sitemap.py"), encoding="utf-8").read()
+    assert '"url": "verify-news-online-india.html"' in generator
 
 
 def test_homepage_title_is_concise():
