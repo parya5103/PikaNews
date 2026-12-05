@@ -1,5 +1,19 @@
 [
   {
+    "id": "f8ba92ae24e739b36b8dad315e753213727d0d3c5825171053a76822c59916e0",
+    "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+    "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+    "published_at": "2026-12-05T19:53:50+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108372953-1791245442647-2012-07-24T110000Z_96427114_TM3E87P1D1001_RTRMADP_3_FBI-REPORT-FORTHOOD.JPG?v=1792076287&w=1920&h=1080",
+    "collection_timestamp": "2026-12-05T20:50:38.437091+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "0fae5fe7c47f42c9c83e625d6de6b1d08de70a4eec965a1314421b3b92508998",
     "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
     "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
@@ -59,7 +73,7 @@
     "url": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html",
     "published_at": "2026-12-05T13:35:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108564586-1796393597260-gettyimages-2307586372-312548final.jpeg?v=1796393610&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T18:10:14.692000+00:00",
     "thin": false,
     "classification_version": 2
@@ -73,7 +87,7 @@
     "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
     "published_at": "2026-12-05T13:06:29+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108565189-1796452168032-Screenshot_2026-12-05_at_12903_AM.png?v=1796452229&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T18:10:14.692239+00:00",
     "thin": false,
     "classification_version": 2
@@ -2628,34 +2642,6 @@
     "date_unverified": false,
     "image_url": "https://image.cnbcfm.com/api/v1/image/108433898-1792439982335-gettyimages-2299248528-wm020115_ej7axcme.jpeg?v=1792440027&w=1920&h=1080",
     "collection_timestamp": "2026-11-27T10:03:42.217469+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "dd27b76fc4416bb3707cb94a33fd32e23b448096ba907aef8c43d6562de892a7",
-    "title": "SpaceX shares jump on alternative trading platform after Musk says he will expand share donations",
-    "summary": "SpaceX shares jumped in overnight trading on Blue Ocean ATS after Elon Musk said on X that he would donate shares to American children every year.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-    "published_at": "2026-11-27T04:20:55+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108433898-1792439982335-gettyimages-2299248528-wm020115_ej7axcme.jpeg?v=1792440027&w=1920&h=1080",
-    "collection_timestamp": "2026-11-27T06:14:42.375581+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "8bd7e3bc213880c990bee3a79d9084d6922340bdc3282f6738598514250c4404",
-    "title": "Sovereign wealth funds are acting more like private equity giants — and inheriting their risks",
-    "summary": "Sovereign wealth funds are increasingly originating deals, taking controlling stakes and building their own investment platforms.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/27/swf-private-equity-risks.html",
-    "published_at": "2026-11-27T00:22:29+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108356338-1788181104655-gettyimages-667735328-_mg_5102.jpeg?v=1788181165&w=1920&h=1080",
-    "collection_timestamp": "2026-11-27T06:14:42.376196+00:00",
     "thin": false,
     "classification_version": 2
   },

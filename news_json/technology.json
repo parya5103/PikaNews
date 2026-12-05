@@ -1,5 +1,19 @@
 [
   {
+    "id": "4602a8f0d976605d20047834ef778cb684909938bf19fee1ef083ebecaa50cde",
+    "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+    "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+    "published_at": "2026-12-05T19:16:29+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108558481-1795535711803-gettyimages-2306152896-US_STOCKS.jpeg?v=1795535744&w=1920&h=1080",
+    "collection_timestamp": "2026-12-05T20:50:38.437455+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "894a4b580da702ac689fba1993287c5ec54695ecf904795548c339d439c1fc80",
     "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
     "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
@@ -22,7 +36,7 @@
     "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
     "published_at": "2026-12-05T14:00:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108561889-1796162279489-gettyimages-2263885726-dag01588copy2.jpeg?v=1796162298&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T18:10:14.693457+00:00",
     "thin": false,
     "classification_version": 2
@@ -36,7 +50,7 @@
     "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
     "published_at": "2026-12-05T13:00:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108264378-1770816437743-108264378-1770816236827-gettyimages-2260443049-US_JOBS.jpg?v=1770816446&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T18:10:14.691671+00:00",
     "thin": false,
     "classification_version": 2
