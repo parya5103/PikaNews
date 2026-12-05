@@ -23,7 +23,7 @@ REQUIRED_PAGES = [
     "bollywood.html", "hollywood.html", "entertainment.html",
     "technology.html", "gaming.html", "business.html", "sports.html",
     "search.html", "about.html", "contact.html", "privacy.html", "terms.html",
-    "sources.html", "editorial-policy.html",
+    "sources.html", "editorial-policy.html", "verify-news-online-india.html",
     "robots.txt", "sitemap.xml", "feed.xml",
 ]
 
@@ -60,7 +60,7 @@ AD_PAGES = [
 # Pages that must never carry ad slots or the ad loader
 NON_AD_PAGES = [
     "search.html", "about.html", "contact.html", "privacy.html",
-    "terms.html", "sources.html", "editorial-policy.html",
+    "terms.html", "sources.html", "editorial-policy.html", "verify-news-online-india.html",
 ]
 
 
@@ -111,6 +111,20 @@ def test_news_card_controls_and_sidebar_links_are_accessible():
     css = read("css/styles.css")
     assert ".sidebar-note a" in css and "text-decoration: underline" in css, \
         "sidebar text links must be underlined as well as coloured"
+
+def test_news_verification_guide_is_original_and_disclosed():
+    guide = read("verify-news-online-india.html")
+    assert "<title>How to Verify News Online in India | PikaNews</title>" in guide
+    assert 'rel="canonical" href="https://gogocompany.in/pikanews/verify-news-online-india.html"' in guide
+    assert "PIB Fact Check Unit" in guide and "not a general fact-checking service" in guide
+    assert "we do not independently report or verify every linked story" in guide
+    assert "reverse-image search" in guide
+    assert 'href="editorial-policy.html"' in guide and 'href="sources.html"' in guide
+    homepage = read("index.html")
+    assert 'href="verify-news-online-india.html"' in homepage
+    sitemap = read("sitemap.xml")
+    assert PROD_BASE + "verify-news-online-india.html" in sitemap
+
 
 def test_homepage_title_is_concise():
     """The PikaNews homepage title should identify the brand without overlong category stuffing."""
