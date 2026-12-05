@@ -1,5 +1,133 @@
 [
   {
+    "id": "c15a2c1f47ae53376fe83b0b1c1524b472045bd4221b8b4c276d6e69e0e250c9",
+    "title": "Judge Allows Kennedy Center to Begin Two-Year Renovation",
+    "summary": "The ruling allows President Trump to shutter the arts institution, but blocks its immediate demolition.",
+    "category": "politics",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/music-news/judge-allows-kennedy-center-two-year-renovation-1236396242",
+    "published_at": "2026-12-05T17:58:49+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/11/86878999-e1793638775443.jpg?w=237&h=147&crop=1",
+    "collection_timestamp": "2026-12-05T18:10:14.687563+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Associated Press",
+    "tags": [
+      "Music",
+      "Kennedy Center",
+      "Music News",
+      "politics"
+    ]
+  },
+  {
+    "id": "ea958715a92a98e0704cad9898e3fe90fd65d041f758c19eb55a6c7c56258cbb",
+    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+    "published_at": "2026-12-05T16:58:33+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108564970-1796416248594-gettyimages-2308125660-1r1_4332_npawjxit.jpeg?v=1796416295&w=1920&h=1080",
+    "collection_timestamp": "2026-12-05T18:10:14.690621+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "2ddbf22794ebc3a30b1362aa98727c32e3b774df821d4627e95fef28c7e59564",
+    "title": "Trump names Michael Waltz as White House press secretary",
+    "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+    "published_at": "2026-12-05T15:01:02+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-05T18:10:14.691052+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "273769656f627bf7e2871f426f5e5fffbf8637b1f712c0f2994a72ea908f02d1",
+    "title": "Jazz Icon Billie Holiday Receives Trump Pardon For 1947 Drug Conviction",
+    "summary": "Billie Holiday, the blues singer whose rich, intimate vocal style became a cornerstone of 20th Century jazz, has received a posthumous pardon from President Donald Trump for the drug conviction that decimated her career in the late 1940s. Holiday, whose signature songs include “God Bless The Child” (which she co-wrote), the powerful anti-lynching anthem “Strange […]",
+    "category": "politics",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/billie-holiday-trump-pardon-1237241462",
+    "published_at": "2026-12-05T14:49:48+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-50994149.jpg",
+    "collection_timestamp": "2026-12-05T18:10:14.699256+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Greg Evans",
+    "tags": [
+      "News",
+      "Billie Holiday",
+      "Donald Trump"
+    ]
+  },
+  {
+    "id": "d15853a5f9743e4d7606a8592acbf23f1cf71942126ee1e2aa646902f65cff4f",
+    "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+    "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+    "published_at": "2026-12-05T12:15:49+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-05T18:10:14.693143+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "4f65175df21c7c787e24306ccbd2af78f2bb010ff2da3258062837a69d0ebdad",
+    "title": "Trump Names Mike Waltz New White House Press Secretary",
+    "summary": "Waltz is the current United States Ambassador to the United Nations and will begin his new role on Jan. 1.",
+    "category": "politics",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049",
+    "published_at": "2026-12-05T06:24:25+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-05T18:10:14.758181+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "McKinley Franklin",
+    "tags": [
+      "News",
+      "Politics News",
+      "Mike Waltz",
+      "Trump"
+    ]
+  },
+  {
+    "id": "5bf579e630478fae60e2370cca87daff9f3c8c28d19cd5ea0277ad080ae18835",
+    "title": "Donald Trump Names Mike Waltz As Next White House Press Secretary",
+    "summary": "Donald Trump announced that he has selected Mike Waltz, the U.S. ambassador to the United Nations, to serve as his next White House press secretary. Trump posted on Truth Social on Friday, “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, […]",
+    "category": "politics",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/trump-mike-waltz-white-house-press-secretary-1237241421",
+    "published_at": "2026-12-05T05:17:40+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2296632742_7d7461.jpg",
+    "collection_timestamp": "2026-12-05T18:10:14.701008+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ted Johnson",
+    "tags": [
+      "News",
+      "Politics",
+      "Donald Trump",
+      "ElectionLine",
+      "Michael Waltz",
+      "Mike Waltz",
+      "White House"
+    ]
+  },
+  {
     "id": "2ff5fa4d01c680be520554e55dcfd1cf83e10f0e3bb6acaf442bc53202ccb161",
     "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
     "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department’s pardon website on Friday. Trump also granted a pardon to boxer […]",
@@ -1266,51 +1394,5 @@
     "collection_timestamp": "2026-11-27T06:14:42.375887+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "5635e7fca64478ee6b5c07c6f53c662bdedcc5f10b2cb9638bed2b88a44da83e",
-    "title": "Jalen Brunson Is Teaming Up With Lowe’s for a Black Friday Giveaway Worth Millions",
-    "summary": "We sat down with the NBA superstar to talk about his latest campaign, his favorite holiday traditions, and why he’s a proud \"Belieber\"",
-    "category": "politics",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/product-recommendations/lifestyle/best-lowes-black-friday-deals-2026-shop-online-1235664845",
-    "published_at": "2026-11-26T15:56:52+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/11/best-carhartt-gifts-1.jpg?w=1534&h=900&crop=1",
-    "collection_timestamp": "2026-11-26T17:09:51.819152+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Alexis Mikulski Ruiz",
-    "tags": [
-      "Lifestyle",
-      "RS Recommends",
-      "black friday",
-      "jalen brunson",
-      "Knicks",
-      "noads",
-      "Shopping"
-    ]
-  },
-  {
-    "id": "32b2c3aab3e0da7fe7e431cb5787922bb9d169e3b96d41bb02b2c66797ba6eb0",
-    "title": "BBC Under Investigation for Antisemitism Amid “Growing Feeling of Discomfort Among Jewish Staff”",
-    "summary": "Government adviser John Mann has opened his own investigation into the broadcaster, as a rep for says: \"We take any and all allegations of discrimination extremely seriously.\"",
-    "category": "politics",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/news/general-news/bbc-antisemitism-investigation-jewish-lord-john-mann-1236764004",
-    "published_at": "2026-11-26T15:45:50+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/FotoJet-2026-10-20T153306.896.jpg?w=1440&h=810&crop=1",
-    "collection_timestamp": "2026-11-26T17:09:51.807792+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Lily Ford",
-    "tags": [
-      "General News",
-      "News",
-      "BBC",
-      "international",
-      "united kingdom"
-    ]
   }
 ]

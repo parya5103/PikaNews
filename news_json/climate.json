@@ -1,5 +1,19 @@
 [
   {
+    "id": "0563f7ba6c727a3fe7bbdd91e94ee94fce6ebd94d0d2b89a0b680db761823c7d",
+    "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+    "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+    "category": "climate",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+    "published_at": "2026-12-05T06:00:01+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-05T18:10:14.694046+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "1eee2061ffa0f3f25ad41b915fc2e31bce7ed2866a420d7008319b888da9e21c",
     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
     "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
@@ -149,26 +163,6 @@
     "collection_timestamp": "2026-11-28T18:50:13.334512+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "8718e4d3dd11c54bcf3d760b42e0463912dfdc03783fa4ff50fc0b15d2899859",
-    "title": "BBC Set to Be Investigated Over Antisemitism as Former Producer Says: ‘It Is a Hostile Environment for Jews Who Want to Be Openly Jewish’",
-    "summary": "The BBC is set to be investigated over antisemitism. The government’s independent adviser on antisemitism, Lord John Mann, has written to the broadcaster to outline his investigation. “I am a big supporter of the BBC and public broadcasting. It is precisely because I believe in the future of the BBC that I need to intervene […]",
-    "category": "climate",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/global/bbc-investigation-antisemitism-lord-mann-1236958910",
-    "published_at": "2026-11-26T12:33:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2025/06/GettyImages-1365172587.jpg",
-    "collection_timestamp": "2026-11-26T17:09:51.796758+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "K.J. Yossman",
-    "tags": [
-      "Global",
-      "News",
-      "BBC"
-    ]
   },
   {
     "id": "9b347aaf8c41cdb5b094b3c9e486bef9ca75823a6b198f75b00f7fa98253c611",

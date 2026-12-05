@@ -1,5 +1,38 @@
 [
   {
+    "id": "0563f7ba6c727a3fe7bbdd91e94ee94fce6ebd94d0d2b89a0b680db761823c7d",
+    "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+    "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+    "category": "climate",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+    "published_at": "2026-12-05T06:00:01+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-05T18:10:14.694046+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "01bb974c80449135a91354e256140c935d77f78e8e2a378baafe2fb3488c4702",
+    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+    "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
+    "published_at": "2026-12-05T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-05T18:10:14.759564+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
     "id": "88a4d43644d0abf57ce3cf57f214ad1584f7afedc960286612cbcceb6cdf50fe",
     "title": "Bitcoin faces a race against time to prepare for quantum threat",
     "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
@@ -997,26 +1030,6 @@
     "image_policy": "none",
     "tags": [
       "APOD"
-    ]
-  },
-  {
-    "id": "8718e4d3dd11c54bcf3d760b42e0463912dfdc03783fa4ff50fc0b15d2899859",
-    "title": "BBC Set to Be Investigated Over Antisemitism as Former Producer Says: ‘It Is a Hostile Environment for Jews Who Want to Be Openly Jewish’",
-    "summary": "The BBC is set to be investigated over antisemitism. The government’s independent adviser on antisemitism, Lord John Mann, has written to the broadcaster to outline his investigation. “I am a big supporter of the BBC and public broadcasting. It is precisely because I believe in the future of the BBC that I need to intervene […]",
-    "category": "climate",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/global/bbc-investigation-antisemitism-lord-mann-1236958910",
-    "published_at": "2026-11-26T12:33:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2025/06/GettyImages-1365172587.jpg",
-    "collection_timestamp": "2026-11-26T17:09:51.796758+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "K.J. Yossman",
-    "tags": [
-      "Global",
-      "News",
-      "BBC"
     ]
   },
   {

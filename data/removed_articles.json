@@ -737,6 +737,15 @@
       "source": "Eurostat Press Releases",
       "url": "https://ec.europa.eu/eurostat/product?code=2-30102026-ap",
       "article_id": "e301c3d5025d293462f1249d9fd903e800c3892b3739b00a85d3a61015a7fde5"
+    },
+    "5082dfda10bff74f000a79d57567c7e87de16691fdbad697271e5cb0ec100b12": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-05T18:10:04.576940+00:00",
+      "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
+      "source": "TechCrunch",
+      "url": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html",
+      "article_id": "5082dfda10bff74f000a79d57567c7e87de16691fdbad697271e5cb0ec100b12"
     }
   }
 }
