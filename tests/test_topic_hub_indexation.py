@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 
 from scripts.generate_article_pages import is_indexable_listing
 
-NOW = datetime(2026, 11, 22, 12, 0, tzinfo=timezone.utc)
+NOW = datetime(2026, 12, 5, 12, 0, tzinfo=timezone.utc)
 
 
 def stories(count=12, sources=6, age_days=1):
