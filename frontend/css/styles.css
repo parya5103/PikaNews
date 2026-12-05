@@ -2554,6 +2554,13 @@ body { font-size: 15.5px; line-height: 1.68; }
   .mobile-menu-toggle { display: none; }
 }
 
+/* Keep the full desktop navigation and action buttons inside the 1200px header
+   container at common laptop and tablet-landscape widths. */
+@media (min-width: 1121px) and (max-width: 1280px) {
+  .header-container { gap: 12px; padding-left: 14px; padding-right: 14px; }
+  .nav-link { padding-left: 6px; padding-right: 6px; font-size: 12px; }
+}
+
 /* Allow the featured editorial image and text column to shrink on narrow screens. */
 #featured-news.featured-news-editorial .featured-card:first-child,
 #featured-news.featured-news-editorial .featured-card:first-child > .news-card-image,
