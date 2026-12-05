@@ -1,5 +1,49 @@
 [
   {
+    "id": "c9339fb67b55a65bb97b98a305210f1636020dcb05c572b49d43892f80238910",
+    "title": "How ‘Behemoth!’ Shot on Historic Hollywood Scoring Stages and Doubled L.A. for Chicago and Boston",
+    "summary": "Some of cinema’s most enduring soundtracks were created on the Newman Scoring Stage at Fox and the Barbra Streisand stage at Sony — but filmgoers are more familiar with the sound of those spaces than their look. In “Behemoth!,” starring Pedro Pascal and directed by Tony Gilroy, audiences get a peek at the historic studio […]",
+    "category": "hollywood",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/features/behemoth-scoring-stages-los-angeles-locations-1236965316",
+    "published_at": "2026-12-05T18:30:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/MCDBEHE_H4034.jpg",
+    "collection_timestamp": "2026-12-05T18:36:33.152530+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Pat Saperstein",
+    "tags": [
+      "Features",
+      "Locations",
+      "Behemoth",
+      "Pedro Pascal",
+      "Tony Gilroy"
+    ]
+  },
+  {
+    "id": "b516aca21e1db9075fc38f6a46d0be5be6820e07e8928e999d0d51f67b47a325",
+    "title": "How ‘The Invite,’ ‘Digger,’ ‘Wicker’ and ‘The Odyssey’ Scores Broke the Rules and Found Unique Sounds",
+    "summary": "You don’t always need an orchestra, say the composers responsible for some of this year’s most intriguing and unusual scores. In the case of “The Invite,” Olivia Wilde’s comedy-drama about a couple whose marriage may be in trouble, English composer Devonté Hynes’ initial impulse was to consider operatic excerpts for the score. “It struck me […]",
+    "category": "hollywood",
+    "source": "Variety",
+    "url": "https://variety.com/2026/artisans/focus/unusual-film-scores-invite-digger-wicker-odyssey-1236962823",
+    "published_at": "2026-12-05T18:15:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/05/The-Invite.jpg",
+    "collection_timestamp": "2026-12-05T18:36:33.155632+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jon Burlingame",
+    "tags": [
+      "Focus",
+      "Digger",
+      "The Invite",
+      "The Odyssey",
+      "wicker"
+    ]
+  },
+  {
     "id": "7cca50b1ebe64add2790c02a96f0d4d2082b466dc83a741f5dde0f2f577bc303",
     "title": "Where to Stream Amanda Seyfried’s ‘SNL’ Hosting Debut Live Online",
     "summary": "'Saturday Night Live' returns after a three-week hiatus with first-time duo Seyfried and musical guest Don Toliver.",
@@ -2056,33 +2100,6 @@
     "tags": [
       "News",
       "Steven Spielberg"
-    ]
-  },
-  {
-    "id": "aa75312aa76405e582c2ed2d5fa528328c4205ed852df467e565dd5715bd6966",
-    "title": "Trump’s “Noisy Name-Calling” Mocked By NYT After Bored POTUS Starts Thanksgiving Ranting Against Reporter’s Nvidia Dispatch",
-    "summary": "Like death and taxes, you can always rely on there being an annoying relative at the table on Thanksgiving, and you can always depend on Donald Trump losing his marbles on Turkey Day. This year was no different. Down in his Florida compound (which no one but Trump calls the Southern White House), the former […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/11/trumps-thanksgiving-new-york-times-attack-1237234141",
-    "published_at": "2026-11-26T20:44:34+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/11/trump-turkey-nov-24-2026-getty.jpg",
-    "collection_timestamp": "2026-11-27T06:14:42.277062+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Dominic Patten",
-    "tags": [
-      "News",
-      "Politics",
-      "Donald Trump",
-      "ElectionLine",
-      "Jensen Huang",
-      "Natalie Harp",
-      "New York Times",
-      "Nvidia",
-      "Thanksgiving",
-      "Vladimir Putin"
     ]
   }
 ]

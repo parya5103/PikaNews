@@ -104,7 +104,7 @@
     "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
     "published_at": "2026-12-05T15:01:02+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108105148-1740078417590-gettyimages-2200032978-AFP_36Y93LJ.jpeg?v=1796479561&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T18:10:14.691052+00:00",
     "thin": false,
     "classification_version": 2
@@ -158,7 +158,7 @@
     "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
     "published_at": "2026-12-05T14:30:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108561764-1796153210544-261130_mg_31_illo_PF_student_loan_limits_B_v2.png?v=1796153351&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T18:10:14.692468+00:00",
     "thin": false,
     "classification_version": 2
@@ -4225,25 +4225,6 @@
     "classification_version": 2
   },
   {
-    "id": "97e1d52e1186b5816b8ec69510d8af02132639ee73eaa50bc1be8dcd8f8daa06",
-    "title": "The Sims 4 Officially Makes 13 DLCs Free for a Limited Time",
-    "summary": "The Sims 4 is hosting a holiday giveaway that allows players to claim up to 13 free Maker Packs throughout the next eight weeks.",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/the-sims-4-free-maker-pack-holiday-giveaway-2026",
-    "published_at": "2026-11-26T20:46:54+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19683316/Same_Sex_Couple_16x9.jpg",
-    "collection_timestamp": "2026-11-27T06:14:42.372896+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Ashely Claudino",
-    "tags": [
-      "Gaming",
-      "The Sims 4"
-    ]
-  },
-  {
     "id": "a07d77882ec513db8bf68eeacc070327c88472c02b0f05ac8a4d7f2317844ad7",
     "title": "Experts of the Committee against Torture Praise Angola for Training National Police on the Prohibition of Torture, Raise Questions on Allegations of Excessive Use of Force against Protesters and Prison Overcrowding",
     "summary": "The Committee against Torture today concluded its consideration of the initial report of Angola, with Committee Experts praising Angola for incorporating human rights education into the curriculum of the national police, including the prohibition of torture, while raising questions on consistent…",
@@ -4261,6 +4242,23 @@
     "author": "ungeneva.org"
   },
   {
+    "id": "02199dff3774f866baeb423614b31f7a8e15330fbbbb5094230dfd4ca2336cba",
+    "title": "EU bicycle production exceeds 10 million in 2025",
+    "summary": "Cycling is an eco-friendly and health-conscious mode of transportation with many fans. In 2025, the EU produced 10.4 million bicycles: 8.8 million were non-motorised and 1.6 million were motorised or assisted bicycles. Compared with 2024, non-motorised bicycle production increased by 4.3%, from ...",
+    "category": "health",
+    "source": "Eurostat News",
+    "url": "https://ec.europa.eu/eurostat/product?code=edn-20261126-1",
+    "published_at": "2026-11-26T10:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-05T18:36:33.065953+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "europe",
+    "image_policy": "none",
+    "author": "Eurostat http://ec.europa.eu/eurostat"
+  },
+  {
     "id": "7bb889f7bb72d17ae2252c2ffc843d9a7850b75cc27193457ff17465718fe46b",
     "title": "EU sees growing trade deficit with China in Q3 2026",
     "summary": "In the third quarter of 2026, the EU imported €730.0 billion in goods from non-EU countries and exported €694.0 billion. Compared with the previous quarter, both imports and exports increased, by 1.7% and 1.8%, respectively. Compared with the third quarter of 2025, imports increased by 15.7% and ...",
@@ -4271,23 +4269,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-05T18:10:14.702463+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "europe",
-    "image_policy": "none",
-    "author": "Eurostat http://ec.europa.eu/eurostat"
-  },
-  {
-    "id": "0e1cd338a6dffa287daefb10e605df64558df261c66e56b929ba3d9e2404db9c",
-    "title": "Housing in Europe – 2026: latest facts and figures",
-    "summary": "Housing is high on the EU’s agenda, as affordability and access to adequate housing are growing concerns. In 2025, EU households spent, on average, 19% of their disposable income on housing, with the share ranging from 11% in Cyprus to 35% in Greece. More than two-thirds of Europeans (68%) owned ...",
-    "category": "world",
-    "source": "Eurostat News",
-    "url": "https://ec.europa.eu/eurostat/product?code=wdn-20261126-1",
-    "published_at": "2026-11-26T10:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-26T17:09:51.929657+00:00",
     "thin": false,
     "classification_version": 2,
     "region": "europe",

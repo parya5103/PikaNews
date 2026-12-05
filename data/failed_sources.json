@@ -1,12 +1,5 @@
 {
-  "failed_sources": [
-    {
-      "name": "ESPN",
-      "url": "https://www.espn.com/espn/rss/news",
-      "category": "sports",
-      "error": "Failed to fetch"
-    }
-  ],
-  "timestamp": "2026-12-05T18:10:19.299501+00:00",
-  "total_failed": 1
+  "failed_sources": [],
+  "timestamp": "2026-12-05T18:36:37.242657+00:00",
+  "total_failed": 0
 }

@@ -1,5 +1,47 @@
 [
   {
+    "id": "a6a430c44e19969d5e4c217daddd4ee62167289161ecd048c4511f0f1f924bc2",
+    "title": "York put six past Carlisle to reach third round",
+    "summary": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo",
+    "published_at": "2026-12-05T18:31:23+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd3d/live/92d4b8e0-f0d9-11f1-a094-5fdc692f3e33.jpg",
+    "collection_timestamp": "2026-12-05T18:36:33.056777+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "9595de60d942cdec498c0edd721be6f2b9e1766fabb8bd78709831dea8accdcb",
+    "title": "Sang strikes twice in Shrewsbury comeback win against Burton",
+    "summary": "Tom Sang scores twice as Shrewsbury come from behind to beat Burton Albion 3-2 and progress to the third round of the FA Cup.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm702lpew3dro",
+    "published_at": "2026-12-05T18:10:15+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7c7/live/bec5f260-f0d5-11f1-a094-5fdc692f3e33.jpg",
+    "collection_timestamp": "2026-12-05T18:36:33.057208+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "015e293012bb2cb58bf0650af506d172c957d6eb9ba75a42d8fa86ee346a500c",
+    "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+    "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o",
+    "published_at": "2026-12-05T18:09:12+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
+    "collection_timestamp": "2026-12-05T18:36:33.056331+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "90a669cd12fc7620882033b691d3c82e600813e3f4568ddf992d97a8e8ad198b",
     "title": "Trump beats Chang to reach third UK final in a row",
     "summary": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",

@@ -31,7 +31,7 @@
     "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
     "published_at": "2026-12-05T14:30:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108561764-1796153210544-261130_mg_31_illo_PF_student_loan_limits_B_v2.png?v=1796153351&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T18:10:14.692468+00:00",
     "thin": false,
     "classification_version": 2
@@ -1660,6 +1660,23 @@
       "Melissa Gilbert",
       "Timothy Busfield"
     ]
+  },
+  {
+    "id": "02199dff3774f866baeb423614b31f7a8e15330fbbbb5094230dfd4ca2336cba",
+    "title": "EU bicycle production exceeds 10 million in 2025",
+    "summary": "Cycling is an eco-friendly and health-conscious mode of transportation with many fans. In 2025, the EU produced 10.4 million bicycles: 8.8 million were non-motorised and 1.6 million were motorised or assisted bicycles. Compared with 2024, non-motorised bicycle production increased by 4.3%, from ...",
+    "category": "health",
+    "source": "Eurostat News",
+    "url": "https://ec.europa.eu/eurostat/product?code=edn-20261126-1",
+    "published_at": "2026-11-26T10:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-05T18:36:33.065953+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "europe",
+    "image_policy": "none",
+    "author": "Eurostat http://ec.europa.eu/eurostat"
   },
   {
     "id": "556197a1d9352f555f9ac3789ce3bd248b1f5505fdbb60013e799ebf1e2012dc",
