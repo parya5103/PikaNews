@@ -130,6 +130,7 @@ and backend are deliberately added.
   gates (12 stories / 5 publishers for Latest; 8 stories / 4 publishers for a
   category; all published within 14 days with excerpts of at least 120 characters).
 - Trending remains `noindex` until it has a separately reviewed purpose and quality gate.
+- The evergreen `frontend/verify-news-online.html` reader guide is an indexable WebPage (not NewsArticle) and is listed as a static URL by the regular sitemap generator. It explains practical source, date, evidence, image-context and India-specific government-claim checks.
 - The Google News sitemap is reserved for substantial, reviewed original
   PikaNews editorial that meets the existing author, date and content checks.
 - Collection timestamps are not presented as editorial publication or
