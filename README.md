@@ -186,3 +186,15 @@ workflow and its tombstone/retention behavior.
 - Preserve relative paths and subdirectory compatibility.
 - Never expose admin credentials, tokens or private configuration in the
   frontend or repository.
+
+
+## Reader guide: verifying online news
+
+The static reader resource `frontend/verify-news-online.html` explains how
+readers can trace a claim to its original source, check dates and context,
+locate primary documents, compare genuinely independent reporting and use
+fact-checking services within their stated scope. It is a general WebPage,
+not a NewsArticle or a claim that PikaNews independently verifies each
+aggregated story. The regular sitemap generator includes it as a static page;
+the Google News sitemap remains reserved for eligible reviewed original
+editorial.
