@@ -1,5 +1,64 @@
 [
   {
+    "id": "2ff5fa4d01c680be520554e55dcfd1cf83e10f0e3bb6acaf442bc53202ccb161",
+    "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
+    "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday, whose legal name was Eleanora Fagan, was added to the Justice Department’s pardon website on Friday. Trump also granted a pardon to boxer […]",
+    "category": "politics",
+    "source": "Variety",
+    "url": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361",
+    "published_at": "2026-12-05T01:19:47+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2019/02/billie-holiday.jpg",
+    "collection_timestamp": "2026-12-05T03:32:36.622597+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Gene Maddaus",
+    "tags": [
+      "News",
+      "Billie Holiday",
+      "Donald Trump"
+    ]
+  },
+  {
+    "id": "71292108098bc1d37d0ad297ced02545db0621af4d9cd418c2a01bda7b580b7c",
+    "title": "Billie Holiday and Anuel AA Pardoned by President Trump",
+    "summary": "The two artists were included on a list of more than 60 clemency grants issued by the president this week.",
+    "category": "politics",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump",
+    "published_at": "2026-12-05T00:20:40+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2021/08/Boosie-Badazz-aug-2020-billboard-1548-1629734274.jpg?w=237&h=147&crop=1",
+    "collection_timestamp": "2026-12-05T03:32:36.558121+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Rachel Scharf",
+    "tags": [
+      "Business",
+      "Legal News",
+      "genre jazz",
+      "genre latin",
+      "Jazz",
+      "Latin",
+      "Legal",
+      "Music News"
+    ]
+  },
+  {
+    "id": "aa7635fc26fb82076369d7ae981627eb66c5d368bf3cd7923fe2ecebf1a53492",
+    "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+    "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
+    "category": "politics",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo",
+    "published_at": "2026-12-04T21:58:19+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3144/live/4f65b840-94d4-11f1-8a9a-13c674e4e5fe.jpg",
+    "collection_timestamp": "2026-12-05T03:32:36.551996+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "772d1d23f9e1d91bcd34cb2acc19d1f348fa173631dbd722d45f1a68e95e7768",
     "title": "Human Rights Council to Hold Special Session on the Rights of Rohingya Muslims in Myanmar on Monday, 7 December 2026",
     "summary": "The United Nations Human Rights Council will hold a special session on Monday, 7 December 2026, to address the situation of human rights of Rohingya Muslims and other minorities in Myanmar following the judgment of the International Court of Justice. On 19 November 2026, the International…",
@@ -1253,82 +1312,5 @@
       "international",
       "united kingdom"
     ]
-  },
-  {
-    "id": "2052df584404efc1975d29720caa097dce680a9e7d568fada87079f018a55e94",
-    "title": "BBC Being Investigated Over Antisemitism By Government Adviser",
-    "summary": "The UK government’s antisemitism tsar is probing the BBC. John Mann told the Today programme he has opened an investigation to see how “widespread” Jewish staff’s “feeling of discomfort” is within the corporation. According to The Times, whistleblowers have already told him they consider the BBC a “hostile environment.” Mann said his investigation should complete […]",
-    "category": "politics",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/11/bbc-antisemitism-investigation-john-mann-government-1237233983",
-    "published_at": "2026-11-26T11:40:40+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2024/02/GettyImages-1739364578.jpg",
-    "collection_timestamp": "2026-11-26T17:09:51.805368+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Max Goldbart",
-    "tags": [
-      "News",
-      "Antisemitism",
-      "BBC",
-      "Lucie Kon",
-      "October 7"
-    ]
-  },
-  {
-    "id": "5f005cc9c315192ee60c3302664958d9cfa0e51949df2ad11bb2aba1f1e59ce4",
-    "title": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
-    "summary": "US District Judge Loren AliKhan has blocked the Federal Communications Commission from conducting an early review of ABC's broadcast licenses in a preliminary injunction, and rejected its efforts to dismiss ABC's First Amendment lawsuit. ABC has accused the FCC of violating its free speech rights and claims the agency \"waged a retaliatory campaign\" against the […]",
-    "category": "politics",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
-    "published_at": "2026-11-26T11:38:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25840497/STKP211_BRENDAN_CARR_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-26T17:09:51.830081+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Andrew Liszewski",
-    "tags": [
-      "Entertainment",
-      "News",
-      "Policy",
-      "Streaming"
-    ]
-  },
-  {
-    "id": "9838bc439711184f32870f862ca680a5def2d7ffe04dd1fd686b306e00f14388",
-    "title": "GTA VI developers vote against unionization",
-    "summary": "Workers at Grand Theft Auto VI developer Rockstar Games won't unionize, after the vote for a formal recognition agreement failed, with only 25 percent of votes in favor of unionization. The Independent Workers Union of Great Britain (IWGB) said that Rockstar workers in the union will continue organizing even without formal recognition. Voting ran from […]",
-    "category": "politics",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb",
-    "published_at": "2026-11-26T10:55:24-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Jason_and_Lucia_01.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-26T17:09:51.831380+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Dominic Preston",
-    "tags": [
-      "Business",
-      "Gaming",
-      "News"
-    ]
-  },
-  {
-    "id": "9439440279ec8ce97b9baa6eba4ee2f39cc15aab2950e745ad7cb00bcebf550c",
-    "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-    "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-    "published_at": "2026-11-26T07:30:11+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-26T17:09:51.915565+00:00",
-    "thin": false,
-    "classification_version": 2
   }
 ]

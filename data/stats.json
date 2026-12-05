@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-04T21:57:14.580372+00:00",
-  "total_fetched": 386,
-  "new_articles": 137,
-  "duplicates": 249,
-  "errors": 1,
+  "timestamp": "2026-12-05T03:32:25.395220+00:00",
+  "total_fetched": 376,
+  "new_articles": 67,
+  "duplicates": 309,
+  "errors": 2,
   "expired_articles": 0,
   "articles_without_valid_date": 10,
   "by_source": {
@@ -19,7 +19,6 @@
     "NASA News Releases": 10,
     "NOAA Climate.gov": 10,
     "Pinkvilla": 50,
-    "Polygon": 10,
     "Rolling Stone": 10,
     "TechCrunch": 22,
     "The Verge": 10,
@@ -28,15 +27,14 @@
     "Ars Technica Gadgets": 20
   },
   "by_category": {
-    "entertainment": 49,
-    "sports": 19,
-    "business": 21,
-    "science": 6,
+    "sports": 11,
+    "politics": 3,
+    "entertainment": 29,
+    "technology": 13,
     "health": 2,
-    "politics": 7,
-    "technology": 11,
-    "hollywood": 9,
-    "world": 3,
-    "gaming": 10
+    "business": 2,
+    "hollywood": 5,
+    "world": 1,
+    "gaming": 1
   }
 }
