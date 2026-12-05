@@ -60,7 +60,7 @@ AD_PAGES = [
 # Pages that must never carry ad slots or the ad loader
 NON_AD_PAGES = [
     "search.html", "about.html", "contact.html", "privacy.html",
-    "terms.html", "sources.html", "editorial-policy.html", "verify-news-online-india.html", "verify-news-online-india.html",
+    "terms.html", "sources.html", "editorial-policy.html", "verify-news-online-india.html",
 ]
 
 
