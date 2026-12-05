@@ -93,3 +93,12 @@ news_collector.yml, scorecard.yml, scrape.yml, security-scan.yml, seo-validation
 - Keep secrets out of the frontend; .env.example documents names only.
 - Feature branch + PR, keep CI green, update KNOWLEDGE.md/AGENTS.md/README.md after every
   significant change, merge only with owner approval.
+
+
+## SEO content update — 5 December 2026
+- Added `frontend/verify-news-online.html`, an original evergreen reader guide on how to verify online news in India. It covers tracing a claim to primary documents, reading beyond headlines, source and evidence checks, independent corroboration, date/image context, PIB Fact Check scope, Google Fact Check Explorer and responsible sharing.
+- The page uses a canonical production URL, index/follow robots directive, WebPage structured data and original explanatory content. It is deliberately **not** marked as NewsArticle and is not added to the Google News sitemap.
+- Added contextual homepage links and a footer quick link. Added the page to `scripts/generate_sitemap.py` static-page inventory so the normal collector regeneration can include it in the regular sitemap.
+- Added production-build regression coverage for page presence, metadata, content, internal links, sitemap-generator inclusion and non-ad-page status.
+- External reference material used while drafting: UGC's Handbook on Basics of Cyber Hygiene; PIB Fact Check Unit FAQs (scope limited to Union Government matters); Google's misinformation tips and Fact Check Explorer guidance. The guide links readers to those resources and does not claim that PikaNews independently fact-checks every collected story.
+- The source repo's existing architecture requires the central `gogo-website` sync workflow to publish the frontend. Do not deploy from this repo or add the page to the Google News sitemap. Verify collector/sync and production output before calling it live.

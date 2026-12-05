@@ -23,7 +23,7 @@ REQUIRED_PAGES = [
     "bollywood.html", "hollywood.html", "entertainment.html",
     "technology.html", "gaming.html", "business.html", "sports.html",
     "search.html", "about.html", "contact.html", "privacy.html", "terms.html",
-    "sources.html", "editorial-policy.html",
+    "sources.html", "editorial-policy.html", "verify-news-online.html",
     "robots.txt", "sitemap.xml", "feed.xml",
 ]
 
@@ -60,7 +60,7 @@ AD_PAGES = [
 # Pages that must never carry ad slots or the ad loader
 NON_AD_PAGES = [
     "search.html", "about.html", "contact.html", "privacy.html",
-    "terms.html", "sources.html", "editorial-policy.html",
+    "terms.html", "sources.html", "editorial-policy.html", "verify-news-online.html",
 ]
 
 
@@ -343,3 +343,18 @@ if __name__ == "__main__":
     raise SystemExit(0 if failures == 0 else 1)
 
 
+
+def test_news_verification_guide_is_original_indexable_reader_content():
+    """The reader guide must be crawlable, useful, linked internally and kept out of NewsArticle markup."""
+    guide = read("verify-news-online.html")
+    assert '<meta name="robots" content="index,follow">' in guide
+    assert '<link rel="canonical" href="https://gogocompany.in/pikanews/verify-news-online.html">' in guide
+    assert "<h1" in guide and "How to Verify News Online in India" in guide
+    assert "trace it to the original document" in guide
+    assert "PIB Fact Check" in guide and "Google Fact Check Explorer" in guide
+    assert "does not independently report or verify every linked story" in guide
+    assert "NewsArticle" not in guide, "a reader guide must not be represented as a news report"
+    homepage = read("index.html")
+    assert 'href="verify-news-online.html"' in homepage
+    sitemap_generator = open(os.path.join(REPO_ROOT, "scripts", "generate_sitemap.py"), encoding="utf-8").read()
+    assert '"url": "verify-news-online.html"' in sitemap_generator
