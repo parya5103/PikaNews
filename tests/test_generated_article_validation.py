@@ -101,7 +101,14 @@ def test_related_article_links_resolve_from_nested_article_directory():
 
 def test_aggregated_feed_pages_have_no_empty_ad_slots():
     repo_root = Path(__file__).resolve().parents[1]
-    for relative in ("frontend/index.html", "frontend/trending.html", "frontend/latest.html"):
+    feed_pages = (
+        "frontend/index.html", "frontend/latest.html", "frontend/trending.html",
+        "frontend/world.html", "frontend/science.html", "frontend/technology.html",
+        "frontend/gaming.html", "frontend/business.html", "frontend/sports.html",
+        "frontend/entertainment.html", "frontend/bollywood.html",
+        "frontend/hollywood.html",
+    )
+    for relative in feed_pages:
         html = (repo_root / relative).read_text(encoding="utf-8")
         assert "data-ad-slot=" not in html, f"{relative} must not contain an ad slot"
         assert "Advertisement" not in html, f"{relative} must not show an empty Advertisement label"
