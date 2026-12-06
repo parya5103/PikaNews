@@ -529,7 +529,7 @@ def build_page(article, eligible, generated_slugs):
             if indexable else ""
         ),
         "@@ADS_SCRIPT@@": (
-            '<script src="@@REL_PATH@@js/ads.js"></script>' if indexable else ""
+            '<script src="' + rel_path + 'js/ads.js"></script>' if indexable else ""
         ),
         "@@SOURCE_CREDIT@@": source_credit,
         "@@ORIGINAL_ACTION@@": original_action,
