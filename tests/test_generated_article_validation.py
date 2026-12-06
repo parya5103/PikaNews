@@ -97,3 +97,17 @@ def test_related_article_links_resolve_from_nested_article_directory():
 
     assert f'href="../{article_slug(related["title"], related["id"])}/"' in html
     assert 'href="news/' not in html
+
+
+def test_aggregated_feed_pages_have_no_empty_ad_slots():
+    repo_root = Path(__file__).resolve().parents[1]
+    for relative in ("frontend/index.html", "frontend/trending.html", "frontend/latest.html"):
+        html = (repo_root / relative).read_text(encoding="utf-8")
+        assert "data-ad-slot=" not in html, f"{relative} must not contain an ad slot"
+        assert "Advertisement" not in html, f"{relative} must not show an empty Advertisement label"
+
+    ads_script = (repo_root / "frontend/js/ads.js").read_text(encoding="utf-8")
+    assert '"article-bottom": "7200569170"' in ads_script
+    assert '"home-mid"' not in ads_script
+    assert '"home-side"' not in ads_script
+    assert '"category-mid"' not in ads_script
