@@ -52,6 +52,10 @@
        geolocation. After cmpReady is true, EEA/UK/CH consent is enforced
        by Google's certified CMP, not by this script. */
     if (!CONFIG.cmpReady) return false;
+    /* Only pages explicitly carrying original, reviewed publisher content
+       may request ads. Aggregated feeds and syndicated story pages default
+       to ineligible, even if they contain a long third-party excerpt. */
+    if (!document.body || document.body.getAttribute("data-ads-eligible") !== "true") return false;
     return true;
   }
 

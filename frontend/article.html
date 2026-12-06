@@ -78,7 +78,7 @@
     <div id="toast-container" class="toast-container"></div>
     <button id="back-to-top" class="back-to-top" aria-label="Back to top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
-    <script src="js/data.js"></script><script src="js/utils.js"></script><script src="js/app.js"></script><script src="js/newsroom.js"></script><script src="js/ads.js"></script>
+    <script src="js/data.js"></script><script src="js/utils.js"></script><script src="js/app.js"></script><script src="js/newsroom.js"></script>
     <script>
         function setMetaAttribute(selector, attr, value) {
             const el = document.head.querySelector(selector);
@@ -220,16 +220,21 @@
                 </div>
             `;
 
-            // Ad placement: injected only when the article has real content
-            // (never on empty, error or extremely thin articles).
-            if ((article.summary || '').trim().length >= 40) {
+            // Only reviewed original PikaNews editorial content is eligible
+            // for ads. Third-party RSS excerpts remain ad-free, regardless of
+            // excerpt length or the presence of a source link.
+            if (indexableEditorial) {
+                document.body.setAttribute('data-ads-eligible', 'true');
                 const adSlot = document.createElement('div');
                 adSlot.className = 'ad-slot';
                 adSlot.setAttribute('data-ad-slot', 'article-bottom');
                 adSlot.hidden = true;
                 adSlot.innerHTML = '<span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins>';
                 articleDetail.appendChild(adSlot);
-                if (window.PikaNewsAds) window.PikaNewsAds.activate();
+                const adsScript = document.createElement('script');
+                adsScript.src = 'js/ads.js';
+                adsScript.async = true;
+                document.body.appendChild(adsScript);
             }
 
             // Update page metadata from the real article

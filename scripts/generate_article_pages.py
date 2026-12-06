@@ -376,7 +376,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
     @@NEWSARTICLE_SCRIPT@@
     <script type="application/ld+json">@@BREADCRUMB_JSONLD@@</script>
 </head>
-<body>
+<body data-ads-eligible="@@ADS_ELIGIBILITY@@">
     <div class="utility-bar">
         <div class="utility-inner">
             <span id="utility-date" class="utility-date">&nbsp;</span>
@@ -418,10 +418,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
             <div class="article-body">
                 @@SUMMARY_PARAGRAPHS@@
             </div>
-            <div class="ad-slot" data-ad-slot="article-bottom" hidden>
-                <span class="ad-label">Advertisement</span>
-                <ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins>
-            </div>
+@@AD_SLOT@@
             <div class="article-footer">
                 @@SOURCE_CREDIT@@
                 <div class="article-actions">
@@ -444,7 +441,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 </main>
 <footer class="footer"><div class="footer-container"><div class="footer-main"><div class="footer-brand"><a href="@@REL_PATH@@index.html" class="logo"><img src="@@REL_PATH@@images/pikanews-logo.svg" alt="PikaNews Logo" class="logo-img"><span class="logo-text">Pika<span class="logo-accent">News</span></span></a><p class="footer-tagline">Your automatic news aggregator, updated every 30 minutes.</p><p class="footer-brand-legal">PikaNews is a digital platform by GoGo Company.</p></div><div class="footer-links"><h3 class="footer-heading">Quick Links</h3><ul class="footer-list"><li><a href="@@REL_PATH@@index.html">Home</a></li><li><a href="@@REL_PATH@@latest.html">Latest News</a></li><li><a href="@@REL_PATH@@trending.html">Trending</a></li><li><a href="@@REL_PATH@@about.html">About Us</a></li><li><a href="@@REL_PATH@@contact.html">Contact</a></li></ul></div><div class="footer-links"><h3 class="footer-heading">Categories</h3><ul class="footer-list"><li><a href="@@REL_PATH@@bollywood.html">Bollywood</a></li><li><a href="@@REL_PATH@@hollywood.html">Hollywood</a></li><li><a href="@@REL_PATH@@entertainment.html">Entertainment</a></li><li><a href="@@REL_PATH@@technology.html">Technology</a></li><li><a href="@@REL_PATH@@gaming.html">Gaming</a></li><li><a href="@@REL_PATH@@business.html">Business</a></li><li><a href="@@REL_PATH@@sports.html">Sports</a></li><li><a href="@@REL_PATH@@world.html">World</a></li><li><a href="@@REL_PATH@@science.html">Science</a></li></ul></div><div class="footer-links"><h3 class="footer-heading">Legal</h3><ul class="footer-list"><li><a href="@@REL_PATH@@privacy.html">Privacy Policy</a></li><li><a href="@@REL_PATH@@terms.html">Terms of Service</a></li><li><a href="@@REL_PATH@@sources.html">News Sources &amp; Disclaimer</a></li><li><a href="@@REL_PATH@@editorial-policy.html">Editorial &amp; Corrections Policy</a></li><li><a href="@@REL_PATH@@feed.xml">RSS Feed</a></li></ul></div></div><div class="footer-bottom"><p>&copy; 2026 PikaNews, a digital platform by GoGo Company. All rights reserved.</p><p>Automatically updated every 30 minutes</p></div></div></footer>
 <div id="toast-container" class="toast-container"></div><button id="back-to-top" class="back-to-top" aria-label="Back to top"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script src="@@REL_PATH@@js/data.js"></script><script src="@@REL_PATH@@js/utils.js"></script><script src="@@REL_PATH@@js/app.js"></script><script src="@@REL_PATH@@js/newsroom.js"></script><script src="@@REL_PATH@@js/ads.js"></script>
+<script src="@@REL_PATH@@js/data.js"></script><script src="@@REL_PATH@@js/utils.js"></script><script src="@@REL_PATH@@js/app.js"></script><script src="@@REL_PATH@@js/newsroom.js"></script>@@ADS_SCRIPT@@
 </body>
 </html>
 """
@@ -526,6 +523,14 @@ def build_page(article, eligible, generated_slugs):
         "@@REL_PATH@@": rel_path,
         "@@CANONICAL@@": canonical_url,
         "@@ROBOTS@@": "index, follow" if indexable else "noindex, follow",
+        "@@ADS_ELIGIBILITY@@": "true" if indexable else "false",
+        "@@AD_SLOT@@": (
+            '<div class="ad-slot" data-ad-slot="article-bottom" hidden><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-format="auto" data-full-width-responsive="true"></ins></div>'
+            if indexable else ""
+        ),
+        "@@ADS_SCRIPT@@": (
+            '<script src="' + rel_path + 'js/ads.js"></script>' if indexable else ""
+        ),
         "@@SOURCE_CREDIT@@": source_credit,
         "@@ORIGINAL_ACTION@@": original_action,
         "@@COLLECTED_META@@": collected_meta,
