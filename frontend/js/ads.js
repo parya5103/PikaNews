@@ -4,10 +4,10 @@
    7200569170). This file is the PikaNews-specific counterpart of
    gogo-website/assets/js/ads.js and follows the same rules:
 
-   1. The AdSense loader script is injected at most once per page. Pages
-      that carry it become Auto-ads-ready (Anchor / Vignette / In-page /
-      Multiplex) once the owner enables those formats in the AdSense
-      dashboard - Auto ads need no extra page code.
+   1. The AdSense loader script is injected at most once per eligible page.
+      Only reviewed original editorial articles may carry the loader and
+      article-bottom slot. Homepage feeds, topic feeds, search and syndicated
+      RSS story pages are deliberately ad-free.
    2. Ad placements stay hidden until a slot id is configured AND the
       page has real content (no ads on empty, error or thin pages).
    3. CONSENT (updated 2026-11-06): browser language and timezone are
@@ -37,9 +37,6 @@
        Dedicated PikaNews units can be added by the owner in the AdSense
        dashboard; put their ids here when they exist. Do not invent ids. */
     slots: {
-      "home-mid": "7200569170",
-      "home-side": "7200569170",
-      "category-mid": "7200569170",
       "article-bottom": "7200569170"
     }
   };
