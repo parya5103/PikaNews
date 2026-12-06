@@ -1,5 +1,75 @@
 [
   {
+    "id": "43793185ff8e9519f04f99a83a7c93a4d3c6362506dcc56f6eea317903ca1fd8",
+    "title": "‘SNL’ Cold Open: Jensen Huang Squirms Under Senate Questioning",
+    "summary": "Bowen Yang returns as the Nvidia CEO, who faces a grilling by Kate McKinnon's Elizabeth Warren",
+    "category": "politics",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-jensen-huang-bowen-yang-senate-questioning-1235670481",
+    "published_at": "2026-12-06T05:15:48+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-06-at-12.11.39-AM.png?w=1363&h=714&crop=1",
+    "collection_timestamp": "2026-12-06T10:47:39.560560+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "William Vaillancourt",
+    "tags": [
+      "TV & Movies",
+      "TV & Movies News",
+      "Bowen Yang",
+      "Jensen Huang",
+      "Kate McKinnon",
+      "Late-Night TV",
+      "Saturday Night Live",
+      "SNL"
+    ]
+  },
+  {
+    "id": "0d1d21ca0930ea51c71a7711e65e21c7fb4fa12747df2e2a06a1c68cf543a626",
+    "title": "ICG Publicists Awards Nominations: ‘East of Eden,’ ‘Cupertino’ Among Contenders for Best TV Publicity Campaign",
+    "summary": "Winners will be announced at a luncheon on March 12, 2027.",
+    "category": "politics",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/general-news/icg-publicists-awards-nominations-2027-1236769018",
+    "published_at": "2026-12-06T05:07:36+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/East_of_Eden_premiere_Emilio_Madrid_3115_2dI636wG-H-2026.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-06T10:47:39.525331+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Scott Feinberg",
+    "tags": [
+      "General News",
+      "ICG Publicists Awards"
+    ]
+  },
+  {
+    "id": "b48242e8401b71afc80b17eb07c69db84911b20256dd1677bf29f8d588ec748f",
+    "title": "‘Saturday Night Live’ Skewers Jensen Huang’s Ripe-For-Satire Senate Hearing; Kate McKinnon And Bowen Yang Return For Cold Open",
+    "summary": "It was a pretty safe bet that Saturday Night Live would open with a satire on this week’s Senate hearing with Nvidia CEO Jensen Huang, a three-hour event that was plenty entertaining in real life. In tonight’s cold open, Bowen Yang returned again as Huang, and Kate McKinnon was back as Sen. Elizabeth Warren (D-MA), […]",
+    "category": "politics",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804",
+    "published_at": "2026-12-06T04:56:36+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-11.55.12-PM.jpeg",
+    "collection_timestamp": "2026-12-06T10:47:39.438755+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ted Johnson",
+    "tags": [
+      "Late Night TV",
+      "News",
+      "Politics",
+      "Bowen Yang",
+      "Jensen Huang",
+      "Kate McKinnon",
+      "Saturday Night Live",
+      "Saturday Night Live cold open",
+      "SNL"
+    ]
+  },
+  {
     "id": "c15a2c1f47ae53376fe83b0b1c1524b472045bd4221b8b4c276d6e69e0e250c9",
     "title": "Judge Allows Kennedy Center to Begin Two-Year Renovation",
     "summary": "The ruling allows President Trump to shutter the arts institution, but blocks its immediate demolition.",
