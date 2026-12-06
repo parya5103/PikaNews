@@ -69,6 +69,20 @@
     ]
   },
   {
+    "id": "d66b8706504ef46c0146f748a849e8f030d725c18de9cfdac084a25d59338cad",
+    "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+    "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+    "published_at": "2026-12-05T21:18:36+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108564935-1796413863981-gettyimages-2307483550-nvidia_banking_TW_061_120326.jpeg?v=1796413916&w=1920&h=1080",
+    "collection_timestamp": "2026-12-06T12:52:41.265954+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "f8ba92ae24e739b36b8dad315e753213727d0d3c5825171053a76822c59916e0",
     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
     "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
@@ -194,7 +208,7 @@
     "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
     "published_at": "2026-12-05T06:00:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108562264-1796207479624-gettyimages-2255217250-jh_ct-genztathome_0007.jpeg?v=1796207486&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T18:10:14.694316+00:00",
     "thin": false,
     "classification_version": 2
@@ -208,7 +222,7 @@
     "url": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
     "published_at": "2026-12-05T00:25:32+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108563436-1796307096771-Q6.png?v=1796307282&w=1920&h=1080",
     "collection_timestamp": "2026-12-06T02:14:36.362161+00:00",
     "thin": false,
     "classification_version": 2
@@ -222,7 +236,7 @@
     "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
     "published_at": "2026-12-05T00:09:30+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108565065-1796422729930-gettyimages-2308121663-090a3139_ltnucw7h.jpeg?v=1796422804&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T18:10:14.691461+00:00",
     "thin": false,
     "classification_version": 2
@@ -256,7 +270,7 @@
     "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
     "published_at": "2026-12-04T22:49:18+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108563771-1796317997524-gettyimages-2308100083-kbd27735_baiphn4f.jpeg?v=1796408880&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T18:10:14.691252+00:00",
     "thin": false,
     "classification_version": 2
@@ -340,7 +354,7 @@
     "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
     "published_at": "2026-12-04T20:51:32+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108303095-17780855902026-05-06t163753z_1896314310_rc2s3lasm42k_rtrmadp_0_musk-openai-court.jpeg?v=1783714584&w=1920&h=1080",
     "collection_timestamp": "2026-12-04T21:57:19.898339+00:00",
     "thin": false,
     "classification_version": 2
@@ -2565,27 +2579,6 @@
       "Athletes",
       "David Beckham",
       "health and wellness"
-    ]
-  },
-  {
-    "id": "a7658566f2ba8f539fa21a0a473a54371dc7af44fb440814fd5629f0d0440b7d",
-    "title": "Pokémon Officially Sets 2027 Anime Comeback to Launch With Winds and Waves",
-    "summary": "The Pokémon Company has announced a new season of the Pokémon anime coming in 2027",
-    "category": "business",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/new-pokemon-anime",
-    "published_at": "2026-11-27T16:20:44+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/pokemon-horizons-season-3-part-2_4.jpg",
-    "collection_timestamp": "2026-11-27T17:33:05.508897+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Willa Rowe",
-    "tags": [
-      "News",
-      "Pokemon",
-      "Pokémon Horizons",
-      "Pokemon Winds and Waves"
     ]
   },
   {

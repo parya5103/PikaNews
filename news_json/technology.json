@@ -315,7 +315,7 @@
     "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
     "published_at": "2026-12-04T20:52:36+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
     "collection_timestamp": "2026-12-05T03:32:36.561706+00:00",
     "thin": false,
     "classification_version": 2
@@ -2819,20 +2819,6 @@
       "News",
       "Tech"
     ]
-  },
-  {
-    "id": "0b6beeaf4ea01a3a2734bb2782a7934bed7df43292b991a6944adf413e4dd4fa",
-    "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-    "summary": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-    "published_at": "2026-11-27T16:43:14+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108560156-1795790550973-AgentGame.jpg?v=1795790567&w=1920&h=1080",
-    "collection_timestamp": "2026-11-27T17:33:05.389147+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "9218d56aaa602dbaa8cbf100c72a614224ba76862e22c2ce190d8040a832131d",
