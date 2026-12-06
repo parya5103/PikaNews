@@ -37,14 +37,23 @@ def build(article):
 
 def test_generated_aggregated_article_is_noindex_and_has_no_newsarticle_schema():
     article = aggregated_article()
-    errors = validate_generated_page(article, build(article))
+    html = build(article)
+    errors = validate_generated_page(article, html)
     assert errors == []
+    assert 'data-ads-eligible="false"' in html
+    assert 'data-ad-slot="article-bottom"' not in html
+    assert 'js/ads.js' not in html
+    assert 'adsbygoogle' not in html
 
 
 def test_generated_original_editorial_has_indexable_newsarticle_schema():
     article = original_editorial_article()
-    errors = validate_generated_page(article, build(article))
+    html = build(article)
+    errors = validate_generated_page(article, html)
     assert errors == []
+    assert 'data-ads-eligible="true"' in html
+    assert 'data-ad-slot="article-bottom"' in html
+    assert 'js/ads.js' in html
 
 
 def test_validator_detects_legacy_aggregate_schema_and_broken_category_breadcrumb():
