@@ -1,5 +1,7 @@
 """Regression tests for generated PikaNews static article HTML."""
 
+from pathlib import Path
+
 from scripts.generate_article_pages import article_slug, build_page
 from scripts.validate_generated_articles import validate_generated_page
 
@@ -69,6 +71,16 @@ def test_validator_detects_legacy_aggregate_schema_and_broken_category_breadcrum
     assert any("robots" in error.lower() for error in errors)
     assert any("newsarticle" in error.lower() for error in errors)
     assert any("breadcrumb" in error.lower() for error in errors)
+
+def test_ads_loader_requires_explicit_original_publisher_content_marker():
+    repo_root = Path(__file__).resolve().parents[1]
+    ads_script = (repo_root / "frontend/js/ads.js").read_text(encoding="utf-8")
+    dynamic_article = (repo_root / "frontend/article.html").read_text(encoding="utf-8")
+
+    assert 'getAttribute("data-ads-eligible") !== "true"' in ads_script
+    assert '<script src="js/ads.js"></script>' not in dynamic_article
+    assert "if (indexableEditorial)" in dynamic_article
+
 
 def test_related_article_links_resolve_from_nested_article_directory():
     article = aggregated_article()
