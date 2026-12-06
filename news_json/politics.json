@@ -1,5 +1,40 @@
 [
   {
+    "id": "8309d8c96f5a0845e8d02917ad367a71f77b28b4e34155d39ee3617171db86b5",
+    "title": "LAFCA Award Winners Voting Underway (Updating Live)",
+    "summary": "The first award of the day went to Lukasz Zal for 'Fatherland' for best cinematography.",
+    "category": "politics",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-la-film-critics-association-awards-winners-1236769190",
+    "published_at": "2026-12-06T18:13:45+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/05/FATHERLAND-200504-H-2026.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-06T19:11:36.555254+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Carly Thomas",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "Awards",
+      "awards 2026"
+    ]
+  },
+  {
+    "id": "3b8a1223d88f2c86d6466178103870cf731996da61218782db5e8f123ac31b6b",
+    "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+    "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+    "published_at": "2026-12-06T17:21:36+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108214972-1761076170998-gettyimages-2242438987-_kr10890_zfi1yh5s.jpeg?v=1761076262&w=1920&h=1080",
+    "collection_timestamp": "2026-12-06T19:11:36.490796+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "c5f0118486eb0c891002f1d288ffde5d704aa94f9f7705982a5646c6fcf5a1e1",
     "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
     "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
@@ -1402,19 +1437,5 @@
       "Jogja-NETPAC Asian Film Festival",
       "Yulia Evina Bhara"
     ]
-  },
-  {
-    "id": "f5ad3685553336665045a88a07a189f54d1a3fbf4e4e4ebe3db7f5fac3536201",
-    "title": "Wales aim to finish historic campaign with Japan win",
-    "summary": "Wales hope to finish the Nations Championship campaign on a high note against Japan at the Allianz Stadium in Twickenham on Saturday.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr0jx98elggxo",
-    "published_at": "2026-11-27T19:35:49+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f22/live/2e33a8e0-e9a1-11f1-b880-15b494ba858d.jpg",
-    "collection_timestamp": "2026-11-27T20:02:05.839432+00:00",
-    "thin": false,
-    "classification_version": 2
   }
 ]
