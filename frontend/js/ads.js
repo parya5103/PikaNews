@@ -37,9 +37,6 @@
        Dedicated PikaNews units can be added by the owner in the AdSense
        dashboard; put their ids here when they exist. Do not invent ids. */
     slots: {
-      "home-mid": "7200569170",
-      "home-side": "7200569170",
-      "category-mid": "7200569170",
       "article-bottom": "7200569170"
     }
   };
