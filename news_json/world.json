@@ -1,5 +1,19 @@
 [
   {
+    "id": "c5f0118486eb0c891002f1d288ffde5d704aa94f9f7705982a5646c6fcf5a1e1",
+    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+    "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+    "category": "politics",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo",
+    "published_at": "2026-12-06T12:58:27+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg",
+    "collection_timestamp": "2026-12-06T13:20:40.952828+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "ba893aec990593c1c32eedeecb8c43a12ff3fcd77c5652e505efca729350973b",
     "title": "6 Perfect Star Trek Episodes That Prove Patrick Stewart Was Born to Play Picard",
     "summary": "“Live now. Make now always the most precious time.”",
@@ -759,7 +773,7 @@
     "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
     "published_at": "2026-12-04T19:44:58+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108558471-1795534994205-gettyimages-2306153007-THANKSGIVING_TRAVEL.jpeg?v=1796412048&w=1920&h=1080",
     "collection_timestamp": "2026-12-04T21:57:19.903077+00:00",
     "thin": false,
     "classification_version": 2
@@ -792,7 +806,7 @@
     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
     "published_at": "2026-12-04T19:08:18+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108563934-1796324778483-gettyimages-2307466435-nvidia_banking_TW_037_120326.jpeg?v=1796410888&w=1920&h=1080",
     "collection_timestamp": "2026-12-04T21:57:19.900576+00:00",
     "thin": false,
     "classification_version": 2
@@ -4192,26 +4206,6 @@
     "classification_version": 2
   },
   {
-    "id": "5803fa7bdca1652fdf810714b99f01b489bd96e7b03f0fc644118d6eca843b45",
-    "title": "‘Club Kid’ Breakout Saturn Risin9 on Auditioning Weeks After Facial Feminization Surgery and a New Era for Queer Cinema: ‘Straight People Want to See Things They Don’t Know About’",
-    "summary": "When Saturn Risin9 auditioned for Jordan Firstman’s “Club Kid,” her face was still swollen from facial feminization surgery. The musician, DJ and nightlife fixture, who had undergone the procedure a month earlier in April 2025, hadn’t even attempted to put on a wig since her surgery. Unable to bring herself to let anyone into her […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/news/club-kid-breakout-saturn-risin9-audition-queer-cinema-1236958122",
-    "published_at": "2026-11-27T17:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/11/ClubKid_UHD_SDR_FTR_NoSub_2398_3840x2160_OAR_185_REC709_20260914_INDEE.01_10_45_22.Still067.jpg",
-    "collection_timestamp": "2026-11-27T17:33:05.531356+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Atingley4",
-    "tags": [
-      "News",
-      "Club Kid",
-      "Saturn Risin9"
-    ]
-  },
-  {
     "id": "4f4f7cf30a6d2c79bcfe0926681769d1c7267893cfe34448c954d2afe937d9e9",
     "title": "Which are the EU’s main fruit-producing regions?",
     "summary": "In 2024, the EU’s total agricultural output was valued at €533.0 billion. Of this total, the value of crop output was €269.0 billion (equivalent to 50.5% of the total value), animal output was valued at €218.3 billion (41.0%), while agricultural services and inseparable secondary activities accou...",
@@ -4263,6 +4257,23 @@
     "author": "ungeneva.org"
   },
   {
+    "id": "7bb889f7bb72d17ae2252c2ffc843d9a7850b75cc27193457ff17465718fe46b",
+    "title": "EU sees growing trade deficit with China in Q3 2026",
+    "summary": "In the third quarter of 2026, the EU imported €730.0 billion in goods from non-EU countries and exported €694.0 billion. Compared with the previous quarter, both imports and exports increased, by 1.7% and 1.8%, respectively. Compared with the third quarter of 2025, imports increased by 15.7% and ...",
+    "category": "world",
+    "source": "Eurostat News",
+    "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261126-1",
+    "published_at": "2026-11-26T10:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-06T13:20:40.956861+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "europe",
+    "image_policy": "none",
+    "author": "Eurostat http://ec.europa.eu/eurostat"
+  },
+  {
     "id": "0e1cd338a6dffa287daefb10e605df64558df261c66e56b929ba3d9e2404db9c",
     "title": "Housing in Europe – 2026: latest facts and figures",
     "summary": "Housing is high on the EU’s agenda, as affordability and access to adequate housing are growing concerns. In 2025, EU households spent, on average, 19% of their disposable income on housing, with the share ranging from 11% in Cyprus to 35% in Greece. More than two-thirds of Europeans (68%) owned ...",
@@ -4273,23 +4284,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-06T12:52:41.268510+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "europe",
-    "image_policy": "none",
-    "author": "Eurostat http://ec.europa.eu/eurostat"
-  },
-  {
-    "id": "02199dff3774f866baeb423614b31f7a8e15330fbbbb5094230dfd4ca2336cba",
-    "title": "EU bicycle production exceeds 10 million in 2025",
-    "summary": "Cycling is an eco-friendly and health-conscious mode of transportation with many fans. In 2025, the EU produced 10.4 million bicycles: 8.8 million were non-motorised and 1.6 million were motorised or assisted bicycles. Compared with 2024, non-motorised bicycle production increased by 4.3%, from ...",
-    "category": "health",
-    "source": "Eurostat News",
-    "url": "https://ec.europa.eu/eurostat/product?code=edn-20261126-1",
-    "published_at": "2026-11-26T10:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-06T10:47:39.442757+00:00",
     "thin": false,
     "classification_version": 2,
     "region": "europe",

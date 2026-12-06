@@ -1,5 +1,19 @@
 [
   {
+    "id": "c5f0118486eb0c891002f1d288ffde5d704aa94f9f7705982a5646c6fcf5a1e1",
+    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+    "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+    "category": "politics",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo",
+    "published_at": "2026-12-06T12:58:27+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg",
+    "collection_timestamp": "2026-12-06T13:20:40.952828+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "43793185ff8e9519f04f99a83a7c93a4d3c6362506dcc56f6eea317903ca1fd8",
     "title": "‘SNL’ Cold Open: Jensen Huang Squirms Under Senate Questioning",
     "summary": "Bowen Yang returns as the Nvidia CEO, who faces a grilling by Kate McKinnon's Elizabeth Warren",
@@ -305,7 +319,7 @@
     "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
     "published_at": "2026-12-04T19:44:58+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108558471-1795534994205-gettyimages-2306153007-THANKSGIVING_TRAVEL.jpeg?v=1796412048&w=1920&h=1080",
     "collection_timestamp": "2026-12-04T21:57:19.903077+00:00",
     "thin": false,
     "classification_version": 2
@@ -319,7 +333,7 @@
     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
     "published_at": "2026-12-04T19:08:18+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108563934-1796324778483-gettyimages-2307466435-nvidia_banking_TW_037_120326.jpeg?v=1796410888&w=1920&h=1080",
     "collection_timestamp": "2026-12-04T21:57:19.900576+00:00",
     "thin": false,
     "classification_version": 2

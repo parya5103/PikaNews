@@ -575,7 +575,7 @@
     "url": "https://www.hollywoodreporter.com/movies/movie-news/golden-globes-sylvester-stallone-cecil-b-demille-award-1236769700",
     "published_at": "2026-12-04T19:38:29+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-1423314969.jpg?crop=0px%2C625px%2C5822px%2C3258px&resize=1440%2C810",
     "collection_timestamp": "2026-12-04T21:57:20.024382+00:00",
     "thin": false,
     "classification_version": 2,
@@ -2220,27 +2220,6 @@
       "Dropping Off",
       "Neil Patrick Harris",
       "Patton Oswalt"
-    ]
-  },
-  {
-    "id": "0061befac8eeed12adb433ee1ed4e79d70bbecea2b698872865d39fc012ca4f4",
-    "title": "The Ultimate Thanksgiving Detox? Mexico’s Most Over-the-Top, Celeb-Approved Longevity Clinic",
-    "summary": "A new wellness resort is attracting a glittery crowd with outré longevity offerings. Rectal ozone therapy, anyone?",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/inside-sha-mexico-hollywood-approved-longevity-clinic-1236763177",
-    "published_at": "2026-11-27T17:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/SUPERIOR_SHA-MX_027-H-2026.jpg?w=1296&h=730&crop=1",
-    "collection_timestamp": "2026-11-27T17:33:05.486865+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Kimberly Nordyke",
-    "tags": [
-      "Lifestyle",
-      "Lifestyle News",
-      "spas",
-      "wellness"
     ]
   }
 ]
