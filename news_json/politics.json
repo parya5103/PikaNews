@@ -114,7 +114,7 @@
     "url": "https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049",
     "published_at": "2026-12-05T06:24:25+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2296632742.jpg?w=1440&h=810&crop=1",
     "collection_timestamp": "2026-12-05T18:10:14.758181+00:00",
     "thin": false,
     "classification_version": 2,
@@ -1332,62 +1332,5 @@
     "collection_timestamp": "2026-11-27T20:02:05.839432+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "c0ae84b21958426512346f09e8b46e580ae7f051ca9dab847568d3737144f834",
-    "title": "Spain’s election could pull Madrid closer to Trump’s Washington",
-    "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-    "published_at": "2026-11-27T13:00:42+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108559838-1795691246382-gettyimages-2306177236-AFP_D8HA863.jpeg?v=1795691270&w=1920&h=1080",
-    "collection_timestamp": "2026-11-27T17:33:05.390792+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "87c6935e65a5e0a7b18e6d600343eda80bc518c6fa35c2b701bca2402977105e",
-    "title": "Canal+ Sends Signal To African Creative Community With Academy Launch Backed By President Of South Africa",
-    "summary": "The President of South Africa joined with Canal+ boss Maxime Saada today to launch a skills academy that Canal+ hopes will benefit 800 to 1,000 people in its first year. A year after Canal+ bought African pay-TV giant MultiChoice for $2B, Cyril Ramaphosa gave his full-throated backing to Canal+’s actions in South Africa and beyond, […]",
-    "category": "politics",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/11/canal-plus-academy-backed-south-africa-pres-cyril-ramaphosa-1237234238",
-    "published_at": "2026-11-27T11:43:28+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/11/split-image-1000-12.jpg",
-    "collection_timestamp": "2026-11-27T17:33:05.399702+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Max Goldbart",
-    "tags": [
-      "News",
-      "Canal+",
-      "Cyril Ramaphosa",
-      "Maxime Saada",
-      "MultiChoice"
-    ]
-  },
-  {
-    "id": "7ca2386b3ac5ada12e5c7c15223ce5232e913790914a1465a816e4c1dc934aa2",
-    "title": "Shivelyuch Socked In",
-    "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-    "category": "politics",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in",
-    "published_at": "2026-11-27T05:01:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-27T06:14:42.386808+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Earth Observatory",
-      "Landsat 9",
-      "Volcanoes"
-    ]
   }
 ]
