@@ -51,9 +51,9 @@ def validate_generated_page(article, page):
     if not indexable and has_newsarticle:
         errors.append("aggregated page must not contain NewsArticle schema")
 
-    ads_eligible = re.search(r"<body\b[^>]*data-ads-eligible=['"]true['"]", page, re.IGNORECASE)
+    ads_eligible = re.search(r"<body\b[^>]*data-ads-eligible=\"true\"", page, re.IGNORECASE)
     has_ad_slot = 'data-ad-slot="article-bottom"' in page
-    has_ads_script = bool(re.search(r"<script\b[^>]*src=['"][^'"]*js/ads\.js['"]", page, re.IGNORECASE))
+    has_ads_script = bool(re.search(r"<script\b[^>]*src=\"[^\"]*js/ads\.js\"", page, re.IGNORECASE))
     if indexable:
         if not ads_eligible or not has_ad_slot or not has_ads_script:
             errors.append("approved original editorial page must have an explicit ads-eligible marker, article ad slot and ads script")
