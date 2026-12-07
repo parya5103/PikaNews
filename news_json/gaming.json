@@ -1,5 +1,42 @@
 [
   {
+    "id": "e7454b44220bc56ad390d0ec4693052561c603bf485f11d677e3cf311d0df1e7",
+    "title": "10 Best Open-World Action Games to Play After GTA 6",
+    "summary": "In case your need for violence and freedom remains unsated, here are 10 more sandboxes to explore after GTA 6.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-open-world-action-games-like-gta-6",
+    "published_at": "2026-12-07T02:00:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg",
+    "collection_timestamp": "2026-12-07T10:28:55.225683+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jason Venter",
+    "tags": [
+      "Polygon Lists",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
+    "id": "742d2c1f84f3b061e91ef1cdc6c5af8e5ff4b5dd32cd00192ad768b2626a51c1",
+    "title": "10 Most Unforgettable Twist Endings in Video Game History",
+    "summary": "The most unforgettable twist endings in video game history have stuck with us for years. Here are the best twist endings in gaming.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/greatest-video-game-twist-endings",
+    "published_at": "2026-12-07T01:41:02+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/bioshock-infinite-17-0-0.jpg",
+    "collection_timestamp": "2026-12-07T10:28:55.226158+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Rebecca Corgan",
+    "tags": [
+      "Polygon Lists"
+    ]
+  },
+  {
     "id": "0024b445e2b28aacb7d095d5cb48924c02289d0f0bbdd2f33ad625b47524381b",
     "title": "GTA 6 Proves More Games Need to Embrace Failure",
     "summary": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
@@ -1829,46 +1866,6 @@
     "tags": [
       "Xbox",
       "Yooka-Laylee and the Impossible Lair"
-    ]
-  },
-  {
-    "id": "847a9cc977a040fd70590fd57a6dfb69baa04dd15fe5f9712dad03d27f4b85c7",
-    "title": "8 Classic PlayStation Games That Are Barely Playable Today",
-    "summary": "From Tomb Raider to Silent Hill, eight classic PlayStation games whose tank controls, cameras, or lost code make them hard to play today",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/classic-playstation-games-unplayable-today",
-    "published_at": "2026-11-28T03:31:15+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/alexander-tsang-0mh975pyn9c-unsplash.jpg",
-    "collection_timestamp": "2026-11-28T10:50:42.543142+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Rebecca Corgan",
-    "tags": [
-      "Polygon Lists",
-      "PlayStation"
-    ]
-  },
-  {
-    "id": "49ceb48e0a73d6a27ccd743e7d7fe3fb5e0015d07272a8ad1d54dc669c39f237",
-    "title": "Every Free Game This Week on Steam, Epic, and Xbox (Nov. 27-Dec. 3)",
-    "summary": "Check out the free games you can try out this week across all digital platforms.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-nov-27-dec-3",
-    "published_at": "2026-11-28T03:14:12+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tony-hawk-pro-skater-3-4.jpg",
-    "collection_timestamp": "2026-11-28T10:50:42.543805+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Ashely Claudino",
-    "tags": [
-      "Gaming",
-      "Steam",
-      "xbox",
-      "PlayStation"
     ]
   }
 ]

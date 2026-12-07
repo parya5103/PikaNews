@@ -1,5 +1,59 @@
 [
   {
+    "id": "cfbc637257feb12a00bfecf7427563f38af71bf106c7d7e12f0ca40d7b3187df",
+    "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+    "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
+    "category": "science",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+    "published_at": "2026-12-07T10:25:36+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108487113-1793379275894-gettyimages-2298522855-SINGAPORE_TOKEN2049.jpeg?v=1793379302&w=1920&h=1080",
+    "collection_timestamp": "2026-12-07T10:28:55.071678+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "23b266a61c3b0250d3af26873bcd19dafec89d58d5debac01e57a532ff4ae299",
+    "title": "APOD: 2026 December 7 – Deep Andromeda",
+    "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
+    "published_at": "2026-12-07T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-07T10:28:55.173842+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
+    "id": "5dd16c68de2f3655c82016cf1f187f0b8aee0f566c8deaf5e37a9e5870c3c48d",
+    "title": "A Greener Anatahan",
+    "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
+    "published_at": "2026-12-07T05:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-07T10:28:55.174340+00:00",
+    "thin": true,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Earth Observatory",
+      "Land Cover",
+      "Volcanoes"
+    ]
+  },
+  {
     "id": "bfe7a331aac2a5f72b901a1539b9349b76cb439b1842a43318d28bca768f38f0",
     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
     "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
@@ -985,39 +1039,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-11-29T07:53:44.804804+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "APOD"
-    ]
-  },
-  {
-    "id": "4e689a20009ad0e602693f41f0618268b8f5ea583da9ead7e1cb832dd59d269f",
-    "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-    "summary": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
-    "category": "climate",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-    "published_at": "2026-11-28T13:46:46+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108140490-1746283733049-BUFFETT_3.jpg?v=1747341825&w=1920&h=1080",
-    "collection_timestamp": "2026-11-28T18:50:13.334512+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "730a8008c281807c528b65f15a12ac474b92d2d891f7b1f3a3b6225928639e24",
-    "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-    "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph",
-    "published_at": "2026-11-28T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-28T10:50:42.504699+00:00",
     "thin": false,
     "classification_version": 2,
     "region": "us",
