@@ -1,5 +1,83 @@
 [
   {
+    "id": "b81203e5be7311966e276caa3ab057668dd8f5d78149bbc1271d2d09748e6a87",
+    "title": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
+    "summary": "Taylor Swift was one of seven panelists at a “Toy Story 5” event Sunday morning at the Directors Guild, but more eyes were upon the pop superstar than any of the other participants there to represent the film for FYC purposes. When the discussion’s host (and fellow animation voice talent), Conan O’Brien, finally got down […]",
+    "category": "business",
+    "source": "Variety",
+    "url": "https://variety.com/2026/music/news/taylor-swift-panel-fyc-toy-story-song-1236967294",
+    "published_at": "2026-12-07T01:02:57+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/P1054400.jpg",
+    "collection_timestamp": "2026-12-07T01:27:55.908173+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Chris Willman",
+    "tags": [
+      "News",
+      "Conan O'Brien",
+      "I Knew It I Knew You",
+      "Taylor Swift",
+      "Toy Story 5"
+    ]
+  },
+  {
+    "id": "fcb3fce2c4b1cbf4648ad84f2a76774dfbe2a69ec4f8a655e85ef4c589dd9c38",
+    "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+    "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+    "published_at": "2026-12-07T00:52:54+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108563174-1796283613464-gettyimages-2256640969-Exchange_Rate.jpeg?v=1796283704&w=1920&h=1080",
+    "collection_timestamp": "2026-12-07T01:27:55.814969+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "aec68bf537fe31285532ad2bcd21421940071bab67b71fc1ff96d9733efc96b6",
+    "title": "I’ve studied over 200 kids—these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
+    "summary": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+    "published_at": "2026-12-06T21:51:06+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108564896-1796411778352-gettyimages-1791304351-1p4a5729-recovered.jpeg?v=1796411938&w=1920&h=1080",
+    "collection_timestamp": "2026-12-07T01:27:55.816162+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "e25146260861f41d6b4afa2048b3eeebd2d6636d5a1a0ec6d40197e17643c11a",
+    "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+    "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+    "published_at": "2026-12-06T20:36:32+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108563717-17963156722026-12-03t162626z_1281525487_rc2g0pahu9f6_rtrmadp_0_nvidia-ceo-congress.jpeg?v=1796315728&w=1920&h=1080",
+    "collection_timestamp": "2026-12-07T01:27:55.815698+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "1721b0cf31b433cbbc1574a5c9b2c9c543a0c6340cdfe26bc34f40461c5c47f4",
+    "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+    "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+    "published_at": "2026-12-06T20:23:06+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108550519-17945172422026-11-12t205340z_1943274483_rc2kmoapsktf_rtrmadp_0_usa-justice-fentanyl.jpeg?v=1796579812&w=1920&h=1080",
+    "collection_timestamp": "2026-12-07T01:27:55.815260+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "eb0103b1c56ea21e8f0a1f77f56856c5698f67dcfcb4c319fbec62320a19f0d7",
     "title": "5 big things we're watching in the stock market in the week ahead",
     "summary": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
@@ -64,7 +142,7 @@
     "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
     "published_at": "2026-12-06T13:50:35+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108562894-1796246205262-gettyimages-1137742403-AFP_1FQ5JA.jpeg?v=1796246247&w=1920&h=1080",
     "collection_timestamp": "2026-12-06T19:11:36.491620+00:00",
     "thin": false,
     "classification_version": 2
@@ -2580,20 +2658,6 @@
       "Thanksgiving",
       "Verity"
     ]
-  },
-  {
-    "id": "01d88c3d166eafcda2cca2943a3d5a02d218dcf1a77ccb750f873b4c14b33598",
-    "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-    "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-    "published_at": "2026-11-27T22:00:57+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108560334-1795816810559-gettyimages-2248285067-emaz-1_em27443.jpeg?v=1795816828&w=1920&h=1080",
-    "collection_timestamp": "2026-11-28T02:36:48.868896+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "ea20fc5e76c7e5f59a7a7d30db2c75d0f0259d69e3ff817a35e5b0bba9e67a67",

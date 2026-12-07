@@ -1,5 +1,74 @@
 [
   {
+    "id": "9aeb6c45b06be606e2c0c1886deb3c657764083898a8397546bd77485f1f744b",
+    "title": "Who stands between Northern Ireland and Euro 2028?",
+    "summary": "The qualifying draw for Euro 2028 has been made in Belfast and Northern Ireland now know what stands between them and a place in the finals.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq8e0jl5r6ejo",
+    "published_at": "2026-12-06T22:48:49+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c3a/live/82ddee80-f1a0-11f1-99b6-a35a62fa4264.jpg",
+    "collection_timestamp": "2026-12-07T01:27:55.809583+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "14a79c1a285bfa8a36a95fb6552084d3467be190997bc4a2d328307b591c3f1e",
+    "title": "'It takes time' - Woods reflects after finishing last on return",
+    "summary": "Tiger Woods says he will need to be patient after finishing in last place at the Hero World Challenge on his return to competitive golf.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/golf/articles/c6zjrw31nprgo",
+    "published_at": "2026-12-06T21:53:21+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3173/live/a25a1950-f1be-11f1-9630-09b3bd638639.jpg",
+    "collection_timestamp": "2026-12-07T01:27:55.805044+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "fdb05a17428bafa722206b9b0641b8b85c06c306c8d61c1c547d016010f96a1a",
+    "title": "Jesse Eisenberg Is “Disgusted” By Former Co-Star Who He Calls an “Utter Blowhard”",
+    "summary": "'The Debut' filmmaker admitted his \"biggest fear is to become that person\" who is \"famous for all the wrong reasons.\"",
+    "category": "health",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/jesse-eisenberg-disgusted-former-co-star-utter-blowhard-1236770344",
+    "published_at": "2026-12-06T20:49:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Jesse-Eisenberg-getty-H-2026.png?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-07T01:27:55.899713+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Carly Thomas",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "Jesse Eisenberg"
+    ]
+  },
+  {
+    "id": "a41573b902918c6a9b8359b0f10c5d59c6df8f39b25ea65edad2394f3088ac40",
+    "title": "David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll ‘Accept the Call’ If They Decide I’m ‘Who Should Be Doing It’",
+    "summary": "David Corenswet is addressing his future as Superman following the departure of former DC Studio co-heads James Gunn and Peter Safran. Corenswet first stepped into the role of Clark Kent for Gunn’s “Superman,” released in 2025, and reprised the iconic character in the forthcoming sequel, “Man of Tomorrow,” also directed and written by Gunn. “As […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/news/david-corenswet-superman-james-gunns-dc-exit-1236967126",
+    "published_at": "2026-12-06T19:29:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/11/MCDSUPE_WB040-e1794321997150.jpg",
+    "collection_timestamp": "2026-12-07T01:27:55.913095+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Payton Turkeltaub",
+    "tags": [
+      "News",
+      "David Corenswet",
+      "Superman",
+      "Superman: Man of Tomorrow"
+    ]
+  },
+  {
     "id": "3ae3e0f0e17156d6c81a954d4108a573bde57da006f50c70e32d64a8bcd06a4c",
     "title": "Ella Langley Opens Up About Mental Health and the One Word That Defines Her Record-Breaking Year",
     "summary": "The “Choosin’ Texas” singer reflected on her breakout year during an interview with CBS Sunday Morning .",
@@ -109,7 +178,7 @@
     "url": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
     "published_at": "2026-12-06T13:15:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108560856-1796058288275-Charity_in_Regency_attire.jpeg?v=1796058403&w=1920&h=1080",
     "collection_timestamp": "2026-12-06T19:11:36.491380+00:00",
     "thin": false,
     "classification_version": 2
@@ -1666,29 +1735,6 @@
     "tags": [
       "Obituaries",
       "WWE"
-    ]
-  },
-  {
-    "id": "5b1920e7ad65caf693e2ef9f835b34837797da056e620be4b3cccd66b5401c0b",
-    "title": "‘The Challenge’ Alum Tyler Duckworth’s Cause Of Death Revealed",
-    "summary": "We now have the official cause of death for MTV’s The Challenge alum Tyler Duckworth. The reality TV personality died from hypertensive cardiovascular disease, the North Dakota State Forensic Examiner’s Office confirmed to Deadline. His manner of death was ruled natural. The Sun, which first reported his death, revealed Duckworth was found unresponsive in his […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/11/tyler-duckworth-cause-of-death-the-challenge-mtv-1237234390",
-    "published_at": "2026-11-27T21:32:04+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/08/Tyler-Duckworth_82cdf4.jpg",
-    "collection_timestamp": "2026-11-28T02:36:48.872418+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Denise Petski",
-    "tags": [
-      "News",
-      "Obituaries",
-      "MTV",
-      "Obituary",
-      "The Challenge",
-      "Tyler Duckworth"
     ]
   },
   {

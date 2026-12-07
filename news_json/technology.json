@@ -1,5 +1,52 @@
 [
   {
+    "id": "4bd7efb3d0209dcf1df4beec0616f420856bf5a49f32a7b4eda8205ff1bd1ffc",
+    "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+    "published_at": "2026-12-06T20:05:21-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-07T01:27:55.905015+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Terrence O’Brien",
+    "tags": [
+      "Creators",
+      "Law",
+      "News",
+      "Policy",
+      "Politics",
+      "Social Media",
+      "Tech",
+      "TikTok"
+    ]
+  },
+  {
+    "id": "515d764db12de7d69abcd49b88085287a88d45254708e987e12aaaacf5c07cfc",
+    "title": "Apple could build an App Store for AI agents",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "published_at": "2026-12-06T14:11:59-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-07T01:27:55.905685+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Terrence O’Brien",
+    "tags": [
+      "AI",
+      "Apple",
+      "Apple Rumors",
+      "News",
+      "Tech"
+    ]
+  },
+  {
     "id": "25a19546a4d79054d982fd8b7c625ac8b368519b7ba4e5dad5344da26a722810",
     "title": "Peter Gabriel Doesn’t Think AI Will Destroy Mankind: ‘Optimists Tend to Achieve More’",
     "summary": "Gabriel breaks down his new LP o/i , reveals that he's taking a year off the road, at least, and says that he's already working on a new musical project he's calling The Brain Show",
@@ -8,7 +55,7 @@
     "url": "https://www.rollingstone.com/music/music-features/peter-gabriel-interview-touring-new-music-ai-threat-1235668274",
     "published_at": "2026-12-06T14:00:00+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/peter-gabriel-interview.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
     "collection_timestamp": "2026-12-06T19:11:36.564766+00:00",
     "thin": false,
     "classification_version": 2,
@@ -2696,28 +2743,6 @@
       "Black Friday",
       "shopping",
       "T-Mobile"
-    ]
-  },
-  {
-    "id": "116a905e7ada6dc1b55976d398a43b88e9ca37f67e00f56108b86ad8fdca7ffc",
-    "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-    "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-    "published_at": "2026-11-27T22:30:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-11-28T10:50:42.545335+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Sheena Vasani",
-    "tags": [
-      "Black Friday",
-      "Cyber Monday",
-      "Deals",
-      "Gadgets",
-      "Verge Shopping"
     ]
   },
   {
