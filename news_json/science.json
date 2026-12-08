@@ -1,5 +1,221 @@
 [
   {
+    "id": "2e28e68436ddf1a34b6c570fe3c9cea9689082cb3b6d24e06d9f66d5a7a8352d",
+    "title": "NASA Selects First Vendors for Space Weather Constellation",
+    "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
+    "published_at": "2026-12-08T21:00:31+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-08T22:18:57.253226+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Jennifer M. Dooren",
+    "tags": [
+      "Missions",
+      "Geospace Dynamics Constellation (GDC)",
+      "Goddard Space Flight Center",
+      "Heliophysics Division",
+      "Living With a Star Program",
+      "Science Mission Directorate"
+    ]
+  },
+  {
+    "id": "1fe7078a285f643fd75d282c1b56bd1c6e41e9949d6aa6ac413191c4291c07b4",
+    "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+    "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
+    "published_at": "2026-12-08T18:04:11+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-08T22:18:57.253714+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Mars 2020",
+      "Perseverance (Rover)",
+      "Photojournal"
+    ]
+  },
+  {
+    "id": "086cd203a456b73d8b003921a8258d4e8dcff76992093b652e849f8fd8c9e661",
+    "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+    "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
+    "published_at": "2026-12-08T18:00:51+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-08T22:18:57.254424+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Heliophysics",
+      "Heliophysics Division",
+      "Heliosphere",
+      "IMAP (Interstellar Mapping and Acceleration Probe)",
+      "The Sun"
+    ]
+  },
+  {
+    "id": "1bab7bc9e43b8993dee321ab2c6bc30ae0027acc0d4f3b0e15fa51a89081e98a",
+    "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+    "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region",
+    "published_at": "2026-12-08T17:50:34+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-08T22:18:57.254911+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Mars 2020",
+      "Perseverance (Rover)",
+      "Photojournal"
+    ]
+  },
+  {
+    "id": "66b3a319b625cdf0f4446a35ebeada74f67b6d84a11c2c158f953008234e3332",
+    "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+    "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
+    "published_at": "2026-12-08T17:49:50+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-08T22:18:57.255404+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Mars 2020",
+      "Perseverance (Rover)",
+      "Photojournal"
+    ]
+  },
+  {
+    "id": "7c04bc88fdd9dd4f90aa5a27448567c155c117509135d9d50ab09134992f5f66",
+    "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+    "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch",
+    "published_at": "2026-12-08T17:49:08+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-08T22:18:57.255867+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Mars 2020",
+      "Perseverance (Rover)",
+      "Photojournal"
+    ]
+  },
+  {
+    "id": "a08bb32bb57d6f05e48851b5c8b388ddb298133490765578ece2367bf1b4577e",
+    "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+    "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance",
+    "published_at": "2026-12-08T17:48:26+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-08T22:18:57.256367+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Mars 2020",
+      "Perseverance (Rover)",
+      "Photojournal"
+    ]
+  },
+  {
+    "id": "1867deb2d68ac73a03e9a264d63fe627a9483f51b30b61d5ae5818a3a20bb839",
+    "title": "Perseverance Captures a Record-Breaking Drive",
+    "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive",
+    "published_at": "2026-12-08T17:47:41+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-08T22:18:57.256850+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Mars 2020",
+      "Perseverance (Rover)",
+      "Photojournal"
+    ]
+  },
+  {
+    "id": "8e2770a2c89a27b0d5901c32a4ee2f634f368986f97f0e019e5778527e330003",
+    "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+    "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission. The rock surface includes crystal forms about the size of rolled oats […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole",
+    "published_at": "2026-12-08T17:46:49+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-08T22:18:57.257332+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Curiosity (Rover)",
+      "Mars Science Laboratory (MSL)",
+      "Photojournal"
+    ]
+  },
+  {
+    "id": "c20d93e8e2b918e49c9e20411a08e51b174df86a17bed16175ea8e79f2000914",
+    "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
+    "summary": "Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees in a cave on Earth. About the size of rolled oats or […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca",
+    "published_at": "2026-12-08T17:46:07+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-08T22:18:57.257801+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Curiosity (Rover)",
+      "Mars Science Laboratory (MSL)",
+      "Photojournal"
+    ]
+  },
+  {
     "id": "dee044d2dfa3878c90931b982a25408542824bc9a2a5e3891d1540f6e04d240b",
     "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
     "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
@@ -1264,67 +1480,6 @@
       "controversy",
       "Donald Trump",
       "renewable energy"
-    ]
-  },
-  {
-    "id": "cf04894aac688e6ddacc41a6614ee30f05dac8e2c527f6e9849a8614c9a2f045",
-    "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-    "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster",
-    "published_at": "2026-11-30T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-30T16:03:08.773899+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "APOD"
-    ]
-  },
-  {
-    "id": "cae872da4d210024e8e6fddf32372b88be300347248f42b2e861448ec0782b1a",
-    "title": "Alpenglow Bathes Himalayas in Gold",
-    "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold",
-    "published_at": "2026-11-30T05:01:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-30T16:03:08.774173+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Earth Observatory",
-      "International Space Station (ISS)"
-    ]
-  },
-  {
-    "id": "5d249307446c4fd4c8648bef15f18d81308481aa1fc354a5e19245b33e05b902",
-    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-    "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
-    "published_at": "2026-11-29T20:17:39+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-29T23:04:06.686876+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Gerelle Q. Dodson",
-    "tags": [
-      "International Space Station (ISS)",
-      "Humans in Space",
-      "Northrop Grumman Commercial Resupply"
     ]
   },
   {
