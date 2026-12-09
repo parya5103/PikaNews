@@ -1,5 +1,143 @@
 [
   {
+    "id": "393eebdf120ceb706094f03c2bae8899d5c7ce7dd192bf6781de11173145668e",
+    "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+    "published_at": "2026-12-09T06:24:15+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108566940-1796786554739-gettyimages-2308106102-AFP_D9PA6ZR.jpeg?v=1796790450&w=1920&h=1080",
+    "collection_timestamp": "2026-12-09T07:04:02.561063+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "62ca529aa973eaf907ae78c2860d0b2dbb9d3c3cc2dd528ffdec56ae2f9b416e",
+    "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+    "summary": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+    "published_at": "2026-12-09T06:00:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108565421-1796631890587-gettyimages-2304040820-eisenkot1011261_al__43.jpeg?v=1796631951&w=1920&h=1080",
+    "collection_timestamp": "2026-12-09T07:04:02.561245+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "7b6b1cfe94b890db0c7cee618c381df15eaf265354cb2384cc47df8b7f0d552d",
+    "title": "Michael Harrison Appointed President of Asia Touring For AEG Presents",
+    "summary": "LOS ANGELES — Michael Harrison is promoted at AEG Presents, where he’ll now oversee the company’s touring business across Asia in a newly-created role. Announced this week, Harrison is appointed president of Asia Touring and will remain in Los Angeles and continue to report to Rich Schaefer, president of global touring. In this new position, […]",
+    "category": "politics",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/pro/michael-harrison-president-asia-touring-aeg-presents",
+    "published_at": "2026-12-09T05:30:59+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/michael-harrison-2026-1800.jpg?w=1024",
+    "collection_timestamp": "2026-12-09T07:04:02.556218+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Lars Brandle",
+    "tags": [
+      "Business",
+      "Touring",
+      "AEG",
+      "bbnews"
+    ]
+  },
+  {
+    "id": "408ca65d79a0af22bdf763e3362d086163108e26ff38ad69eeb8a5f5208a8e3a",
+    "title": "Obama Lists Beyoncé, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year",
+    "summary": "The former president also featured Alabama Shakes, Swapmeet, Noah Kahan, Luke Combs, and more in his annual roundup of favorite songs",
+    "category": "politics",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-news/obama-2026-favorite-music-beyonce-don-toliver-springsteen-1235672617",
+    "published_at": "2026-12-09T03:22:04+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-09T07:04:02.582177+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Charisma Madarang",
+    "tags": [
+      "Music",
+      "Music News",
+      "Obama"
+    ]
+  },
+  {
+    "id": "22cc95151f594be3712e81ab0ed5af4d015d8428cfc4ff01ca54e101b27d566c",
+    "title": "Kaitlan Collins Says ‘The Real Housewives’ Help To Not Take Donald Trump’s Insults Personally",
+    "summary": "Kaitlan Collins is CNN’s Chief White House Correspondent and is frequently in Donald Trump’s presence. The President of the United States doesn’t take kindly to Collins’ pressing questions and has launched a variety of insults her way over the years. In a new interview, the CNN anchor revealed that Bravo’s franchise, The Real Housewives, keeps her […]",
+    "category": "politics",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/kaitlan-collins-the-real-housewives-donald-trump-insults-1237245085",
+    "published_at": "2026-12-09T02:46:31+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/kaitlan-collins-donald-trump-real-housewives.jpg",
+    "collection_timestamp": "2026-12-09T07:04:02.565958+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Armando Tinoco",
+    "tags": [
+      "News",
+      "Donald Trump",
+      "Kaitlan Collins",
+      "The Real Housewives"
+    ]
+  },
+  {
+    "id": "3e301d8c81b178ad002742a8115005d1e7c3942b20afeed23f619cedb6138450",
+    "title": "Dana White Says Obama ‘Gave It to Me’ After Offensive UFC White House Moment",
+    "summary": "A heavyweight troll took a vulgar shot at Michelle Obama, and the former president was not pleased",
+    "category": "politics",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/politics/politics-news/dana-white-obama-response-ufc-white-house-fight-1235672622",
+    "published_at": "2026-12-09T01:18:14+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-09T07:04:02.582687+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jack Crosbie",
+    "tags": [
+      "Politics",
+      "Politics News",
+      "Barack Obama",
+      "Dana White",
+      "Michelle Obama",
+      "UFC",
+      "White House"
+    ]
+  },
+  {
+    "id": "9ce210ae6bc784fa22277975ea1a92181aa40a3ec418e706d4ed4be2907895f2",
+    "title": "Taylor Swift Makes Surprise Appearance at Academy and Chanel Women’s Luncheon in Los Angeles",
+    "summary": "Taylor Swift made a surprise appearance at the Academy and Chanel Women’s Luncheon on Tuesday. The event, held at the Academy Museum in Los Angeles, is considered a campaign stop for award-season contenders. Many of the 150 attendees are voting members of the Academy. Swift is an Oscar nominee favorite for her “Toy Story 5” […]",
+    "category": "politics",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/columns/taylor-swift-surprise-appearance-academy-chanel-womens-luncheon-1236969465",
+    "published_at": "2026-12-09T01:00:43+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/Academy-Womens-Luncheon-Presented-By-CHANEL-At-The-Academy-Museum-Of-Motion-Pictures-1000.jpg",
+    "collection_timestamp": "2026-12-09T07:04:02.588367+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Marc Malkin",
+    "tags": [
+      "Awards",
+      "Columns",
+      "News",
+      "Chanel",
+      "Just For Variety",
+      "Oscars",
+      "Taylor Swift"
+    ]
+  },
+  {
     "id": "6c995778d3daac92b541f7c34674a040ccebc135c6d663a99d1add70f5f4cd69",
     "title": "White apologised to Obamas for Hokit insults",
     "summary": "UFC chief executive Dana White telephoned Barack Obama to apologise for misogynistic comments made by Josh Hokit about the ex-US president's wife.",
@@ -1255,20 +1393,6 @@
     "classification_version": 2
   },
   {
-    "id": "7ec7f500dca18377ac097edce37d735e335a1f5753fd0174c7ab074e663511b1",
-    "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-    "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-    "published_at": "2026-11-30T15:00:21+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-30T16:03:08.679398+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
     "id": "0acd88cba49856e502375b523db3b90b5ea182433da2395ff10a1ca34c113137",
     "title": "United Nations Office at Geneva Holds Special Meeting to Commemorate the International Day of Solidarity with the Palestinian People",
     "summary": "The International Day of Solidarity with the Palestinian People was commemorated today at a special meeting held at the United Nations Office at Geneva.Tatiana Valovaya, Director-General of the United Nations Office at Geneva, chaired the meeting and read out the message of United…",
@@ -1284,66 +1408,5 @@
     "region": "global",
     "image_policy": "none",
     "author": "ungeneva.org"
-  },
-  {
-    "id": "919574137467bd5c88b0891c4ceca351242852a0c7bef934b39390074517b301",
-    "title": "Spain’s Right-Wing Election Victory Puts Culture in the Crosshairs",
-    "summary": "The parties poised to form Spain's next government have promised to overhaul cultural institutions, reversing what they describe as left-wing “indoctrination” and promoting Spanish national identity.",
-    "category": "politics",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/news/politics-news/culture-in-crosshairs-after-spain-right-wing-victory-1236764755",
-    "published_at": "2026-11-30T13:05:25+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-30T16:03:08.771770+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Scott Roxborough",
-    "tags": [
-      "News",
-      "Politics News",
-      "international",
-      "Javier Bardem",
-      "spain",
-      "Spain elections"
-    ]
-  },
-  {
-    "id": "4c42e8ddc1289b066a8c68c9d4de848f14f8962002d53da6b2df8a1483e37347",
-    "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
-    "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-    "published_at": "2026-11-30T12:22:25+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-11-30T16:03:08.679620+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "57a277b9e3081477865098a15cdb699ca8c6e5d378f15edc48b37c9abb71caa2",
-    "title": "Ian McKellen, Kate Winslet, Brian Cox & Other Stars Press UK Government To Stop “Industrial-Scale Theft Of Artistic Works” By AI Firms",
-    "summary": "Huge stars like Ian McKellen, Kate Winslet and Brian Cox have pressed the UK government to introduce “personality rights” and end AI firms’ “industrial-scale theft of artistic works.” The trio signed an open letter to Culture Secretary Lisa Nandy alongside the likes of Olivia Colman, Judi Dench, Brian Cox and Naomie Harris as the issue […]",
-    "category": "politics",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219",
-    "published_at": "2026-11-30T12:22:10+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/11/Frank-And-Percy-Screening-The-70th-BFI-London-Film-Festival-Finding-Harmony-A-Kings-Vision-Windsor-Castle-Premiere-Arrivals-Inter-Alia-West-End-Opening-Night-Arrivals-1000.jpg",
-    "collection_timestamp": "2026-11-30T16:03:08.687262+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Max Goldbart",
-    "tags": [
-      "News",
-      "Artificial Intelligence",
-      "Brian Cox",
-      "Equity",
-      "Ian McKellen",
-      "Kate Winslet",
-      "TechLine"
-    ]
   }
 ]
