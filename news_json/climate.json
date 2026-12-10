@@ -1,5 +1,27 @@
 [
   {
+    "id": "ada3ff760d4ae15caf37b99215d8b94bc2b31100cbf8a9354b92cd70f9c39934",
+    "title": "A Wet Turnaround for the Four Corners",
+    "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+    "category": "climate",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
+    "published_at": "2026-12-10T05:01:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-10T10:44:06.456791+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Earth Observatory",
+      "GRACE (Gravity Recovery And Climate Experiment)",
+      "GRACE-FO (Gravity Recovery and Climate Experiment Follow-on)",
+      "Surface Water"
+    ]
+  },
+  {
     "id": "466eafae16f48cf84774dbe28aedc3e6dfd29e1ca525db04f7ed64ed6d083ce9",
     "title": "Martin Gonda’s On His Personal Connection To The Real-Life Tragedy That Inspired His Debut Feature ‘Flood’ – Contenders International",
     "summary": "Martin Gonda’s Flood has been selected as Slovakia’s entry for the Best International Feature Oscar race. Gonda’s feature debut is set in 1980s communist Czechoslovakia and based on real events. It centers on Mara (Sára Chripáková), who dreams of leaving her village for the city, where she can study to be a pilot, but is […]",
@@ -106,26 +128,6 @@
       "CBS LA",
       "KABC",
       "Wendy Granato"
-    ]
-  },
-  {
-    "id": "64ac048c81481d2877c7ffa36066ef43c91ae9eb9c280629775261931408e9ca",
-    "title": "Wrapped 2026: the annual app recaps are back again",
-    "summary": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own. […]",
-    "category": "climate",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-    "published_at": "2026-12-01T14:17:51-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-replay.png?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-02T04:17:36.250551+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Emma Roth",
-    "tags": [
-      "Apps",
-      "News",
-      "Tech"
     ]
   },
   {

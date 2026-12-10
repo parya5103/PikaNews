@@ -1,5 +1,103 @@
 [
   {
+    "id": "02ff4b4537e8a0e5313cbcf36413049663cf31795141e84e17a0ee354b396cfc",
+    "title": "Star Wars: Knights of the Old Republic Remake Trailer Leaks, Revealing a Key Detail",
+    "summary": "Microsoft accidentally pushed live the Knights of the Old Republic Remake listing on the Xbox Store, revealing a new trailer and more.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/kotor-star-wars-knights-of-the-old-republic-remake-trailer-leak",
+    "published_at": "2026-12-10T10:26:42+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16007894/malak_kotor.png",
+    "collection_timestamp": "2026-12-10T10:44:06.471183+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ashely Claudino",
+    "tags": [
+      "News",
+      "Star Wars: Knights of the Old Republic"
+    ]
+  },
+  {
+    "id": "a28c89f6c2756ab1d8c25a3ef3d2af40d0cf380fab3afade522bfb380ef5f0e8",
+    "title": "GTA 6 Online is reportedly still months away",
+    "summary": "A new report from Kotaku suggests that GTA 6 Online could not be coming before summer 2027.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-online-summer-2027",
+    "published_at": "2026-12-10T09:47:59+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg",
+    "collection_timestamp": "2026-12-10T10:44:06.471478+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ryan Lambie",
+    "tags": [
+      "News",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
+    "id": "6185f67c67e950224c276036527ba76c9e45dd9baa9d0f82a28f06854a7c71a3",
+    "title": "‘Twin Peaks’ Video Game Has David Lynch Estate & Mark Frost’s “Seal Of Approval”",
+    "summary": "More than a quarter century after introducing the surreal logging town of Twin Peaks, David Lynch and Mark Frost’s world is getting the 32-bit treatment. On Wednesday at Day of the Devs, developers from Observer Interactive announced that they have been working with the Lynch Estate, Radical Forge, PM Studios and Paramount Game Studios on […]",
+    "category": "gaming",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/twin-peaks-video-game-david-lynch-estate-mark-frost-approval-1237246289",
+    "published_at": "2026-12-10T02:03:50+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-5.33.39-PM.png",
+    "collection_timestamp": "2026-12-10T10:44:06.449689+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Glenn Garner",
+    "tags": [
+      "News",
+      "Video Games",
+      "David Lynch",
+      "Mark Frost",
+      "Twin Peaks"
+    ]
+  },
+  {
+    "id": "2af22b70d6ddf899f3df8f52913b0969b84a810578671eb984407fec90cda6ee",
+    "title": "The moment Mandy went viral... - GTA 6",
+    "summary": "What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6",
+    "published_at": "2026-12-10T00:22:55+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-moment-mandy-went-viral.png",
+    "collection_timestamp": "2026-12-10T10:44:06.473447+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Simone de Rochefort",
+    "tags": [
+      "No social",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
+    "id": "0057fa9b5c0fe204f98e1f780a55eec1db27885878457d6746e368c4ec06e6a1",
+    "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
+    "summary": "Inscryption creator Daniel Mullins reveals new details on spiritual sequel Pony Island 2: Panda Circus at Day of the Devs.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027",
+    "published_at": "2026-12-09T23:20:41+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/baphomet_memory_3-1.png",
+    "collection_timestamp": "2026-12-10T10:44:06.473727+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Matt Patches",
+    "tags": [
+      "News",
+      "Pony Island 2: Panda Circus"
+    ]
+  },
+  {
     "id": "049a9a0cf4063a93f70e4f3f732217a9e90514e8cc46cddb0682e1b441520183",
     "title": "Game Awards 2026 Preview: Every Record ‘GTA 6’ Could Break on Its Way to Becoming the ‘Titanic’ of Gaming",
     "summary": "Every awards body eventually gets its juggernaut. The Oscars have “Ben-Hur,” “Titanic” and “The Lord of the Rings: The Return of the King.” The Emmys have FX’s “Shōgun” and Apple TV’s “The Studio.” The Grammys have Michael Jackson and Santana, and the Tonys have the 2001 production of “The Producers.” This year, The Game Awards […]",
@@ -79,6 +177,27 @@
     "author": "Eddie Makuch",
     "tags": [
       "Gaming,News"
+    ]
+  },
+  {
+    "id": "5f85faa62b964a977f450713c820cd91e288a49f354378349bb5b1e2f52975f4",
+    "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+    "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Israel and the Israeli military, and House House this year […]",
+    "category": "gaming",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+    "published_at": "2026-12-09T19:45:02-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-10T10:44:06.479251+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jay Peters",
+    "tags": [
+      "Entertainment",
+      "Gaming",
+      "News",
+      "Xbox"
     ]
   },
   {
@@ -1709,236 +1828,6 @@
     "date_unverified": false,
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Visions-of-Mana.jpg?w=300",
     "collection_timestamp": "2026-12-03T04:13:31.856657+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "cf540c8feaf1bc9065c621011295e2f7976db41ded6927e58c8809f7f9f1e9ac",
-    "title": "10 Cozy Games for People Who Miss the Nintendo DS Era",
-    "summary": "The DS library had a whole cozy vibe going, but times have changed. Here are ten terrific games for newer platforms that retain that classic feel.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/10-cozy-games-nintendo-ds-era",
-    "published_at": "2026-12-02T00:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/animal-crossing-wild-world-sky.jpg",
-    "collection_timestamp": "2026-12-02T04:17:36.231261+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jason Venter",
-    "tags": [
-      "Polygon Lists",
-      "Cozy Gaming Week",
-      "Fantasy Life i: The Girl Who Steals Time",
-      "Moonstone Island",
-      "Rune Factory: Guardians of Azuma"
-    ]
-  },
-  {
-    "id": "8877e53e30a608b9cd20a241c4de559be401a08ccfc271e58a7e39acae4fbb99",
-    "title": "Looking For Game Is Picking Up What Steam Next Fest Dropped",
-    "summary": "Valve's unexpected and abrupt cancellation of Steam Next Fest has left a significant number of indie developers without an important opportunity to showcase their games . However, various initiatives seeking to plug the hole Next Fest left have started to emerge and, among them, Looking For Game is one worth highlighting. Looking For Game is a newsletter dedicated to showcasing indie games that was established by GameSpot alum Lucy James. Since its launch earlier this year, it has developed a si",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/looking-for-game-is-picking-up-what-steam-next-fest-dropped",
-    "published_at": "2026-12-01T22:46:52+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-2.36.39-PM.png?w=300",
-    "collection_timestamp": "2026-12-02T04:17:36.061414+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Tamoor Hussain",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "9aca491bd545e36c29c8a833087d129fa7486c31a933dc3283544cbe9ad803ef",
-    "title": "Steam's Hit 'Breaking Bad-Meets-GTA' Crime Sim Officially Coming to Xbox Game Pass",
-    "summary": "Schedule I, the open-world crime sim about becoming a drug lord, is coming to Xbox Game Pass in December 2026.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/xbox-game-pass-december-2026-schedule-1-new-leaving",
-    "published_at": "2026-12-01T21:36:58+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_c792894199193adc8b04cf16b2fec45c5701b0f2-1920x1080.jpg",
-    "collection_timestamp": "2026-12-02T04:17:36.233945+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Michael McWhertor",
-    "tags": [
-      "News",
-      "Schedule I"
-    ]
-  },
-  {
-    "id": "ef30f00b1347fabe18ce58ec7288252a154e91596adc98aa1c9442f2ef8da990",
-    "title": "GTA 6 Player Has Already Finished the World's First Nonlethal Run",
-    "summary": "Grand Theft Auto 6 features ways to approach combat nonlethally, and one player just completed the game without fatally wounding anyone.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview",
-    "published_at": "2026-12-01T21:11:39+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_02.jpg",
-    "collection_timestamp": "2026-12-02T04:17:36.234783+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Austin Manchester",
-    "tags": [
-      "Interview",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6",
-      "xbox",
-      "PlayStation"
-    ]
-  },
-  {
-    "id": "704d2117905de63b535dc185d075e9c9eeafa3e2d72a411564afeee021bcbcb4",
-    "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
-    "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could get even bigger over time. But the biggest surprise isn't just the potential for more GTA 6 in the future, but that new content might arrive much sooner than you'd expect. Speaking to Kotaku , Rockstar's VP of design, Stephen Donkin, said that developing GTA 6 has resulted in the studio creating a map that can be expanded over time. \"The map",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect",
-    "published_at": "2026-12-01T18:01:30+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-23.jpg?w=300",
-    "collection_timestamp": "2026-12-02T04:17:36.063159+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "2c3615da755d3e56cbc50c08781fdabfa0be0db0f279b8e489ba4209cbb3f2fe",
-    "title": "Xbox Close To Selling Off Arkane Lyon, And Blade Is Isn’t Dead – Report",
-    "summary": "We might be able to put our fangs away for now, as a new report suggests that Xbox is closing in on a deal to divest from Arkane Lyon, the French developer behind the Dishonored franchise , with the troubled Marvel's Blade game still in the works. According to a December 1 report by The Verge , Xbox is considering several options to sell the French studio, with a deal reportedly close to finalizing. One of the bidders was Ubisoft, but sources familiar with the matter told The Verge that Xbox may",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/xbox-close-to-selling-off-arkane-lyon-and-blade-is-isnt-dead-report",
-    "published_at": "2026-12-01T17:44:49+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/blade-image.jpg?w=300",
-    "collection_timestamp": "2026-12-02T04:17:36.065129+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Levi Winslow",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "cd172636a4a9977c1a4a11ce8442a41c9230ef711b04b7a5feb32aaa60d1b3e2",
-    "title": "Itch.io announces indie game festival after Steam cancellation",
-    "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get […]",
-    "category": "gaming",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-    "published_at": "2026-12-01T17:30:58-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STKB361_ITCH_IO__A.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-02T04:17:36.245252+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jay Peters",
-    "tags": [
-      "Entertainment",
-      "Gaming",
-      "News"
-    ]
-  },
-  {
-    "id": "2539db72ee38726d1d7c20dad4feda64696625be7d7f6da2b2928a34d5e23aa5",
-    "title": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
-    "summary": "To state the obvious, Grand Theft Auto 6 made bank in just its first few days of release. Coupled with preorders, Rockstar's new console-exclusive caper generated billions of dollars in revenue across PS5 and Xbox Series X|S, and that blockbuster launch did hit Steam's wallet. According to Alinea Analytics head of market analysis Rhys Elliot, Steam revenue was down by 2.7% in November 2026, compared to November 2025. In pure numbers, Steam generated $1.59 billion last month, a drop from the $1.6",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says",
-    "published_at": "2026-12-01T17:09:37+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-11.jpg?w=300",
-    "collection_timestamp": "2026-12-02T04:17:36.069082+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "67a85177de4f91e3c40bb4495e4b903f2c882d56343911b6d02a1a6934e6d54d",
-    "title": "The Latest Kirby Is On A Game-Key Card, And Players Have Some Thoughts",
-    "summary": "The exciting news that Kirby and the World Beyond has a release date has been marred for some Nintendo devotees due to the nature of its physical edition. It turns out that the upcoming Switch 2 exclusive is a rare Nintendo-published Game-Key Card release . That means that the physical card for Kirby and the World Beyond, which launches on March 4, 2027, won't contain game data, but it will still need to be inserted in your Switch 2 for you to download and play the game. A rumor based on a listi",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/the-latest-kirby-is-on-a-game-key-card-and-players-have-some-thoughts",
-    "published_at": "2026-12-01T16:11:49+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/NS2_KirbyandtheWorldBeyond_scrn_08_d8ae96.jpg?w=300",
-    "collection_timestamp": "2026-12-02T04:17:36.072923+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Chris Compendio",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "6112dfed6448e1f074e4348e1d0e09a151d3880f093b0961b65c5eaec7d2a17f",
-    "title": "GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate",
-    "summary": "Somehow, Grand Theft Auto 6 's first-person glitch has returned, and it's a little easier to activate. This week's GTA 6 patch seemingly plugged that exploit, but if you want to play from a different perspective, all you need is a pair of vehicles, a garage, and your in-game cellphone. To start, you'll need two vehicles registered to Jason or Lucia, and one of them has to be in a garage. All you have to do is drive your first registered vehicle up to the garage, get out, enter the garage, and ge",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate",
-    "published_at": "2026-12-01T15:29:24+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-4.jpg?w=300",
-    "collection_timestamp": "2026-12-02T04:17:36.074366+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "f0ea9b2f1f40ac1edbb97cf8464a6e8e574d794836ef7e848b0b3a436970ea72",
-    "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-    "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, […]",
-    "category": "gaming",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-    "published_at": "2026-12-01T14:39:34-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-02T04:17:36.249734+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Brad Bourque",
-    "tags": [
-      "Deals",
-      "Gadgets",
-      "Gaming",
-      "Verge Shopping"
-    ]
-  },
-  {
-    "id": "9ea0db5ca6b09dc3d7254b1eb868c7bd866d9b309594bb8d0e84f0a2e5938318",
-    "title": "Kirby Has A Gun, And He’s Bringing It To Switch 2 Next March",
-    "summary": "With 2026 wrapping up and several big exclusives in the bag, Nintendo has announced that one of its next big first-party games, Kirby and the World Beyond , will launch on March 4, 2027, for Switch 2. In addition, Nintendo will release a pair of new special-edition Joy-Con controllers inspired by the game. The new trailer showcased plenty of new gameplay, with Kirby hopping around, devouring enemies, and packing some heat. Kirby can also power up his Copy abilities with Star Energy. This adds a",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/kirby-and-the-world-beyond-gets-march-2027-release-date",
-    "published_at": "2026-12-01T14:01:07+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Kirby-gun.jpg?w=300",
-    "collection_timestamp": "2026-12-02T04:17:36.075943+00:00",
     "thin": false,
     "classification_version": 2,
     "author": "Darryn Bonthuys",

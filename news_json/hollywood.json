@@ -1,5 +1,118 @@
 [
   {
+    "id": "4c5eace78fc89f4248746841a02523511202358392207075e13660237d1dc4a4",
+    "title": "Berlin Sets First World Premieres for 2027 Fest",
+    "summary": "Highlights include Richard Eyre's 'The Housekeeper,' starring Anthony Hopkins and Helena Bonham Carter; 'The Return of Stanley Atwell' with Nicholas Galitzine and Ella Purnell, and a new doc on Randy Newman.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/berlinale-name-first-2027-world-premieres-1236772795",
+    "published_at": "2026-12-10T09:39:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Berlin-Housekeeper-Stanley-Atwell-Gets-it-From-Me-Going-to-Rain-today.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-10T10:44:06.452308+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Scott Roxborough",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "Berlin Film Festival",
+      "Berlin film festival 2027",
+      "Berlinale",
+      "Berlinale 2027",
+      "international"
+    ]
+  },
+  {
+    "id": "68cdddd063b3a300581fed3d332bd44864b7da7e29116958b09fd95d6ac3cc1c",
+    "title": "Writers Guild Of America Payment Model Inspires Frustrated European Scribes To Take Action",
+    "summary": "EXCLUSIVE: A Writers Guild of America (WGA) payment model for scribes has inspired hundreds of European screenwriters to call for a new system in the continent. The Federation of Screenwriters in Europe (FSE) gathered dozens of writers last month in Vienna to prepare a blueprint for a fairer payment system once they have submitted scripts […]",
+    "category": "hollywood",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/wga-federation-screenwriters-europe-payment-producers-1237242881",
+    "published_at": "2026-12-10T09:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/08/WGA-West-.jpg",
+    "collection_timestamp": "2026-12-10T10:44:06.445684+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Max Goldbart",
+    "tags": [
+      "News",
+      "Federation of Screenwriters in Europe",
+      "WGA",
+      "Writers Guild Of America"
+    ]
+  },
+  {
+    "id": "c3a51755645a9449777f57abc60568719f15d05d2727cc16bb70d87909dede6a",
+    "title": "Sundance Documentaries To Shine Light On Stars Of Hollywood, Politics, Fashion, Kids TV: Julie Andrews, Mayor Mamdani, Calvin Klein, Teletubbies",
+    "summary": "At next month’s Sundance Film Festival, the hills will be alive with the sound of Julie Andrews. The beloved Oscar-winning star is the focus of Our Julie, directed by R.J. Cutler, set to bow in the Premieres section. That’s one of the high-profile documentaries heading to Boulder, CO, new home of the festival founded by […]",
+    "category": "hollywood",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/2027-sundance-film-festival-documentary-lineup-1237246381",
+    "published_at": "2026-12-10T03:57:07+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Sundance-Film-Festival-2027-Docs.jpg",
+    "collection_timestamp": "2026-12-10T10:44:06.447812+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Matthew Carey",
+    "tags": [
+      "Documentary",
+      "Festivals",
+      "News",
+      "Basil Tsiokos",
+      "Sudeep Sharma",
+      "Sundance",
+      "Sundance Film Festival"
+    ]
+  },
+  {
+    "id": "f076e5a7b98de1e320d22983577ded519a8b5a4ccdc69ff178ba4105322c76af",
+    "title": "D4vd Wrongful Death Civil Case Dismissed by Slain Teen’s Family",
+    "summary": "Celeste Rivas Hernandez's parents dismissed the suit without prejudice, so it could be refiled. There's no sign of a settlement.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/general-news/d4vd-wrongful-death-lawsuit-dismissed-by-family-1236773616",
+    "published_at": "2026-12-10T02:03:59+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-10T10:44:06.454176+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Kevin Dolak",
+    "tags": [
+      "General News",
+      "News",
+      "Celeste Ramos Hernandez",
+      "D4vd"
+    ]
+  },
+  {
+    "id": "f054cc914dca97ac9f8f313816c2c7fdaa13136530cb8d6e1cecd0ca2f1d2f48",
+    "title": "Cameron Diaz Is Feeling the Fashion Pressure Ahead of ‘Shrek 5’ Press Tour With Zendaya",
+    "summary": "Fans are predicting Zendaya and Law Roach are going to lean into \"swamp-core\" for her red carpet looks, as she's voicing Felicia in the fifth installment.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/cameron-diaz-fashion-pressure-zendaya-shrek-5-press-tour-1236773350",
+    "published_at": "2026-12-10T01:07:43+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-10T10:44:06.454586+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Carly Thomas",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "Cameron Diaz",
+      "Law Roach",
+      "Shrek 5",
+      "zendaya"
+    ]
+  },
+  {
     "id": "624f705db34f6aefe7ae896ae30afe2fb8d8009446bdd71533e97af233acb1b4",
     "title": "‘Dune: Part Three’ Review: Colossal Spectacle Enthralls in Denis Villeneuve’s Trilogy Closer, Even When the Story Ices Us Out",
     "summary": "“Dune: Part Two” ended not on a cliffhanger, exactly, but on a note of baleful pause: Paul Atreides, long-prophesied messiah of the Fremen people, defeats the Padishah Emperor of the Known Universe, pledges to marry Irulan, daughter of said emperor, for political gain, and triggers a holy war in the process. You didn’t need to […]",
@@ -2257,52 +2370,6 @@
       "News",
       "Film Heritage Foundation",
       "Werner Herzog"
-    ]
-  },
-  {
-    "id": "3b2499f773481bdbb67a3a8bbe36b398d440260ad841b5ccccb355338b922d0c",
-    "title": "Warren Buffett, Former Berkshire Hathaway CEO, Dies at 96",
-    "summary": "His son, Howard Buffett, announced that he died Tuesday in a statement.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/business/business-news/warren-buffett-dead-former-berkshire-hathaway-ceo-1236766688",
-    "published_at": "2026-12-01T23:42:18+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-02T04:17:36.164082+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "The Associated Press",
-    "tags": [
-      "Business",
-      "Business News",
-      "Obituaries",
-      "Warren Buffett"
-    ]
-  },
-  {
-    "id": "2efb2838ee8d1492f1f09fea2b0d36c79dfe2117794e2fad5391cfb519fe59ce",
-    "title": "Sound Designer Johnnie Burn On Cracking The Right Noise For ‘Tuner’",
-    "summary": "When Johnnie Burn read the script for Tuner, Leo Woodall’s character, Niki, felt immediately familiar. Like the young piano tuner, Burn had experienced hyperacusis, a condition that can make everyday sounds painfully loud. As a teenager, the sound designer had left a plastic water bottle under a tap and forgotten about it. When he returned […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/tuner-sound-design-johnnie-burn-interview-1237237763",
-    "published_at": "2026-12-01T23:20:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2025/08/Tuner.webp",
-    "collection_timestamp": "2026-12-02T04:17:36.053904+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Destiny Jackson",
-    "tags": [
-      "Below The Line",
-      "News",
-      "Awardsbtl",
-      "Johnnie Burn",
-      "Jonathan Glazer",
-      "Leo Woodall",
-      "The Process",
-      "Tuner"
     ]
   }
 ]
