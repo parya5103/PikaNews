@@ -1,5 +1,87 @@
 [
   {
+    "id": "a0f6fa553e441948581120da59571c892b9ae965fb627b3f94873e96b5f7e2dd",
+    "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+    "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers",
+    "published_at": "2026-12-10T22:55:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-11T04:19:03.753894+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Citizen Science",
+      "Science & Research",
+      "Uncategorized"
+    ]
+  },
+  {
+    "id": "6e4b90a62401c78f7cb4a609efc52ac7a8480d347630114be116197018471f89",
+    "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+    "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure",
+    "published_at": "2026-12-10T16:30:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-11T04:19:03.754506+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Destiny Doran",
+    "tags": [
+      "ISS Research",
+      "International Space Station (ISS)"
+    ]
+  },
+  {
+    "id": "a85fbd88f0f794f2e1b70b415008d04e415bed2737790fbb1e49caac174426d3",
+    "title": "Replica Spacesuit at Embassy of Italy",
+    "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy",
+    "published_at": "2026-12-10T16:12:40+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-11T04:19:03.755046+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "HQ Web Team"
+  },
+  {
+    "id": "31533e6633babf86033d0d78083fc32c954eacd9740f73aaca26c8fbf307c7c5",
+    "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+    "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies",
+    "published_at": "2026-12-10T14:40:16+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-11T04:19:03.755782+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Joe Atkinson",
+    "tags": [
+      "Langley Research Center",
+      "Aeronautics Research Mission Directorate",
+      "Hi-Rate Composite Aircraft Manufacturing",
+      "Research and Technology Mission Directorate"
+    ]
+  },
+  {
     "id": "d080c3f0adc327425064c3c3a6177c98ae4c599ee564a76f479723b4976fc034",
     "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
     "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic […]",
@@ -1503,193 +1585,6 @@
     "tags": [
       "Earth Observatory",
       "Landsat 9"
-    ]
-  },
-  {
-    "id": "a59147340baf9f7a59ad082cd96f517e196f41d6170ceb04e31c8587ac83a896",
-    "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
-    "summary": "NSA urges faster post-quantum cryptography upgrades as frontier AI research raises new questions about long-term encryption security",
-    "category": "science",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
-    "published_at": "2026-12-02T21:28:43+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-03T04:13:31.837948+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "5aa15c2c0fa2fb01f30f9950a53e9a6e85390879052ce74d6b897aea6161ef6a",
-    "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-    "summary": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
-    "category": "climate",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
-    "published_at": "2026-12-02T20:25:32+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-03T04:13:31.838478+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "b2445ee74f86a1196b2fbcc67db78a0219e70f43a869790c9c0dbab636b1e8c7",
-    "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-    "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission. The evening began with remarks from […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
-    "published_at": "2026-12-02T20:22:56+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-03T04:13:31.861344+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Sumer Loggins",
-    "tags": [
-      "Johnson Space Center",
-      "Astronauts",
-      "General",
-      "International Space Station (ISS)"
-    ]
-  },
-  {
-    "id": "7184ef4d1ef06ebdd8880ebfbaffd4db2211d775732f6974fd3b6bfdd45e6d70",
-    "title": "Approach Above Africa",
-    "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/image-article/approach-above-africa",
-    "published_at": "2026-12-02T18:18:09+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-03T04:13:31.861648+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "HQ Web Team",
-    "tags": [
-      "Earth",
-      "International Space Station (ISS)"
-    ]
-  },
-  {
-    "id": "9ed04ef6a6dfddd73f134efd20f9169d81b52e347fc1c85fc53259605f9f5a7b",
-    "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-    "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline",
-    "published_at": "2026-12-02T17:55:37+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-03T04:13:31.861966+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Stephen Carney",
-    "tags": [
-      "SWOT (Surface Water and Ocean Topography)",
-      "Jet Propulsion Laboratory"
-    ]
-  },
-  {
-    "id": "920a5c9887e0da59df03e76e93b2279071b9de22e12f837c2c668d4c14d1da74",
-    "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-    "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting",
-    "published_at": "2026-12-02T17:04:56+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-03T04:13:31.862221+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Earth"
-    ]
-  },
-  {
-    "id": "a22c923e6cc2990a74bfe8479e44bce10d603023337ba878ff6952a0dc7101bf",
-    "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
-    "summary": "Sarah Kapnick, JPMorgan’s global head of Climate Advisory, joins the Property Play Podcast to discuss how extreme weather is reshaping property values.",
-    "category": "climate",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html",
-    "published_at": "2026-12-02T15:40:20+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-03T04:13:31.840337+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "9fdacdb4301641b520ac39a10d02b72d5fe808cc6b0ab40d12d73d76b09e8c5f",
-    "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-    "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
-    "published_at": "2026-12-02T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-03T04:13:31.862474+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "APOD"
-    ]
-  },
-  {
-    "id": "ff7859889b5d1f4620c621d81aafd80215bfcae10375a259354a23eb0ab47948",
-    "title": "Skydance DTC Communications Chief Jeff Cusson Unveils Leadership Team, Six Executives To Depart",
-    "summary": "EXCLUSIVE: Jeff Cusson, EVP and Head of Communications, Skydance Direct to Consumer, has set his senior executive team, the latest Skydance corporate leader to do so following Paramount’s $110 billion acquisition of Warner Bros. Discovery. As has been the case in all reorgs of areas where Paramount and WBD operations are combined — DTC being […]",
-    "category": "science",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/skydance-jeff-cusson-communications-dtc-leadership-layoffs-1237235503",
-    "published_at": "2026-12-02T02:42:54+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/10/Paramount-and-HBO-MAX-logo.jpg",
-    "collection_timestamp": "2026-12-02T04:17:36.046623+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Nellie Andreeva",
-    "tags": [
-      "News",
-      "Jeff Cusson",
-      "Layoffs",
-      "Skydance"
-    ]
-  },
-  {
-    "id": "255efe7ed264bc0f48cdaa1f3b4ea6aea9bbc50b674565b81c483ef20377711e",
-    "title": "L.A. TV Stations Mobilize to Cover Destructive Storm, Just Days After Earthquakes Shake the Region",
-    "summary": "Los Angeles’ local TV stations went live most of Tuesday with wall-to-wall coverage of the torrential rainfall in Southern California, causing flooding and destruction just days after a series of earthquakes also rattled the region. On KABC-TV, reporter David Gonzalez covered the story of a man and his dog who were rescued after being trapped […]",
-    "category": "climate",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/la-tv-stations-cover-rain-storm-earthquakes-1236962807",
-    "published_at": "2026-12-02T01:55:37+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-12.17.47-PM.png",
-    "collection_timestamp": "2026-12-02T04:17:36.269785+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Michael Schneider",
-    "tags": [
-      "News",
-      "CBS LA",
-      "KABC",
-      "Wendy Granato"
     ]
   },
   {

@@ -82,55 +82,6 @@
     ]
   },
   {
-    "id": "5aa15c2c0fa2fb01f30f9950a53e9a6e85390879052ce74d6b897aea6161ef6a",
-    "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-    "summary": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
-    "category": "climate",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
-    "published_at": "2026-12-02T20:25:32+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-03T04:13:31.838478+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "a22c923e6cc2990a74bfe8479e44bce10d603023337ba878ff6952a0dc7101bf",
-    "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
-    "summary": "Sarah Kapnick, JPMorgan’s global head of Climate Advisory, joins the Property Play Podcast to discuss how extreme weather is reshaping property values.",
-    "category": "climate",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html",
-    "published_at": "2026-12-02T15:40:20+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-03T04:13:31.840337+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "255efe7ed264bc0f48cdaa1f3b4ea6aea9bbc50b674565b81c483ef20377711e",
-    "title": "L.A. TV Stations Mobilize to Cover Destructive Storm, Just Days After Earthquakes Shake the Region",
-    "summary": "Los Angeles’ local TV stations went live most of Tuesday with wall-to-wall coverage of the torrential rainfall in Southern California, causing flooding and destruction just days after a series of earthquakes also rattled the region. On KABC-TV, reporter David Gonzalez covered the story of a man and his dog who were rescued after being trapped […]",
-    "category": "climate",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/la-tv-stations-cover-rain-storm-earthquakes-1236962807",
-    "published_at": "2026-12-02T01:55:37+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-12.17.47-PM.png",
-    "collection_timestamp": "2026-12-02T04:17:36.269785+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Michael Schneider",
-    "tags": [
-      "News",
-      "CBS LA",
-      "KABC",
-      "Wendy Granato"
-    ]
-  },
-  {
     "id": "9b347aaf8c41cdb5b094b3c9e486bef9ca75823a6b198f75b00f7fa98253c611",
     "title": "Five ways NOAA research is making your life better—right now",
     "summary": "Benefits include improved wildfire forecasts, safer drinking water, better flood predictions, sea floor mapping, and healthier fisheries.",
