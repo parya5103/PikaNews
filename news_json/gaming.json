@@ -1,5 +1,44 @@
 [
   {
+    "id": "a216e5645fe742c18960c285e44bf96247477d71297d1361d6f2ef5f2a7576d3",
+    "title": "Nickelodeon Sets New ‘Cozy’ Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup)",
+    "summary": "Trailmark Games and Nickelodeon announced a new life-simulation game, “Nickelodeon Cozy Adventures.” Featuring beloved characters like SpongeBob, Katara and Garfield, players are tasked with rebuilding campgrounds after “Rugrats’” Reptar destroys the grand opening. The game invites players to explore islands, complete quests and play minigames. “Nickelodeon Cozy Adventures” is set to launch on consoles and […]",
+    "category": "gaming",
+    "source": "Variety",
+    "url": "https://variety.com/2026/gaming/news/gaming-news-roundup-december-7-1236968958",
+    "published_at": "2026-12-12T03:41:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-9.57.56-AM.png",
+    "collection_timestamp": "2026-12-12T11:27:32.751426+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Tanya Fedak",
+    "tags": [
+      "News",
+      "Gaming News Roundup",
+      "Nickelodeon"
+    ]
+  },
+  {
+    "id": "db67ac15ded6afb2e0e4045049826c204b2b9adab23262b46e3ae310e5cd9c9a",
+    "title": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
+    "summary": "Check out the free games you can try out this week across all digital platforms.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17",
+    "published_at": "2026-12-11T22:48:28+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box.jpg",
+    "collection_timestamp": "2026-12-12T11:27:32.741361+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ashely Claudino",
+    "tags": [
+      "Gaming",
+      "Steam"
+    ]
+  },
+  {
     "id": "43c51e555c0641ecf9f2283b175f07d51f59af82ae1849e50fc36917fdf3236d",
     "title": "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
     "summary": "Palworld is free to play on Steam this weekend. Here’s how to claim it, what the game is about, and how your save carries over.",
@@ -58,6 +97,32 @@
     "tags": [
       "Gaming",
       "Grand Theft Auto 6"
+    ]
+  },
+  {
+    "id": "9879714bcf6d7e9675fe32ffc0d3987b4ab8f8f9a37e3af373ba6caa53ee1d3e",
+    "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+    "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]",
+    "category": "gaming",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+    "published_at": "2026-12-11T16:30:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-12T11:27:32.747886+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Cameron Faulkner",
+    "tags": [
+      "Deals",
+      "Entertainment",
+      "Gadgets",
+      "Gaming",
+      "Nintendo",
+      "Report",
+      "Roundup",
+      "Tech",
+      "Verge Shopping"
     ]
   },
   {
@@ -2121,48 +2186,6 @@
       "Music News",
       "Drake",
       "fortnite"
-    ]
-  },
-  {
-    "id": "e7a194ed55ea2abb0b542197c45fefb6d16878d7a25577e46fe4fc258222c562",
-    "title": "Valve’s canceled indie showcase has left some developers scrambling",
-    "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has always been the plan for […]",
-    "category": "gaming",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
-    "published_at": "2026-12-04T08:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-04T14:04:50.160630+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jay Peters",
-    "tags": [
-      "Entertainment",
-      "Gaming",
-      "PC Gaming",
-      "Report"
-    ]
-  },
-  {
-    "id": "f2261dbc21725c293ff1bf5897fc265fb4bece2b9fd4a0d2ebaf63ec0848d9a8",
-    "title": "Drake Is Coming to ‘Fortnite’: Rapper Announces Video Game Concert",
-    "summary": "Drizzy joins a decorated list of rappers to collaborate with Fortnite , including Snoop Dogg, Lil Wayne, Eminem and Travis Scott.",
-    "category": "gaming",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-1236394744",
-    "published_at": "2026-12-04T06:27:55+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-04T14:04:50.065918+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Michael Saponara",
-    "tags": [
-      "Music",
-      "R&B/Hip-Hop",
-      "genre hiphop",
-      "Music News"
     ]
   }
 ]

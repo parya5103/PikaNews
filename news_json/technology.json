@@ -1,5 +1,63 @@
 [
   {
+    "id": "0c7b7ee0e5a5a472a8fb5699e274f8a07ac1e15b9d824ff64ae4f7b9ab6b90f9",
+    "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+    "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+    "published_at": "2026-12-12T06:00:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108357039-1788272666366-gettyimages-176969259-JAPAN_SOFTBANK_SOLAR.jpeg?v=1796834740&w=1920&h=1080",
+    "collection_timestamp": "2026-12-12T11:27:32.573343+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "35893a03c0749bf3259af9105b701f7153a4006b6612352f70583dd9256d3112",
+    "title": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
+    "summary": "As filmmaking titans like David Fincher, Steven Soderbergh and Martin Scorsese normalize the use of AI, Beyond Fest is taking a stand for human-made art. On Friday, the Los Angeles-based film fest declared they would not spotlight “creative theft repackaged as ‘AI filmmaking,'” which they called “dogshit” in response to a post about an AI-generated […]",
+    "category": "technology",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885",
+    "published_at": "2026-12-12T03:58:32+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg",
+    "collection_timestamp": "2026-12-12T11:27:32.576582+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Glenn Garner",
+    "tags": [
+      "Festivals",
+      "News",
+      "AI",
+      "Beyond Fest",
+      "gen AI"
+    ]
+  },
+  {
+    "id": "72672e1f01c2f9bedc72f57898d0a0d6637bb9986232f2f913eed9fd5063fc43",
+    "title": "Discord is ditching Electron for a new Rust-based client",
+    "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+    "category": "technology",
+    "source": "Ars Technica Gadgets",
+    "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client",
+    "published_at": "2026-12-11T22:24:07+00:00",
+    "date_unverified": false,
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
+    "collection_timestamp": "2026-12-12T11:27:32.756455+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Nick Indge",
+    "tags": [
+      "Tech",
+      "AccessKit",
+      "Discord Phoenix",
+      "GPUI",
+      "rust"
+    ]
+  },
+  {
     "id": "c31994f09dd7316b0d3bde6fcde298e596e3799c9fab303da23c15d4dd517385",
     "title": "Anthropic’s Dario Amodei On ‘SNL’s Jane Wickline Impersonation: “If You’re A Public Figure, You’re Fair Game”",
     "summary": "Anthropic CEO Dario Amodei might not like his Saturday Night Live impersonation, but he thinks any public figure is “fair game” for satire. The A.I. researcher and entrepreneur was named Person of the Year by Time magazine and suggested other tech bros get thicker skin when they see parodies of themselves. “I really disagree with […]",
@@ -70,6 +128,27 @@
       "Garage Door Opener",
       "privacy",
       "smart home"
+    ]
+  },
+  {
+    "id": "944276ae84ff495e1c8efb6f6ec346c2bc09a6c5883cd9dcbf1cc4e069e710a8",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "published_at": "2026-12-11T18:13:05-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-12T11:27:32.746658+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Stevie Bonifield",
+    "tags": [
+      "AI",
+      "Google",
+      "News",
+      "Tech"
     ]
   },
   {
@@ -216,6 +295,20 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-11T21:19:29.530854+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "cc591b83d864dea2d2e2b303ac1731d550203735877f2b02dda0698cb0f11210",
+    "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+    "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+    "published_at": "2026-12-11T06:00:01+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-12T11:27:32.574379+00:00",
     "thin": false,
     "classification_version": 2
   },
@@ -2008,144 +2101,6 @@
       "Deals",
       "Gadgets",
       "Verge Shopping"
-    ]
-  },
-  {
-    "id": "39c823bf011d3c8aeef171113678e8c623546a706ef343032c3ac9f6387f4213",
-    "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-    "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
-    "published_at": "2026-12-04T10:01:58-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-04T21:57:20.051535+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Sheena Vasani",
-    "tags": [
-      "Deals",
-      "Gadgets",
-      "Verge Shopping"
-    ]
-  },
-  {
-    "id": "3a27692578c24b5b987c3d51bbc8142633fe213b43377a1dbf27b1577dd02675",
-    "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-    "summary": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
-    "published_at": "2026-12-04T09:07:43+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-04T14:04:50.072677+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "3a4655540b2d956f9f71d0de276f675726e30f311e86cb3eaccce363683eab83",
-    "title": "The Kindle is finally a great gadget",
-    "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-    "published_at": "2026-12-04T09:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0031.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-04T14:04:50.159664+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "David Pierce",
-    "tags": [
-      "Amazon",
-      "Gadgets",
-      "Tech"
-    ]
-  },
-  {
-    "id": "5c821c173cf9bbd111095fa5b457ba7e1e70c33666503bc7ad11995015a663ec",
-    "title": "DoorDash systems were hacked using ‘automated AI tools’",
-    "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-    "published_at": "2026-12-04T08:57:34-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-04T14:04:50.160150+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jess Weatherbed",
-    "tags": [
-      "AI",
-      "News",
-      "Security",
-      "Tech"
-    ]
-  },
-  {
-    "id": "7d27ca9645ef5108d0cc61d599e8a8980ab721bc398e2e2f7429cc3bdbc3be3f",
-    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "published_at": "2026-12-04T07:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-04T14:04:50.161083+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Bo Moore",
-    "tags": [
-      "AI",
-      "Report",
-      "Tech"
-    ]
-  },
-  {
-    "id": "d7bd2bf6c07d2bace74c80296eeb3505543a34406fb302174af7ffdcc1498c79",
-    "title": "Googlebooks now let you remap Caps Lock",
-    "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-    "published_at": "2026-12-04T06:02:49-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268755_HP_Googlebook_14_laptop_review_ADiBenedetto_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-04T14:04:50.161582+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jess Weatherbed",
-    "tags": [
-      "Gadgets",
-      "Google",
-      "Laptops",
-      "News",
-      "Tech"
-    ]
-  },
-  {
-    "id": "84ddd62d6a352e6add3446a20fa07525c947baa453c5a7df466167db92e6b9b2",
-    "title": "‘Cupertino’ Creators on the ‘Shocking’ Things They’ve Learned About AI and Having Creative Freedom Under Skydance: ‘Not One Minute of Pushback’",
-    "summary": "SPOILER ALERT: This interview contains major spoilers through Season 1, Episode 9 of CBS’ “Cupertino,” now streaming on Paramount+. Few writers are more adept at crafting legal dramas than Robert and Michelle King. For nearly the last two decades, the husband-and-wife team has come to define the genre with crowd-pleasing, award-winning series like “The Good […]",
-    "category": "technology",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/cupertino-spoilers-kings-terrifying-ai-stories-skydance-1236963766",
-    "published_at": "2026-12-04T04:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Cupertino-midseason-finale-MikeColter.1.jpg",
-    "collection_timestamp": "2026-12-04T05:30:29.426158+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Max Gao",
-    "tags": [
-      "News",
-      "Cupertino",
-      "Michelle King",
-      "Robert King"
     ]
   },
   {

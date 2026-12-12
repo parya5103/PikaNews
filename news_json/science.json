@@ -1,5 +1,24 @@
 [
   {
+    "id": "96d5defb3c90901f22fa6eaefa44c7a8cb45cf99374dc85b8660231e448c7123",
+    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+    "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
+    "published_at": "2026-12-12T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-12T11:27:32.712922+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
     "id": "e06ce6778968f6fc56a0b0e887dcac0600dcdb17dbccbb13e93fa24f98c94c35",
     "title": "Historical Wind Tunnel Gallery",
     "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
@@ -1490,60 +1509,6 @@
       "Goddard Space Flight Center",
       "Research and Technology Mission Directorate",
       "Space Communications Technology"
-    ]
-  },
-  {
-    "id": "2203700565e2516c9167de359e83caec005cf66e65432168a857c18744500249",
-    "title": "AI, quantum computing and encryption security explained",
-    "summary": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
-    "category": "science",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
-    "published_at": "2026-12-04T07:19:31+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-04T14:04:50.071329+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "67318cf1902d6e693223da4ba97ef0599b716d5adfe56c224ddd1a33f53e650a",
-    "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-    "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
-    "published_at": "2026-12-04T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-04T14:04:50.135579+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "APOD"
-    ]
-  },
-  {
-    "id": "916eecb66be0956ed98b4dbc21a77df16d497620b6fd34d25f24859bed3a4fc7",
-    "title": "Major Storm Soaks Southern California",
-    "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
-    "published_at": "2026-12-04T05:01:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-04T14:04:50.135901+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Earth Observatory",
-      "Earth's Atmosphere",
-      "Extreme Weather Events"
     ]
   },
   {
