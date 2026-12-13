@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-12T11:27:26.156331+00:00",
+  "timestamp": "2026-12-13T03:13:47.800911+00:00",
   "total_fetched": 391,
-  "new_articles": 111,
-  "duplicates": 280,
+  "new_articles": 134,
+  "duplicates": 257,
   "errors": 1,
   "expired_articles": 0,
   "articles_without_valid_date": 10,
@@ -28,15 +28,15 @@
     "Ars Technica Gadgets": 20
   },
   "by_category": {
-    "sports": 27,
-    "health": 4,
-    "entertainment": 47,
-    "politics": 6,
-    "technology": 10,
-    "business": 5,
-    "world": 3,
-    "hollywood": 4,
-    "science": 2,
-    "gaming": 3
+    "entertainment": 44,
+    "sports": 41,
+    "business": 9,
+    "politics": 1,
+    "health": 6,
+    "technology": 14,
+    "hollywood": 7,
+    "world": 4,
+    "gaming": 7,
+    "science": 1
   }
 }
