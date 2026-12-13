@@ -1,5 +1,64 @@
 [
   {
+    "id": "58803f42babd16a9b22a1c8efd7c8756ebcf80c192a1b7c96de1c0fe0a49a9f3",
+    "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+    "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+    "published_at": "2026-12-13T17:39:45+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108545248-1794226594022-108545248-1794152106604-gettyimages-2302269863-AFP_D4YU993.jpg?v=1797021073&w=1920&h=1080",
+    "collection_timestamp": "2026-12-13T18:21:19.877061+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "f93989330bb717ee44a85aff938fa0d9b2738d4c4e0a81694e64373ed5beee86",
+    "title": "Sega wants players to vote on what franchise to bring back in 2027",
+    "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
+    "category": "politics",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+    "published_at": "2026-12-13T10:28:44-05:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-13T18:21:20.044160+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Terrence O’Brien",
+    "tags": [
+      "Gaming",
+      "News"
+    ]
+  },
+  {
+    "id": "d0b64266ebea2997298c891d075dbd85ef34ccfdb62ed3cc7803e84911cc9daf",
+    "title": "‘SNL’ Weekend Update Mocks Jensen Huang’s ‘Parole’ Check-Ins With Congress",
+    "summary": "“To quote Nvidia’s HR department: We’ve got to talk about Jensen Huang again,” Colin Jost jokes",
+    "category": "politics",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-mocks-jensen-huang-nvidia-parole-congress-1235675133",
+    "published_at": "2026-12-13T06:15:11+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-13T18:21:20.041788+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "William Vaillancourt",
+    "tags": [
+      "TV & Movies",
+      "TV & Movies News",
+      "Colin Jost",
+      "Jensen Huang",
+      "Late-Night TV",
+      "Michael Che",
+      "Saturday Night Live",
+      "SNL",
+      "Weekend Update"
+    ]
+  },
+  {
     "id": "65f6af8993d1aa7acfd7b3082c9fb2bd86476c46d1334610269e1434361989e4",
     "title": "Trump signs funding bill to avoid government shutdown",
     "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
@@ -1066,45 +1125,6 @@
       "Billie Holiday",
       "Donald Trump"
     ]
-  },
-  {
-    "id": "71292108098bc1d37d0ad297ced02545db0621af4d9cd418c2a01bda7b580b7c",
-    "title": "Billie Holiday and Anuel AA Pardoned by President Trump",
-    "summary": "The two artists were included on a list of more than 60 clemency grants issued by the president this week.",
-    "category": "politics",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump",
-    "published_at": "2026-12-05T00:20:40+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.billboard.com/wp-content/uploads/2021/08/Boosie-Badazz-aug-2020-billboard-1548-1629734274.jpg?w=237&h=147&crop=1",
-    "collection_timestamp": "2026-12-05T03:32:36.558121+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Rachel Scharf",
-    "tags": [
-      "Business",
-      "Legal News",
-      "genre jazz",
-      "genre latin",
-      "Jazz",
-      "Latin",
-      "Legal",
-      "Music News"
-    ]
-  },
-  {
-    "id": "aa7635fc26fb82076369d7ae981627eb66c5d368bf3cd7923fe2ecebf1a53492",
-    "title": "Saudi official Alalshikh to revive interest in Derby takeover",
-    "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo",
-    "published_at": "2026-12-04T21:58:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3144/live/4f65b840-94d4-11f1-8a9a-13c674e4e5fe.jpg",
-    "collection_timestamp": "2026-12-05T03:32:36.551996+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "772d1d23f9e1d91bcd34cb2acc19d1f348fa173631dbd722d45f1a68e95e7768",

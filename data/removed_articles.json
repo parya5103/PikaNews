@@ -746,6 +746,15 @@
       "source": "TechCrunch",
       "url": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html",
       "article_id": "5082dfda10bff74f000a79d57567c7e87de16691fdbad697271e5cb0ec100b12"
+    },
+    "f31701bf67467fd4125094ede032d02ad6f98f3f2909bb3188dd1d4f9bb533d3": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-13T18:21:13.681854+00:00",
+      "title": "Euro area international trade in goods deficit €10.3 bn",
+      "source": "Eurostat Press Releases",
+      "url": "https://ec.europa.eu/eurostat/product?code=6-13112026-bp",
+      "article_id": "f31701bf67467fd4125094ede032d02ad6f98f3f2909bb3188dd1d4f9bb533d3"
     }
   }
 }

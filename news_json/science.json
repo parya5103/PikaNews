@@ -1,5 +1,45 @@
 [
   {
+    "id": "db5a19dff2ad6e2f47beb53a22dec660bf01c394195e84d97251f6c11b03a671",
+    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
+    "published_at": "2026-12-13T16:59:26+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-13T18:21:20.008984+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Elizabeth Shaw",
+    "tags": [
+      "Artemis Accords",
+      "Office of International and Interagency Relations (OIIR)"
+    ]
+  },
+  {
+    "id": "06140248722f5b084a242e9cc0d229f2830d9add4280f3566fec4f0cad36051b",
+    "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+    "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
+    "published_at": "2026-12-13T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-13T18:21:20.009451+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
     "id": "96d5defb3c90901f22fa6eaefa44c7a8cb45cf99374dc85b8660231e448c7123",
     "title": "APOD: 2026 December 12 – Phaethon’s Brood",
     "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
@@ -1391,20 +1431,6 @@
     "tags": [
       "APOD"
     ]
-  },
-  {
-    "id": "88a4d43644d0abf57ce3cf57f214ad1584f7afedc960286612cbcceb6cdf50fe",
-    "title": "Bitcoin faces a race against time to prepare for quantum threat",
-    "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
-    "category": "science",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-    "published_at": "2026-12-04T21:28:07+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108564988-1796418451765-108564988-1796417418140-gettyimages-2271847660-boivin-notitle260421_npLlz.jpeg?v=1796418478&w=1920&h=1080",
-    "collection_timestamp": "2026-12-04T21:57:19.898013+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",
