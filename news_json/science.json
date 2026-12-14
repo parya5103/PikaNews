@@ -1,5 +1,59 @@
 [
   {
+    "id": "7bd90833965deed2a14dae89c16c89506e9903e843ede36a4a9168bf2622949f",
+    "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+    "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula",
+    "published_at": "2026-12-14T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-14T08:13:04.668425+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
+    "id": "c8a56a324e6c56c5ea35db29f9375a85783f8350a8411aa723050201b6e87d42",
+    "title": "Record Heat in California’s Coastal Waters",
+    "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
+    "published_at": "2026-12-14T05:01:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-14T08:13:04.668710+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Earth Observatory",
+      "El Niño - Southern Oscillation",
+      "Ocean Temperature"
+    ]
+  },
+  {
+    "id": "9163212d26a01fc903ed688cdaa49174388ce069f5352d6e8f06716f6c2e59ff",
+    "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
+    "summary": "It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.",
+    "category": "climate",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo",
+    "published_at": "2026-12-13T19:35:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8272/live/967720c0-f72b-11f1-9e95-1bf3157f852a.jpg",
+    "collection_timestamp": "2026-12-14T08:13:04.591559+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "db5a19dff2ad6e2f47beb53a22dec660bf01c394195e84d97251f6c11b03a671",
     "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
     "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
@@ -266,6 +320,20 @@
       "Beginners Guide to Aeronautics",
       "Aeronautics STEM"
     ]
+  },
+  {
+    "id": "78ec3bc5f050e29cb15cc065f27355c6ffaacb4fda46f662d5a3caee25b40904",
+    "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+    "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
+    "category": "science",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+    "published_at": "2026-12-11T06:02:14+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-14T08:13:04.602994+00:00",
+    "thin": false,
+    "classification_version": 2
   },
   {
     "id": "a0f6fa553e441948581120da59571c892b9ae965fb627b3f94873e96b5f7e2dd",
@@ -1397,39 +1465,6 @@
       "Katarína Krnáčová",
       "Martin Gonda",
       "Slovakia"
-    ]
-  },
-  {
-    "id": "0563f7ba6c727a3fe7bbdd91e94ee94fce6ebd94d0d2b89a0b680db761823c7d",
-    "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-    "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-    "category": "climate",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-    "published_at": "2026-12-05T06:00:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108564453-1796384896229-gettyimages-2206416206-AFP_37WF6NR.jpeg?v=1796384980&w=1920&h=1080",
-    "collection_timestamp": "2026-12-05T18:10:14.694046+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "01bb974c80449135a91354e256140c935d77f78e8e2a378baafe2fb3488c4702",
-    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-    "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
-    "published_at": "2026-12-05T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-05T18:10:14.759564+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "APOD"
     ]
   },
   {

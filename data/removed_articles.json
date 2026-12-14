@@ -755,6 +755,15 @@
       "source": "Eurostat Press Releases",
       "url": "https://ec.europa.eu/eurostat/product?code=6-13112026-bp",
       "article_id": "f31701bf67467fd4125094ede032d02ad6f98f3f2909bb3188dd1d4f9bb533d3"
+    },
+    "9cd75aa9d439555c435b5acac502ae84e7204b71a3375f640352d01d09466597": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-14T08:12:57.926072+00:00",
+      "title": "GDP up by 0.4% and employment stable in the euro area",
+      "source": "Eurostat Press Releases",
+      "url": "https://ec.europa.eu/eurostat/product?code=2-13112026-ap",
+      "article_id": "9cd75aa9d439555c435b5acac502ae84e7204b71a3375f640352d01d09466597"
     }
   }
 }
