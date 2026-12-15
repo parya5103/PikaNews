@@ -1,5 +1,22 @@
 [
   {
+    "id": "4b6754297bccce6055ab686653ae66745f19684d26bc019ac0417244c615a1d8",
+    "title": "40 132 recognised occupational cancer cases in 2014-2024",
+    "summary": "Between 2014 and 2024, 40 132 cases of occupational cancers were officially recognised in the EU. In 2024, 3 572 cases were recognised, 72 more than in 2023 (3 500). Occupational cancer is caused by exposure to carcinogenic factors in the working environment, generally due to long-term exposure....",
+    "category": "climate",
+    "source": "Eurostat News",
+    "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261214-1",
+    "published_at": "2026-12-14T10:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-15T05:35:17.198126+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "europe",
+    "image_policy": "none",
+    "author": "Eurostat http://ec.europa.eu/eurostat"
+  },
+  {
     "id": "9163212d26a01fc903ed688cdaa49174388ce069f5352d6e8f06716f6c2e59ff",
     "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
     "summary": "It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.",
@@ -33,29 +50,6 @@
       "GRACE (Gravity Recovery And Climate Experiment)",
       "GRACE-FO (Gravity Recovery and Climate Experiment Follow-on)",
       "Surface Water"
-    ]
-  },
-  {
-    "id": "466eafae16f48cf84774dbe28aedc3e6dfd29e1ca525db04f7ed64ed6d083ce9",
-    "title": "Martin Gonda’s On His Personal Connection To The Real-Life Tragedy That Inspired His Debut Feature ‘Flood’ – Contenders International",
-    "summary": "Martin Gonda’s Flood has been selected as Slovakia’s entry for the Best International Feature Oscar race. Gonda’s feature debut is set in 1980s communist Czechoslovakia and based on real events. It centers on Mara (Sára Chripáková), who dreams of leaving her village for the city, where she can study to be a pilot, but is […]",
-    "category": "climate",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/flood-director-interview-1237240649",
-    "published_at": "2026-12-05T21:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Contenders-Film-International-Slides-Film-Logos5.jpg",
-    "collection_timestamp": "2026-12-06T02:14:36.371431+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Zac Ntim",
-    "tags": [
-      "News",
-      "Contenders International",
-      "Flood",
-      "Katarína Krnáčová",
-      "Martin Gonda",
-      "Slovakia"
     ]
   },
   {
