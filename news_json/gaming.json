@@ -1,5 +1,185 @@
 [
   {
+    "id": "086cf430d20644871a7d5bd70504658a3f5b3b58e84071765b9be2cbf463dae4",
+    "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+    "summary": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
+    "category": "gaming",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+    "published_at": "2026-12-15T23:30:07+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108259666-1769793014617-gettyimages-2258480321-NICCOL_INTERVIEW.jpeg?v=1769793046&w=1920&h=1080",
+    "collection_timestamp": "2026-12-16T01:30:11.547953+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "c2f839dd7ca2f16bfece7cf238b51fccc93a79b265c036e567e614c1727c9b0b",
+    "title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+    "summary": "Professor Layton and the New World of Steam delivers reliably fun puzzles, but its confounding story is hard to ignore.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review",
+    "published_at": "2026-12-15T21:03:57+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/professor-layton-and-the-new-world-of-steam.webp",
+    "collection_timestamp": "2026-12-16T01:30:11.617231+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Giovanni Colantonio",
+    "tags": [
+      "Reviews",
+      "Professor Layton And The New World Of Steam"
+    ]
+  },
+  {
+    "id": "1cd91e66a817a363fe54c7889eafee2d4b57ee8c0b4a2708d8dff67aba99043b",
+    "title": "GTA 6 Gets A $10 Discount On PS5",
+    "summary": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5. Amazon's Woot is currently selling the PS5 edition for $70, which is $10 off its normal $80 price point. One key thing to know about this deal, however, is that it includes a digital code only--there is no game box. The fine print on Woot's website states, \"The digital key to authorize and register your game will be delivered to you as the TRACKING NU",
+    "category": "gaming",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5",
+    "published_at": "2026-12-15T20:29:46+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_17.jpg?w=300",
+    "collection_timestamp": "2026-12-16T01:30:11.562507+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Eddie Makuch",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
+    "id": "085f8c222f053f4b05ba1b56e837171c7a979c54123b45b5f54a6bcef65fd10a",
+    "title": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts",
+    "summary": "Microsoft will begin the process of spinning off Xbox in 2027, according to a prediction from Rhys Elliott of Alinea Analytics. He said he believes 2027 will be the year that \"Microsoft stops pretending Xbox is a console business and starts treating it as what it already is: a publisher. And a damn good one at that.\" Elliott went on to say that he agrees with Xbox co-founder Seamus Blackley's position that Xbox CEO Asha Sharma was hired to become a \"palliative care doctor\" whose job is to lay Xb",
+    "category": "gaming",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts",
+    "published_at": "2026-12-15T19:49:55+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Xboxreset-1.png?w=300",
+    "collection_timestamp": "2026-12-16T01:30:11.564517+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Eddie Makuch",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
+    "id": "cd815219cb6a9f9e5b89018eb4b07647831cbc38a4f92c8f0abd55441e10c879",
+    "title": "The Witcher 4’s Matthew Lewis Discusses His First Gaming Role And If He’s Team Triss Or Yennefer",
+    "summary": "The Witcher 4 features a celebrity cast, including Harry Potter actor Matthew Lewis in his first video game role. Lewis plays King Tankred, and he voices the character and provided the motion-capture. Lewis said in an interview that he's a big fan of the series, playing the games and then reading the books, and he would have signed on for any role that CD Projekt Red offered. \"I’d have been a little goblin that’s being slaughtered in a cave somewhere,” he told Kotaku . “I’d have been very happy",
+    "category": "gaming",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/the-witcher-4s-matthew-lewis-discusses-his-first-gaming-role-and-if-hes-team-triss-or-yennefer",
+    "published_at": "2026-12-15T16:47:53+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ML.png?w=300",
+    "collection_timestamp": "2026-12-16T01:30:11.569392+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Eddie Makuch",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
+    "id": "a48536d76367f799c66e8114268b3a76829ae982bedf9d0837839db98b92d84c",
+    "title": "KOTOR Remake Has No Game Pass Deal Or Release Window, Dev Clarifies",
+    "summary": "A trailer for the Knights of the Old Republic remake that leaked ahead of schedule showed a 2027 release window and alluded to the game releasing into Xbox Game Pass. When the trailer debuted at The Game Awards , however, there was no mention of a date or a Game Pass launch. So what gives? Tim Willits, the CCO of KOTOR co-developer Saber, said the information in the leaked trailer was \"a simple mistake.\" “We have not announced a release date, and we have not signed any Xbox Game Pass Day One dea",
+    "category": "gaming",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/kotor-remake-has-no-game-pass-deal-or-release-window-dev-clarifies",
+    "published_at": "2026-12-15T15:53:39+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/kotoremake.png?w=300",
+    "collection_timestamp": "2026-12-16T01:30:11.570445+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Eddie Makuch",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
+    "id": "ab8c77811fc703ede93c3d13966f813ce620692c0c0fc70b5c43794a40cc8244",
+    "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
+    "summary": "GTA 6 players on Xbox might want to set their profiles to private, as completing Chapter 2 could earn you a two-day ban. Apparently thanks to AI moderation tools not working as intended, players who unlocked the \"Tits Ass Drug Money\" achievement found that little triumph was shared online publicly by default, which has led to some bad actors reporting those users. The achievement is also linked to a quote in GTA 6 by the character Boobie, so the digital kudos isn't being crude simply for the sak",
+    "category": "gaming",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble",
+    "published_at": "2026-12-15T15:50:54+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Boobie.jpg?w=300",
+    "collection_timestamp": "2026-12-16T01:30:11.571509+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Darryn Bonthuys",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
+    "id": "b179706897b0cad82813f99787a5c66c3c9b62d8066acfdbcf1d2fe97d51ca55",
+    "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+    "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version […]",
+    "category": "gaming",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+    "published_at": "2026-12-15T14:33:05-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-16T01:30:11.626693+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Cameron Faulkner",
+    "tags": [
+      "Deals",
+      "Gadgets",
+      "Gaming",
+      "Verge Shopping"
+    ]
+  },
+  {
+    "id": "7608be80ba5ea8c5fa32ca7b4487f1d9fb6a83ed6a5c0a799906bcf1e4f35512",
+    "title": "Metroid Ravenous Direct Announced For Early January",
+    "summary": "It looks like the first gaming broadcast of 2027 has a date, as Nintendo has confirmed a Metroid Ravenous Direct for January 7. Kicking off at 6 AM PT / 9 AM ET , this new look at the upcoming Metroid will run for around 15 minutes. First revealed during the September Nintendo Direct , Metroid Ravenous is the first new 2D entry in the series in over five years. A Switch 2 exclusive, Ravenous has an \"eat or be eaten\" mantra as Samus works her way through a labyrinthine subterranean world. After a",
+    "category": "gaming",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/metroid-ravenous-direct-announced-for-early-january",
+    "published_at": "2026-12-15T13:56:02+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/09/NS2_1x1_MetroidRavenous_KeyArt1.jpg?w=300",
+    "collection_timestamp": "2026-12-16T01:30:11.574289+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Darryn Bonthuys",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
+    "id": "44846467fabca3716295f71638ea1e9bbdabf30d071c3893098449b7e4365503",
+    "title": "CD Projekt Red Wants The Witcher 4 To Be Bigger In All The Right Ways",
+    "summary": "The bar for open-world games rose with the release of Grand Theft Auto 6 this year, but if any studio is ready to meet that challenge head-on, it's The Witcher 4 developer CD Projekt Red. In November, CDPR joint CEO Michał Nowakowski spoke about how GTA 6 had been a source of inspiration , hoping fans will feel The Witcher 4 offers a similar leap forward compared to its predecessor. Speaking to GameSpot at The Game Awards, CD Projekt Red's Philipp Weber and Małgorzata Mitręga shed more light on",
+    "category": "gaming",
+    "source": "GameSpot",
+    "url": "https://www.gamespot.com/articles/cd-projekt-red-wants-the-witcher-4-to-be-bigger-in-all-the-right-ways",
+    "published_at": "2026-12-15T13:05:29+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher-4.jpg?w=300",
+    "collection_timestamp": "2026-12-16T01:30:11.578508+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Darryn Bonthuys",
+    "tags": [
+      "Gaming,News"
+    ]
+  },
+  {
     "id": "c5523db209330b08fa092eb9ad079f5f50ab9b742cf9d9dfde125ba7137ea34b",
     "title": "Nintendo To Copycat Games On The eShop: GTFO",
     "summary": "Nintendo has seemingly updated its content guidelines for developers with the aim of cracking down on copycat games on the eShop. GameDiscoverCo's Simon Carless shared an image of the new guidelines, which reportedly go into effect on January 6, 2027. Game Developer verified the authenticity of the document, which states that the aim is give users more confidence that they are finding the \"quality content they expect\" and to \"prevent any misunderstanding and confusion.\" Starting January 6, Ninte",
@@ -1954,100 +2134,6 @@
       "Gadgets",
       "Gaming",
       "News"
-    ]
-  },
-  {
-    "id": "e7454b44220bc56ad390d0ec4693052561c603bf485f11d677e3cf311d0df1e7",
-    "title": "10 Best Open-World Action Games to Play After GTA 6",
-    "summary": "In case your need for violence and freedom remains unsated, here are 10 more sandboxes to explore after GTA 6.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/best-open-world-action-games-like-gta-6",
-    "published_at": "2026-12-07T02:00:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg",
-    "collection_timestamp": "2026-12-07T10:28:55.225683+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jason Venter",
-    "tags": [
-      "Polygon Lists",
-      "Grand Theft Auto 6"
-    ]
-  },
-  {
-    "id": "742d2c1f84f3b061e91ef1cdc6c5af8e5ff4b5dd32cd00192ad768b2626a51c1",
-    "title": "10 Most Unforgettable Twist Endings in Video Game History",
-    "summary": "The most unforgettable twist endings in video game history have stuck with us for years. Here are the best twist endings in gaming.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/greatest-video-game-twist-endings",
-    "published_at": "2026-12-07T01:41:02+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/bioshock-infinite-17-0-0.jpg",
-    "collection_timestamp": "2026-12-07T10:28:55.226158+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Rebecca Corgan",
-    "tags": [
-      "Polygon Lists"
-    ]
-  },
-  {
-    "id": "0024b445e2b28aacb7d095d5cb48924c02289d0f0bbdd2f33ad625b47524381b",
-    "title": "GTA 6 Proves More Games Need to Embrace Failure",
-    "summary": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run",
-    "published_at": "2026-12-06T17:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_vice_city_style_04.jpg",
-    "collection_timestamp": "2026-12-06T19:11:36.559470+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jen Glennon",
-    "tags": [
-      "Analysis",
-      "Grand Theft Auto 6"
-    ]
-  },
-  {
-    "id": "7b6464834cb95992ca7033d779f7ddb5e4747706c7b9307d8c32f97199047412",
-    "title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
-    "summary": "Crusader Kings 3's game director used generative AI to write events for the Silk & Silver DLC, and then didn't get his work double-checked",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/crusader-kings-3-ai-controversy",
-    "published_at": "2026-12-06T15:44:42+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crusader-kings-3-silk-and-silver.jpg",
-    "collection_timestamp": "2026-12-06T19:11:36.560834+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Tomas Franzese",
-    "tags": [
-      "News",
-      "Crusader Kings 3"
-    ]
-  },
-  {
-    "id": "63eea25caa5dfceb3531c987a19f65e389a131a0e9496b3f3610b6803b39f3c1",
-    "title": "Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass",
-    "summary": "Square Enix’s Pixel Remaster version of the original Final Fantasy will leave Microsoft’s subscription service at the end of December.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026",
-    "published_at": "2026-12-06T15:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg",
-    "collection_timestamp": "2026-12-06T19:11:36.561226+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jen Glennon",
-    "tags": [
-      "What to Play",
-      "Final Fantasy"
     ]
   }
 ]

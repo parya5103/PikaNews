@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-15T05:35:11.027386+00:00",
-  "total_fetched": 429,
-  "new_articles": 214,
-  "duplicates": 215,
-  "errors": 0,
+  "timestamp": "2026-12-16T01:30:03.381751+00:00",
+  "total_fetched": 388,
+  "new_articles": 185,
+  "duplicates": 203,
+  "errors": 1,
   "expired_articles": 0,
   "articles_without_valid_date": 10,
   "by_source": {
@@ -25,20 +25,18 @@
     "The Verge": 10,
     "UN Geneva": 10,
     "Variety": 10,
-    "ESPN": 41,
     "Ars Technica Gadgets": 20
   },
   "by_category": {
-    "sports": 62,
-    "health": 15,
-    "entertainment": 64,
-    "politics": 3,
-    "business": 22,
-    "technology": 22,
-    "world": 7,
-    "climate": 1,
-    "gaming": 6,
-    "science": 5,
-    "hollywood": 7
+    "sports": 35,
+    "health": 7,
+    "entertainment": 63,
+    "business": 23,
+    "technology": 19,
+    "politics": 6,
+    "gaming": 10,
+    "hollywood": 9,
+    "world": 5,
+    "science": 8
   }
 }

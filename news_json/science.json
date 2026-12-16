@@ -1,5 +1,152 @@
 [
   {
+    "id": "0c4c8ea3775a1685c6155fa22cff9dc077f1a40eec2efaf54d96d1c0d5261d89",
+    "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+    "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
+    "published_at": "2026-12-16T00:30:35+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-16T01:30:11.585809+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Sumer Loggins",
+    "tags": [
+      "Johnson Space Center",
+      "Internships",
+      "STEM Engagement at NASA"
+    ]
+  },
+  {
+    "id": "50da55c01c6cf89ce4fb786991be89a096abf897aebaf6b3c859924b9eb54bbb",
+    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+    "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation",
+    "published_at": "2026-12-15T18:21:41+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-16T01:30:11.586317+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Lauren E. Low",
+    "tags": [
+      "Humans in Space",
+      "International Space Station (ISS)"
+    ]
+  },
+  {
+    "id": "b4b5a46c14931fdc9c2258351a73e20fd2c0a39dc4dcd1c068491f7f95a5725a",
+    "title": "Great Egret at NASA Kennedy",
+    "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy",
+    "published_at": "2026-12-15T16:32:13+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-16T01:30:11.586680+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "HQ Web Team",
+    "tags": [
+      "Earth",
+      "Kennedy Space Center"
+    ]
+  },
+  {
+    "id": "1c547384f819157206c78298aabbdfa2d8e4083b68646ae9f1866db554e0193e",
+    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+    "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+    "published_at": "2026-12-15T14:49:30+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-16T01:30:11.586960+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
+    "id": "55d6b58f96522a836a4b3bd8643f32af7dc779ab551f5f9a9c2f978ee199b641",
+    "title": "Hubble Reveals the Darker Side of Star Formation",
+    "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
+    "published_at": "2026-12-15T13:25:33+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-16T01:30:11.587403+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Absorption / Dark Nebulae",
+      "Astrophysics",
+      "Astrophysics Division",
+      "Goddard Space Flight Center",
+      "Hubble Space Telescope",
+      "Nebulae",
+      "The Universe"
+    ]
+  },
+  {
+    "id": "9d8fe2db7ab7d1ee9f008d5532ecacf5bc0376b585e1033a03ac92a0101554e0",
+    "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+    "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
+    "published_at": "2026-12-15T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-16T01:30:11.587701+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
+    "id": "be87f2d321090391bde81ba0197b94197d8bb5378de27cce8965f43df3fb4247",
+    "title": "Many Shades of Lake Magadi",
+    "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
+    "published_at": "2026-12-15T05:01:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-16T01:30:11.588081+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Earth Observatory",
+      "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
+      "Landsat 9",
+      "Surface Water",
+      "Water Blooms"
+    ]
+  },
+  {
     "id": "ba29d29a87248a546ef6f86d573e0df42b43af097b261203c28671e5ff396f64",
     "title": "NASA Invites Media to Boeing’s Starliner Launch",
     "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
@@ -1474,46 +1621,6 @@
     "collection_timestamp": "2026-12-07T10:28:55.071678+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "23b266a61c3b0250d3af26873bcd19dafec89d58d5debac01e57a532ff4ae299",
-    "title": "APOD: 2026 December 7 – Deep Andromeda",
-    "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
-    "published_at": "2026-12-07T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-07T10:28:55.173842+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "APOD"
-    ]
-  },
-  {
-    "id": "5dd16c68de2f3655c82016cf1f187f0b8aee0f566c8deaf5e37a9e5870c3c48d",
-    "title": "A Greener Anatahan",
-    "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
-    "published_at": "2026-12-07T05:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-07T10:28:55.174340+00:00",
-    "thin": true,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Earth Observatory",
-      "Land Cover",
-      "Volcanoes"
-    ]
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",
