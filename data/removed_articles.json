@@ -764,6 +764,15 @@
       "source": "Eurostat Press Releases",
       "url": "https://ec.europa.eu/eurostat/product?code=2-13112026-ap",
       "article_id": "9cd75aa9d439555c435b5acac502ae84e7204b71a3375f640352d01d09466597"
+    },
+    "9e23cdb8b9be99fba2796bb23007bafd9e864f59f4961a1fc5e29e6258aa0970": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-16T12:50:57.205060+00:00",
+      "title": "Industrial production up by 0.2% in the euro area and by 0.5% in the EU",
+      "source": "Eurostat Press Releases",
+      "url": "https://ec.europa.eu/eurostat/product?code=4-16112026-ap",
+      "article_id": "9e23cdb8b9be99fba2796bb23007bafd9e864f59f4961a1fc5e29e6258aa0970"
     }
   }
 }

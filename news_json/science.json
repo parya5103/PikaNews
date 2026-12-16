@@ -1,5 +1,54 @@
 [
   {
+    "id": "1bce5dfd77cd935f537ad5f05786becd8da2f74b59d3e4cee4fce518de4b8164",
+    "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+    "summary": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
+    "category": "climate",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+    "published_at": "2026-12-16T10:21:11+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-16T12:51:03.084846+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "5535eecc6fef9da060cfb87a8d4a039efbf5e3fb476167a97436042d109e4dbd",
+    "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+    "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
+    "published_at": "2026-12-16T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-16T12:51:03.102076+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
+    "id": "5c3825d98a016ffe9dc06a6f6ba236f10083e057e8273ddc7ecf0ce538a4b80d",
+    "title": "Aqua Satellite Eyes Punjab Fires",
+    "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
+    "published_at": "2026-12-16T05:01:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-16T12:51:03.102249+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
     "id": "0c4c8ea3775a1685c6155fa22cff9dc077f1a40eec2efaf54d96d1c0d5261d89",
     "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
     "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
@@ -1607,20 +1656,6 @@
     "classification_version": 2,
     "region": "us",
     "image_policy": "none"
-  },
-  {
-    "id": "cfbc637257feb12a00bfecf7427563f38af71bf106c7d7e12f0ca40d7b3187df",
-    "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
-    "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
-    "category": "science",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-    "published_at": "2026-12-07T10:25:36+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108487113-1793379275894-gettyimages-2298522855-SINGAPORE_TOKEN2049.jpeg?v=1793379302&w=1920&h=1080",
-    "collection_timestamp": "2026-12-07T10:28:55.071678+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",
