@@ -773,6 +773,24 @@
       "source": "Eurostat Press Releases",
       "url": "https://ec.europa.eu/eurostat/product?code=4-16112026-ap",
       "article_id": "9e23cdb8b9be99fba2796bb23007bafd9e864f59f4961a1fc5e29e6258aa0970"
+    },
+    "1aa356157442f314b1f79598802bd0c159df1d415304c3abb17e829084e28345": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-16T21:39:03.637877+00:00",
+      "title": "Tejasswi Prakash and Karan Kundrra To Get Married in Dubai?",
+      "source": "Filmfare",
+      "url": "https://www.filmfare.com/news/bollywood/tejasswi-prakash-and-karan-kundrra-to-get-married-in-dubai-87190.html",
+      "article_id": "1aa356157442f314b1f79598802bd0c159df1d415304c3abb17e829084e28345"
+    },
+    "4bb0b7b09bdb9b5ff1b1da01e58e0db9773ee629ea9ddee0072c548acecd6842": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-16T21:39:03.637880+00:00",
+      "title": "Is Zeenat Aman Joining Pitch To Get Rich Season 2 As a Judge?",
+      "source": "Filmfare",
+      "url": "https://www.filmfare.com/news/web-series/is-zeenat-aman-joining-pitch-to-get-rich-season-2-as-a-judge-87193.html",
+      "article_id": "4bb0b7b09bdb9b5ff1b1da01e58e0db9773ee629ea9ddee0072c548acecd6842"
     }
   }
 }
