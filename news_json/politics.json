@@ -1,5 +1,82 @@
 [
   {
+    "id": "c0f9c20f0f0d77840619aec1113108e68b8662fd879e050c0e56230972cab08d",
+    "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+    "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+    "published_at": "2026-12-17T07:29:23+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/106006716-1562589070765preview.jpg?v=1759956221&w=1920&h=1080",
+    "collection_timestamp": "2026-12-17T08:47:19.453774+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "0402f594c06f4dab7332124eb3632dbf2818038622323bbe40dc31aa43c5ad57",
+    "title": "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’",
+    "summary": "The former Canadian prime minister said he and the pop star texted for days before meeting at her Lifetimes Tour",
+    "category": "politics",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-news/justin-trudeau-katy-perry-dating-1235677915",
+    "published_at": "2026-12-17T06:39:24+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Justin-Trudeau-and-Katy-Perry.jpg?w=1600&h=900&crop=1",
+    "collection_timestamp": "2026-12-17T08:47:19.472040+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Charisma Madarang",
+    "tags": [
+      "Music",
+      "Music News",
+      "Justin Trudeau",
+      "Katy Perry"
+    ]
+  },
+  {
+    "id": "1665164a8083c8ace3de9f7cf0bff2256436cab81b98efdccbc059f3f3696892",
+    "title": "The Temper Trap Blasts Australia’s Prime Minister For ‘Tone Deaf’ Use of Song",
+    "summary": "TTT described the optics of the government's video as \"deeply disappointing,\" \"tone deaf,\" and alarming for the creative industries.",
+    "category": "politics",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/music-news/the-temper-trap-blasts-australia-leader-tone-deaf-use-song-1236408847",
+    "published_at": "2026-12-17T06:11:19+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/04/the-temper-trap-2026-1800-cr-alberto-zimmermann.jpg?w=1024",
+    "collection_timestamp": "2026-12-17T08:47:19.452661+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Lars Brandle",
+    "tags": [
+      "Music",
+      "Music News",
+      "bbnews"
+    ]
+  },
+  {
+    "id": "8cba6d2b352e15d53fc655d14affc3f15e934b090f78828b848889742fcd8166",
+    "title": "Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”",
+    "summary": "Jimmy Kimmel has said it out loud, he’s still doing his show thanks to President Donald Trump. Hours after it emerged that Kimmel had struck a new, one-year renewal deal for Jimmy Kimmel Live! to remain on ABC, the comedian thanked the Commander-in-Chief. “Donald Trump is definitely going to be an angry bird tonight because, […]",
+    "category": "politics",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/jimmy-kimmel-thanks-president-trump-abc-renewal-1237252932",
+    "published_at": "2026-12-17T05:07:44+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/L4240943-1500.jpg",
+    "collection_timestamp": "2026-12-17T08:47:19.455818+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Peter White",
+    "tags": [
+      "Late Night TV",
+      "News",
+      "ABC",
+      "Jimmy Kimmel",
+      "Jimmy Kimmel Live!"
+    ]
+  },
+  {
     "id": "b26affbd1eedf2af05942f1d1fc4c0aaa9974917245bdd141ae660f7eca360bb",
     "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
     "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
@@ -1091,20 +1168,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-08T22:18:57.189671+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "28667777a3f534ef91d52acecdea06c2c33bb6bd83db2d913fa234ce5205b3f6",
-    "title": "Athletes should not be punished if their country is at war - Coventry",
-    "summary": "International Olympic Committee president Kirsty Coventry says \"athletes should not be punished\" with bans even if their countries are at war.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo",
-    "published_at": "2026-12-08T16:58:49+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7dc/live/fdc76a00-f325-11f1-99b6-a35a62fa4264.jpg",
-    "collection_timestamp": "2026-12-08T22:18:57.174867+00:00",
     "thin": false,
     "classification_version": 2
   },

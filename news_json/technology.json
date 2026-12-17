@@ -1,5 +1,26 @@
 [
   {
+    "id": "a189a69544b5a138863bbd1d1ed70ae91b53eb628c8b096ff2bdf863ab84ff9d",
+    "title": "Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him",
+    "summary": "Purists peeved by a colorized Casablanca might have a new bêtte noire: An AI regenerated Clark Gable. According to Entertainment Weekly, Microdrama platform Shortical is working on a series “starring” the Gone with the Wind great titled The King of Hollywood. An AI Bettie Page will co-star. The microdrama episodes feature Gable as Nick, a […]",
+    "category": "technology",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780",
+    "published_at": "2026-12-17T02:26:47+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/gable.png",
+    "collection_timestamp": "2026-12-17T08:47:19.457030+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Tom Tapp",
+    "tags": [
+      "News",
+      "AI",
+      "Clark Gable",
+      "Shorticle"
+    ]
+  },
+  {
     "id": "7641497094fa3ee382b72079bfa5374376ecf3cebc4ea83f67824c25ba1bda6e",
     "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
     "summary": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
@@ -2744,176 +2765,5 @@
       "SpaceX",
       "The New York Times"
     ]
-  },
-  {
-    "id": "402b614666fb9f5e749eb3ae350c9af1535ad75c035b4cde17206f46e4bc30ed",
-    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-    "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-    "published_at": "2026-12-08T17:13:26+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-08T22:18:57.192065+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "16ac03f3f540cd0b2e437261463fc0600228dee9f5d7c7f7af8fb3ce91d6327b",
-    "title": "Rayman Legends Retold Cheat Code Reveals Scathing Anti-AI Message",
-    "summary": "A hidden message has been uncovered in the recently released Rayman Legends Retold which appears to have been left behind by developers taking issue with Ubisoft ’s continued embrace of AI tools. Originally shared by Got4n on X , players can hear the message for themselves by pausing the game, turning on menu narration in the audio settings, and entering the following code: Right, Right, Left, Left, Up, Down, Up, Up, Up, Right, Right, Left, Left, Up Down, Up, Up, Up. If entered correctly, a pixe",
-    "category": "technology",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/rayman-legends-retold-cheat-code-reveals-scathing-anti-ai-message",
-    "published_at": "2026-12-08T17:08:27+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_a3fd7362c9cb740c06a9bb29b9c486a5e051be32.1920x1080.jpg?w=300",
-    "collection_timestamp": "2026-12-08T22:18:57.232428+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jade King",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "fd9c7cac1252a8be6f45033f4d1207e688321e7f0080fbb5e7410eeb367e678b",
-    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "published_at": "2026-12-08T16:31:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-08T22:18:57.286459+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Emma Roth",
-    "tags": [
-      "AI",
-      "Anthropic",
-      "News",
-      "Security",
-      "Tech"
-    ]
-  },
-  {
-    "id": "dee52681d9c977f0df25dd32e90be4ead762c31473a687b087c03f627b419790",
-    "title": "Apple’s robot HomeView may launch next year",
-    "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-    "published_at": "2026-12-08T16:25:51-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-08T22:18:57.287162+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jay Peters",
-    "tags": [
-      "Apple",
-      "Apple Rumors",
-      "Gadgets",
-      "News",
-      "Smart Home",
-      "Tech"
-    ]
-  },
-  {
-    "id": "2e08987f092e04993f188b4b1b179c625801ab43d788e2ae3192b6b067c15ab6",
-    "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
-    "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
-    "published_at": "2026-12-08T15:31:25-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/juice-pack-extreme-nav-image.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-08T22:18:57.288480+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Sean Hollister",
-    "tags": [
-      "Apple",
-      "Gadgets",
-      "iPhone",
-      "Mobile",
-      "Phones",
-      "Tech"
-    ]
-  },
-  {
-    "id": "81b0a81b3c769ab60bb3400b0d838a0cda517b4a035a047b80f2bfc421335af4",
-    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-    "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-    "published_at": "2026-12-08T15:16:12+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T07:04:02.562318+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "403ac7fa6406a6a1c1b8d859b56fa428f0f530b7cfc05fed2df9a03f4d77035a",
-    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-    "published_at": "2026-12-08T14:40:46-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-08T22:18:57.289829+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Emma Roth",
-    "tags": [
-      "AI",
-      "News",
-      "Nvidia",
-      "Policy",
-      "Politics",
-      "Tech"
-    ]
-  },
-  {
-    "id": "9218d56aaa602dbaa8cbf100c72a614224ba76862e22c2ce190d8040a832131d",
-    "title": "\"They Never Even Unpacked the Racks\": Police Raid on Nvidia Partner Megaspeed Finds Empty Server Frames and Missing H100 GPUs Amid Allegations Chips Were Flown to China During Retail Shortages",
-    "summary": "&#32; submitted by &#32; /u/chusskaptaan &#32; to &#32; r/pcmasterrace [link] &#32; [comments]",
-    "category": "technology",
-    "source": "Reddit Popular",
-    "url": "https://www.reddit.com/r/pcmasterrace/comments/1xybg6e/they_never_even_unpacked_the_racks_police_raid_on",
-    "published_at": "2026-11-17T04:48:39+00:00",
-    "image_url": "https://external-preview.redd.it/l2YpdNCCiL5raZhKQ5RttSLpKhtpqVYk_0KYFqnxZWo.jpeg",
-    "collection_timestamp": "2026-11-17T08:53:28.153498+00:00",
-    "thin": false,
-    "author": "/u/chusskaptaanhttps://www.reddit.com/user/chusskaptaan",
-    "tags": [
-      "pcmasterrace"
-    ],
-    "classification_version": 2
-  },
-  {
-    "id": "472aa3412c6a6672bc156d6ce7ea59e578b0537f7ae2188a5c860b88adeb63da",
-    "title": "U.S. proposes blocking employers from sponsoring foreign workers for the same or similar jobs within 2 years of laying off American workers.",
-    "summary": "&#32; submitted by &#32; /u/codedude7 &#32; to &#32; r/technology [link] &#32; [comments]",
-    "category": "technology",
-    "source": "Reddit Popular",
-    "url": "https://www.reddit.com/r/technology/comments/1xy9znd/us_proposes_blocking_employers_from_sponsoring",
-    "published_at": "2026-11-17T03:32:18+00:00",
-    "image_url": "https://external-preview.redd.it/RQdEukfWFfmTl9AgtIEHkS5cJpsPEEkwCtST9G9sxXU.jpeg",
-    "collection_timestamp": "2026-11-17T08:53:28.149966+00:00",
-    "thin": false,
-    "author": "/u/codedude7https://www.reddit.com/user/codedude7",
-    "tags": [
-      "technology"
-    ],
-    "classification_version": 2
   }
 ]
