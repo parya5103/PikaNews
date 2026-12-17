@@ -1,5 +1,42 @@
 [
   {
+    "id": "0718a91ac751d3abca6f82cef0521aaa115e840102992eda4a8e73e2b5b451e1",
+    "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+    "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
+    "published_at": "2026-12-17T23:11:51+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-17T23:48:52.625232+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Jennifer M. Dooren",
+    "tags": [
+      "Moon Base",
+      "Johnson Space Center"
+    ]
+  },
+  {
+    "id": "d87625b51904124e1356ace65921b18bc9b62d5e6c38ca8cf66c505eb4e47926",
+    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+    "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
+    "published_at": "2026-12-17T22:05:52+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-17T23:48:52.625627+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
     "id": "57683d91099bd15f7b49dc6c50f6d6a80fd06f664c96f0a6672839503e15f230",
     "title": "Northern Coalsack Nebula",
     "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
@@ -1030,137 +1067,6 @@
     "tags": [
       "Science Activation"
     ]
-  },
-  {
-    "id": "e0273927037edaeccbd291199eb5e05acbbfa82bcaccd95d1e9579765afd50fa",
-    "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-    "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
-    "published_at": "2026-12-09T21:58:09+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-10T10:44:06.457358+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Jessica Taveau",
-    "tags": [
-      "Moon Base",
-      "Kennedy Space Center"
-    ]
-  },
-  {
-    "id": "b7f0c93a0d7913eeda2570c43eff893d58955fb29b902da7b75077a01d561b4a",
-    "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-    "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
-    "published_at": "2026-12-09T20:41:16+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.724188+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Earth",
-      "Extreme Weather Events",
-      "Ground Water",
-      "Weather and Atmospheric Dynamics"
-    ]
-  },
-  {
-    "id": "0c9d0184c3a742b5a8e5a2e9f1a31fc4b70cca5b0fe863b808ef189396357d3b",
-    "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-    "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test",
-    "published_at": "2026-12-09T19:47:42+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.724642+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Lauren E. Low",
-    "tags": [
-      "Artemis 3",
-      "Artemis",
-      "Missions",
-      "Space Launch System (SLS)"
-    ]
-  },
-  {
-    "id": "2eb334c6c94df38f65c30ea50118e1972def644d805c6a68e212e39284c3d019",
-    "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-    "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
-    "published_at": "2026-12-09T19:46:11+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.725301+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Astrophysics",
-      "Black Holes",
-      "Chandra X-Ray Observatory",
-      "Galaxies, Stars, & Black Holes",
-      "Marshall Astrophysics",
-      "Marshall Space Flight Center",
-      "Supermassive Black Holes",
-      "The Universe"
-    ]
-  },
-  {
-    "id": "192e17f70387a53109e93baf1a67a7aeb80e1fc8ccd6160918fd1c35925ba350",
-    "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-    "summary": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
-    "published_at": "2026-12-09T19:26:45+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.725749+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Sumer Loggins",
-    "tags": [
-      "Johnson Space Center",
-      "General",
-      "Moon Base"
-    ]
-  },
-  {
-    "id": "8f28113cd41c098b60d6c9cc934a84ae9e61980015b2c044772fa46f700e553e",
-    "title": "A Colorful View from the International Space Station",
-    "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station",
-    "published_at": "2026-12-09T18:50:48+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.726053+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "HQ Web Team"
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",

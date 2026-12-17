@@ -1,5 +1,33 @@
 [
   {
+    "id": "ff5be272d582b02f22c5fbd17c34a2b13218ce354cd4331f20babf837348817a",
+    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+    "published_at": "2026-12-17T21:15:30+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-17T23:48:52.519865+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "dab4eaa5f6354fd326a7f53b8000e690334dd74b643f7c4060c4b7510897f362",
+    "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+    "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+    "published_at": "2026-12-17T20:54:19+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-17T23:48:52.522132+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "91a07c13af77031a33dd52bdaff45f352597a702d857ba06e675444f0eb44974",
     "title": "Nvidia options did something interesting during Lutnick's testimony",
     "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
@@ -89,6 +117,29 @@
       "genre hiphop",
       "Israel-Gaza",
       "nsfs"
+    ]
+  },
+  {
+    "id": "050126cffafb624318f7a7b1c96b0473cd2c8a9a0563e131a71f1570396ceb8e",
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+    "category": "politics",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "published_at": "2026-12-17T16:56:23-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-17T23:48:52.639890+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Lauren Feiner",
+    "tags": [
+      "AI",
+      "Nvidia",
+      "Policy",
+      "Politics",
+      "Report",
+      "Tech"
     ]
   },
   {
@@ -3905,246 +3956,6 @@
       "Sci-Fi",
       "Dune: Part Two",
       "Movies"
-    ]
-  },
-  {
-    "id": "2d733c744a22eb1b798e2bebbb3097b4013ff9e6095fca46d9288d44595ba033",
-    "title": "Avengers: Doomsday Directors Make Official Spoiler Plea to Fans Ahead of Release",
-    "summary": "The Russo brothers call on fans to keep 'Avengers: Doomsday' secrets ahead of its release on Dec. 18.",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/avengers-doomsday-spoilers-russo-brothers-marvel",
-    "published_at": "2026-12-09T21:54:29+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/image-1.jpg",
-    "collection_timestamp": "2026-12-09T22:19:23.758232+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jackie Willis",
-    "tags": [
-      "News",
-      "Avengers: Doomsday"
-    ]
-  },
-  {
-    "id": "d7a8403947896e756f476358420c56c1f9768036180357a6cd1b673bc7fba214",
-    "title": "Fisher Stevens Convinced Justin Timberlake To Make Doc After Directing Him In ‘Palmer’: “You Need To Tell Your Story”",
-    "summary": "As Justin Timberlake gets the doc treatment, it was Fisher Stevens who convinced the NSYNC alum to tell his story. The Oscar winner, who directed the four-part Apple TV docuseries Timberlake, recently recalled meeting the artist while directing him in the 2021 drama Palmer, noting Timberlake “wasn’t what I thought at all.” “He wasn’t at […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/fisher-stevens-convinced-justin-timberlake-doc-after-palmer-1237246050",
-    "published_at": "2026-12-09T21:29:41+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/MCDPALM_G2013.jpg",
-    "collection_timestamp": "2026-12-09T22:19:23.688714+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Glenn Garner",
-    "tags": [
-      "Documentary",
-      "News",
-      "Apple TV",
-      "Fisher Stevens",
-      "Justin Timberlake",
-      "Palmer",
-      "Timberlake"
-    ]
-  },
-  {
-    "id": "37e6d779d3f73e55750b45c0e94bcec259bec99c2c047225911cae989e834a72",
-    "title": "Katseye’s Sophia Laforteza Details Return to Stage: ‘I Can’t Wait to See Your Beautiful Faces’",
-    "summary": "HYBE previously revealed the group member, who took a mental health hiatus, would be back in January",
-    "category": "health",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/music/music-news/katseye-sophia-laforteza-return-to-stage-lollapalooza-india-1235672981",
-    "published_at": "2026-12-09T21:11:07+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.761823+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Althea Legaspi",
-    "tags": [
-      "Music",
-      "Music News",
-      "Katseye"
-    ]
-  },
-  {
-    "id": "353e45979053c409a0d5cc3b2433645a1667bf142ec4cd6915dc0e5380db02da",
-    "title": "Javier Pons Will Become President of Telemundo as Chairman Luis Fernández Readies Exit",
-    "summary": "Javier Pons, chief content officer at Telemundo, will be elevated to president of the NBCUniversal Spanish-language media division in January as Luis Fernández, the unit’s chairman, prepared to retire by the summer of 2027. Pons joined Telemundo in 2024 to lead Telemundo Studios and was named chief content officer in 2025/ “Javier has strengthened our […]",
-    "category": "politics",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/javier-pons-telemundo-presdient-luis-fernandez-readies-exit-1236970542",
-    "published_at": "2026-12-09T21:05:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Telemundo-Logo.png",
-    "collection_timestamp": "2026-12-09T22:19:23.774818+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Brian Steinberg",
-    "tags": [
-      "News",
-      "Javier Pons",
-      "Luis Fernandez",
-      "NBCUniversal Telemundo Enterprises",
-      "Telemundo"
-    ]
-  },
-  {
-    "id": "ce6fddb81b7852788ac8eb099fd00c4857716261460e788348ea752c6c24b7ae",
-    "title": "Luis Fernández To Retire As Chairman Of Telemundo Enterprises, Javier Pons Elevated To President",
-    "summary": "Luis Fernández will retire as chairman of Telemundo Enterprises by next summer, and Javier Pons will become president in January as part of the leadership transition. Cesar Conde, chairman of the NBCUniversal News Group, announced the changes in a memo to staffers on Wednesday. “Since returning to Telemundo as chairman in 2023, Luis has led […]",
-    "category": "politics",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/luis-fernandez-retires-telemundo-nbcuniversal-1237246011",
-    "published_at": "2026-12-09T21:05:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2021/11/telemundo-logo1.jpg",
-    "collection_timestamp": "2026-12-09T22:19:23.689332+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Ted Johnson",
-    "tags": [
-      "News",
-      "Politics",
-      "Cesar Conde",
-      "ElectionLine",
-      "Javier Pons",
-      "Luis Fernández",
-      "NBCUniversal",
-      "Telemundo"
-    ]
-  },
-  {
-    "id": "ce00ba8ac1cedff3b50748ec45a3609c9bd68fc14c44a5d5aecfd9c9208854d6",
-    "title": "Telemundo Shake Up: Javier Pons Named President With Luis Fernández Set to Retire Next Year",
-    "summary": "Fernández has led NBCUniversal's Spanish-language division for the past three years and will retire by next summer.",
-    "category": "politics",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/business/business-news/new-telemundo-president-javier-pons-luis-fernandez-retires-1236773146",
-    "published_at": "2026-12-09T21:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.720830+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Alex Weprin",
-    "tags": [
-      "Business",
-      "Business News",
-      "nbcuniversal",
-      "Telemundo"
-    ]
-  },
-  {
-    "id": "b6515d2564fb94b9812e54b6c0931b71619b25fb12f4686917336553b8bb8ed2",
-    "title": "From ‘Alf’ to Zucker, The 100 NBC Stars, Producers and Executives Who Made the Peacock Proud Throughout Its First Century",
-    "summary": "Over the course of its 100 years in radio, television and streaming, NBC was built by several separate but equally important groups: talent, producers and executives who created, starred in and transmitted the entertainment, news and sports we’ve all watched together. There have been thousands of important and influential figures who forged NBC over the […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/lists/nbc-100-biggest-stars-anniversary",
-    "published_at": "2026-12-09T21:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/NBC-100-Legends.jpg",
-    "collection_timestamp": "2026-12-09T22:19:23.775345+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Michael Schneider",
-    "tags": [
-      "News",
-      "NBC 100"
-    ]
-  },
-  {
-    "id": "3a0677f8d6b105063a282515ae59fd615b745585cd9e912991780d454f5992b6",
-    "title": "Fyre Festival to Return in 2027 Under New Leadership",
-    "summary": "A decade after it spectacularly crashed and burned, Fyre Festival is returning in 2027 under entirely new leadership. The festival announcement nearly coincides with the day the original Fyre was announced on December 12, 2016, by businessman Billy McFarland, who promised a luxury event in the Bahamas with performances from Blink-182, Major Lazer and Tyga, […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/music/news/fyre-festival-return-in-2027-under-new-leadership-1236970240",
-    "published_at": "2026-12-09T21:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-10.25.57-AM-e1796840806235.png",
-    "collection_timestamp": "2026-12-09T22:19:23.775735+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Steven J. Horowitz",
-    "tags": [
-      "News",
-      "Fyre Festival"
-    ]
-  },
-  {
-    "id": "d0a192c763df018c18720669a6da9ef6aa19cec3a9e011c1f93eb883f70bf6b3",
-    "title": "All cooking recipes and skill upgrades in Pokémon Pokopia",
-    "summary": "If you want to power-up your skills in Pokopia, you'll need to cook and eat some special food. Here's a list of all the recipes we've discovered.",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/pokemon-pokopia-cooking-recipes-skill-upgrades-ingredients",
-    "published_at": "2026-12-09T20:59:59+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/obs64_2026-08-06_11-22-55.jpg",
-    "collection_timestamp": "2026-12-09T22:19:23.759791+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Julia Lee",
-    "tags": [
-      "Guides",
-      "Pokemon Pokopia"
-    ]
-  },
-  {
-    "id": "561ffb9bc01d2089d3e2cced092bb980d567dda983e3e466a087bd2f5e57a448",
-    "title": "Dazzling Decorations Habitat Dex list for Pokémon Pokopia DLC",
-    "summary": "In this guide, you find all the Pokémon Pokopia Dazzling Decorations DLC habitat to complete the Habitat Dex and find the new Pokémon",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/pokemon-pokopia-dazzling-decorations-dlc-habitat-dex-list-requirements",
-    "published_at": "2026-12-09T20:37:34+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokopia_guide_dazzlingdecorationshabitats_lead.jpg",
-    "collection_timestamp": "2026-12-09T22:19:23.760539+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Paulo Kawanishi",
-    "tags": [
-      "Guides",
-      "Pokemon Pokopia"
-    ]
-  },
-  {
-    "id": "c64f4df2abc46e82d7dcbdcb34c3913782221591af2b12cf117719b9e63f56f0",
-    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-    "summary": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-    "published_at": "2026-12-09T20:26:38+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.680691+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "a89decb666c6e2bc9445c13857d925e32701a167359406dc5d56c5e51afc599c",
-    "title": "What time does the Silksong Sea of Sorrow DLC release in your time zone?",
-    "summary": "Silksong's Sea of Sorrow release time is coming up fast. Here's when you can expect Sea of Sorrow to release in your time zone",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/silksong-sea-of-sorrow-dlc-release-time-est-pst",
-    "published_at": "2026-12-09T20:21:23+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/silksong-1.jpg",
-    "collection_timestamp": "2026-12-09T22:19:23.760973+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Josh Broadwell",
-    "tags": [
-      "Guides",
-      "Hollow Knight: Silksong"
     ]
   },
   {

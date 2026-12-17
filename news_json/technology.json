@@ -1,5 +1,39 @@
 [
   {
+    "id": "2fad2b5bb949f238921e93ff9565ad717e71885dd6993b1e9efe1dc8d149c1c6",
+    "title": "Charlamagne Tha God Talks AI, Midterm Politics and Trump, Media Consolidation and the Death of Monoculture: ‘All That Infrastructure Means Nothing if You Don’t Have the Creators’",
+    "summary": "Charlamagne Tha God has a 360-degree perspective on the year in media as a multihyphenate who works in front of and behind the microphone and is running a growing portfolio of media and consumer businesses. On the latest episode of Variety’s “Strictly Business” podcast, the “Breakfast Club” host weighs in on everything from AI to […]",
+    "category": "technology",
+    "source": "Variety",
+    "url": "https://variety.com/2026/biz/news/charlamagne-tha-god-ai-trump-druski-kai-cenat-strictly-1236978343",
+    "published_at": "2026-12-17T22:03:30+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/CTG-Headshot-e1797544059968.jpeg",
+    "collection_timestamp": "2026-12-17T23:48:52.648436+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Cynthia Littleton",
+    "tags": [
+      "News",
+      "Charlamagna Tha God",
+      "Strictly Business"
+    ]
+  },
+  {
+    "id": "385b108a79855d2f00bdd388cced7d7983fb31c9670575001f6edf4f873339d1",
+    "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "summary": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+    "published_at": "2026-12-17T21:40:31+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-17T23:48:52.523116+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "b36acc4a1325db196688319b0a3acd2d152b392e17714123e84a34762fb34d6a",
     "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
     "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
@@ -65,6 +99,29 @@
       "commute bike",
       "e-bike",
       "gazelle"
+    ]
+  },
+  {
+    "id": "d0838b14f7dc5ea68fed037ab656ffe359a28d28fb0280909cffe93e8c12bd29",
+    "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+    "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+    "published_at": "2026-12-17T17:00:03-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-17T23:48:52.639018+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Stevie Bonifield",
+    "tags": [
+      "Gadgets",
+      "Google",
+      "Laptops",
+      "Linux",
+      "News",
+      "Tech"
     ]
   },
   {
@@ -2725,93 +2782,5 @@
       "Taskbar search",
       "windows 11"
     ]
-  },
-  {
-    "id": "f779ee4ba247810f00156cdaadbca207e7474d75f898a6f75b672ea0e7bb6fbd",
-    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-    "published_at": "2026-12-09T21:38:39+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.678690+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "be0c996596040e50ab18badfdea945fe4d6bb177367a071ba6d4e4f0b4902e9b",
-    "title": "Adele Lim Tapped To Direct New Rom-Com ‘Unbridaled’ In Development At Apple",
-    "summary": "EXCLUSIVE: Apple Original Films is in early development on the new rom-com film Unbridaled, an English-language remake of the 2017 French comedy feature Jour J, sources close to production tell Deadline. Cat Vasko is developing the script, and Adele Lim (Crazy Rich Asians) is eyeing the director role. Lim produces through her and Naia Cucukov […]",
-    "category": "technology",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/adele-lim-direct-unbridaled-film-apple-1237244441",
-    "published_at": "2026-12-09T21:30:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/adele-lim.jpg",
-    "collection_timestamp": "2026-12-09T22:19:23.687634+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Rosy Cordero",
-    "tags": [
-      "News",
-      "100 Tigers",
-      "Adele Lim",
-      "Apple",
-      "Unbridaled"
-    ]
-  },
-  {
-    "id": "0dbd4e104ed11aa05c91726bcc2a24bb9030dc1bc43fe9b60833aef1afc10140",
-    "title": "AI chip export controls added to defense bill with days before possible shutdown",
-    "summary": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
-    "published_at": "2026-12-09T21:01:06+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.679764+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "d5b7edf3f64f3bb0e51f83c24cefa86939aac73a7849b4a354bd1162eac64ced",
-    "title": "Google will spin up quantum computer at MIT in 2028",
-    "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028",
-    "published_at": "2026-12-09T20:36:12+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Google-MIT-quantum-computer-1152x648.png",
-    "collection_timestamp": "2026-12-09T22:19:23.776237+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Ryan Whitwam",
-    "tags": [
-      "Google",
-      "Science",
-      "Tech",
-      "google",
-      "MIT",
-      "quantum computing",
-      "science"
-    ]
-  },
-  {
-    "id": "22138000b5efde999893cabc7e4134e6a41abf95193ae537784104ca2d886276",
-    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-    "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-    "published_at": "2026-12-09T19:38:02+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T22:19:23.682634+00:00",
-    "thin": false,
-    "classification_version": 2
   }
 ]
