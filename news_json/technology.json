@@ -1,5 +1,106 @@
 [
   {
+    "id": "748952eeaef047d1e6e5c9399acb5913a58f3daccde3a267f14ba83a037ff005",
+    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+    "published_at": "2026-12-17T13:51:23+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108374084-1791384600910-gettyimages-2084953035-2024-3-144.jpeg?v=1791384615&w=1920&h=1080",
+    "collection_timestamp": "2026-12-17T14:10:33.342854+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "c2fee95d87f91a1a626b8f06aa27e5293d5ea06466f635b98e0f3a45e7e77978",
+    "title": "Nearly half of the people in the EU use generative AI",
+    "summary": "In 2026, 47.9% of people aged 16-74 in the EU used generative artificial intelligence (AI) tools, indicating a jump from the 32.7% registered in 2025. Most people used them for personal purposes (41.0%), while 22.6% used them for work and 11.6% for formal education. This information comes from da...",
+    "category": "technology",
+    "source": "Eurostat News",
+    "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261217-3",
+    "published_at": "2026-12-17T10:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-17T14:10:33.350186+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "europe",
+    "image_policy": "none",
+    "author": "Eurostat http://ec.europa.eu/eurostat"
+  },
+  {
+    "id": "c66d06efa8f3a3a0f309ca55b48f87b8538063b617a996da5d7bc2e84a29dff0",
+    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "published_at": "2026-12-17T08:30:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-17T14:10:33.370903+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Mia Sato",
+    "tags": [
+      "AI",
+      "Business",
+      "Meta",
+      "Online Shopping",
+      "OpenAI",
+      "Policy",
+      "Report",
+      "Tech"
+    ]
+  },
+  {
+    "id": "646986fa5b3429882f0321921c8e2397d06d15da2fdab4d55c5aec6fcd864cd1",
+    "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+    "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+    "published_at": "2026-12-17T08:07:21-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-17T14:10:33.371424+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jess Weatherbed",
+    "tags": [
+      "Creators",
+      "Law",
+      "News",
+      "Policy",
+      "Politics",
+      "Regulation",
+      "Tech",
+      "TikTok"
+    ]
+  },
+  {
+    "id": "6577022185f062dd54b04de6e3b3bb9c4fa1ad37b5c9b2d80757b599e4c0d8e9",
+    "title": "Google is limiting Search results for users who aren’t signed in",
+    "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. The restrictions are seemingly based on […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+    "published_at": "2026-12-17T06:26:21-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-17T14:10:33.372671+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jess Weatherbed",
+    "tags": [
+      "Google",
+      "News",
+      "Tech"
+    ]
+  },
+  {
     "id": "a189a69544b5a138863bbd1d1ed70ae91b53eb628c8b096ff2bdf863ab84ff9d",
     "title": "Clark Gable Set For His First Screen Role In 65 Years — Well, The AI Version Of Him",
     "summary": "Purists peeved by a colorized Casablanca might have a new bêtte noire: An AI regenerated Clark Gable. According to Entertainment Weekly, Microdrama platform Shortical is working on a series “starring” the Gone with the Wind great titled The King of Hollywood. An AI Bettie Page will co-star. The microdrama episodes feature Gable as Nick, a […]",
@@ -2714,56 +2815,6 @@
       "microsoft",
       "microsoft 365",
       "Outlook"
-    ]
-  },
-  {
-    "id": "988498c0acf9e017bfb4d3575e95a85777eeb789a599c14a95079162e6dc93ae",
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-    "published_at": "2026-12-08T21:54:50+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108547467-1794318020438-gettyimages-2303986706-AFP_D6ZD2KE.jpeg?v=1796748628&w=1920&h=1080",
-    "collection_timestamp": "2026-12-08T22:18:57.189403+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "caf8b84466b78ac71f88c8680974a6ad6ac77775a9dc0e6fe41e21675912184c",
-    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-    "published_at": "2026-12-08T19:52:12+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-08T22:18:57.190205+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "ce4ea1ae49e88694c8d7f6f05bdc20f2a443fe82f71e150c01da0bd921ecc0c6",
-    "title": "New York Times Sues Elon Musk’s SpaceX Over Grok AI, Alleging Copyright Infringement",
-    "summary": "The New York Times Company sued the AI division of Elon Musk’s SpaceX, alleging the unit’s Grok AI chatbot infringed upon its copyright by pilfering scores of its news stories to train the model and then reproduce such work to users. In a 41-page complaint, filed Monday in the U.S. District Court in the Northern […]",
-    "category": "technology",
-    "source": "Variety",
-    "url": "https://variety.com/2026/digital/news/new-york-times-sues-elon-musk-spacex-grok-ai-1236968962",
-    "published_at": "2026-12-08T18:39:25+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/11/P115WQQ6.jpg",
-    "collection_timestamp": "2026-12-08T22:18:57.298327+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Corbin Bolies",
-    "tags": [
-      "News",
-      "Elon Musk",
-      "Grok",
-      "SpaceX",
-      "The New York Times"
     ]
   }
 ]
