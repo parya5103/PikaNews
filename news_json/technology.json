@@ -1,5 +1,70 @@
 [
   {
+    "id": "7641497094fa3ee382b72079bfa5374376ecf3cebc4ea83f67824c25ba1bda6e",
+    "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+    "summary": "Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+    "published_at": "2026-12-17T02:09:37+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108241113-1765539884437-gettyimages-2250716809-vcg111608459171.jpeg?v=1765539957&w=1920&h=1080",
+    "collection_timestamp": "2026-12-17T02:13:25.606864+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "04b0995283fa281ee7d1e480f490209fdc946bb2dc9a8b233163fd1cf637959b",
+    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+    "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+    "published_at": "2026-12-17T01:34:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108550377-1794507899960-gettyimages-2297605826-kbd14163_5adpm0ir.jpeg?v=1794507941&w=1920&h=1080",
+    "collection_timestamp": "2026-12-17T02:13:25.606256+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "b88eae61d57d6fdb5790aa4ec4366f53fefdd745c551d03a3cce2e13836c3578",
+    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+    "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+    "published_at": "2026-12-17T01:22:57+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/106682664-1598633439397-gettyimages-697897004-AFP_PQ15Z.jpeg?v=1756504778&w=1920&h=1080",
+    "collection_timestamp": "2026-12-17T02:13:25.605647+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "ea1af9032ee24e646e33672dee9caa4c70c663693f85d85382eb1ef1347a4321",
+    "title": "Five Things to Know About the States’ Lawsuit Against the AI Giants",
+    "summary": "What it can stop, what it can’t.",
+    "category": "technology",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/business/digital/states-sue-ag-ai-companies-why-1236778944",
+    "published_at": "2026-12-17T00:18:08+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/openailogo.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-17T02:13:25.620736+00:00",
+    "thin": true,
+    "classification_version": 2,
+    "author": "Steven Zeitchik",
+    "tags": [
+      "Business",
+      "Digital",
+      "anthropic",
+      "Google",
+      "Meta",
+      "OpenAI"
+    ]
+  },
+  {
     "id": "ed6a38974c3fa22d22cf5346631d695c00c24810645fc94fb388037c6bcdf973",
     "title": "Apple announces $8.5 billion deal with Micron for memory",
     "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
@@ -2815,117 +2880,6 @@
       "Policy",
       "Politics",
       "Tech"
-    ]
-  },
-  {
-    "id": "41a96676756c9cc65d190e82a6e58087eedb65bbfbfad07657ac368b5c279d0e",
-    "title": "Unistellar Envision review: Smart binoculars at a stupid price",
-    "summary": "These have a few neat tricks, but none are worth the price of admission.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price",
-    "published_at": "2026-12-08T14:12:55+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Envision-header-1152x648.jpg",
-    "collection_timestamp": "2026-12-08T22:18:57.300386+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Tim Stevens",
-    "tags": [
-      "Reviews",
-      "Tech",
-      "ar",
-      "augmented reality",
-      "Binoculars",
-      "reviews",
-      "stargazing",
-      "Unistellar Envision binoculars"
-    ]
-  },
-  {
-    "id": "92c0ab2234e25118367475b4f06804a21045216d7c944d09fc551ab891af4380",
-    "title": "A data center trade group set new standards for companies",
-    "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-    "published_at": "2026-12-08T13:46:52-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-08T22:18:57.291110+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Justine Calma",
-    "tags": [
-      "Energy",
-      "Environment",
-      "News",
-      "Science"
-    ]
-  },
-  {
-    "id": "19a4b8687b8f7e130ea055e1ad10c8ec95670f766051f39f7d0dc7d6bbade184",
-    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-    "published_at": "2026-12-08T13:21:20-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-08T22:18:57.291829+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Lauren Feiner",
-    "tags": [
-      "AI",
-      "Microsoft",
-      "Policy",
-      "Politics",
-      "Report",
-      "Tech"
-    ]
-  },
-  {
-    "id": "a6521a0961cdcd6094a48d02e358cb9581464016cd3eeeb572a581790c7693ea",
-    "title": "Canva’s new AI agent can design across its entire platform",
-    "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-    "published_at": "2026-12-08T13:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-08T22:18:57.293129+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Emma Roth",
-    "tags": [
-      "AI",
-      "Apps",
-      "Creators",
-      "News",
-      "Tech"
-    ]
-  },
-  {
-    "id": "22506585f42c3fde554487e495edbbe6b5f5f1d1bb65424afa12c08cb2c7e95e",
-    "title": "Marvel Studios Boss Officially Comments on the Use of AI in MCU Films",
-    "summary": "In the build up to Avengers: Doomsday, producer Kevin Feige says that Marvel hasn't used AI in its movies to date.",
-    "category": "technology",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/kevin-feige-marvel-films-ai-use",
-    "published_at": "2026-12-08T10:41:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/avengers-in-doomsday-group-shot.jpg",
-    "collection_timestamp": "2026-12-08T10:47:32.621169+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Ryan Lambie",
-    "tags": [
-      "News",
-      "Marvel",
-      "Avengers: Doomsday"
     ]
   },
   {

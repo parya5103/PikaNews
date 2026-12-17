@@ -791,6 +791,15 @@
       "source": "Filmfare",
       "url": "https://www.filmfare.com/news/web-series/is-zeenat-aman-joining-pitch-to-get-rich-season-2-as-a-judge-87193.html",
       "article_id": "4bb0b7b09bdb9b5ff1b1da01e58e0db9773ee629ea9ddee0072c548acecd6842"
+    },
+    "67225003db084dd6800a83bc807d9e677bf04ea56c919a5becfaf0b5e24d2447": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-17T02:13:19.994861+00:00",
+      "title": "Tiger Shroff Returns To Set After Juhu Firing Scare, Wraps Pune Shoot With Janhvi Kapoor",
+      "source": "Filmfare",
+      "url": "https://www.filmfare.com/news/bollywood/tiger-shroff-returns-to-set-after-juhu-firing-scare-wraps-pune-shoot-with-janhvi-kapoor-87196.html",
+      "article_id": "67225003db084dd6800a83bc807d9e677bf04ea56c919a5becfaf0b5e24d2447"
     }
   }
 }
