@@ -35,14 +35,14 @@
 <div id="search-modal" class="modal search-modal"><div class="modal-overlay" onclick="closeSearch()"></div><div class="modal-content"><form id="search-form" class="search-form" onsubmit="performSearch(event)"><input type="text" id="search-input" class="search-input" placeholder="Search news..." autocomplete="off"><button type="submit" class="search-submit"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button></form><div id="search-results" class="search-results"></div></div></div>
 <div id="bookmarks-modal" class="modal bookmarks-modal"><div class="modal-overlay" onclick="closeBookmarks()"></div><div class="modal-content"><div class="modal-header"><h2>Bookmarked Articles</h2><button onclick="closeBookmarks()" class="modal-close">&times;</button></div><div id="bookmarks-list" class="bookmarks-list"></div></div></div>
 <main class="main-content"><section class="page-header"><div class="container"><h1 class="page-title">Privacy Policy</h1></div></section><section class="static-page-content"><div class="container"><div class="static-page-card">
-<p class="policy-meta">PikaNews is a digital platform by GoGo Company. This policy explains what data the platform collects and how it is used. Last updated: November 2026.</p>
+<p class="policy-meta">PikaNews is a digital platform by GoGo Company. This policy explains what data the platform collects and how it is used. Last updated: 17 December 2026.</p>
 <p>At PikaNews, we respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and disclose information when you use our service.</p>
 <h2>Information We Collect</h2>
 <ul>
-<li><strong>Personal Information:</strong> We do not collect any personal information such as your name, email address, or phone number unless you voluntarily provide it to us through our contact page. Our newsletter is not live; any subscription form shown clearly states that nothing is stored.</li>
+<li><strong>Personal Information:</strong> We do not collect any personal information such as your name, email address, or phone number unless you voluntarily provide it to us through our contact page. PikaNews does not currently offer email newsletter subscriptions; readers can use the RSS feed instead.</li>
 <li><strong>Usage Data:</strong> Our static hosting provider may collect non-personal information about your device and usage patterns, such as your IP address, browser type, and pages visited, as part of standard web serving.</li>
-<li><strong>Local Preferences:</strong> We use your browser's local storage to save preferences such as theme selection and bookmarked articles. This data stays on your device and is not sent to our servers.</li>
-<li><strong>Cookies:</strong> We use cookies and similar technologies, including for advertising as described below.</li>
+<li><strong>Local Preferences:</strong> We use browser local storage for theme selection, bookmarked articles, selected topics and notification onboarding state. These display preferences stay on your device. If you explicitly enable browser notifications, the FCM push token and device-registration details are also stored locally and sent to GoGo Central as described below.</li>
+<li><strong>Cookies and similar technologies:</strong> PikaNews does not currently set advertising cookies or use a first-party analytics cookie. If you enable browser notifications, your browser and Firebase may store the identifiers and data needed to maintain the push subscription.</li>
 </ul>
 <h2>How We Use Your Information</h2>
 <p>We use the information we collect for the following purposes:</p>
@@ -50,21 +50,18 @@
 <li>To provide and maintain our service</li>
 <li>To improve and personalize your experience</li>
 <li>To respond to your inquiries and provide customer support</li>
-<li>To display advertising that keeps the service free to use</li>
+<li>To provide optional browser notifications when you explicitly enable them</li>
 </ul>
 <h2>Advertising and Third-Party Cookies</h2>
-<p>PikaNews is free because it displays advertising. We use Google AdSense. Google, as a third-party vendor, uses cookies to serve ads on this site. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet.</p>
-<ul>
-<li>You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.</li>
-<li>For visitors from the European Economic Area, the United Kingdom or Switzerland, personalized advertising cookies are only used where a Google-certified Consent Management Platform has obtained your consent. Until a certified CMP is configured and verified on PikaNews, we request no ads at all for those regions.</li>
-<li>More details about how Google uses data when you use our partners' sites or apps are available at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's partner-sites policy page</a>.</li>
-<li>Our ads.txt file, listing the authorized ad seller for this site, is published at <a href="https://gogocompany.in/ads.txt" target="_blank" rel="noopener noreferrer">https://gogocompany.in/ads.txt</a>.</li>
-<li>Ad placements are clearly labelled "Advertisement" and are never placed inside navigation or disguised as news.</li>
-</ul>
+<p>PikaNews does not currently load Google AdSense or another advertising network and does not request or display ads. The domain-level <a href="https://gogocompany.in/ads.txt" target="_blank" rel="noopener noreferrer">ads.txt file</a> identifies authorized sellers for the GoGo Company domain; its presence does not mean that PikaNews currently serves ads. If advertising is enabled on PikaNews in the future, this policy will be updated first, placements will be clearly labelled and separated from news content, and applicable consent requirements will be implemented before ad requests begin.</p>
+<p>For general information about Google's data practices, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's partner-sites policy page</a>.</p>
+<h2>Optional Browser Notifications</h2>
+<p>Browser notifications are optional and are off unless you choose <strong>Enable notifications</strong> and grant permission in your browser. Only after that action does PikaNews load the Firebase Messaging SDK, register its scoped background service worker and request a Firebase Cloud Messaging (FCM) push token. To register the device, PikaNews sends the app identifier, FCM token and browser user-agent to the GoGo Central notification service. It also sends your notification preference (enabled or disabled). A Firebase anonymous authentication session is used to authorize these requests; no GoGo Account is required.</p>
+<p>The FCM token and device registration are stored in your browser and by the notification service so messages can be delivered to this device. You can turn notifications off using the PikaNews notification controls; this asks the service to disable preferences and remove the device registration/token. You can also revoke notification permission and clear site data in your browser settings. The service worker is registered only after explicit opt-in and does not intercept normal page requests.</p>
 <h2>Aggregated News Content</h2>
 <p>PikaNews collects headlines, short excerpts and links from third-party news publishers via their public RSS feeds. We do not collect personal data about you from those publishers. Full reports remain on the publishers' own websites, which have their own privacy policies.</p>
 <h2>Information Sharing</h2>
-<p>We do not sell, trade, or otherwise transfer your personal information to third parties, except to the advertising and hosting providers described above acting under their own policies.</p>
+<p>We do not sell, trade, or otherwise transfer your personal information to third parties, except to the hosting, Firebase Cloud Messaging and GoGo Central notification providers described above, where needed to provide the service.</p>
 <h2>Third-Party Links</h2>
 <p>Our service contains links to third-party websites, including original news publishers. We are not responsible for the privacy practices or content of those websites.</p>
 <h2>Data Security</h2>
