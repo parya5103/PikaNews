@@ -1,5 +1,70 @@
 [
   {
+    "id": "f474e0b5f4c02d9e909f1c089c227d74e4885c0fcb4a65760d1fd9a8fd97250f",
+    "title": "Resonator Awards to Honor Raye, Brandi Carlile, MUNA",
+    "summary": "The annual event from We Are Moving The Needle will take place at the beginning of Grammy Week on February 2nd at the Hollywood Palladium.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/music/music-industry-news/resonator-awards-will-honor-raye-brandi-carlile-muna-1236779271",
+    "published_at": "2026-12-17T15:13:19+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2222656793.jpg?crop=0px%2C91px%2C5467px%2C3062px&resize=1440%2C810",
+    "collection_timestamp": "2026-12-17T15:45:28.359993+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ethan Millman",
+    "tags": [
+      "Music",
+      "Music Industry News",
+      "Brandi Carlile",
+      "Raye"
+    ]
+  },
+  {
+    "id": "fc7bd0cb9eddcbc9f4d1c6783191958d9c9d82dab5bda68851dad427fea22a1b",
+    "title": "‘Harry Potter’: A Reporter’s Diary From an Epic Set Visit (That Had Journalists Visibly Emotional)",
+    "summary": "A tour of the Leavesden lot, where a team of 4,000 has built a walk-in wizarding world, reveals a level of detail the cameras will likely never capture.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-set-visit-hbo-tv-series-1236778143",
+    "published_at": "2026-12-17T14:30:43+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FotoJet-2026-12-16T115900.565.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-17T15:45:28.360783+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Lily Ford",
+    "tags": [
+      "TV",
+      "TV Features",
+      "Harry Potter",
+      "hbo",
+      "international",
+      "united kingdom"
+    ]
+  },
+  {
+    "id": "ba887a80ac32d5e27e70c2853010df75eb5e037880578dfed627c50c7fc89e80",
+    "title": "TikTok Hit With Record $2.2 Billion EU Fine Over Addictive Features, Vows to Appeal",
+    "summary": "TikTok has been hit with a record €1.91 billion ($2.2 billion) fine by the European Commission and ordered to scrap some of its key features, including infinite scrolling. The fine is the largest handed down to date under the EU’s Digital Services Act (DSA), which regulates major online platforms. The Commission found that the Chinese-owned […]",
+    "category": "hollywood",
+    "source": "Variety",
+    "url": "https://variety.com/2026/digital/global/tiktok-record-2-2-billion-eu-fine-addictive-features-1236977859",
+    "published_at": "2026-12-17T14:23:46+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/signification-logo-tik-tok-1.webp",
+    "collection_timestamp": "2026-12-17T15:45:28.374935+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Elsa Keslassy",
+    "tags": [
+      "Global",
+      "News",
+      "European Commission",
+      "TikTok"
+    ]
+  },
+  {
     "id": "2270ed650c17fd098b5b220b4df0654d862192a60b54ef356519b8d309cb6715",
     "title": "THR’s Directors Roundtable: Curry Barker, Denis Villeneuve and Olivia Wilde on Bond, Battles and Popcorn Buckets",
     "summary": "The filmmakers of six standout 2026 films — including Martin McDonagh, Christopher Miller and Javier Calvo — discuss their humble starts, secrets to directing actors and their One Wish Willow dreams",
@@ -1934,122 +1999,6 @@
       "Technicolor",
       "The Hurt Locker",
       "Titanic"
-    ]
-  },
-  {
-    "id": "e019becff1bb1996854547b38eae49bfa76128fa8d42b7707323d86b95082e57",
-    "title": "Taylor Swift Makes Surprise Appearance at Academy Women’s Luncheon Presented by Chanel",
-    "summary": "The superstar singer mingled with guests like Jessica Alba, Rita Wilson and Leslie Mann while spending time with the Academy's Gold Fellowship recipients on a sunny Tuesday in Los Angeles.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552",
-    "published_at": "2026-12-09T03:29:23+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T07:04:02.572744+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Chris Gardner",
-    "tags": [
-      "Movie News",
-      "Movies",
-      "Chanel",
-      "Leslie Mann",
-      "Maggie Gyllenhaal",
-      "Rita Wilson",
-      "Taylor Swift"
-    ]
-  },
-  {
-    "id": "1b1d5e5b2f4d4a87ac46e9cc57e0eed956b72f2a27c9559fb67153f10b8c54c2",
-    "title": "‘Scream 8’ Moving Forward With Star Isabel May and Directors Vanessa and Joseph Winter",
-    "summary": "Spyglasses's most recent entry grossed $207 million globally.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/scream-8-moving-forward-with-star-isabel-may-1236772490",
-    "published_at": "2026-12-09T00:34:06+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T07:04:02.573563+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Aaron Couch",
-    "tags": [
-      "Movie News",
-      "Movies",
-      "Isabel May",
-      "Scream 8"
-    ]
-  },
-  {
-    "id": "b25ec87e249f349134809bd9aa8dc65d65298c57c80494458d736b7260f03bf3",
-    "title": "‘Scream 8’: Isabel May Is Coming Back; Vanessa & Joseph Winter Directing With Guy Busick Writing",
-    "summary": "Isabel May will reprise her role as Sidney Prescott’s daughter in Spyglass/Paramount’s Scream 8 which has V/H/S/99 filmmakers Vanessa and Joseph Winter helming off a draft by Scream vet Guy Busick. What hasn’t Busick written? His credits include the Ready or Not franchise, the 2022 Scream reboot, Scream & and Final Destination: Bloodlines. He’s working […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/scream-8-isabel-may-returns-1237244976",
-    "published_at": "2026-12-09T00:20:46+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/11/GF2_1479.jpg",
-    "collection_timestamp": "2026-12-09T07:04:02.567989+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Anthony D'Alessandro",
-    "tags": [
-      "News",
-      "Guy Busick",
-      "Isabel May",
-      "Vanessa and Joseph Winter"
-    ]
-  },
-  {
-    "id": "78df1b555c53da376bc9a0da4a2025083277003916f21b87ea42f74a658bff39",
-    "title": "‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial Goes To Jury; Faces Life Behind Bars If Found Guilty",
-    "summary": "Four and a half years after Eric Weinberg was arrested on multiple rape and sex crimes claims, the Scrubs producer’s sordid case has finally gone to the jury. With defense attorney Philip Cohen just wrapping up his closing argument today for his self-described “creep” client, the fate of the much accused Weinberg is now in […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/scrubs-producer-rape-trial-to-jury-1237244548",
-    "published_at": "2026-12-08T23:43:30+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2023/01/GettyImages-1341510578.jpg",
-    "collection_timestamp": "2026-12-09T07:04:02.568981+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Dominic Patten",
-    "tags": [
-      "Legal",
-      "News",
-      "Bill Lawrence",
-      "Californication",
-      "Crime",
-      "Danny Masterson",
-      "Eric Weinberg",
-      "Los Angeles County District Attorney",
-      "rape",
-      "Scrubs"
-    ]
-  },
-  {
-    "id": "386c414f149125bf2caa9661c24272d19e8ca881ebb900c6d5059b627771fd42",
-    "title": "Where to Watch 2026 Rock & Roll Hall of Fame Induction Ceremony Live Online",
-    "summary": "The three-hour televised special features performances and tributes honoring this year's Inductees: Phil Collins, Billy Idol, Oasis, Wu-Tang Clan, Iron Maiden, Celia Cruz, Rick Rubin and more.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-rock-and-roll-hall-of-fame-induction-ceremony-free-2026-1236772305",
-    "published_at": "2026-12-08T23:08:30+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T07:04:02.574912+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Erin Lassner",
-    "tags": [
-      "TV",
-      "TV News",
-      "how to watch",
-      "music",
-      "Rock & Roll Hall of Fame",
-      "Rock and Roll Hall of Fame"
     ]
   }
 ]

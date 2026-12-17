@@ -1,5 +1,77 @@
 [
   {
+    "id": "5c466169895e9ad437b6f052d0ffb64ba6b2dfb4e89086576743692482e781ea",
+    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+    "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+    "published_at": "2026-12-17T15:40:36+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108563855-1796320915302-gettyimages-669417408-CHARLES_SCHWAB_EARNS.jpeg?v=1796320929&w=1920&h=1080",
+    "collection_timestamp": "2026-12-17T15:45:28.343404+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "8236917cf29bd695f101906023a8230d3b51d086cb1b95bc5d273a87b3f6d0d0",
+    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+    "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "published_at": "2026-12-17T14:30:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/106875153-1619623289180-jpm.PNG?v=1619623342&w=1920&h=1080",
+    "collection_timestamp": "2026-12-17T15:45:28.344078+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "0965c33fdf8bce3c47e41cc7ee678f232960ecaa871b2046853bf5d835e85a67",
+    "title": "He Wrote ‘Artificial.’ He Thinks We’re Already Doomed.",
+    "summary": "When comedy writer Simon Rich first sounded the alarm about an AI apocalypse, everyone thought he was nuts. Now that the world is listening, he’s worried it may be too late.",
+    "category": "technology",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-features/simon-rich-interview-artificial-1236777324",
+    "published_at": "2026-12-17T14:30:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MS_SimonRich_220-SPLASH-2026.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-17T15:45:28.361468+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Lacey Rose",
+    "tags": [
+      "Movie Features",
+      "Movies",
+      "Artificial",
+      "Simon Rich"
+    ]
+  },
+  {
+    "id": "4d9fb7e65378b769806423238a03d670a6954c98306f0fe42530e1c3ed35a1dc",
+    "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+    "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+    "category": "technology",
+    "source": "Ars Technica Gadgets",
+    "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app",
+    "published_at": "2026-12-17T14:10:45+00:00",
+    "date_unverified": false,
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
+    "collection_timestamp": "2026-12-17T15:45:28.376586+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Nick Indge",
+    "tags": [
+      "Tech",
+      "benchmarks",
+      "ROG Ally",
+      "rust",
+      "XBox",
+      "xbox rog ally"
+    ]
+  },
+  {
     "id": "748952eeaef047d1e6e5c9399acb5913a58f3daccde3a267f14ba83a037ff005",
     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
     "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
@@ -12,6 +84,30 @@
     "collection_timestamp": "2026-12-17T14:10:33.342854+00:00",
     "thin": false,
     "classification_version": 2
+  },
+  {
+    "id": "3910b9249a49d3898924d782c5d6f6364bcd5cf0bba49627b2e2ad51582cbba5",
+    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "published_at": "2026-12-17T10:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-17T15:45:28.370324+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Nilay Patel",
+    "tags": [
+      "AI",
+      "Apps",
+      "Decoder",
+      "Podcasts",
+      "Privacy",
+      "Security",
+      "Tech"
+    ]
   },
   {
     "id": "c2fee95d87f91a1a626b8f06aa27e5293d5ea06466f635b98e0f3a45e7e77978",
@@ -2780,41 +2876,5 @@
     "collection_timestamp": "2026-12-09T07:04:02.561944+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "6fe035965283322587edcb15a7282056bfcf0cd2efaa98dcd05e23e09c7ed5ab",
-    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-    "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-    "published_at": "2026-12-09T02:19:47+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-09T07:04:02.561592+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "50ecdd4f9e2aacd94061e8af2391006ac9ca3a8add7b8e1d68751cd5bf135c16",
-    "title": "Outlook classic users will dodge a 2027 forced migration bullet",
-    "summary": "Microsoft hands migration control to IT administrators.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration",
-    "published_at": "2026-12-08T23:09:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png",
-    "collection_timestamp": "2026-12-09T07:04:02.589266+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Nick Indge",
-    "tags": [
-      "Tech",
-      "forced migration",
-      "microsoft",
-      "microsoft 365",
-      "Outlook"
-    ]
   }
 ]
