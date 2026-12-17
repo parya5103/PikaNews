@@ -890,6 +890,42 @@
       "source": "Reddit Popular",
       "url": "https://www.reddit.com/r/news/comments/1xy9enm/pentagon_fails_ninth_straight_audit",
       "article_id": "dbf3e8a0323a0dbe450b19f8978b6385bd561e18c33a12add5f8bf58dc51ae43"
+    },
+    "e7ce7972d31af44a14e2a1c1a75097d2d56460289e32ffc99ceba36e157b7fa8": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-17T20:28:29.702723+00:00",
+      "title": "Dark Clouds Loom Over Jr NTR's God of War As Actor Announces Film With Anil Ravipudi",
+      "source": "Filmfare",
+      "url": "https://www.filmfare.com/news/south/dark-clouds-loom-over-jr-ntrs-god-of-war-as-actor-announces-film-with-anil-ravipudi-87218.html",
+      "article_id": "e7ce7972d31af44a14e2a1c1a75097d2d56460289e32ffc99ceba36e157b7fa8"
+    },
+    "580b637bd4c980bcbca37193a453a1a9b72f821c6508992d6bdfaff0ff9b59d5": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-17T20:28:29.702725+00:00",
+      "title": "“Sign Me Up for The Villain” - Brad Pitt Reacts To Robert Pattinson Becoming The Next James Bond",
+      "source": "Filmfare",
+      "url": "https://www.filmfare.com/news/bollywood/sign-me-up-for-the-villain-brad-pitt-reacts-to-robert-pattinson-becoming-the-next-james-bond-87217.html",
+      "article_id": "580b637bd4c980bcbca37193a453a1a9b72f821c6508992d6bdfaff0ff9b59d5"
+    },
+    "e60b21f184c12e1532080c390ea7e99e534cc35a42fd0d3d8bbf2ba108bd1f46": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-17T20:28:29.702727+00:00",
+      "title": "Ramayana Box Office Collection: Ranbir Kapoor’s Epic Inches Towards Rs. 1500 Crores",
+      "source": "Filmfare",
+      "url": "https://www.filmfare.com/news/bollywood/ramayana-box-office-collection-ranbir-kapoors-epic-inches-towards-rs-1500-crores-87213.html",
+      "article_id": "e60b21f184c12e1532080c390ea7e99e534cc35a42fd0d3d8bbf2ba108bd1f46"
+    },
+    "1bd4d137fe4800f6d407ec6b42620cb585a5aced45929f56a66db978b483730d": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-17T20:28:29.702728+00:00",
+      "title": "Pushpa Makers Mythri Movie Makers Bag Telugu Theatrical Rights of Rajamouli's Varanasi",
+      "source": "Filmfare",
+      "url": "https://www.filmfare.com/news/south/pushpa-makers-mythri-movie-makers-bag-telugu-theatrical-rights-of-rajamoulis-varanasi-87215.html",
+      "article_id": "1bd4d137fe4800f6d407ec6b42620cb585a5aced45929f56a66db978b483730d"
     }
   }
 }
