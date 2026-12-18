@@ -1,5 +1,19 @@
 [
   {
+    "id": "83df3d2375e585a70282fd415cd7ac8084b476ab9a24ef31de60b0c1eecb8031",
+    "title": "How managers can coach their teams as AI changes the job",
+    "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+    "published_at": "2026-12-18T05:01:01+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-18T11:09:05.753365+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "2a9c850b8d766504d872f28e928c7a7798181fd79d0fa1b3eb258dadc38b1d11",
     "title": "Justin Timberlake Reveals He Was Sexually Abused as a Toddler",
     "summary": "In his Apple TV docuseries, 'Timberlake,' his mother and his father revisit the church daycare case that, as he puts it, \"sent a shock wave through our family.\"",
@@ -2739,90 +2753,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-10T10:44:06.442276+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "eac98df9b9bbca7a44551729c645a8b5102fc54d733343d31bcd22fd3a5102d1",
-    "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-    "summary": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
-    "published_at": "2026-12-10T06:34:35+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-10T10:44:06.442737+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "5c80943317ee9ada883bb6c49da31e9fb6c7dcf659bbee96ea4b04d96287e0c6",
-    "title": "TSMC’s November sales jump as AI chip demand stays strong",
-    "summary": "TSMC's November sales jump as global demand for AI chips remains strong.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-    "published_at": "2026-12-10T05:56:26+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-10T10:44:06.442072+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "c0ff3b8257ddcb3ea26e5664439c27e26cf77a7bbeaaf1c43884959e859a1542",
-    "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-    "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-    "published_at": "2026-12-10T05:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25728971/STK083_NVIDIA_2_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-10T10:44:06.478421+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Tom Warren",
-    "tags": [
-      "Gaming",
-      "News",
-      "Nvidia",
-      "PC Gaming",
-      "Tech"
-    ]
-  },
-  {
-    "id": "2b4627e6379a07cd67865e093855451c40081ac1c9d2fe4957da8482e626a63c",
-    "title": "Kodak Brings Back Microfilm As AI Scrambles Cybersecurity",
-    "summary": "Everything old is new again, and low-fi may be the name of the game for next year.",
-    "category": "technology",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/business/business-news/kodak-microfilm-ai-cybersecurity-1236773488",
-    "published_at": "2026-12-10T01:05:49+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-10T10:44:06.454873+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Erik Hayden",
-    "tags": [
-      "Business",
-      "Business News",
-      "kodak"
-    ]
-  },
-  {
-    "id": "f78a6e0da53d19cd4004f33e8c3afddc18f9708370e0db8a415cfd5ca4aadc17",
-    "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-    "summary": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
-    "published_at": "2026-12-10T00:19:35+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-10T10:44:06.443654+00:00",
     "thin": false,
     "classification_version": 2
   }

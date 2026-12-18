@@ -92,28 +92,6 @@
     "classification_version": 2
   },
   {
-    "id": "ada3ff760d4ae15caf37b99215d8b94bc2b31100cbf8a9354b92cd70f9c39934",
-    "title": "A Wet Turnaround for the Four Corners",
-    "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-    "category": "climate",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
-    "published_at": "2026-12-10T05:01:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-10T10:44:06.456791+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Earth Observatory",
-      "GRACE (Gravity Recovery And Climate Experiment)",
-      "GRACE-FO (Gravity Recovery and Climate Experiment Follow-on)",
-      "Surface Water"
-    ]
-  },
-  {
     "id": "9b347aaf8c41cdb5b094b3c9e486bef9ca75823a6b198f75b00f7fa98253c611",
     "title": "Five ways NOAA research is making your life better—right now",
     "summary": "Benefits include improved wildfire forecasts, safer drinking water, better flood predictions, sea floor mapping, and healthier fisheries.",

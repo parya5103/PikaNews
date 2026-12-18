@@ -1,5 +1,19 @@
 [
   {
+    "id": "1045ad3484eb59b2ffce8d0e9f6267c0799ed19dbca3de4f49ab70655a85e591",
+    "title": "Arthur boys look to follow dad's footsteps to boxing summit",
+    "summary": "Alex Arthur's sons are looking to follow their father's footsteps by becoming world boxing champions.",
+    "category": "politics",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n9007zy2gjo",
+    "published_at": "2026-12-18T09:11:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc6b/live/a54b8ca0-fac1-11f1-ae35-e9a3296410f4.jpg",
+    "collection_timestamp": "2026-12-18T11:09:05.746967+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "ff5be272d582b02f22c5fbd17c34a2b13218ce354cd4331f20babf837348817a",
     "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
     "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
@@ -1141,34 +1155,6 @@
     "date_unverified": false,
     "image_url": "https://image.cnbcfm.com/api/v1/image/108562246-1796202272201-gettyimages-2307802889-ohv_7359_ehiitmkn.jpeg?v=1796205954&w=1920&h=1080",
     "collection_timestamp": "2026-12-10T10:44:06.440806+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "7fec4a4b3397fbde5022ce573fa80798b22e59515e6d3c737de25de6faceb080",
-    "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-    "summary": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-    "published_at": "2026-12-10T05:47:09+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-10T10:44:06.440426+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "c0915bcb6eba51fa478491096075bb3d87bf15149dee79432a9e071c0b80cec0",
-    "title": "Senate stumbles on funding proposal, as shutdown looms",
-    "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-    "published_at": "2026-12-10T00:08:43+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-10T10:44:06.443472+00:00",
     "thin": false,
     "classification_version": 2
   },

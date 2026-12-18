@@ -1,5 +1,53 @@
 [
   {
+    "id": "b519756e2d7c8e78e6f0e12050c6b8feac073d04333c428d3853d3912fae941f",
+    "title": "Perseverance Update: The Martian Graffiti Artist",
+    "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+    "published_at": "2026-12-18T06:12:30+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-18T11:09:05.809959+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
+    "id": "dfea3cc8db19c8811815e402ab36e7502eb9ceb7083d94dfb9be3c8e336a2e3e",
+    "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+    "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair",
+    "published_at": "2026-12-18T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-18T11:09:05.810248+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
+    "id": "b4700d573ef23159b6950260d88800b6d86c1e4d427e3c90c3537d2795944f21",
+    "title": "A Gold View of the Blue Planet",
+    "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+    "published_at": "2026-12-18T05:01:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-18T11:09:05.810459+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
     "id": "0718a91ac751d3abca6f82cef0521aaa115e840102992eda4a8e73e2b5b451e1",
     "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
     "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
@@ -1006,47 +1054,6 @@
       "Aeronautics Research Mission Directorate",
       "Hi-Rate Composite Aircraft Manufacturing",
       "Research and Technology Mission Directorate"
-    ]
-  },
-  {
-    "id": "d080c3f0adc327425064c3c3a6177c98ae4c599ee564a76f479723b4976fc034",
-    "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-    "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
-    "published_at": "2026-12-10T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-10T10:44:06.456502+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "APOD"
-    ]
-  },
-  {
-    "id": "ada3ff760d4ae15caf37b99215d8b94bc2b31100cbf8a9354b92cd70f9c39934",
-    "title": "A Wet Turnaround for the Four Corners",
-    "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-    "category": "climate",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
-    "published_at": "2026-12-10T05:01:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-10T10:44:06.456791+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Earth Observatory",
-      "GRACE (Gravity Recovery And Climate Experiment)",
-      "GRACE-FO (Gravity Recovery and Climate Experiment Follow-on)",
-      "Surface Water"
     ]
   },
   {
