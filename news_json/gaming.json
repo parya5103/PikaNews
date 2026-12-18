@@ -1,5 +1,26 @@
 [
   {
+    "id": "5a34f92388ddc8cdc7288c1b7f467b8895e4e2c192f16f64736aaaeaf97b8572",
+    "title": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
+    "summary": "The global competitive entertainment company Blast will host the Las Vegas Major, bringing three weeks of “Counter-Strike” to Las Vegas from Nov. 17 — Dec. 3, 2028. Blast says this competition will mark the largest esports event in North American history. “Counter-Strike” is a five-versus-five-player game where teams face off in an objective first-person shooter […]",
+    "category": "gaming",
+    "source": "Variety",
+    "url": "https://variety.com/2026/digital/news/blast-esports-event-las-vegas-2028-1236976074",
+    "published_at": "2026-12-18T03:30:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/Premier-Vegas-2028_SponsorStack02.jpg",
+    "collection_timestamp": "2026-12-18T05:02:17.171954+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Isabelle Farina",
+    "tags": [
+      "News",
+      "Blast",
+      "Counter-Strike",
+      "Las Vegas Major"
+    ]
+  },
+  {
     "id": "8d8d6c667b8a3e7419385ec08f1403e62faf777d2416cdb82e923ed49e65ecb5",
     "title": "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
     "summary": "For people who like good RPGs, saving money, and spending time with their favorite characters, deals don’t get much better than this.",
@@ -1762,25 +1783,6 @@
     "tags": [
       "No social",
       "Grand Theft Auto 6"
-    ]
-  },
-  {
-    "id": "0057fa9b5c0fe204f98e1f780a55eec1db27885878457d6746e368c4ec06e6a1",
-    "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
-    "summary": "Inscryption creator Daniel Mullins reveals new details on spiritual sequel Pony Island 2: Panda Circus at Day of the Devs.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027",
-    "published_at": "2026-12-09T23:20:41+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/baphomet_memory_3-1.png",
-    "collection_timestamp": "2026-12-10T10:44:06.473727+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Matt Patches",
-    "tags": [
-      "News",
-      "Pony Island 2: Panda Circus"
     ]
   }
 ]

@@ -28,6 +28,20 @@
     "classification_version": 2
   },
   {
+    "id": "84d6d840928b6ecafdeaf290333cdf30da07c9260a526f4a5de38647f49ab477",
+    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+    "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+    "published_at": "2026-12-17T19:58:18+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-18T05:02:17.066345+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "91a07c13af77031a33dd52bdaff45f352597a702d857ba06e675444f0eb44974",
     "title": "Nvidia options did something interesting during Lutnick's testimony",
     "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
@@ -1155,20 +1169,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-10T10:44:06.443472+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "8d71786c2c755abc56c7ad6ef7613cf218a9c6412ecf95fc2e233934388fe533",
-    "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
-    "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-    "published_at": "2026-12-09T22:01:47+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108221250-17622779972025-10-03t153344z_424829923_rc2f4hao0mgx_rtrmadp_0_usa-shutdown.jpeg?v=1796838833&w=1920&h=1080",
-    "collection_timestamp": "2026-12-09T22:19:23.681748+00:00",
     "thin": false,
     "classification_version": 2
   },
