@@ -926,6 +926,33 @@
       "source": "Filmfare",
       "url": "https://www.filmfare.com/news/south/pushpa-makers-mythri-movie-makers-bag-telugu-theatrical-rights-of-rajamoulis-varanasi-87215.html",
       "article_id": "1bd4d137fe4800f6d407ec6b42620cb585a5aced45929f56a66db978b483730d"
+    },
+    "222375879c31e2f65b6a277d32aed82f2e1851d805b7a748535fa15e0c7344a7": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-19T20:11:48.655012+00:00",
+      "title": "K Balachander Classics Restored for Screening at France's Festival Des 3 Continents",
+      "source": "Filmfare",
+      "url": "https://www.filmfare.com/news/south/k-balachander-classics-restored-for-screening-at-frances-festival-des-3-continents-87235.html",
+      "article_id": "222375879c31e2f65b6a277d32aed82f2e1851d805b7a748535fa15e0c7344a7"
+    },
+    "cec81a028fc43b0b6676293144bbad22f4f47e142dbf6dd1e678e7c4cd553f05": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-19T20:11:48.655016+00:00",
+      "title": "Salman Khan Turns Promo Meet Into Party, Gifts Luxury Watches To Maatrubhumi Team",
+      "source": "Filmfare",
+      "url": "https://www.filmfare.com/news/bollywood/salman-khan-turns-promo-meet-into-party-gifts-luxury-watches-to-maatrubhumi-team-87226.html",
+      "article_id": "cec81a028fc43b0b6676293144bbad22f4f47e142dbf6dd1e678e7c4cd553f05"
+    },
+    "cb235419370f8a480345844ca6a7fa7f6a8abdfc266bf6bba2869377a953a95b": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-19T20:11:48.655017+00:00",
+      "title": "Javed Akhtar Says \"essence of Ram Runs in Every Indian’s Blood\", Reveals Zoya Akhtar Liked Ramayana",
+      "source": "Filmfare",
+      "url": "https://www.filmfare.com/news/bollywood/javed-akhtar-says-essence-of-ram-runs-in-every-indians-blood-reveals-zoya-akhtar-liked-ramayana-87225.html",
+      "article_id": "cb235419370f8a480345844ca6a7fa7f6a8abdfc266bf6bba2869377a953a95b"
     }
   }
 }
