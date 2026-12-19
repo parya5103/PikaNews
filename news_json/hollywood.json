@@ -1,5 +1,49 @@
 [
   {
+    "id": "d5367e5d52b1dfe0fc6062fe6578e6cbdb3d01c8c1938766032e161e837d38aa",
+    "title": "The Perfect K-pop Songs for Your Christmas Playlist",
+    "summary": "From the Red Velvet and aespa collaboration “Beautiful Christmas” to Stray Kids’ instant classic “Christmas EveL,” these are the best K-pop songs to add to your holiday playlist.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/lists/kpop-music-playlist-bts-aespa-exo-red-velvet",
+    "published_at": "2026-12-19T22:41:04+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2305531687-e1797721630207.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-19T23:24:17.184356+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Nicole Fell",
+    "tags": [
+      "Music",
+      "Music News",
+      "international",
+      "K-Pop News",
+      "music"
+    ]
+  },
+  {
+    "id": "e3396c896e1c2d35b0fe8829d7fa49336faa03fc6c5edeeed47683f8f8527036",
+    "title": "Willie Geist Says Goodbye To Joe & Mika In Final ‘Morning Joe’ Segment: “Twenty Years Is Not A Job, It’s A Life”",
+    "summary": "Willie Geist said goodbye to Morning Joe yesterday in a segment that saw his MS NOW colleagues, including, of course, Joe Scarborough and Mika Brzezinski gathering for the send-off. “Everything good that’s happened in my life professionally started right her,” co-anchor Geist said at the end of the segment. “Thank you Joe, thank you, Mika. […]",
+    "category": "hollywood",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070",
+    "published_at": "2026-12-19T21:08:06+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2207751462.jpg",
+    "collection_timestamp": "2026-12-19T23:24:17.143695+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Greg Evans",
+    "tags": [
+      "News",
+      "Joe Scarborough",
+      "Mika Brzezinski",
+      "Morning Joe",
+      "Willie Geist"
+    ]
+  },
+  {
     "id": "a03331a72c6e93f7ae1c7e8294e9bab0ef574542bdfd4a99a4e87b2476c93980",
     "title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
     "summary": "Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he shot to stardom on “Saturday Night Live” in the early 1990s. “Holy cow, you look so young!” Barker says to Rock, 61, when the […]",
@@ -77,7 +121,7 @@
     "url": "https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385",
     "published_at": "2026-12-19T14:15:00+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/EDA1320_comp_DDO_v0109.1034-H-2026.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-19T20:11:54.745167+00:00",
     "thin": false,
     "classification_version": 2,
@@ -1957,29 +2001,6 @@
       "Awards",
       "News",
       "Game Awards"
-    ]
-  },
-  {
-    "id": "ac3797c2ab1f4cdec82f6f44274f486982310abf88b83ca03b92bf47b702d70c",
-    "title": "Milo Ventimiglia Remembers Hayden Panettiere’s “Beautiful Soul”: “She Was Magnetic”",
-    "summary": "The two starred on NBC's 'Heroes' from 2006 to 2010.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/tv/tv-news/milo-ventimiglia-hayden-panettieres-tribute-heroes-1236774567",
-    "published_at": "2026-12-11T03:29:32+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-75895492-e1796957146198.jpg?w=1440&h=810&crop=1",
-    "collection_timestamp": "2026-12-11T04:19:03.745967+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "McKinley Franklin",
-    "tags": [
-      "TV",
-      "TV News",
-      "Hayden Panettiere",
-      "Heroes",
-      "Milo Ventimiglia",
-      "NBC"
     ]
   }
 ]
