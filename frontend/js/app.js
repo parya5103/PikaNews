@@ -774,7 +774,9 @@ async function loadFeaturedNews() {
         const articles = await DataManager.loadLatestArticles(5);
         
         if (articles.length === 0) {
-            Utils.showEmpty(featuredNewsEl, 'No featured articles yet');
+            if (!featuredNewsEl.querySelector('.news-card')) {
+                Utils.showEmpty(featuredNewsEl, 'No featured articles yet');
+            }
             return;
         }
         
@@ -825,7 +827,9 @@ async function loadFeaturedNews() {
         
     } catch (error) {
         console.error('Error loading featured news:', error);
-        Utils.showError(featuredNewsEl, 'Failed to load featured news');
+        if (!featuredNewsEl.querySelector('.news-card')) {
+            Utils.showError(featuredNewsEl, 'Failed to load featured news');
+        }
     }
 }
 
@@ -904,7 +908,9 @@ async function loadTrendingNews() {
         const articles = await DataManager.loadTrendingArticles(12);
         
         if (articles.length === 0) {
-            Utils.showEmpty(trendingNewsEl, 'No trending articles yet');
+            if (!trendingNewsEl.querySelector('.news-card')) {
+                Utils.showEmpty(trendingNewsEl, 'No recent articles yet');
+            }
             return;
         }
         
@@ -955,7 +961,9 @@ async function loadTrendingNews() {
         
     } catch (error) {
         console.error('Error loading trending news:', error);
-        Utils.showError(trendingNewsEl, 'Failed to load trending news');
+        if (!trendingNewsEl.querySelector('.news-card')) {
+            Utils.showError(trendingNewsEl, 'Failed to load recent news');
+        }
     }
 }
 

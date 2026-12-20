@@ -503,8 +503,56 @@ def test_client_loader_preserves_static_story_fallbacks():
     frontend = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "frontend")
     with open(os.path.join(frontend, "js", "app.js"), "r", encoding="utf-8") as f:
         app_js = f.read()
+    assert "if (!featuredNewsEl.querySelector('.news-card'))" in app_js
     assert "if (!latestNewsEl.querySelector('.news-card'))" in app_js
+    assert "if (!trendingNewsEl.querySelector('.news-card'))" in app_js
     assert "if (!newsEl.querySelector('.news-card'))" in app_js
+
+
+def test_homepage_prerenders_attributed_story_fallbacks(tmp_path):
+    """The homepage must expose fresh source-attributed story cards before JS."""
+    from scripts.generate_article_pages import article_slug, write_homepage_fallback
+
+    articles = []
+    for index in range(3):
+        article = _article(
+            f"home-{index:04d}",
+            f"A Detailed Publisher Report About Technology Update {index}",
+            "The original publisher describes the announcement, its context and the practical details readers should know. " * 2,
+        )
+        article.update({
+            "category": "technology",
+            "source": f"Publisher {index}",
+            "url": f"https://publisher-{index}.example/story",
+            "published_at": f"2026-12-20T0{index}:00:00+00:00",
+        })
+        articles.append(article)
+
+    slugs = {article_slug(item["title"], item["id"]) for item in articles}
+    homepage = tmp_path / "index.html"
+    homepage.write_text(
+        '<main><h1>PikaNews</h1>'
+        '<div id="featured-news" class="news-carousel"><div class="loading-placeholder">Loading featured</div></div>'
+        '<div id="latest-news" class="news-grid"><div class="loading-placeholder">Loading latest</div></div>'
+        '<div id="trending-news" class="news-grid"><div class="loading-placeholder">Loading recent</div></div>'
+        '</main>',
+        encoding="utf-8",
+    )
+
+    updated = write_homepage_fallback(articles, slugs, frontend_dir=str(tmp_path))
+    html = homepage.read_text(encoding="utf-8")
+
+    assert updated == 1
+    assert "PikaNews" in html
+    assert "Loading featured" not in html
+    assert "Loading latest" not in html
+    assert "Loading recent" not in html
+    assert 'href="news/' + next(iter(slugs)) + '/"' in html or all(
+        'href="news/' + slug + '/"' in html for slug in slugs
+    )
+    assert "Publisher 0" in html
+    assert "A Detailed Publisher Report About Technology Update 0" in html
+    assert 'datetime="2026-12-20T00:00:00+00:00"' in html
 
 
 def test_homepage_has_clear_source_context_and_no_meta_keywords():
