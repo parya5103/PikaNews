@@ -1,5 +1,26 @@
 [
   {
+    "id": "ca9c00166c822a95706088d06601e93c8a4f2f96e0ff2914f824905eb89f217a",
+    "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+    "summary": "If you're a fan of video games about video games and have a strong tolerance for horror, this cult classic is well worth checking out.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club",
+    "published_at": "2026-12-20T19:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg",
+    "collection_timestamp": "2026-12-20T19:33:05.090609+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jen Glennon",
+    "tags": [
+      "What to Play",
+      "Doki Doki Literature Club!",
+      "Doki Doki Literature Club Plus!",
+      "xbox"
+    ]
+  },
+  {
     "id": "a649ed279dc222a95df85a3fb1b63da04977e347ac76ed948f55e5809409b992",
     "title": "Sony Just Gave Us the Best Christmas Present: No PS6",
     "summary": "PlayStation 6 is not launching in 2027 and Sony says next-gen isn't a priority. This is a relief",
@@ -1258,48 +1279,6 @@
     "tags": [
       "Gaming",
       "Steam"
-    ]
-  },
-  {
-    "id": "43c51e555c0641ecf9f2283b175f07d51f59af82ae1849e50fc36917fdf3236d",
-    "title": "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
-    "summary": "Palworld is free to play on Steam this weekend. Here’s how to claim it, what the game is about, and how your save carries over.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/palworld-free-weekend-steam-december-2026",
-    "published_at": "2026-12-11T21:06:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/panthalus.JPG",
-    "collection_timestamp": "2026-12-11T21:19:29.685795+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Sam Hill",
-    "tags": [
-      "Gaming",
-      "Palworld",
-      "Steam"
-    ]
-  },
-  {
-    "id": "a34bc6b2035092b76ad43f1f796c1bfba011aac70dec297731a521be4fd0760b",
-    "title": "The Best Computer and Desktop Speakers, Tested",
-    "summary": "From gaming to WFH, great desktop speakers are the upgrade your home office has been waiting for",
-    "category": "gaming",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/product-recommendations/tech/best-desktop-computer-speakers-1235627254",
-    "published_at": "2026-12-11T20:21:34+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/09/desktop-computer-speakers.png?w=900&h=600&crop=1",
-    "collection_timestamp": "2026-12-11T21:19:29.690980+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jonathan Zavaleta",
-    "tags": [
-      "RS Recommends",
-      "Tech",
-      "noads",
-      "speakers",
-      "tech"
     ]
   }
 ]

@@ -1,5 +1,33 @@
 [
   {
+    "id": "57ff8e9ae4bdf0d396c530019a4921cef2d0b8831801a4c31ef36ce6b9564dca",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "published_at": "2026-12-20T19:30:58+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+    "collection_timestamp": "2026-12-20T19:33:05.016893+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "774e0b15d7c49a1361b279e8a4544c13f4f4827a4940d3bd10e127a0b0b9a7d0",
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "published_at": "2026-12-20T19:06:43+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+    "collection_timestamp": "2026-12-20T19:33:05.016692+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "825d1a09962678eb8fc1731cb8f328d8b36cb440e77f94da89025acc4fe30378",
     "title": "Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails",
     "summary": "\"Please put some guardrails on, if that's what the experts are saying, because we don't all want to fucking die,\" actor said in episode's closing moments",
@@ -34,6 +62,21 @@
     "collection_timestamp": "2026-12-20T15:12:09.213645+00:00",
     "thin": false,
     "classification_version": 2
+  },
+  {
+    "id": "8829e4577de1a428beda8a42bfb2c6aa54c86880636ed100b7c6fff17ecb01a8",
+    "title": "Patrick Mahomes leads top social media reactions to dramatic Texas Tech-Miami finish",
+    "summary": "The Red Raider alum and diehard fan expressed his disappointment via emoji after his squad came up short in an instant classic.",
+    "category": "technology",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50835236/texas-tech-miami-social-reaction-patrick-mahomes",
+    "published_at": "2026-12-20T12:28:22+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-20T19:33:05.034737+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "ESPN staff"
   },
   {
     "id": "63011617694b2ce02d552dc8c2856dfb62a2155b089fddfeb293c054bda2b7f3",
@@ -2840,51 +2883,6 @@
       "AI",
       "Beyond Fest",
       "gen AI"
-    ]
-  },
-  {
-    "id": "72672e1f01c2f9bedc72f57898d0a0d6637bb9986232f2f913eed9fd5063fc43",
-    "title": "Discord is ditching Electron for a new Rust-based client",
-    "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client",
-    "published_at": "2026-12-11T22:24:07+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
-    "collection_timestamp": "2026-12-12T11:27:32.756455+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Nick Indge",
-    "tags": [
-      "Tech",
-      "AccessKit",
-      "Discord Phoenix",
-      "GPUI",
-      "rust"
-    ]
-  },
-  {
-    "id": "c31994f09dd7316b0d3bde6fcde298e596e3799c9fab303da23c15d4dd517385",
-    "title": "Anthropic’s Dario Amodei On ‘SNL’s Jane Wickline Impersonation: “If You’re A Public Figure, You’re Fair Game”",
-    "summary": "Anthropic CEO Dario Amodei might not like his Saturday Night Live impersonation, but he thinks any public figure is “fair game” for satire. The A.I. researcher and entrepreneur was named Person of the Year by Time magazine and suggested other tech bros get thicker skin when they see parodies of themselves. “I really disagree with […]",
-    "category": "technology",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/anthropic-dario-amodei-snl-jane-wickline-impersonation-1237248651",
-    "published_at": "2026-12-11T20:57:53+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/dario-amodei-jane-wickline-snl.jpg",
-    "collection_timestamp": "2026-12-11T21:19:29.533217+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Armando Tinoco",
-    "tags": [
-      "News",
-      "Dario Amodei",
-      "Jane Wickline",
-      "Saturday Night Live",
-      "SNL",
-      "Time"
     ]
   }
 ]

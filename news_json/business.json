@@ -1,5 +1,39 @@
 [
   {
+    "id": "5a499a06af8dd7b726f07bf31eaa97f3217433792775c6f1695a7a85a1807668",
+    "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+    "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+    "published_at": "2026-12-20T18:18:35+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108076687-1734391488382-gettyimages-2189787781-AFP_36QG7W3.jpeg?v=1734391610&w=1920&h=1080",
+    "collection_timestamp": "2026-12-20T19:33:05.017684+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "57838557b35dfde86e009c74f42487b94af732003dd6a2dfdd6d4a32b924c7e0",
+    "title": "‘Avengers: Doomsday’ Edges Out ‘Brand New Day’ With All-Time $365M U.S. Opening Record, Lands ‘B’ CinemaScore; ‘Dune 3’ $78M – Sunday Update",
+    "summary": "SUNDAY AM: When you get into business with Dr. Doom, life can have its ups and downs. There is a chance this weekend, that Disney/Marvel’s Avengers: Doomsday may not beat Sony/Marvel’s Spider-Man: Brand New Day‘s all-time opening domestic record of $360M and we’ll know more tomorrow AM. Right now, Disney is calling the all-time record […]",
+    "category": "business",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065",
+    "published_at": "2026-12-20T16:17:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday-and-Dune-Part-Three.jpg",
+    "collection_timestamp": "2026-12-20T19:33:05.021372+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Anthony D'Alessandro",
+    "tags": [
+      "News",
+      "Avengers: Doomsday",
+      "Dune: Part Three"
+    ]
+  },
+  {
     "id": "fe9c1ccc00f70cdb880e860b1d7aa5e9b1539c6b7c6aba3c9a917c715e19702d",
     "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
     "summary": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
@@ -2593,105 +2627,5 @@
       "National Arts and Entertainment Journalism Awards",
       "Scott Alexander"
     ]
-  },
-  {
-    "id": "0d7ca79260945bdfacd61d4d9c3eccfcb844102bc0ef2a53078716419e14c4ce",
-    "title": "Lego Owner Acquires Theme Park Company Merlin, Operator of Legoland",
-    "summary": "Financial terms of the deal between Lego owner KIRKBI A/S and Merlin owner Blackstone were not disclosed.",
-    "category": "business",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/business/business-news/lego-owner-buys-legoland-owner-merlin-entertainment-1236775157",
-    "published_at": "2026-12-11T21:51:52+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-12T11:27:32.711096+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Alex Weprin",
-    "tags": [
-      "Business",
-      "Business News",
-      "lego",
-      "theme parks"
-    ]
-  },
-  {
-    "id": "5208d5d31561598208a6702286dd92ec2506a198a5c99f5e74980c809e1da53a",
-    "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-    "summary": "The agency first cleared Foundayo for weight management in April.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-    "published_at": "2026-12-11T21:43:24+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-12T11:27:32.574056+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "8144c4c00cdc60bda6a1be995e8be7823ae090347a1498f0ef1f94a30fcf459b",
-    "title": "Nexstar And Tegna Merger Remains On Hold As Appellate Court Declines To Limit Injunction",
-    "summary": "A federal appellate court ruled against Nexstar’s effort to limit the scope of an injunction that has prevented it from merging with Tegna, another setback to the company’s plans to create a broadcast station giant. In a memorandum decision issued on Friday, a three-judge panel of the Ninth Circuit affirmed a lower-court ruling that Nexstar […]",
-    "category": "business",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/nexstar-tegna-merger-appeals-court-ruling-1237248643",
-    "published_at": "2026-12-11T20:32:15+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2025/08/Nexstar-Media-Group-and-Tegna.jpg",
-    "collection_timestamp": "2026-12-11T21:19:29.533870+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Ted Johnson",
-    "tags": [
-      "News",
-      "ElectionLine",
-      "Nexstar",
-      "Nexstar-Tegna Deal",
-      "Ninth Circuit",
-      "Tegna"
-    ]
-  },
-  {
-    "id": "4c09f904b5022c10086f41c894a5666b386768be3e95e66a36f3402a584ccbca",
-    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-    "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-    "published_at": "2026-12-11T20:23:20+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108568252-1796914625634-261025-D-D0477-1005.jpg?v=1796914699&w=1920&h=1080",
-    "collection_timestamp": "2026-12-11T21:19:29.527144+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "a8a4b7fbcd8a93c7936137ac98189af61c5de89735814bfd5fc29ddb6b7696e5",
-    "title": "Man City auditor investigated by finance regulator",
-    "summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
-    "category": "business",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o",
-    "published_at": "2026-12-11T20:17:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f7e/live/449d2720-f598-11f1-8f17-fd95af60f585.jpg",
-    "collection_timestamp": "2026-12-11T21:19:29.514354+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "07538dfb38bd99fdd3bcf8dfe813631b6088e943569f302a8b9e23783cb8af3a",
-    "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-    "summary": "A options trader placed a low probability bet that the VIX will make a record high in February",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-    "published_at": "2026-12-11T20:15:33+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108273730-1772650267944-gettyimages-2264789557-6e6a3473_copy_nnciksci.jpeg?v=1772650329&w=1920&h=1080",
-    "collection_timestamp": "2026-12-11T21:19:29.526940+00:00",
-    "thin": false,
-    "classification_version": 2
   }
 ]
