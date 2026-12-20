@@ -1,5 +1,114 @@
 [
   {
+    "id": "825d1a09962678eb8fc1731cb8f328d8b36cb440e77f94da89025acc4fe30378",
+    "title": "Timothée Chalamet Drops F-Bomb on ‘SNL’ While Asking for AI Guardrails",
+    "summary": "\"Please put some guardrails on, if that's what the experts are saying, because we don't all want to fucking die,\" actor said in episode's closing moments",
+    "category": "technology",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-drops-f-bomb-snl-ai-guardrails-1235680235",
+    "published_at": "2026-12-20T14:40:36+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/TCFBOMB.jpg?w=1006&h=574&crop=1",
+    "collection_timestamp": "2026-12-20T15:12:09.282213+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Daniel Kreps",
+    "tags": [
+      "TV & Movies",
+      "TV & Movies News",
+      "Saturday Night Live",
+      "SNL",
+      "Timothee Chalamet"
+    ]
+  },
+  {
+    "id": "4ebc0da22b7588626c394c717867ca64a2c603ef3372319c863e4573beafccf1",
+    "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+    "summary": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+    "published_at": "2026-12-20T13:00:01+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-20T15:12:09.213645+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "63011617694b2ce02d552dc8c2856dfb62a2155b089fddfeb293c054bda2b7f3",
+    "title": "Castellanos' improbable journey ends in heartbreak as Texas Tech falls in 2OT",
+    "summary": "After winning another legal battle to take the field, Thomas Castellanos came up one play short of leading Texas Tech past Miami in a 35-33 double-overtime loss.",
+    "category": "technology",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50836154/thomas-castellanos-texas-tech-suffer-heartbreak-cfp-loss-miami",
+    "published_at": "2026-12-20T09:34:35+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-20T15:12:09.295194+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Max Olson"
+  },
+  {
+    "id": "2dbd8f8fc4bedd718962dc9178c16b05bd7f8289c080189bf902c631cc4254d6",
+    "title": "Connelly: How Iowa Iowa'd things and the chaotic Texas Tech-Miami finish",
+    "summary": "The first round is in the books, and we have the key plays and projections for each game.",
+    "category": "technology",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+    "published_at": "2026-12-20T09:27:11+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-20T15:12:09.292987+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Bill Connelly"
+  },
+  {
+    "id": "61815fcec7b9f8de22315e0cb518a8fa16cda44cd2d8ca48b23bf48d4d2a5fd1",
+    "title": "The US is supercharging car dependency",
+    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+    "published_at": "2026-12-20T08:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-20T15:12:09.283892+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Andrew Hawkins",
+    "tags": [
+      "Cars",
+      "Column",
+      "Mass Transit",
+      "The Stepback",
+      "Transportation"
+    ]
+  },
+  {
+    "id": "4bdde8802e97caee1d121ab54604a6df6eb636757aa22fc6a66a81906887f09f",
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "published_at": "2026-12-20T06:59:15-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-20T15:12:09.284471+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Robert Hart",
+    "tags": [
+      "AI",
+      "News",
+      "OpenAI",
+      "Science"
+    ]
+  },
+  {
     "id": "8ea26d30a1ec319d9489e27eb25a5292248fa1f2012f653457d6551a2b60d928",
     "title": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
     "summary": "\"Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don't all want to f***ing die,\" the Oscar nominee said.",
@@ -2776,77 +2885,6 @@
       "Saturday Night Live",
       "SNL",
       "Time"
-    ]
-  },
-  {
-    "id": "da476df4fabcbc2861398cbbfaa114a804e1a84f700ddf2fe829a4fad6c67d35",
-    "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
-    "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers",
-    "published_at": "2026-12-11T19:25:36+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Prime-Air-MK30-drone-dropping-package-1152x648.jpg",
-    "collection_timestamp": "2026-12-11T21:19:29.704529+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jeremy Hsu",
-    "tags": [
-      "Features",
-      "Tech",
-      "AI drones",
-      "Amazon",
-      "amazon prime air",
-      "delivery drones",
-      "drones",
-      "FAA",
-      "Flytrex",
-      "prime air",
-      "Wing",
-      "Zipline"
-    ]
-  },
-  {
-    "id": "0aacdfec84becfc6e2dcba0252f428058fad64728760d3fd8f4856d61c7bfcda",
-    "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-    "summary": "Previous terms forced users to allow their footage to be used for AI training.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage",
-    "published_at": "2026-12-11T18:41:06+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png",
-    "collection_timestamp": "2026-12-11T21:19:29.704952+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Scharon Harding",
-    "tags": [
-      "Tech",
-      "Garage Door Opener",
-      "privacy",
-      "smart home"
-    ]
-  },
-  {
-    "id": "944276ae84ff495e1c8efb6f6ec346c2bc09a6c5883cd9dcbf1cc4e069e710a8",
-    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-    "published_at": "2026-12-11T18:13:05-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-12T11:27:32.746658+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Stevie Bonifield",
-    "tags": [
-      "AI",
-      "Google",
-      "News",
-      "Tech"
     ]
   }
 ]

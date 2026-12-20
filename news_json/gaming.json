@@ -1,5 +1,26 @@
 [
   {
+    "id": "a649ed279dc222a95df85a3fb1b63da04977e347ac76ed948f55e5809409b992",
+    "title": "Sony Just Gave Us the Best Christmas Present: No PS6",
+    "summary": "PlayStation 6 is not launching in 2027 and Sony says next-gen isn't a priority. This is a relief",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/patch-notes-ps6-sony-delay-holiday-2026",
+    "published_at": "2026-12-20T13:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22014577/hhargreaves_201103_ecl1040_ps5_detail_26377.jpg",
+    "collection_timestamp": "2026-12-20T15:12:09.279611+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Oli Welsh",
+    "tags": [
+      "Patch Notes",
+      "PlayStation",
+      "PlayStation 6",
+      "PlayStation 5"
+    ]
+  },
+  {
     "id": "c8050cfac99e50a4b7ff8ff79a98ba27907e303e7c742838f5da05ef71c4fa68",
     "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
     "summary": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
@@ -1279,25 +1300,6 @@
       "noads",
       "speakers",
       "tech"
-    ]
-  },
-  {
-    "id": "5f7e29b585240b0a82d53c02618d0a5afe7bc85f2d8683e40c88a59dca0c6ad8",
-    "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
-    "summary": "You can steal a DSLR camera in GTA 6 from a tourist, but it's missing one key feature: the ability to take photos.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto",
-    "published_at": "2026-12-11T20:00:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-dslr-camera-zoom.jpg",
-    "collection_timestamp": "2026-12-11T21:19:29.687345+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Ford James",
-    "tags": [
-      "Gaming",
-      "Grand Theft Auto 6"
     ]
   }
 ]
