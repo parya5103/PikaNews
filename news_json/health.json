@@ -1,5 +1,25 @@
 [
   {
+    "id": "3fbceccc0ced0947379881275440b4f0752c53183d7bb2f24da7f2a3becb6731",
+    "title": "‘RHOBH’ Star Bozoma Saint John Airlifted to Hospital After “Devastating’ Fall During Honeymoon",
+    "summary": "\"Every doctor and nurse has said that it's a miracle I survived the fall at all,\" she said on social media.",
+    "category": "health",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012",
+    "published_at": "2026-12-20T22:14:41+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Bozoma-Saint-John-getty-H-2026.png?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-20T22:44:21.627176+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Carly Thomas",
+    "tags": [
+      "General News",
+      "Bozoma Saint John",
+      "The Real Housewives of Beverly Hills"
+    ]
+  },
+  {
     "id": "96c36f617167a23b1064a34d6334737d05b82b6e6d321fe3a5508fe74bebb930",
     "title": "Denis Villeneuve Used “No AI” In Making ‘Dune: Part Three’ But Says “I Don’t Judge Filmmakers” Who Do",
     "summary": "As Hollywood continues to embrace AI, Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way. While discussing Dune: Part Three, the 4x Oscar nominee ensured that although there’s “a lot of computer-generated images” in the concluding installment of his cinematic saga, “there’s no AI in the film.” “I don’t judge filmmakers who are […]",
@@ -1726,43 +1746,6 @@
       "Tech",
       "Tesla",
       "Transportation"
-    ]
-  },
-  {
-    "id": "6d0b512871db914f5ed72655542b0fd7b89613327d26088295c70d4cac9b3de2",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "category": "health",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko",
-    "published_at": "2026-12-12T07:01:02+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "collection_timestamp": "2026-12-12T11:27:32.557686+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "96dd2a530eead8ce0f32ca3b62fdc8f2727d3d3de6a1fc40b28b6e356e027428",
-    "title": "‘Family Ties’ Alum Meredith Baxter Missed NBC100 Because She “Became Ill”",
-    "summary": "As generations of network stars returned to the screen for NBC100: The Live Celebration, at least one familiar face was missing. Family Ties alum Meredith Baxter, who played matriarch Elyse Keaton on the sitcom, missed the onstage reunion with her co-stars during Thursday’s special because she “became ill,” her rep explained after Michael J. Fox, […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/family-ties-meredith-baxter-missed-nbc100-ill-1237248863",
-    "published_at": "2026-12-12T01:36:53+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Family-Ties-Meredith-Baxter.jpg",
-    "collection_timestamp": "2026-12-12T11:27:32.579350+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Glenn Garner",
-    "tags": [
-      "News",
-      "Family Ties",
-      "Meredith Baxter",
-      "NBC",
-      "NBC100",
-      "NBC100: The Live Celebration"
     ]
   },
   {

@@ -1,5 +1,95 @@
 [
   {
+    "id": "4f273e9d4086a4c7f023648c32d42acfb2a9a758f3ef56ea234cb049f7ccf654",
+    "title": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”",
+    "summary": "As Timothée Chalamet called for the government to take action implementing AI guardrails, members of Congress were listening. Following this weekend’s Saturday Night Live, Elizabeth Warren, Chuck Schumer and more United States senators expressed their agreement with the 4x Oscar nominees statement during goodnights that lawmakers need to “put some guardrails” on AI. Massachusetts Rep. […]",
+    "category": "technology",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/timothee-chalamet-snl-ai-guardrails-praise-1237255339",
+    "published_at": "2026-12-20T21:39:37+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Elizabeth-Warren-Chalamet-SNL-Chuck-Schumer-3-shot.jpg",
+    "collection_timestamp": "2026-12-20T22:44:21.562619+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Glenn Garner",
+    "tags": [
+      "News",
+      "Politics",
+      "Chuck Schumer",
+      "Elizabeth Warren",
+      "gen AI",
+      "Saturday Night Live",
+      "SNL",
+      "Timothee Chalamet",
+      "Timothée Chalamet"
+    ]
+  },
+  {
+    "id": "37ec44d3c58a3b881230f2666257e9d97191604942dbfc188a4f467dac774c33",
+    "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+    "summary": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.",
+    "category": "technology",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training",
+    "published_at": "2026-12-20T21:03:51+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png",
+    "collection_timestamp": "2026-12-20T22:44:21.631103+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ashely Claudino",
+    "tags": [
+      "Gaming",
+      "Fortnite"
+    ]
+  },
+  {
+    "id": "30cdb8dfb8fbd0ddad1abd78fb3cc72937aa988d7b62dcf43154ea2d5c647f19",
+    "title": "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
+    "summary": "\"As long as it is a tool, an extension of human creativity, that’s OK. But if it replaces human creativity, then there’s a problem,\" the filmmaker said.",
+    "category": "technology",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988",
+    "published_at": "2026-12-20T20:18:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/07/GettyImages-2187927257.jpg?crop=0px%2C88px%2C3744px%2C2095px&resize=1440%2C810",
+    "collection_timestamp": "2026-12-20T22:44:21.628174+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Carly Thomas",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "AI",
+      "Artifical Intelligence",
+      "Denis Villeneuve",
+      "dune",
+      "Dune: Part Three"
+    ]
+  },
+  {
+    "id": "0279667dc9951d6e7a8f36f9fa9f7d6cee30d8f7986b5681e1c49a5df32f801a",
+    "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’",
+    "summary": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timothée Chalamet’s seemingly impromptu plea against artificial intelligence as he closed out his hosting duties on the final “Saturday Night Live” episode of the year. “Hey, I want to say one thing,” Chalamet said […]",
+    "category": "technology",
+    "source": "Variety",
+    "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724",
+    "published_at": "2026-12-20T20:17:19+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309344349.jpg",
+    "collection_timestamp": "2026-12-20T22:44:21.634075+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Payton Turkeltaub",
+    "tags": [
+      "News",
+      "Elizabeth Warren",
+      "SNL",
+      "Timothée Chalamet"
+    ]
+  },
+  {
     "id": "57ff8e9ae4bdf0d396c530019a4921cef2d0b8831801a4c31ef36ce6b9564dca",
     "title": "Anthropic to block Claude from being used to pretrain new AI models",
     "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
@@ -2825,64 +2915,6 @@
       "Reviews",
       "Speaker Reviews",
       "Tech"
-    ]
-  },
-  {
-    "id": "7013ec9dfbe4c0495f41650564c9e86d9610ff722690fb46560437f0f8369bf9",
-    "title": "AI fan films have none of their low-budget predecessors’ human charm",
-    "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-    "published_at": "2026-12-12T07:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
-    "collection_timestamp": "2026-12-13T03:13:53.997797+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Charles Pulliam-Moore",
-    "tags": [
-      "AI",
-      "Comics",
-      "DC Comics",
-      "Entertainment",
-      "Film"
-    ]
-  },
-  {
-    "id": "0c7b7ee0e5a5a472a8fb5699e274f8a07ac1e15b9d824ff64ae4f7b9ab6b90f9",
-    "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-    "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-    "published_at": "2026-12-12T06:00:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108357039-1788272666366-gettyimages-176969259-JAPAN_SOFTBANK_SOLAR.jpeg?v=1796834740&w=1920&h=1080",
-    "collection_timestamp": "2026-12-12T11:27:32.573343+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "35893a03c0749bf3259af9105b701f7153a4006b6612352f70583dd9256d3112",
-    "title": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
-    "summary": "As filmmaking titans like David Fincher, Steven Soderbergh and Martin Scorsese normalize the use of AI, Beyond Fest is taking a stand for human-made art. On Friday, the Los Angeles-based film fest declared they would not spotlight “creative theft repackaged as ‘AI filmmaking,'” which they called “dogshit” in response to a post about an AI-generated […]",
-    "category": "technology",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885",
-    "published_at": "2026-12-12T03:58:32+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg",
-    "collection_timestamp": "2026-12-12T11:27:32.576582+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Glenn Garner",
-    "tags": [
-      "Festivals",
-      "News",
-      "AI",
-      "Beyond Fest",
-      "gen AI"
     ]
   }
 ]

@@ -1,5 +1,19 @@
 [
   {
+    "id": "fe66bb73fb9c2bda4b1356ab0b7f018430209b730a4331f9dbbad8162ad7a16f",
+    "title": "SpaceX aborts Starship test flight due to fuel leak",
+    "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+    "published_at": "2026-12-20T22:39:30+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108551595-17946921552026-11-14t212643z_1486324575_rc2xnoaitehx_rtrmadp_0_space-spacex-starship.jpeg?v=1794692167&w=1920&h=1080",
+    "collection_timestamp": "2026-12-20T22:44:21.560160+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "5a499a06af8dd7b726f07bf31eaa97f3217433792775c6f1695a7a85a1807668",
     "title": "3 big things we're watching in the holiday-shortened trading week ahead",
     "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
@@ -2580,52 +2594,5 @@
     "collection_timestamp": "2026-12-12T11:27:32.573739+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "af55fb7352d047e356cf96825e6dd5379ef139c38c7225b83273b84a9aa0d3f8",
-    "title": "The Playlist: ATEEZ’s Hongjoong Shares the Songs That Heal Him",
-    "summary": "The 28-year-old K-pop star shares the songs that have inspired him during different periods of his life in the latest episode of The Playlist.",
-    "category": "business",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/music/music-features/the-playlist-ateez-hongjoong-1236775313",
-    "published_at": "2026-12-12T04:52:47+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/THR_ThePlaylist_with-photo-on-right.png?w=1440&h=810&crop=1",
-    "collection_timestamp": "2026-12-12T11:27:32.705849+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Nicole Fell",
-    "tags": [
-      "Music",
-      "Music Features",
-      "Ateez",
-      "Hongjoong",
-      "K-Pop News",
-      "music",
-      "The Playlist"
-    ]
-  },
-  {
-    "id": "b3c06a47622872cb218043f01bb7ed65200756aac7ca688cabd8065cb6721ed3",
-    "title": "Screenwriters Larry Karaszewski and Scott Alexander Recount a Brilliant Career in the ‘Anti-Biopic’ Business: ‘Because They’re True Stories, the Wilder, the Better’",
-    "summary": "It’s not just that truth is stranger than fiction, but that truth can be more allowable than fiction, screenwriters Scott Alexander and Larry Karaszewski have found — at least when it comes to getting fewer notes from studio executives, who are less prone to complain about the tone or implausibility of a real-life event. This […]",
-    "category": "business",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/news/larry-karaszewski-scott-alexander-screenwriters-press-club-1236972935",
-    "published_at": "2026-12-12T01:37:31+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/38a9eaa2-996a-4510-1346-a3928e687f56.jpeg",
-    "collection_timestamp": "2026-12-12T11:27:32.753182+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Chris Willman",
-    "tags": [
-      "News",
-      "LA Press Club",
-      "Larry Karaszewski",
-      "Los Angeles Press Club",
-      "National Arts and Entertainment Journalism Awards",
-      "Scott Alexander"
-    ]
   }
 ]
