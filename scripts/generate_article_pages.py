@@ -279,7 +279,7 @@ def build_related_block(article, eligible, generated_slugs):
         img = ""
         if a.get("image_url"):
             img = ('<img src="' + esc(a["image_url"]) + '" alt="'
-                   + esc(truncate(a.get("title"), 100)) + '" loading="lazy" onerror="this.onerror=null;this.src=\'../../images/pikanews-logo.svg\'">')
+                   + esc(truncate(a.get("title"), 100)) + '" loading="lazy" onerror="this.onerror=null;this.src=\'images/pikanews-logo.svg\'">')
         else:
             img = ('<div class="news-card-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18"/><path d="M9 9h6v6H9z"/></svg></div>')
         cards.append(
@@ -677,6 +677,41 @@ def write_category_pages(articles, generated_slugs, frontend_dir=None):
     return updated
 
 
+def write_homepage_fallback(articles, generated_slugs, frontend_dir=None):
+    """Pre-render current source-attributed stories on the homepage for crawlers and no-JS readers."""
+    frontend_dir = frontend_dir or FRONTEND_DIR
+    path = os.path.join(frontend_dir, "index.html")
+    if not os.path.isfile(path):
+        return 0
+
+    selected = [
+        article for article in articles
+        if article_slug(article.get("title"), article.get("id")) in generated_slugs
+    ]
+    sections = (
+        ("featured-news", selected[:5]),
+        ("latest-news", selected[:12]),
+        ("trending-news", selected[:5]),
+    )
+
+    with open(path, "r", encoding="utf-8") as f:
+        original = f.read()
+
+    rendered = original
+    for element_id, stories in sections:
+        cards = (
+            build_category_cards(stories, generated_slugs)
+            if stories else '<p class="form-hint">No current stories available. Check the source feed again soon.</p>'
+        )
+        rendered = _replace_div_contents(rendered, element_id, cards)
+
+    if rendered != original:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(rendered)
+        return 1
+    return 0
+
+
 def generate_article_pages():
     all_articles_file = os.path.join(NEWS_JSON_DIR, "all_articles.json")
     if not os.path.exists(all_articles_file):
@@ -742,9 +777,11 @@ def generate_article_pages():
         written += 1
 
     category_pages_updated = write_category_pages(category_eligible, generated_slugs)
+    homepage_updated = write_homepage_fallback(category_eligible, generated_slugs)
     update_root_listing_robots(article_eligible)
     print(f"Static article pages generated: {written} (stale dirs removed: {removed_count})")
     print(f"Category pages updated with crawlable stories: {category_pages_updated}")
+    print(f"Homepage fallback updated: {homepage_updated}")
     print(f"Output directory: {NEWS_DIR}")
     return written
 
