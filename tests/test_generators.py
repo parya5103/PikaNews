@@ -524,6 +524,7 @@ def test_homepage_prerenders_attributed_story_fallbacks(tmp_path):
             "category": "technology",
             "source": f"Publisher {index}",
             "url": f"https://publisher-{index}.example/story",
+            "image_url": f"https://publisher-{index}.example/image.jpg",
             "published_at": f"2026-12-20T0{index}:00:00+00:00",
         })
         articles.append(article)
