@@ -5742,33 +5742,5 @@
     "collection_timestamp": "2026-12-11T21:19:29.516869+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "80f219639b39d7cc8210deb35b095abb048dda1cc94f83a7ef96b2279519d096",
-    "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
-    "summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o",
-    "published_at": "2026-12-11T14:42:38+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd0a/live/296e53e0-f56e-11f1-9c5a-ffdeb61614b4.jpg",
-    "collection_timestamp": "2026-12-11T21:19:29.518693+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "cebae2ee16684d0323ac15f4c20c0047d0c8030d636f6058077786969f463f82",
-    "title": "All you need to know about Sports Personality of the Year 2026",
-    "summary": "Our Ask Me Anything team tell you all you need to know about this weekend's Sports Personality of the Year ceremony.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo",
-    "published_at": "2026-12-11T13:14:42+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db3f/live/182abaf0-f484-11f1-a11e-7d1d67700488.jpg",
-    "collection_timestamp": "2026-12-11T21:19:29.517323+00:00",
-    "thin": false,
-    "classification_version": 2
   }
 ]

@@ -2803,40 +2803,5 @@
       "Smart Home",
       "Tech"
     ]
-  },
-  {
-    "id": "9d1698dd0b627f14b5f016c8878060d9039abb875793ad4d7abd4a815c266e68",
-    "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-    "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire […]",
-    "category": "business",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-    "published_at": "2026-12-11T14:55:45-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13411783/50056_115th_BC2_181485.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-11T21:19:29.695919+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Stevie Bonifield",
-    "tags": [
-      "Electric Bikes",
-      "News",
-      "Rideables",
-      "Transportation"
-    ]
-  },
-  {
-    "id": "58600a940847ba556339e37be0a1036959537dd8fefb46f270df6d413ad13e81",
-    "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-    "summary": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-    "published_at": "2026-12-11T14:46:51+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-11T21:19:29.529366+00:00",
-    "thin": false,
-    "classification_version": 2
   }
 ]

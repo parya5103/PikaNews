@@ -1,5 +1,49 @@
 [
   {
+    "id": "5e04addb115a7e7577801d32c4c62f58318a57cebfd3aa9f81a9d449a904b330",
+    "title": "Timothée Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna Die”",
+    "summary": "As Timothée Chalamet was joined by his “Dune family” during his Saturday Night Live curtain call, he used the platform to speak on an important issue. On tonight’s episode of the NBC sketch comedy show, the 4x Oscar nominee dropped an F-bomb in an impassioned plea to the government to “put some guardrails” on AI. […]",
+    "category": "technology",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132",
+    "published_at": "2026-12-20T06:11:39+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10.03.04-PM.png",
+    "collection_timestamp": "2026-12-20T06:16:25.273562+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Glenn Garner",
+    "tags": [
+      "Late Night TV",
+      "News",
+      "Charli XCX",
+      "NBC",
+      "Saturday Night Live",
+      "Timothee Chalamet",
+      "Timothée Chalamet"
+    ]
+  },
+  {
+    "id": "d1b8ca49558bc51d9077bb87860768001128260ea5c62a06dda87d6871547fa5",
+    "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+    "summary": "Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said while surrounded by the “SNL” cast, musical guest Charli XCX, and his “Dune” co-stars Anya Taylor-Joy and Jason Momoa. “I’m not […]",
+    "category": "technology",
+    "source": "Variety",
+    "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485",
+    "published_at": "2026-12-20T06:07:43+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/Saturday-Night-Live-goodnights.jpg",
+    "collection_timestamp": "2026-12-20T06:16:25.351060+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jennifer Maas",
+    "tags": [
+      "News",
+      "SNL",
+      "Timothee Chalamet"
+    ]
+  },
+  {
     "id": "1c14a24d8020634b044b7c946fccdcfceb3993eda792ed6b54f538c453a81ebf",
     "title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
     "summary": "Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times, the “Dune: Part Three” director discussed not using the technology for the franchise’s third film, and why it would be counterproductive to his practice as a filmmaker if he did. “There’s no AI in the film. There’s […]",
@@ -2698,125 +2742,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-11T21:19:29.528188+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "86cf6f772130431a5a913f925b212085e804f6aa5d36bfb8da373c829b7a829f",
-    "title": "Amazon’s newest Kindles just received their first big discount",
-    "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-    "published_at": "2026-12-11T14:05:53-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0094.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-11T21:19:29.696364+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Brad Bourque",
-    "tags": [
-      "Deals",
-      "Gadgets",
-      "Verge Shopping"
-    ]
-  },
-  {
-    "id": "12dcb5a132be213a1438099e01be4c4bf5a7ef63d3d0bbb33af8fcf58cef0747",
-    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "published_at": "2026-12-11T14:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-11T21:19:29.696822+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Emma Roth",
-    "tags": [
-      "AI",
-      "News",
-      "OpenAI"
-    ]
-  },
-  {
-    "id": "b3f18cc56ea7870eb38d841d5115fb94c59b22d9f2dd108d0e186ced938a6db4",
-    "title": "This is Microsoft’s new Windows 11 wallpaper",
-    "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-    "published_at": "2026-12-11T13:10:38-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-11T21:19:29.697303+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Tom Warren",
-    "tags": [
-      "Microsoft",
-      "News",
-      "Tech",
-      "Windows"
-    ]
-  },
-  {
-    "id": "c20ea4ccd53bce42f5dbbeb893777e403869618f158bf0ee9068d22275606d19",
-    "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-    "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be issues with servers that Logitech's Harmony Hub relies on. According to […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-    "published_at": "2026-12-11T13:09:24-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-11T21:19:29.697805+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Andrew Liszewski",
-    "tags": [
-      "Gadgets",
-      "Logitech",
-      "Smart Home",
-      "Tech"
-    ]
-  },
-  {
-    "id": "767a8dea14736a9ee8a73bd674094743853ffebe205b34db6d4a4784696ddc92",
-    "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-    "summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-    "published_at": "2026-12-11T13:02:18-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ifixitsnap.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-11T21:19:29.698354+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Andrew Liszewski",
-    "tags": [
-      "AR",
-      "Gadgets",
-      "News",
-      "Snapchat",
-      "Tech",
-      "Wearable"
-    ]
-  },
-  {
-    "id": "c1480378bbc41a33e222dc280133261ebcb4656e46b21890080131a544485b22",
-    "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-    "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-    "published_at": "2026-12-11T12:59:15+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-11T21:19:29.527982+00:00",
     "thin": false,
     "classification_version": 2
   }
