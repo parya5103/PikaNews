@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-20T06:16:20.704261+00:00",
-  "total_fetched": 385,
-  "new_articles": 35,
-  "duplicates": 350,
+  "timestamp": "2026-12-20T06:22:44.748604+00:00",
+  "total_fetched": 408,
+  "new_articles": 30,
+  "duplicates": 378,
   "errors": 1,
   "expired_articles": 0,
   "articles_without_valid_date": 10,
@@ -23,19 +23,16 @@
     "Rolling Stone": 10,
     "TechCrunch": 22,
     "The Verge": 10,
-    "UN Geneva": 10,
     "Variety": 10,
+    "ESPN": 33,
     "Ars Technica Gadgets": 20
   },
   "by_category": {
-    "sports": 8,
-    "health": 2,
-    "entertainment": 11,
-    "technology": 6,
-    "hollywood": 3,
-    "politics": 2,
+    "sports": 16,
+    "health": 3,
+    "technology": 8,
     "world": 1,
-    "science": 1,
+    "entertainment": 1,
     "business": 1
   }
 }

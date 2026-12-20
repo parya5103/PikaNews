@@ -1,5 +1,54 @@
 [
   {
+    "id": "8ea26d30a1ec319d9489e27eb25a5292248fa1f2012f653457d6551a2b60d928",
+    "title": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
+    "summary": "\"Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don't all want to f***ing die,\" the Oscar nominee said.",
+    "category": "technology",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876",
+    "published_at": "2026-12-20T06:18:55+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/04/FotoJet-2026-04-14T124132.102.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-20T06:23:00.822158+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "McKinley Franklin",
+    "tags": [
+      "TV",
+      "TV News",
+      "AI",
+      "Artifical Intelligence",
+      "saturday night live",
+      "SNL",
+      "Timothée Chalamet",
+      "Timothee Chalamet"
+    ]
+  },
+  {
+    "id": "17476f0b4d54c45f3d502c59b76185e424e3cbed649eb2ba0baa8e1e6136f57f",
+    "title": "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”",
+    "summary": "As Timothée Chalamet was joined by his “Dune family” during his Saturday Night Live curtain call, he used the platform to speak on an important issue. On tonight’s episode of the NBC sketch comedy show, the 4x Oscar nominee dropped an F-bomb in an impassioned plea to the government to “put some guardrails” on AI […]",
+    "category": "technology",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132",
+    "published_at": "2026-12-20T06:11:39+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10.03.04-PM.png",
+    "collection_timestamp": "2026-12-20T06:23:00.771690+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Glenn Garner",
+    "tags": [
+      "Late Night TV",
+      "News",
+      "Charli XCX",
+      "NBC",
+      "Saturday Night Live",
+      "Timothee Chalamet",
+      "Timothée Chalamet"
+    ]
+  },
+  {
     "id": "5e04addb115a7e7577801d32c4c62f58318a57cebfd3aa9f81a9d449a904b330",
     "title": "Timothée Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna Die”",
     "summary": "As Timothée Chalamet was joined by his “Dune family” during his Saturday Night Live curtain call, he used the platform to speak on an important issue. On tonight’s episode of the NBC sketch comedy show, the 4x Oscar nominee dropped an F-bomb in an impassioned plea to the government to “put some guardrails” on AI. […]",
@@ -63,6 +112,35 @@
     ]
   },
   {
+    "id": "4438a832fe4694c77610ba58fe47433098be815afb8f84d793855740b6d6da8f",
+    "title": "🤯 Mahomes leads top social media reactions to wild Texas Tech-Miami finish",
+    "summary": "The Red Raider alum and diehard fan expressed his disappointment via emoji after his squad came up short in an instant classic.",
+    "category": "technology",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50835236/texas-tech-miami-social-reaction-patrick-mahomes",
+    "published_at": "2026-12-20T00:50:46+00:00",
+    "date_unverified": false,
+    "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762251_1296x729_16%2D9.jpg",
+    "collection_timestamp": "2026-12-20T06:23:00.834697+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "ESPN staff"
+  },
+  {
+    "id": "1a4fa9fe6ce18aad79eba1401a928a676e74000a85ccdde2861409450457087e",
+    "title": "Mensah, Miami complete comeback to stun Texas Tech in 2OT CFP classic",
+    "summary": "Darian Mensah connected with Cooper Barkate on a 3-yard scoring pass in the second overtime, and Miami beat Texas Tech 35-33 in a College Football Playoff first-round game Saturday night.",
+    "category": "technology",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot",
+    "published_at": "2026-12-20T00:50:23+00:00",
+    "date_unverified": false,
+    "image_url": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762220_1296x729_16%2D9.jpg",
+    "collection_timestamp": "2026-12-20T06:23:00.832785+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "169ae92d9a6498f5b9eca4d38d10a44507d313b1ec288c77e93703dc35037b71",
     "title": "Connelly: Breaking down the keys to victory for Saturday's CFP's first-round games",
     "summary": "We cover all the angles for Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
@@ -71,7 +149,7 @@
     "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
     "published_at": "2026-12-19T19:26:39+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760464_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.495006+00:00",
     "thin": false,
     "classification_version": 2,
@@ -2730,19 +2808,5 @@
       "News",
       "Tech"
     ]
-  },
-  {
-    "id": "c05dce7b231ab657b8dc7225e9361b79823912cdbc0fdd0f71a5dd02f9cef918",
-    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-    "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-    "published_at": "2026-12-11T15:29:07+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-11T21:19:29.528188+00:00",
-    "thin": false,
-    "classification_version": 2
   }
 ]

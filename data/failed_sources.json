@@ -1,12 +1,12 @@
 {
   "failed_sources": [
     {
-      "name": "ESPN",
-      "url": "https://www.espn.com/espn/rss/news",
-      "category": "sports",
+      "name": "UN Geneva",
+      "url": "https://www.ungeneva.org/news-media/press-items-list/rss.xml",
+      "category": "world",
       "error": "Failed to fetch"
     }
   ],
-  "timestamp": "2026-12-20T06:16:26.111703+00:00",
+  "timestamp": "2026-12-20T06:23:02.233686+00:00",
   "total_failed": 1
 }
