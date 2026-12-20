@@ -594,7 +594,7 @@ def build_category_cards(articles, generated_slugs):
             image = ('<img src="' + esc(article["image_url"]) + '" alt="' +
                      esc(truncate(article.get("title"), 100)) +
                      '" width="640" height="360" loading="' + loading + '"' + priority +
-                     ' decoding="async" onerror="this.onerror=null;this.src=\'../../images/pikanews-logo.svg\'">')
+                     ' decoding="async" onerror="this.onerror=null;this.src=\'images/pikanews-logo.svg\'">')
         else:
             image = ('<div class="news-card-placeholder" aria-hidden="true">'
                      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">'
