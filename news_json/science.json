@@ -1142,20 +1142,6 @@
     ]
   },
   {
-    "id": "78ec3bc5f050e29cb15cc065f27355c6ffaacb4fda46f662d5a3caee25b40904",
-    "title": "Quantumania: How quantum computers work and why they could threaten digital security",
-    "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
-    "category": "science",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
-    "published_at": "2026-12-11T06:02:14+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-14T08:13:04.602994+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",
     "title": "New study demonstrates the impacts of multiple stressors on reef-building corals",
     "summary": "New research shows Staghorn Coral may prove resilient to a single environmental stressor, but prove less resilient when facing a combination of stressors simultaneously.",

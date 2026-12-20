@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-19T23:24:10.903468+00:00",
-  "total_fetched": 426,
-  "new_articles": 40,
-  "duplicates": 386,
+  "timestamp": "2026-12-20T02:17:05.131646+00:00",
+  "total_fetched": 419,
+  "new_articles": 66,
+  "duplicates": 353,
   "errors": 0,
   "expired_articles": 0,
   "articles_without_valid_date": 10,
   "by_source": {
-    "BBC Sport": 58,
+    "BBC Sport": 59,
     "Billboard": 10,
     "BuzzFeed World": 50,
     "CNBC": 30,
@@ -25,17 +25,17 @@
     "The Verge": 10,
     "UN Geneva": 10,
     "Variety": 10,
-    "ESPN": 42,
+    "ESPN": 34,
     "Ars Technica Gadgets": 20
   },
   "by_category": {
-    "sports": 21,
-    "health": 1,
-    "entertainment": 7,
+    "sports": 43,
+    "health": 4,
     "hollywood": 2,
-    "world": 3,
+    "entertainment": 8,
+    "world": 1,
     "gaming": 1,
-    "technology": 4,
+    "technology": 6,
     "business": 1
   }
 }

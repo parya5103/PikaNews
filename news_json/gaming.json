@@ -1,5 +1,24 @@
 [
   {
+    "id": "c8050cfac99e50a4b7ff8ff79a98ba27907e303e7c742838f5da05ef71c4fa68",
+    "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+    "summary": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027",
+    "published_at": "2026-12-20T02:15:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg",
+    "collection_timestamp": "2026-12-20T02:17:10.480086+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ashely Claudino",
+    "tags": [
+      "News",
+      "Pokemon Unite"
+    ]
+  },
+  {
     "id": "ad3b6b10a095af8b0ca5e55c9453e8e134b176289e89f59ad04e95d176f92e5b",
     "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
     "summary": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
@@ -1399,144 +1418,6 @@
     "author": "Darryn Bonthuys",
     "tags": [
       "Gaming,News,Tech"
-    ]
-  },
-  {
-    "id": "0ea6682d257bea24a52c1dfc2921303e273d3c396c1caebcd37eafeaae75207e",
-    "title": "Wow, A “Save Mass Effect” At The Game Awards",
-    "summary": "I didn't expect for the #SaveMassEffect petition to be acknowledged at The Game Awards , but then the original trilogy's director, Casey Hudson, walked out onto the stage and here we are. Admittedly, drawing attention to a fan petition to bring back a video game series isn't quite as powerful or crucial a message as calls to free Palestine and boycott Xbox , but the former Mass Effect director's statement appeared to be less a cry for mobilization and more an impromptu expression of appreciation",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/wow-a-save-mass-effect-at-the-game-awards",
-    "published_at": "2026-12-11T05:18:58+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-194237.png?w=300",
-    "collection_timestamp": "2026-12-11T21:19:29.623962+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jordan Ramée",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "7fcf1aede65da6ee573eaa0cc1affea4a1d48293e4d534411da1461a1be4a2e5",
-    "title": "'GTA 6' wins Game of the Year in near sweep at The Game Awards",
-    "summary": "GTA 6 was nominated for eight major categories at TGA 2026, including GOTY and Best Narrative. But did Rockstar's title actually sweep?",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative",
-    "published_at": "2026-12-11T04:15:34+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg",
-    "collection_timestamp": "2026-12-11T04:19:03.763429+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Patricia Hernandez",
-    "tags": [
-      "News",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6",
-      "The Game Awards"
-    ]
-  },
-  {
-    "id": "b15cdab86bec2441293f84a73643b0315c1a67c611872e5683956815cb109220",
-    "title": "Crossfire Is More Than Just A Military Shooter, Turns Out",
-    "summary": "When That's No Moon's upcoming shooter Crossfire was announced earlier this year, the announcement trailer showed what looked like a straightforward narrative military shooter. A new trailer revealed at The Game Awards has flipped that on its head, introducing an eerie supernatural threat known as the Xenobot Affliction. https://www.youtube.com/watch?v=1EkOPpHI8i0 Crossfire's announcement focused on the interaction between dual protagonists Layla and Cross--operators on opposite sides of a confl",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/crossfire-is-more-than-just-a-military-shooter-turns-out",
-    "published_at": "2026-12-11T04:15:15+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Crossfire-Ann_06-05-26-2659915199.jpg?w=300",
-    "collection_timestamp": "2026-12-11T21:19:29.625614+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Hayley Williams",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "8b42f243e1b656e57eb589de7296c60ff535356546c7f05c7cadea99e4f7e4c6",
-    "title": "Dawnfire Creator Wants an RPG to Save the Games Industry",
-    "summary": "Dawnfire has an ambitious mission: Giving young developers a foothold in the video game industry.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/dawnfire-game-release",
-    "published_at": "2026-12-11T04:14:39+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mage.png",
-    "collection_timestamp": "2026-12-11T04:19:03.763898+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Matt Patches",
-    "tags": [
-      "Interview"
-    ]
-  },
-  {
-    "id": "d45bf61e8a2b297a713218a92cbf38a1bde331dedc72b3fe19266f41d7d5087c",
-    "title": "‘GTA VI’ Heists Game Of Year At The 2026 Game Awards",
-    "summary": "Get in the getaway car and pack the bullets, because Rockstar Games’ long-awaited and record-breaking Grand Theft Auto VI stole the Game of the Year prize at the 13th annual Game Awards, which were handed out Thursday night at the Peacock Theater in Los Angeles. Since its release in November, GTA VI has hit the […]",
-    "category": "gaming",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517",
-    "published_at": "2026-12-11T04:11:05+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/The-Game-Awards.jpg",
-    "collection_timestamp": "2026-12-11T04:19:03.663058+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Destiny Jackson",
-    "tags": [
-      "News",
-      "Bioshock",
-      "Capcom",
-      "Final Fantasy VII",
-      "GTA VI",
-      "Kingdom Hearts IV",
-      "Lady Gaga",
-      "Resident Evil",
-      "The Game Awards",
-      "Witcher IV"
-    ]
-  },
-  {
-    "id": "c188501a5956a8aa05115744274056a598c9b90f71fe16f9ef1a793c357a9c19",
-    "title": "Star Wars: Knights Of The Old Republic Remake Is Real, And Looks Fantastic",
-    "summary": "After some premature leakage today, the long-in-development remake of Star Wars: Knights of the Old Republic was officially revealed. The new trailer featured in-engine footage, showing familiar faces such as Bastila Shan, HK-47, and Carth Onasi, as well as the sinister Darth Malak. It's coming from Saber Interactive. While it definitely has a lot in common with the original Knights of the Old Republic, this version appears to be very different in significant ways too. The combat is much lower t",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic",
-    "published_at": "2026-12-11T04:02:08+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/3979750-kotor.jpg?w=300",
-    "collection_timestamp": "2026-12-11T21:19:29.637373+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "b3cbc343ed6cd219bf55488209034068e6652bbac1f9d9516d24ae1ba5787c66",
-    "title": "Fromsoftware Officially Reveals New Armored Core Game for 2027",
-    "summary": "Armored Core: Prisoner's Vigil officially announced at The Game Awards 2026 by FromSoftware with a 2027 release on PC, PS5, and Xbox.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/armored-core-prisoners-vigil-announced-the-game-awards-2026",
-    "published_at": "2026-12-11T03:52:44+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/acpv_cgi_shot_07.jpeg",
-    "collection_timestamp": "2026-12-11T04:19:03.766334+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Michael McWhertor",
-    "tags": [
-      "News"
     ]
   }
 ]

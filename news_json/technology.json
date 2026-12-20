@@ -1,5 +1,39 @@
 [
   {
+    "id": "1c14a24d8020634b044b7c946fccdcfceb3993eda792ed6b54f538c453a81ebf",
+    "title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
+    "summary": "Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times, the “Dune: Part Three” director discussed not using the technology for the franchise’s third film, and why it would be counterproductive to his practice as a filmmaker if he did. “There’s no AI in the film. There’s […]",
+    "category": "technology",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286",
+    "published_at": "2026-12-20T01:08:40+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308463175.jpg",
+    "collection_timestamp": "2026-12-20T02:17:10.481243+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Payton Turkeltaub",
+    "tags": [
+      "News",
+      "Denis Villeneuve"
+    ]
+  },
+  {
+    "id": "169ae92d9a6498f5b9eca4d38d10a44507d313b1ec288c77e93703dc35037b71",
+    "title": "Connelly: Breaking down the keys to victory for Saturday's CFP's first-round games",
+    "summary": "We cover all the angles for Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
+    "category": "technology",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
+    "published_at": "2026-12-19T19:26:39+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-20T02:17:10.495006+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Bill Connelly"
+  },
+  {
     "id": "87339de8eaf491927751985e2413e9046faec3408c1ab1a33cf9af2bd0dd8468",
     "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
     "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
@@ -2783,34 +2817,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-11T21:19:29.527982+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "3e880886c0567d152c2024cbbbb6ffee0c7754d23b2b8f0206b33be092fe0acf",
-    "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-    "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-    "published_at": "2026-12-11T12:42:27+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-11T21:19:29.530854+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "cc591b83d864dea2d2e2b303ac1731d550203735877f2b02dda0698cb0f11210",
-    "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-    "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-    "published_at": "2026-12-11T06:00:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-12T11:27:32.574379+00:00",
     "thin": false,
     "classification_version": 2
   }
