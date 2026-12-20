@@ -553,6 +553,7 @@ def test_homepage_prerenders_attributed_story_fallbacks(tmp_path):
     assert "Publisher 0" in html
     assert "A Detailed Publisher Report About Technology Update 0" in html
     assert 'datetime="2026-12-20T00:00:00+00:00"' in html
+    assert "this.src='images/pikanews-logo.svg'" in html
 
 
 def test_homepage_has_clear_source_context_and_no_meta_keywords():
