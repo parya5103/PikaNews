@@ -1,5 +1,61 @@
 [
   {
+    "id": "1892c591661e848dedd321230a2ecfd68b1c58e352f90c94c3aa6bb18786dca4",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro",
+    "published_at": "2026-12-21T07:18:55+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "collection_timestamp": "2026-12-21T08:43:57.042608+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "be8a9ba15355f2cb1e26f1f828d18009096842b4deedb257a3b8fc7c0588bb52",
+    "title": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
+    "summary": "Singer Frankie Valli, whose three-and-a-half-octave range and skyrocketing falsetto animated a lengthy run of hits by the New Jersey vocal group the Four Seasons, has died. He was 92. No cause of death was given. Valli’s family released a statement on Dec. 20 on his official social media accounts announcing the news. “Frankie lived his […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048",
+    "published_at": "2026-12-21T04:15:10+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2020/04/GettyImages-1462923099.jpg",
+    "collection_timestamp": "2026-12-21T08:43:57.120722+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Chris Morris",
+    "tags": [
+      "News",
+      "Obituaries",
+      "People News",
+      "Frankie Valli",
+      "The Four Seasons"
+    ]
+  },
+  {
+    "id": "5e7b4281dfeee6f020faf8061d5c6b414f37bd11d747e4c5a8c4ee02b82f12fb",
+    "title": "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?",
+    "summary": "Doctor Doom's victory leaves the MCU in ruins and most characters dead, but some heroes have a new home waiting for them on Battleworld.",
+    "category": "health",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives",
+    "published_at": "2026-12-21T04:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-072026-c32e54dc0c884527bec953d8a23aaf8d.jpg",
+    "collection_timestamp": "2026-12-21T08:43:57.116145+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ryan Epps",
+    "tags": [
+      "Feature",
+      "Avengers: Doomsday",
+      "Marvel"
+    ]
+  },
+  {
     "id": "af74e9861c0da18cdb7dc01a035966f7eb8c098339b341780e692ac94f9e949a",
     "title": "‘Avengers: Doomsday’: Who Dies in the Marvel Blockbuster",
     "summary": "But is anyone ever really dead in the MCU?",
@@ -65,6 +121,20 @@
       "Mixtape",
       "Oxenfree"
     ]
+  },
+  {
+    "id": "a5e589ac7a9e0a6854647ef6dabed9ce6243b9938eb4a12ad9562d784d0f85bd",
+    "title": "Annual defense bill fails for first time in over six decades",
+    "summary": "Senators voted 56-42 on advancing the National Defense Authorization Act, falling short of the 60-vote majority needed to overcome the filibuster.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+    "published_at": "2026-12-20T20:07:09+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-21T08:43:57.047668+00:00",
+    "thin": false,
+    "classification_version": 2
   },
   {
     "id": "96c36f617167a23b1064a34d6334737d05b82b6e6d321fe3a5508fe74bebb930",
@@ -4153,41 +4223,6 @@
       "Gaming",
       "Resident Evil",
       "Resident Evil"
-    ]
-  },
-  {
-    "id": "55a32d9bf69ffad95424702ef864ede09e207c33b82307ad153cbce1f0424142",
-    "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
-    "summary": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.",
-    "category": "health",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
-    "published_at": "2026-12-12T14:30:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-13T03:13:53.830448+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "b199ed7eedf866abffa6342f8907f2d5662fcf93635d519a60b90f6a43c37129",
-    "title": "38 Years Later, the Definitive Cold War Panic Thriller Is Officially Free on Tubi",
-    "summary": "Racing a clock until the end of the world",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/miracle-mile-free-tubi",
-    "published_at": "2026-12-12T11:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/anthony-edwards-miracle-mile.jpg",
-    "collection_timestamp": "2026-12-12T11:27:32.738199+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Thomas Hindmarch",
-    "tags": [
-      "What to Watch",
-      "Miracle Mile",
-      "Sci-Fi",
-      "Movies"
     ]
   },
   {

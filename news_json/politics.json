@@ -1,5 +1,19 @@
 [
   {
+    "id": "a5e589ac7a9e0a6854647ef6dabed9ce6243b9938eb4a12ad9562d784d0f85bd",
+    "title": "Annual defense bill fails for first time in over six decades",
+    "summary": "Senators voted 56-42 on advancing the National Defense Authorization Act, falling short of the 60-vote majority needed to overcome the filibuster.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+    "published_at": "2026-12-20T20:07:09+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-21T08:43:57.047668+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "9fe189b7838ee5c96687b293c543d40379635b19442b9b564f0be8f718310902",
     "title": "Trump Says He’s More Popular Than Ever. New Polling Says the Opposite",
     "summary": "The president has dug in on all of the positions that tanked the Republican Party in the midterms. His approval is cratering",

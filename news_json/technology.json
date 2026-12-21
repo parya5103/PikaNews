@@ -1,5 +1,19 @@
 [
   {
+    "id": "3b8b14f6c27e57df69c1a875bcc41e142d1877bbb8576fbf01b399702c70ff4c",
+    "title": "Nvidia customer Megaspeed could face further action in Singapore",
+    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+    "published_at": "2026-12-21T03:38:01+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-21T08:43:57.047449+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "e77b29819dc4121d1c6f8c337453f492ce2a5517479db21d1d08f93660d79cf1",
     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
@@ -56,6 +70,26 @@
     "tags": [
       "Gaming",
       "Fortnite"
+    ]
+  },
+  {
+    "id": "07cb32480341fb53245bc30c968d6bc21187102b30ad3dcdb715990c107776f9",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "published_at": "2026-12-20T21:03:04-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-21T08:43:57.118519+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Richard Lawler",
+    "tags": [
+      "AI",
+      "News",
+      "OpenAI"
     ]
   },
   {
@@ -2835,76 +2869,6 @@
       "Columns",
       "David Fincher",
       "The Further Mis-Adventures of Cliff Booth"
-    ]
-  },
-  {
-    "id": "b2487d207cd9bd75805a5f20a83ddc69f3aba2fa639775c1a8fa4fa891616f99",
-    "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-    "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-    "published_at": "2026-12-12T15:33:14+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-13T03:13:53.831407+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "022eb78feb3e17b8bd72ba7f6996306a78009ecb56cb5b11f37840d8e7a2c901",
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "published_at": "2026-12-12T14:13:02-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-13T03:13:53.990627+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Terrence O’Brien",
-    "tags": [
-      "AI",
-      "News",
-      "Security",
-      "Tech"
-    ]
-  },
-  {
-    "id": "07546de86617c2f168890c5d1e01b17e45de76cdb6bf0f2a756d14dca59694e0",
-    "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
-    "summary": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
-    "published_at": "2026-12-12T13:00:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-13T03:13:53.831767+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "91c8b563903a9409e744b8856097da4056d2e4b09c7d973be28b011c14b4754e",
-    "title": "Boys Noize on his tech obsessions and investing in yourself",
-    "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-    "published_at": "2026-12-12T11:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Boys-Noize-pls-cr-Ian-Buosi.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-13T03:13:53.994082+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Terrence O’Brien",
-    "tags": [
-      "Entertainment",
-      "Interview",
-      "Music",
-      "Report"
     ]
   }
 ]
