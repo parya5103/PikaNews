@@ -14,6 +14,34 @@
     "classification_version": 2
   },
   {
+    "id": "6138272612fd51ef22e97e302c3d8951752666ac410979364deda7cbe23ae23c",
+    "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+    "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo",
+    "published_at": "2026-12-21T00:00:44+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg",
+    "collection_timestamp": "2026-12-21T01:58:04.823114+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "fc61ae4d2113640a0869c6f9ba325f1bbe60cf00bc9611b83c4033282e93f33a",
+    "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+    "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
+    "published_at": "2026-12-20T23:17:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1736/live/00df1b00-fcce-11f1-b462-6bbda1ac84cb.jpg",
+    "collection_timestamp": "2026-12-21T01:58:04.822764+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "41ff6d32dc726bccddb2bd8a971e609dd9f92d6f74e1afa82efc591019d7ab6a",
     "title": "Match of the Day",
     "summary": "Four games, including second-bottom Manchester United’s trip to league leaders Arsenal.",
@@ -6378,34 +6406,6 @@
     "date_unverified": false,
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6ee/live/b36bd3c0-f590-11f1-9a25-eb54c6bfc352.png",
     "collection_timestamp": "2026-12-12T11:27:32.560772+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "07a92c64d0bc904b1c49a9f84df7e05ca6341a4fd0c97e53584f9fead8da9547",
-    "title": "'That hurts a lot' - emotional Joshua reflects on beating Fury",
-    "summary": "Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go",
-    "published_at": "2026-12-12T09:12:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09aa/live/6c55ee00-f60b-11f1-a11e-7d1d67700488.jpg",
-    "collection_timestamp": "2026-12-13T03:13:53.817193+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "39b8519f953d18af4e4ff85768b6be513e7cb909e30054f1fa802ace12e2bb70",
-    "title": "Emotional Joshua reflects on beating Fury",
-    "summary": "Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go",
-    "published_at": "2026-12-12T09:12:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09aa/live/6c55ee00-f60b-11f1-a11e-7d1d67700488.jpg",
-    "collection_timestamp": "2026-12-12T11:27:32.556594+00:00",
     "thin": false,
     "classification_version": 2
   }

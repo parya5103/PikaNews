@@ -1,5 +1,19 @@
 [
   {
+    "id": "e77b29819dc4121d1c6f8c337453f492ce2a5517479db21d1d08f93660d79cf1",
+    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+    "published_at": "2026-12-21T01:35:58+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
+    "collection_timestamp": "2026-12-21T01:58:04.826781+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "4f273e9d4086a4c7f023648c32d42acfb2a9a758f3ef56ea234cb049f7ccf654",
     "title": "Timothée Chalamet’s ‘SNL’ Rallying Cry For AI Guardrails Draws Praise From Elizabeth Warren, Chuck Schumer & More: “We Need To Rein In AI”",
     "summary": "As Timothée Chalamet called for the government to take action implementing AI guardrails, members of Congress were listening. Following this weekend’s Saturday Night Live, Elizabeth Warren, Chuck Schumer and more United States senators expressed their agreement with the 4x Oscar nominees statement during goodnights that lawmakers need to “put some guardrails” on AI. Massachusetts Rep. […]",
@@ -148,7 +162,7 @@
     "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
     "published_at": "2026-12-20T13:00:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108572559-1797454397037-261214_AI_TOYS.png?v=1797454542&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T15:12:09.213645+00:00",
     "thin": false,
     "classification_version": 2
@@ -2891,30 +2905,6 @@
       "Interview",
       "Music",
       "Report"
-    ]
-  },
-  {
-    "id": "75ca5e2e06ffd41a3729817369ca33deaf3d7dbfa5df3757b3654f4beba2cf0d",
-    "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-    "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-    "published_at": "2026-12-12T09:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-13T03:13:53.996050+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Terrence O’Brien",
-    "tags": [
-      "Design",
-      "Entertainment",
-      "Gadgets",
-      "Music",
-      "Reviews",
-      "Speaker Reviews",
-      "Tech"
     ]
   }
 ]

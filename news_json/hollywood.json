@@ -1,5 +1,47 @@
 [
   {
+    "id": "e46f3cb82999b55ef36ad33859b4806e601ffc72f9d46a139f130a9a1b3cbbd5",
+    "title": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
+    "summary": "Annie Potts, who starred as Connie “Meemaw” Tucker on “Young Sheldon,” recently spoke with Entertainment Weekly about Hollywood’s production exodus and how it’s been affecting not only her but also her colleagues from the sitcom since its finale aired in 2024. “I know people that I worked with in ‘Young Sheldon,’ they’re driving Ubers and […]",
+    "category": "hollywood",
+    "source": "Variety",
+    "url": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801",
+    "published_at": "2026-12-21T00:19:47+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1386337945.jpg",
+    "collection_timestamp": "2026-12-21T01:58:04.883371+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Payton Turkeltaub",
+    "tags": [
+      "News",
+      "Annie Potts",
+      "Young Sheldon"
+    ]
+  },
+  {
+    "id": "c64701d853cbedb9ded856eede0fa0310c10c32674286a352bff7ec9b33853a3",
+    "title": "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
+    "summary": "Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028",
+    "published_at": "2026-12-20T23:26:47+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers_TrailerPull-H-2026.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-21T01:58:04.880401+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Kimberly Nordyke",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "Avengers: Doomsday",
+      "Disney",
+      "marvel"
+    ]
+  },
+  {
     "id": "a1a43e263473fb0da95b9eb1a47edb4e3ad96fbac798b950f81e74d5255f1d5e",
     "title": "Annie Potts Asks Why California Govt “Not Helping Out More” Amid Production Exodus, Points To ‘Young Sheldon’ Workers “Driving Ubers”",
     "summary": "Nearly three years after the Young Sheldon finale, Annie Potts has seen Hollywood become a barren wasteland for industry folk. The Golden Globe nominee recently questioned why the California government “is not helping out more” to keep production in the state, noting there were “crickets and tumbleweeds” at Warner Bros. the last time she filmed […]",
@@ -1972,27 +2014,6 @@
       "Bad Moms",
       "Isla Fisher",
       "Tribeca"
-    ]
-  },
-  {
-    "id": "09f5c6495f80028eb108796689c44c4d26d48eb30324b58bfd69f37f7dc9ecad",
-    "title": "France’s Lumiere Awards: ‘La Gradiva’ and ‘De Gaulle’ Lead Nominations",
-    "summary": "Marine Atlan’s feature debut “La Gradiva” and Antonin Baudry’s historical epic “De Gaulle” are leading the nominations for the 32nd Lumiere Awards, France’s equivalent to the Golden Globes, with seven and six nods, respectively. Emmanuel Marre’s “A Man of His Time,” Ryusuke Hamaguchi’s “All of a Sudden”” and Stéphane Brizé’s “Un Bon Petit Soldat” follow […]",
-    "category": "hollywood",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/global/france-lumiere-awards-la-gradiva-de-gaulle-lead-nominations-1236973074",
-    "published_at": "2026-12-12T09:26:46+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/09/La-Gradiva-┬⌐-Films-du-poisson-Bibi-Film-TV-Arte-France-Cinema.jpg",
-    "collection_timestamp": "2026-12-12T11:27:32.749024+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Elsa Keslassy",
-    "tags": [
-      "Global",
-      "All of a Sudden",
-      "La Gradiva",
-      "Lumieres Awards"
     ]
   }
 ]
