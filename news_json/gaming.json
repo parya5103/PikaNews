@@ -1,5 +1,25 @@
 [
   {
+    "id": "f75e6bd9af770f541220ea5f3d5b24a0d54dfe44a07923f096b0f84ad4d8cd35",
+    "title": "Grand Theft Auto 6 Officially Expands With a Surprise New Release",
+    "summary": "Rockstar has announced GTA 6 action figures coming from Sideshow collectibles",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles",
+    "published_at": "2026-12-22T19:04:33+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg",
+    "collection_timestamp": "2026-12-22T21:24:07.341430+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Willa Rowe",
+    "tags": [
+      "News",
+      "Grand Theft Auto",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
     "id": "b386844f1e02638f2ca0f613f8d578d6eb5bd2e12c92cc077397927e6520f328",
     "title": "Xbox Is Officially Down Again as Microsoft Scrambles for a Fix",
     "summary": "Xbox’s online services are down yet again, and Microsoft is being cryptic about what’s going on.",
@@ -17,6 +37,26 @@
       "Gaming",
       "Xbox Series X/S",
       "xbox"
+    ]
+  },
+  {
+    "id": "37a6fe0c6cfa55e2bd8f4700a3db7af059b3d4f546f579284d1d0d2d0f7165c2",
+    "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+    "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be having trouble with signing in to […]",
+    "category": "gaming",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+    "published_at": "2026-12-22T14:33:44-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-22T21:24:07.353445+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jess Weatherbed",
+    "tags": [
+      "Gaming",
+      "News",
+      "Xbox"
     ]
   },
   {
@@ -77,6 +117,26 @@
       "Microsoft",
       "Xbox",
       "Xbox Live"
+    ]
+  },
+  {
+    "id": "df5bc916426994197df72f7a52ff485759ad9f39f40c486dfff2546865f98dee",
+    "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+    "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year […]",
+    "category": "gaming",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+    "published_at": "2026-12-22T12:49:44-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-22T21:24:07.354106+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Brandon Widder",
+    "tags": [
+      "Deals",
+      "Gadgets",
+      "Verge Shopping"
     ]
   },
   {

@@ -1,5 +1,88 @@
 [
   {
+    "id": "3454c66363cc0063c952173dcd7afd49f994024f07fe15744799fc29902a9665",
+    "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+    "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+    "published_at": "2026-12-22T21:22:48+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108576301-1797958083262-Israel_Trump.jpg?v=1797958182&w=1920&h=1080",
+    "collection_timestamp": "2026-12-22T21:24:07.218481+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "1c9417e29549a954f65e162dc07dbc7f48e5074198ef6a4e7dcc1774bb425bcf",
+    "title": "The US Government Is Officially Suing Roblox",
+    "summary": "The FTC is suing Roblox over failing to protect children and teens from predators on the service, and deceiving parents about safety.",
+    "category": "politics",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators",
+    "published_at": "2026-12-22T21:20:51+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/millions-of-immersive-experiences-on-roblox-2.png",
+    "collection_timestamp": "2026-12-22T21:24:07.338701+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Michael McWhertor",
+    "tags": [
+      "News",
+      "Roblox"
+    ]
+  },
+  {
+    "id": "09940b5c0513680063c911bff57b743459df18dafae178740f940141989843e6",
+    "title": "Phoebe Bridgers: ‘The Things I Want to Say About Trump Are a Felony’",
+    "summary": "The star discussed the president, AI and Ryan Adams in a new interview.",
+    "category": "politics",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/music-news/phoebe-bridgers-donald-trump-things-i-want-to-say-felony-1236411992",
+    "published_at": "2026-12-22T19:08:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/phoebe-bridgers-electric-lady-screenshot-billboard-1800.jpg?w=237&h=147&crop=1",
+    "collection_timestamp": "2026-12-22T21:24:07.213397+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Hannah Dailey",
+    "tags": [
+      "Music",
+      "Music News",
+      "genre rock",
+      "nsfs",
+      "politics"
+    ]
+  },
+  {
+    "id": "d13a0dd4225ba79a06b00d39fda86dd54840d6ac7dab38707aad939b02a71a15",
+    "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+    "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+    "published_at": "2026-12-22T18:44:50+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T21:24:07.216413+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "dfafe903d0d6b16439df0fcef83e441c726a5a9c30dfd3a26e683c20f78691f1",
+    "title": "Rangers hit with ticket sanctions over fans' pyro use",
+    "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
+    "category": "politics",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo",
+    "published_at": "2026-12-22T15:42:35+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg",
+    "collection_timestamp": "2026-12-22T21:24:07.202484+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "7a38324486feae749edc4ea66b255a54f9dddb9f875113b91e8bb9a0fbe83783",
     "title": "Rangers hit with immediate ticket sanctions after pyro use",
     "summary": "Rangers will have their away allocation for next month's Scottish Premiership match at St Johnstone reduced by more than 1,000 after being issued with two immediate ticket sanctions following the use of pyrotechnics by some of the club's fans.",
@@ -1071,31 +1154,6 @@
     "collection_timestamp": "2026-12-16T01:30:11.549643+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "15bb5ba66cc0610bb147b2264ee900379e4177ec50672364f52574a9d33b0bc9",
-    "title": "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill",
-    "summary": "The president has been trying to fire Register of Copyrights Shira Perlmutter ever since she released a report that supported licensing works for AI training.",
-    "category": "politics",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/pro/trump-power-name-top-copyright-official-funding-bill",
-    "published_at": "2026-12-14T23:27:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.billboard.com/wp-content/uploads/2020/09/shira-perlmutter-2020-billboard-1548-1600707221.jpg?w=237&h=147&crop=1",
-    "collection_timestamp": "2026-12-15T05:35:17.181212+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Rachel Scharf",
-    "tags": [
-      "Business",
-      "Legal News",
-      "A.I.",
-      "AI",
-      "Artificial Intelligence",
-      "Copyright",
-      "Donald Trump",
-      "Music News"
-    ]
   },
   {
     "id": "64c561d343cbf0936e6cefebb13da95aafe0f634a54e9903503b3e8f03451bc5",
