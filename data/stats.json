@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-22T01:18:21.375437+00:00",
-  "total_fetched": 394,
-  "new_articles": 116,
-  "duplicates": 278,
-  "errors": 1,
+  "timestamp": "2026-12-22T07:54:33.540964+00:00",
+  "total_fetched": 385,
+  "new_articles": 60,
+  "duplicates": 325,
+  "errors": 2,
   "expired_articles": 0,
   "articles_without_valid_date": 10,
   "by_source": {
-    "BBC Sport": 68,
+    "BBC Sport": 69,
     "Billboard": 10,
     "BuzzFeed World": 50,
     "CNBC": 30,
@@ -17,7 +17,6 @@
     "GameSpot": 30,
     "Hollywood Reporter": 10,
     "NASA News Releases": 10,
-    "NOAA Climate.gov": 10,
     "Pinkvilla": 50,
     "Polygon": 10,
     "Rolling Stone": 10,
@@ -28,15 +27,14 @@
     "Ars Technica Gadgets": 20
   },
   "by_category": {
-    "sports": 18,
+    "sports": 13,
     "health": 4,
-    "entertainment": 47,
-    "technology": 15,
-    "business": 10,
-    "politics": 2,
-    "world": 3,
-    "gaming": 4,
-    "hollywood": 5,
-    "science": 8
+    "entertainment": 22,
+    "business": 4,
+    "politics": 4,
+    "technology": 7,
+    "world": 2,
+    "hollywood": 3,
+    "science": 1
   }
 }

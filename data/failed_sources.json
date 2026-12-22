@@ -1,12 +1,18 @@
 {
   "failed_sources": [
     {
+      "name": "NOAA Climate.gov",
+      "url": "https://www.climate.gov/feeds/news-features/highlights.rss",
+      "category": "science",
+      "error": "Failed to fetch"
+    },
+    {
       "name": "ESPN",
       "url": "https://www.espn.com/espn/rss/news",
       "category": "sports",
       "error": "Failed to fetch"
     }
   ],
-  "timestamp": "2026-12-22T01:18:37.387562+00:00",
-  "total_failed": 1
+  "timestamp": "2026-12-22T07:54:58.311859+00:00",
+  "total_failed": 2
 }

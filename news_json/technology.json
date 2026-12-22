@@ -1,5 +1,19 @@
 [
   {
+    "id": "0cd09f74759132441c4a26abad7b4c23bdbf732a9cc1998d5eb02721da186b38",
+    "title": "U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns",
+    "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "published_at": "2026-12-22T07:49:33+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108149105-1747878898420-Thumbnail_5.jpg?v=1747881259&w=1920&h=1080",
+    "collection_timestamp": "2026-12-22T07:54:54.232670+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "2bbf04fa28619bab1c1403833fb1c4ac66c04fab886df5c324c758994d6c6079",
     "title": "Britney Spears Responds to ‘Timberlake’ Docuseries, Asks for People to “Leave Justin Alone”",
     "summary": "Spears took to Instagram to defend Timberlake, whom she famously dated from 1999 to 2002, as his docuseries revisiting their relationship, among other things, is rolling out on Apple.",
@@ -2991,30 +3005,5 @@
     "collection_timestamp": "2026-12-14T08:13:04.601225+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "171bb1b8df4cccd20b0cf9781dbb28ce5a90c3c778ef402dcd29bfeac7ac0a32",
-    "title": "Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month",
-    "summary": "The writer-director explained how he used Claude as a \"research assistant\" while reflecting on \"the danger\" of the technology in terms of how it could lead to job losses and is “certainly causing this compression and collapse inside the studio system.\"",
-    "category": "technology",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/joe-carnahan-used-ai-help-write-bad-boys-5-1236775761",
-    "published_at": "2026-12-14T02:40:44+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2256161520.jpg?crop=0px%2C0px%2C5000px%2C2798px&resize=1440%2C810",
-    "collection_timestamp": "2026-12-14T08:13:04.666541+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Hilary Lewis",
-    "tags": [
-      "Movie News",
-      "Movies",
-      "AI",
-      "Bad Boys 5",
-      "Bad Boys for Life",
-      "Joe Carnahan",
-      "Martin Lawrence",
-      "Will Smith"
-    ]
   }
 ]

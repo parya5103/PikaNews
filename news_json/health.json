@@ -1,5 +1,56 @@
 [
   {
+    "id": "77f703d5d509bf5a3945b996cb2d1063b846e92cdb74fd45baa59aaab7760cc4",
+    "title": "The teenager capped by three countries and tipped to replace Kane",
+    "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o",
+    "published_at": "2026-12-22T07:31:03+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg",
+    "collection_timestamp": "2026-12-22T07:54:54.225751+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "d28e723bb04d40b3e60950af496331fbcac74a08c3b3bcfb538e6257aa155a00",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo",
+    "published_at": "2026-12-22T07:18:25+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "collection_timestamp": "2026-12-22T07:54:54.226680+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "158d732d9c9b6f6fbc49e7a3442b0588ff2b9755ad0aa94b1fc6ac9819a1a7e4",
+    "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92",
+    "summary": "Gene Jankowski, who spent more than a decade as the president of the CBS Broadcast Group and nearly 30 years total at the Eye, died Dec. 15 at his home in Gulf Stream, Florida. He was 92. Jankowski led CBS as it aired two of the most-watched television broadcasts of all time: the “Who Shot […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083",
+    "published_at": "2026-12-22T02:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/Gene-Jankowski-e1797903058533.png",
+    "collection_timestamp": "2026-12-22T07:54:54.304736+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Michael Schneider",
+    "tags": [
+      "News",
+      "Obituaries",
+      "People News",
+      "CBS Broadcast Group",
+      "Dan Rather",
+      "Gene Jankowski"
+    ]
+  },
+  {
     "id": "a836ce54b2a56c195b07a726b7c94751dc97045b112f6afea925dca26bcc6d76",
     "title": "Peter Sorel Dies: Set Photographer For ‘Cuckoo’s Next,’ ‘Close Encounters,’ ‘Die Hard,’ ‘Easy Rider’ & 100-Plus Other Pics Was 88",
     "summary": "Peter Sorel, a longtime set photographer who shot stills for Oscar winner One Flew Over the Cuckoo’s Nest, and such favorites as Die Hard, Close Encounters of the Third Kind, The Blues Brothers and scores of other films, died December 15 in Chicago. He was 88. The International Cinematographers Guild confirmed the news but did […]",
@@ -1682,26 +1733,6 @@
     "collection_timestamp": "2026-12-14T08:13:04.591180+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "393baed1d19f881bd75ecb92f42d07ba142426ea503cefebdd3db78e02d14bfd",
-    "title": "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
-    "summary": "The 92-year-old Four Seasons frontman was taken to Cedars-Sinai on Thursday as a precaution.",
-    "category": "health",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472",
-    "published_at": "2026-12-14T06:00:13+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.billboard.com/wp-content/uploads/2026/05/frankie-valli-2025-billboard-1800.jpg?w=1024",
-    "collection_timestamp": "2026-12-14T08:13:04.597134+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jessica Lynch",
-    "tags": [
-      "Music",
-      "Music News",
-      "Frankie Valli"
-    ]
   },
   {
     "id": "c3f6fd7c26975d1536e16c2175a6eee4a6213d04522d7aed21aa9c3faec0c763",
