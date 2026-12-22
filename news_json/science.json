@@ -1,5 +1,140 @@
 [
   {
+    "id": "107aa4629211c5a91254e270cd28dd080f976a58eccf451e98747d165b426d8b",
+    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+    "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
+    "published_at": "2026-12-21T23:43:48+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:30.053770+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
+    "id": "a759a17a850fd2493a6ded0f58f18ae805522c939731c85e10e92ce3d1278279",
+    "title": "NASA Awards Contracts to Expand Moon Base Development",
+    "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
+    "published_at": "2026-12-21T22:06:50+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:30.054403+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Jessica Taveau",
+    "tags": [
+      "Moon Base",
+      "Commercial Lunar Payload Services (CLPS)",
+      "Johnson Space Center"
+    ]
+  },
+  {
+    "id": "0d222c5fd585c9cd5b9ebf18c2cb308249930db1861fc865b1bf82a97c1df70a",
+    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+    "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
+    "published_at": "2026-12-21T21:27:20+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:30.055051+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Laura Aguiar",
+    "tags": [
+      "Artemis 2",
+      "Humans in Space",
+      "Kennedy Space Center"
+    ]
+  },
+  {
+    "id": "ef6170f6ff767d5ee102ec9bdec8e51e147c638cd1308d6a77a20ca9fa8676d8",
+    "title": "NASA Looks Ahead to Moon Base Mission Control",
+    "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control",
+    "published_at": "2026-12-21T21:05:16+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:30.055612+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Briana R. Zamora",
+    "tags": [
+      "Earth's Moon",
+      "Johnson Space Center",
+      "Moon Base"
+    ]
+  },
+  {
+    "id": "80c97e0ccad37f0cee2ba09e57d56074b664206b5f3676f89ef9837a0c17eeef",
+    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel",
+    "published_at": "2026-12-21T20:28:21+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:30.055956+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
+    "id": "ade6de0b50cf5c42c3a8aa514079f07da58062e7a5b47ebddc4ede383c5fbc90",
+    "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+    "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science",
+    "published_at": "2026-12-21T20:25:40+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:30.056329+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
+    "id": "965ad98c20e8b0f9fe5dad5cf1d454e5f4d23c56a7336aefc22024aa6d5fec8a",
+    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+    "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad",
+    "published_at": "2026-12-21T19:56:24+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:30.056906+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "HQ Web Team",
+    "tags": [
+      "Artemis",
+      "Kennedy Space Center"
+    ]
+  },
+  {
     "id": "ca0338c1c49b3fe4a8c16857111b09368ec48e0bbd8bd24b331e6ff72bc413e7",
     "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
     "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
@@ -20,6 +155,28 @@
       "Jet Propulsion Laboratory",
       "Mars",
       "Mars Exploration Program"
+    ]
+  },
+  {
+    "id": "d5c0dba82932a765c1e4d3f728cfbad73ec624f82b474079544fae210d4af992",
+    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]",
+    "category": "science",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+    "published_at": "2026-12-21T15:50:41-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-22T01:18:30.074989+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Andrew Liszewski",
+    "tags": [
+      "NASA",
+      "News",
+      "Science",
+      "Space",
+      "Tech"
     ]
   },
   {
@@ -928,41 +1085,6 @@
       "Earth Observatory",
       "El Niño - Southern Oscillation",
       "Ocean Temperature"
-    ]
-  },
-  {
-    "id": "9163212d26a01fc903ed688cdaa49174388ce069f5352d6e8f06716f6c2e59ff",
-    "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
-    "summary": "It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.",
-    "category": "climate",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo",
-    "published_at": "2026-12-13T19:35:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8272/live/967720c0-f72b-11f1-9e95-1bf3157f852a.jpg",
-    "collection_timestamp": "2026-12-14T08:13:04.591559+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "db5a19dff2ad6e2f47beb53a22dec660bf01c394195e84d97251f6c11b03a671",
-    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-    "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
-    "published_at": "2026-12-13T16:59:26+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-13T18:21:20.008984+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Elizabeth Shaw",
-    "tags": [
-      "Artemis Accords",
-      "Office of International and Interagency Relations (OIIR)"
     ]
   },
   {

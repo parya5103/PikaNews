@@ -1,5 +1,113 @@
 [
   {
+    "id": "eeae84b012ef694d52a808f9c7d9ab91906d2b687f1d64003c36e4a2ca541eeb",
+    "title": "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
+    "summary": "Avengers: Doomsday and Dune: Part Three brought in a combined $1.1 billion this weekend — and killed many billions along the way.",
+    "category": "hollywood",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead",
+    "published_at": "2026-12-21T23:30:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dun3-t3-0019r.jpeg",
+    "collection_timestamp": "2026-12-22T01:18:30.061347+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Michael McWhertor",
+    "tags": [
+      "Movies",
+      "Dune: Part Three",
+      "Avengers: Doomsday",
+      "Marvel"
+    ]
+  },
+  {
+    "id": "7b93f7346e6c6f1cfa63ec4fbf23d107f93e54a9ef342858cd53aa98d7a82105",
+    "title": "Wendi McLendon-Covey Still Gets Paid (Very Little) for Her Cut ‘Magic Mike’ Cameo",
+    "summary": "The 'St. Denis Medical' star discusses her rich history with mockumentary, that 'Bridesmaids' reunion at the Oscars and the most amusing residuals check she still gets every once in a while.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-features/wendi-mclendon-covey-cut-magic-mike-scene-1236781622",
+    "published_at": "2026-12-21T22:32:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2307023080-e1797890008950.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-22T01:18:30.049676+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Mikey O'Connell",
+    "tags": [
+      "TV",
+      "TV Features",
+      "Bridesmaids",
+      "Reno 911!",
+      "St. Denis Medical",
+      "Wendi McLendon-Covey"
+    ]
+  },
+  {
+    "id": "baa602f10d88859eb3d71d01da0e41c9f3b986e0859174cb0e0976c5f0300567",
+    "title": "Peter Sorel, Famed Still Photographer for Motion Pictures, Dies at 88",
+    "summary": "A native of Hungary, he shot on the sets of ‘Easy Rider,’ ‘One Flew Over the Cuckoo’s Nest,’ ‘L.A. Confidential,’ ‘The China Syndrome,’ ‘Bugsy,’ ‘Die Hard’ and more.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/peter-sorel-still-photographer-movie-sets-1236781647",
+    "published_at": "2026-12-21T21:46:24+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:30.051144+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Mike Barnes",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "Obituaries",
+      "Robert Altman",
+      "Sidney Lumet"
+    ]
+  },
+  {
+    "id": "5f64eddf62e188356bb9b306a4578efb7331502c0016bcd58c122c89982c5318",
+    "title": "Writers Guild of Canada Inks Surprise Deal With Producers to Extend Labor Contract",
+    "summary": "The current Independent Production Agreement was to have expired on Jan. 31, 2027.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/business/business-news/canadian-screenwriters-producers-extend-labor-deal-1236781653",
+    "published_at": "2026-12-21T21:46:15+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:30.051798+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Etan Vlessing",
+    "tags": [
+      "Business",
+      "Business News",
+      "international",
+      "Writers Guild"
+    ]
+  },
+  {
+    "id": "f041b23b387449b78cfc4c8c9c122f63837f2fa65ed4ba1211ca5dfc33156289",
+    "title": "Elon Musk Is Hiding Engagement Numbers on X and “You Really Won’t Like” What He’s Doing Next",
+    "summary": "The platform's owner says post quality \"is all that should matter,\" but critics see less transparency.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636",
+    "published_at": "2026-12-21T21:19:42+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:30.052543+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Kevin Dolak",
+    "tags": [
+      "Business",
+      "Digital",
+      "Elon Musk",
+      "twitter"
+    ]
+  },
+  {
     "id": "94ec816415e1835f88e2d0a98e7a83edc2118b861a19c9cf48a4040ab847039f",
     "title": "Best and Worst Viral Social Media Moments of 2026",
     "summary": "From Europeans discovering America during the FIFA World Cup 2026 to Robert Pattinson stealing your job memes, The Hollywood Reporter rounds up the most memorable viral moments and trends this year.",
@@ -1739,116 +1847,6 @@
       "News",
       "Obituaries",
       "Lee Majors"
-    ]
-  },
-  {
-    "id": "6912a088ea2957ba411fa3cf0b9c72143c4c9026605707870e93dbb0225a49ec",
-    "title": "‘Bionic Woman’s Lindsay Wagner Pays Tribute To Lee Majors, Recounts “Fondest Memories” With ‘Six Million Dollar Man’ Co-Star",
-    "summary": "As the world mourns the death of the Six Million Dollar Man, the Bionic Woman has paid tribute. Following news of Lee Majors’ death at age 87, Lindsay Wagner looked back on filming their respective shows together and some of her “fondest memories” with her co-star in the years that followed. “I’m having a hard […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192",
-    "published_at": "2026-12-13T21:03:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/TSDBIWO_EC021.jpg",
-    "collection_timestamp": "2026-12-14T08:13:04.607129+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Glenn Garner",
-    "tags": [
-      "News",
-      "Obituaries",
-      "Lee Majors",
-      "Lindsay Wagner",
-      "The Bionic Woman",
-      "The Six Million Dollar Man"
-    ]
-  },
-  {
-    "id": "a648aa0bb3724452aa0143cda3aaaf2f22663b442de52f15e9f4b96d2195af56",
-    "title": "Bruce Campbell, William Shatner, Rob Lowe and More Remember Lee Majors: “The Man Earned His Stripes”",
-    "summary": "Majors, known for his roles in 'The Big Valley,' 'The Six Million Dollar Man' and 'The Fall Guy,' died Saturday at age 87.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/tv/tv-news/bruce-campbell-dead-tributes-reactions-1236775681",
-    "published_at": "2026-12-13T20:34:36+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-14T08:13:04.667257+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Carly Thomas",
-    "tags": [
-      "TV",
-      "TV News",
-      "Obituaries",
-      "Tributes"
-    ]
-  },
-  {
-    "id": "3fb995f2a415eb673ea360ae82f1dc272fb5660a842f388a7ff308e5376f2f8d",
-    "title": "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
-    "summary": "Christmas has come early this year as The Family Stone sequel wraps production with a behind-the-scenes sneak peek. On Sunday, Dermot Mulroney shared photos on Instagram with his co-stars from set as they celebrated the end of filming on The Families Stone, which comes more than 20 years after they first starred together in the […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187",
-    "published_at": "2026-12-13T20:32:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/The-Families-Stone.png",
-    "collection_timestamp": "2026-12-14T08:13:04.607572+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Glenn Garner",
-    "tags": [
-      "News",
-      "Dermot Mulroney",
-      "The Families Stone",
-      "The Family Stone",
-      "The Family Stone 2"
-    ]
-  },
-  {
-    "id": "e57684f14c72061956cf6469e7f322147af417ce2bef6d29127b20f7e9e5b082",
-    "title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62",
-    "summary": "Castronovo served as the rock band's drummer across two stints, from 1998 to 2015 and 2021 to December 2026.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631",
-    "published_at": "2026-12-13T17:33:58+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-14T08:13:04.668025+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Carly Thomas",
-    "tags": [
-      "Music",
-      "Music News",
-      "journey",
-      "music",
-      "Obituaries"
-    ]
-  },
-  {
-    "id": "d32e9826ebc75c5807d4397ba3bb09f7946e268ddfd97b25102deb3acf47e2ae",
-    "title": "Deen Castronovo, Journey Drummer, Dies at 62",
-    "summary": "Castronovo served as the rock band's drummer across two stints, from 1998 to 2015 and 2021 to December 2026.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631",
-    "published_at": "2026-12-13T17:33:58+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Deen-Castronovo-obit-temp-getty-H-2026.png?w=1296&h=730&crop=1",
-    "collection_timestamp": "2026-12-13T18:21:20.000987+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Carly Thomas",
-    "tags": [
-      "Music",
-      "Music News",
-      "journey",
-      "music",
-      "Obituaries"
     ]
   }
 ]

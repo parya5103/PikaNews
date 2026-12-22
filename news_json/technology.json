@@ -1,5 +1,101 @@
 [
   {
+    "id": "2bbf04fa28619bab1c1403833fb1c4ac66c04fab886df5c324c758994d6c6079",
+    "title": "Britney Spears Responds to ‘Timberlake’ Docuseries, Asks for People to “Leave Justin Alone”",
+    "summary": "Spears took to Instagram to defend Timberlake, whom she famously dated from 1999 to 2002, as his docuseries revisiting their relationship, among other things, is rolling out on Apple.",
+    "category": "technology",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/britney-spears-justin-timberlake-doc-response-1236781762",
+    "published_at": "2026-12-22T00:05:21+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2018/01/gettyimages-76235990_-_embed_2018.jpg?w=928&h=619&crop=1",
+    "collection_timestamp": "2026-12-22T01:18:30.048896+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jackie Strause",
+    "tags": [
+      "TV",
+      "TV News",
+      "Apple",
+      "Britney Spears",
+      "Fisher Stevens",
+      "Justin Timberlake",
+      "music"
+    ]
+  },
+  {
+    "id": "d0217d30c5995bb2fd77527b244d9c562962eb7216c5a9756c6c81d392604119",
+    "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027",
+    "summary": "Hollywood started 2026 with fears about AI’s potential to replace human workers — and ended it with a three-time Oscar nominee pleading on national television for the country’s leaders to prevent an AI-fueled apocalypse. In the final minutes of Saturday’s holiday episode, actor and host Timothée Chalamet highlighted the threats over reckless care for AI […]",
+    "category": "technology",
+    "source": "Variety",
+    "url": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860",
+    "published_at": "2026-12-21T22:31:21+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/gettyimages-2310191975-594x594-1.jpg",
+    "collection_timestamp": "2026-12-22T01:18:30.079087+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Corbin Bolies",
+    "tags": [
+      "News",
+      "AI",
+      "Hollywood",
+      "Timothée Chalamet"
+    ]
+  },
+  {
+    "id": "c4f8aa6686e4e8543b4522815d0179920b0f0a749d96a70524f99a6fa2aeb2d6",
+    "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+    "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+    "category": "technology",
+    "source": "Ars Technica Gadgets",
+    "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
+    "published_at": "2026-12-21T22:11:56+00:00",
+    "date_unverified": false,
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+    "collection_timestamp": "2026-12-22T01:18:30.084553+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Nick Indge",
+    "tags": [
+      "Tech",
+      "Bing",
+      "EFF",
+      "Electronic Frontier Foundation",
+      "google",
+      "Just the links"
+    ]
+  },
+  {
+    "id": "a59239e8a1ce04a22a9092afd3fbed4220aff0c2bd19fb61233086df5738e8d9",
+    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "published_at": "2026-12-21T22:08:11+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:29.942050+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "277cbf2fe9abf274ee2673283a73a6ab202cf686d7d540330e63cb684dc9401f",
+    "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+    "published_at": "2026-12-21T20:03:45+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:29.944503+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "e5c16f42929e49ea28c2e28c3c8bb485877d3918b7d17f6f1b8a96977736e885",
     "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
     "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
@@ -34,6 +130,29 @@
     ]
   },
   {
+    "id": "9b9b4f4b0d6b0bf7a26f6d19ec23fe7daf526b90dcbadf88e85ce7fc1a368d43",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "published_at": "2026-12-21T18:05:26-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-22T01:18:30.072405+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Lauren Feiner",
+    "tags": [
+      "AI",
+      "News",
+      "Nvidia",
+      "Policy",
+      "Politics",
+      "Tech"
+    ]
+  },
+  {
     "id": "f6acadd2770d43d24a996f602f376f30b531dceea17aacb12acb2c82ca87cacb",
     "title": "Nielsen’s AI Division Strikes Partnership with LG As It Launches New AI-Powered ‘Clip Stream’ Platform to Help With Content Discovery (EXCLUSIVE)",
     "summary": "Media measurement giant Nielsen restructured itself into four units earlier this month, including one distinctly focused on artificial intelligence. Now, that new AI unit has its first target: the online ecosystem of clipped content. Jascent, Nielsen’s AI company, has developed “Jascent Clip Stream,” a video intelligence platform that it says will help its customers gain a […]",
@@ -53,6 +172,29 @@
       "Jascent",
       "LG",
       "Nielsen"
+    ]
+  },
+  {
+    "id": "df33a3a7b68f1534f2fc7f8bb80906a2ef3eb7067032623f5ba062f1623c6320",
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "published_at": "2026-12-21T16:42:20-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-22T01:18:30.074167+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Stevie Bonifield",
+    "tags": [
+      "AMD",
+      "Gaming",
+      "Linux",
+      "News",
+      "PC Gaming",
+      "Tech"
     ]
   },
   {
@@ -85,6 +227,41 @@
     "author": "Eddie Makuch",
     "tags": [
       "Gaming,News"
+    ]
+  },
+  {
+    "id": "2085c2f6078bec7f1d631a9e5d5ac480954b547c845a71bb70e442d6b199cc84",
+    "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+    "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+    "published_at": "2026-12-21T15:16:25+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-22T01:18:29.945516+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "416232a84fc78abd3ba75f9bdaca0d2688b2bf4bedfa2d4e50646d8235cff1d0",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "published_at": "2026-12-21T14:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-22T01:18:30.075869+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Hayden Field",
+    "tags": [
+      "AI",
+      "Analysis",
+      "Anthropic",
+      "Report"
     ]
   },
   {
@@ -2839,33 +3016,5 @@
       "Martin Lawrence",
       "Will Smith"
     ]
-  },
-  {
-    "id": "dd55c290e39e1e13722c0b24d3822aff3eeb18a1b677456b965377b063934f18",
-    "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-    "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-    "published_at": "2026-12-13T15:46:31+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108269268-1771956503109-gettyimages-2261589230-INDIA_ANTHROPIC.jpeg?v=1778093790&w=1920&h=1080",
-    "collection_timestamp": "2026-12-13T18:21:19.877417+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "a784420035a592420b96ac7b8b46204b35829828499b4a292f7946cdb41f1063",
-    "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-    "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-    "published_at": "2026-12-13T14:50:37+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-13T18:21:19.877758+00:00",
-    "thin": false,
-    "classification_version": 2
   }
 ]

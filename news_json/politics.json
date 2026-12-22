@@ -1,5 +1,42 @@
 [
   {
+    "id": "1ba6293eaa9e8e6d023d6e60df4d885dce9d433d786d560c7894eaf1440dda8f",
+    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+    "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+    "published_at": "2026-12-21T23:37:11+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108130775-1744379250381-gettyimages-2194898632-rollins_hearing_162_012325.jpeg?v=1745598225&w=1920&h=1080",
+    "collection_timestamp": "2026-12-22T01:18:29.943437+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "3133d595486aa6ccc30f5e4c04e9925cf0941777de9fc410da9a11cb208edd8c",
+    "title": "Congress approves warrantless surveillance — but swears change is coming",
+    "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]",
+    "category": "politics",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+    "published_at": "2026-12-21T17:37:01-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-22T01:18:30.073296+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Gaby Del Valle",
+    "tags": [
+      "Analysis",
+      "Policy",
+      "Politics",
+      "Privacy",
+      "Report",
+      "Tech"
+    ]
+  },
+  {
     "id": "b5a4b9a849f5efa040623f5f04201881e8846cfb66ff6ac78df6a6ca97f4dfe0",
     "title": "The Democrats Need a Straight-A Agenda",
     "summary": "It’s Affordability, Accountability and AI, stupid – that’s the mandate for the new Democratic Congress",
@@ -1034,34 +1071,6 @@
     "date_unverified": false,
     "image_url": "https://image.cnbcfm.com/api/v1/image/108568765-1796947074661-JPS03660.jpg?v=1796947739&w=1920&h=1080",
     "collection_timestamp": "2026-12-14T08:13:04.602235+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "64720065403dc9739c43e04a96ba673f92296362772b6b6b160f4de9e7af5a93",
-    "title": "A plea that moved the PM - Goodburn wins Helen Rollason award",
-    "summary": "Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo",
-    "published_at": "2026-12-13T20:18:05+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09cc/live/1fbf87a0-f731-11f1-ac9a-e18c64ac7917.jpg",
-    "collection_timestamp": "2026-12-14T08:13:04.589889+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "58803f42babd16a9b22a1c8efd7c8756ebcf80c192a1b7c96de1c0fe0a49a9f3",
-    "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-    "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-    "published_at": "2026-12-13T17:39:45+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108545248-1794226594022-108545248-1794152106604-gettyimages-2302269863-AFP_D4YU993.jpg?v=1797021073&w=1920&h=1080",
-    "collection_timestamp": "2026-12-13T18:21:19.877061+00:00",
     "thin": false,
     "classification_version": 2
   },
