@@ -1,5 +1,21 @@
 [
   {
+    "id": "e73a2f00280eef3efaca33a3d74a95b589dfc3e24d576ec84a64caaf8c5bf73c",
+    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+    "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
+    "published_at": "2026-12-23T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-23T08:40:22.650004+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
     "id": "2eef7e23d5fb89674118f2a744dd001a38c2eefe14a434b0e390c061b7672043",
     "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
     "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
@@ -937,64 +953,6 @@
       "Internships",
       "STEM Engagement at NASA"
     ]
-  },
-  {
-    "id": "50da55c01c6cf89ce4fb786991be89a096abf897aebaf6b3c859924b9eb54bbb",
-    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-    "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation",
-    "published_at": "2026-12-15T18:21:41+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T01:30:11.586317+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Lauren E. Low",
-    "tags": [
-      "Humans in Space",
-      "International Space Station (ISS)"
-    ]
-  },
-  {
-    "id": "b4b5a46c14931fdc9c2258351a73e20fd2c0a39dc4dcd1c068491f7f95a5725a",
-    "title": "Great Egret at NASA Kennedy",
-    "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy",
-    "published_at": "2026-12-15T16:32:13+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T01:30:11.586680+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "HQ Web Team",
-    "tags": [
-      "Earth",
-      "Kennedy Space Center"
-    ]
-  },
-  {
-    "id": "1c547384f819157206c78298aabbdfa2d8e4083b68646ae9f1866db554e0193e",
-    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-    "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
-    "published_at": "2026-12-15T14:49:30+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T01:30:11.586960+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none"
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",

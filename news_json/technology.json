@@ -1,5 +1,19 @@
 [
   {
+    "id": "b0b1d0b1c389414a4deb29b8e90a1dc2c29b8aeac2fd586ff13ff4393ed90c47",
+    "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+    "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+    "published_at": "2026-12-23T04:45:19+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108410314-1792006490122-gettyimages-2297502760-boivin-photoill261001_npTPF.jpeg?v=1792024446&w=1920&h=1080",
+    "collection_timestamp": "2026-12-23T08:40:22.557760+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "fb8cd022b66595b9e8c0a179d891cda813102fcc4626955358548d0a99a2adbb",
     "title": "This Metro by T-Mobile Holiday Deal Gets You a Free 5G Phone — Here’s How",
     "summary": "Still searching for the perfect gift? Metro by T-Mobile is offering a free phone, including the new Samsung Galaxy A37 5G, on an eligible plan",
@@ -2862,132 +2876,5 @@
     "collection_timestamp": "2026-12-16T01:30:11.547745+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "a7655eaf8a8b85756e63727e1ef4f5217086088874642ea0e6aa50796749f95e",
-    "title": "Sky blue is the future of LG’s RGB LED TVs",
-    "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-    "published_at": "2026-12-15T20:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T01:30:11.624888+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "John Higgins",
-    "tags": [
-      "CES",
-      "Gadgets",
-      "Tech",
-      "TVs"
-    ]
-  },
-  {
-    "id": "47aecee9c2ad0ff1ae488d7e77676ba47d7f004ed7fc20066b8fa17c851eda16",
-    "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-    "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
-    "published_at": "2026-12-15T18:49:20+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
-    "collection_timestamp": "2026-12-16T01:30:11.635201+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jeremy Hsu",
-    "tags": [
-      "AI",
-      "Tech",
-      "ai data centers",
-      "ai scraping",
-      "ai servers",
-      "data centers",
-      "hardware cost",
-      "servers",
-      "web servers",
-      "Wikimedia",
-      "Wikimedia Enterprise",
-      "Wikimedia Foundation",
-      "wikipedia"
-    ]
-  },
-  {
-    "id": "b03f6386cbc8a8d0d9a4b7ff8e8adc51609dcaf7b7720206533df2535cd761be",
-    "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-    "summary": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-    "published_at": "2026-12-15T18:28:58+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T01:30:11.548383+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "4d37ce31d62b013ef8f7fedcfaeda29a9f512506ae7252ccc352f2e72e1cb3db",
-    "title": "Gemini’s computer use is now free on Mac",
-    "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "published_at": "2026-12-15T16:45:14-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T01:30:11.625342+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Stevie Bonifield",
-    "tags": [
-      "AI",
-      "Google",
-      "News",
-      "Tech"
-    ]
-  },
-  {
-    "id": "bb11e922f3894ca878d995fd6b5308a80d060e99a95325dfc219cd0ce7b73f76",
-    "title": "The New York Times reaches AI licensing deal with Google",
-    "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-    "published_at": "2026-12-15T16:09:49-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T01:30:11.625791+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Emma Roth",
-    "tags": [
-      "AI",
-      "Google",
-      "News",
-      "Tech"
-    ]
-  },
-  {
-    "id": "0ea6f79a03ffeb197d6df29c092fbcf4eb769e213b85eb1f06eb1dc323803ca9",
-    "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-    "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-    "published_at": "2026-12-15T15:30:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T01:30:11.626238+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Sheena Vasani",
-    "tags": [
-      "Deals",
-      "Gadgets",
-      "Verge Shopping"
-    ]
   }
 ]

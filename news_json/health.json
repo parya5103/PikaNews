@@ -1,5 +1,59 @@
 [
   {
+    "id": "06cdff9d6636f783bbb15f2747b61ab653c8e7d1f19faaf84275a82f1cdfa2a2",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo",
+    "published_at": "2026-12-23T07:07:41+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "collection_timestamp": "2026-12-23T08:40:22.542968+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "7af5ea657aa322d3321eaafd799c4c571f8963adc72c4e95fc3d8cc5906bc4f4",
+    "title": "Gone But Not Forgotten: Musicians We Lost in 2026",
+    "summary": "From Dolly Parton and Don McLean to Frankie Valli, Mike Love and beyond, Billboard remembers the artists who left us this year.",
+    "category": "health",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186",
+    "published_at": "2026-12-23T02:39:09+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-23T08:40:22.552291+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Anna Chan",
+    "tags": [
+      "Music",
+      "Music News",
+      "obituary"
+    ]
+  },
+  {
+    "id": "c7afd66abdc8afd85e7847f382a8790e0967c2b3161e1768aeea4bd78bc9a1f3",
+    "title": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
+    "summary": "Across eight decades, from the 1950s to the 2020s, Clint Eastwood — who died Tuesday at the age of 96 — played some of the most macho and memorable characters on screen. From The Man With No Name to “Dirty” Henry Callahan, Eastwood was one of the most enduring titans of cinema, having revolutionized the […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry",
+    "published_at": "2026-12-23T02:16:42+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2022/11/ClintEastwood1.jpg",
+    "collection_timestamp": "2026-12-23T08:40:22.676276+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jordan Moreau",
+    "tags": [
+      "Lists",
+      "American Sniper",
+      "Clint Eastwood"
+    ]
+  },
+  {
     "id": "174a407d540ab9f466db3c1226b834c380723a6490921780a10144c45d97555c",
     "title": "Rick Ross Blesses Social Worker With New Buick at Christmas in the Gardens Community Event: ‘The Love & Dedication Never Go Unnoticed’",
     "summary": "\"It’s bigger than just giving back. It’s about community, unity and making a difference in the lives of those who need it most,\" Rozay said.",
@@ -1615,29 +1669,6 @@
       "Avengers: Doomsday",
       "Marvel",
       "Movies"
-    ]
-  },
-  {
-    "id": "9c17fc97ece72f6ca6608f745fa9f8613d577938105d853be9436ef3cc77f840",
-    "title": "The 30 Best Travel Gifts, According to An Editor Who Traveled More Than 100 Days This Year",
-    "summary": "From top travel tech to unique accessories, we've rounded up 20+ gifts to simplify their journeys and elevate their stays",
-    "category": "health",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/product-recommendations/lifestyle/best-gifts-for-travelers-2026-top-travel-products-accessories-1235670637",
-    "published_at": "2026-12-15T19:35:12+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T01:30:11.623683+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Tim Chan",
-    "tags": [
-      "Lifestyle",
-      "RS Recommends",
-      "direct",
-      "gift guide",
-      "sharkninjaholidaycontent2026",
-      "travel"
     ]
   },
   {
