@@ -1,5 +1,22 @@
 [
   {
+    "id": "98288952ee724d93015119758f94e3d008597fa3aaabf024c883081d14583cb1",
+    "title": "Renewables supplied 51% of EU’s electricity in Q3 2026",
+    "summary": "In the third quarter of 2026, 50.7% of the electricity generated in the EU came from renewable energy sources, a rise of 1.1 percentage points from 49.6% in the same period of 2025. Solar was the leading source of renewable electricity in the EU, accounting for 44.2% of all the renewable electric...",
+    "category": "climate",
+    "source": "Eurostat News",
+    "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261223-3",
+    "published_at": "2026-12-23T10:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-23T16:29:11.897009+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "europe",
+    "image_policy": "none",
+    "author": "Eurostat http://ec.europa.eu/eurostat"
+  },
+  {
     "id": "553a639358089323581a3f34cc3bedbd8f5b9efeedb60fa30d1914b06a0a97e7",
     "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
     "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",

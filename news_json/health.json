@@ -1,5 +1,41 @@
 [
   {
+    "id": "2ada944d8fba393eb91ef398d4f2408af34db0da03acef6df84d88ca508b2cef",
+    "title": "Theater Employee Who Re-Created the ‘Doomsday’ Post-Credits Scene Reveals Backstory of Viral Video (Exclusive)",
+    "summary": "Joshua MeKeel, who works at Crown City Cinemas in upstate New York, shares that he made the video in about an hour: \"For us, it was really important to give the full experience to local folks around town.\"",
+    "category": "health",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/backstory-funny-doomsday-post-credits-scene-interview-1236782649",
+    "published_at": "2026-12-23T16:17:31+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-9.47.44-PM.png?w=670&h=382&crop=1",
+    "collection_timestamp": "2026-12-23T16:29:11.948236+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Kimberly Nordyke",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "Avengers: Doomsday",
+      "Disney",
+      "Marvel Studios"
+    ]
+  },
+  {
+    "id": "c85811d70f04ac1304da6e99bc8a21e294038ddc9a57d883a52914e80fd0712f",
+    "title": "Can you name Prem rugby's all-time top try-scorers?",
+    "summary": "After Christian Wade equalled the Prem's all-time try-scoring record, can you name the other players who make up the top 10?",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm0qjqd24qzeo",
+    "published_at": "2026-12-23T12:10:10+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a2ff/live/69f62690-fed3-11f1-b462-6bbda1ac84cb.png",
+    "collection_timestamp": "2026-12-23T16:29:11.876264+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "06cdff9d6636f783bbb15f2747b61ab653c8e7d1f19faaf84275a82f1cdfa2a2",
     "title": "Who am I? Plus today's other quizzes",
     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -1585,90 +1621,6 @@
       "Insanity",
       "Netflix",
       "Pride and Prejudice"
-    ]
-  },
-  {
-    "id": "1d6ba3a18cd24e9bbb8a6c64122c0f3436edb80e8b52e023cff34d7bbe607b99",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "category": "health",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o",
-    "published_at": "2026-12-16T06:44:05+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "collection_timestamp": "2026-12-16T12:51:03.079168+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "dcda84612f43e7d399b3fb8a263eddd15bc11e58ab0833332ebe7bf20c761141",
-    "title": "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
-    "summary": "The singer's Good Grief tour worked with the National Alliance on Mental Illness and the Jed Foundation to help bring resources to young people",
-    "category": "health",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/music/music-news/sara-bareilles-donates-1-million-tour-mental-health-orgs-1235676865",
-    "published_at": "2026-12-16T04:46:33+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T12:51:03.125326+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Charisma Madarang",
-    "tags": [
-      "Music",
-      "Music News",
-      "Sara Bareilles"
-    ]
-  },
-  {
-    "id": "49cd5185a21ffc47c7d5e3912aea2ccdd1d53da0c77b201f8bcca6cd23620159",
-    "title": "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe",
-    "summary": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal and almost every marquee name who ever set foot in the MCU return for an almighty clash with Doctor Doom.",
-    "category": "health",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702",
-    "published_at": "2026-12-15T23:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T01:30:11.583342+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "David Rooney",
-    "tags": [
-      "Movie Reviews",
-      "Movies",
-      "Anthony Russo",
-      "Avengers: Doomsday",
-      "Chris Evans",
-      "Chris Hemsworth",
-      "Florence Pugh",
-      "Joe Russo",
-      "MCU",
-      "Paul Rudd",
-      "Pedro Pascal",
-      "Robert Downey Jr."
-    ]
-  },
-  {
-    "id": "bbe1d7f799d2a1628e9279f61e18b9c5d2e931acdb9eca23476a9cde7fd72e2d",
-    "title": "What Are Doctor Doom’s Powers in Avengers: Doomsday?",
-    "summary": "Being the second best doesn't always mean you're the first loser",
-    "category": "health",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/doctor-doom-powers-marvel",
-    "published_at": "2026-12-15T21:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-fortnite-sneak-peek.jpg",
-    "collection_timestamp": "2026-12-16T01:30:11.617747+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Thomas Hindmarch",
-    "tags": [
-      "Movies",
-      "Avengers: Doomsday",
-      "Marvel",
-      "Movies"
     ]
   },
   {
