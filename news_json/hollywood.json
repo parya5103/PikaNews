@@ -1,5 +1,70 @@
 [
   {
+    "id": "361d73a10117741f3131f3269a8efcec59cdd302ff72a6ee6bf1945982a55bfb",
+    "title": "Taylor Sheridan Says Hollywood Has A “Corrupting, Superficial Nature” & The Reason He Won’t Attend Premieres In Los Angeles",
+    "summary": "Taylor Sheridan is a Hollywood staple, creating some of Paramount’s most popular shows, but you won’t catch him at a premiere in that town. The creator, writer, producer, and director of shows like Yellowstone, Mayor of Kingstown, Lioness, Landman, and The Madison recently explained why he refuses to attend premieres. “I won’t do premieres in that […]",
+    "category": "hollywood",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028",
+    "published_at": "2026-12-23T01:00:13+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/taylor-sheridan-los-angeles-california.jpg",
+    "collection_timestamp": "2026-12-23T01:40:58.829095+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Armando Tinoco",
+    "tags": [
+      "News",
+      "Taylor Sheridan"
+    ]
+  },
+  {
+    "id": "c355395df340a2e3c4fe033ad8aa4e6068c52007e665b2e4765c16b61afc070b",
+    "title": "With ‘You Can See Everything,’ ‘Dune 3,’ ‘Tony’ and More, Canadian Directors Had a Busy 2026",
+    "summary": "Nathan Fielder, Denis Villeneuve and Matt Johnson traded the Great White North to become Canadian behind-the-lens talent in sunny Hollywood and struck box office gold.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-features/best-canadian-directed-films-2026-1236780023",
+    "published_at": "2026-12-22T22:18:01+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-23T01:40:58.886148+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Etan Vlessing",
+    "tags": [
+      "Movie Features",
+      "Movies",
+      "Denis Villeneuve",
+      "Dune 3",
+      "Dune: Part Three",
+      "international",
+      "Nathan Fielder",
+      "Tony",
+      "You Can See Everything"
+    ]
+  },
+  {
+    "id": "3b6d310386efff6e8b812ce4989f8ae5edcffd899d2db5014edccec4fd337072",
+    "title": "50 Cent Pardoned by New York Gov. Hochul for Drug Convictions",
+    "summary": "\"I am deeply grateful to Governor Hochul for granting me this pardon and for recognizing that mistakes made more than three decades ago do not define the person I am today,\" the rapper said.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/music/music-news/50-cent-pardoned-drug-convictions-1236782559",
+    "published_at": "2026-12-22T22:13:53+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-23T01:40:58.886544+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ethan Millman",
+    "tags": [
+      "Music",
+      "Music News",
+      "50 Cent"
+    ]
+  },
+  {
     "id": "b3b7e53249e2a0e1b626219857ef39203715c2782d33bc753bd42d0203b2cc6a",
     "title": "Get Pardoned Or Die Tryin’: 50 Cent Granted Christmas Clemency By New York Governor",
     "summary": "50 Cent will certainly be celebrating in the club tonight. The Power franchise producer and rapper was among a dozen New Yorkers past and present granted a pardon today by Empire State Governor Kathy Hochul. “Wow today is a really good day,” 50 said online of the pardon. In announcing the clemencies, the recently re-elected […]",
@@ -1947,32 +2012,6 @@
       "gift guide",
       "Holiday Gift Guide",
       "shopping"
-    ]
-  },
-  {
-    "id": "b08eab80d9b2194935a88fbcb56a8156a822bdeb52caeefa9b69657da93b67e1",
-    "title": "Zendaya Reveals the “Ongoing Battle” Between Her and Tom Holland",
-    "summary": "And it has to do with their costumes, 'Spider-Man' and 'Dune,' specifically.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/zendaya-ongoing-battle-tom-holland-costumes-1236776872",
-    "published_at": "2026-12-15T05:03:37+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Tom-Holland-Zendaya-getty-H-2026.png?w=1296&h=730&crop=1",
-    "collection_timestamp": "2026-12-15T05:35:17.278759+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Carly Thomas",
-    "tags": [
-      "Movie News",
-      "Movies",
-      "Dune 3",
-      "Dune: Part Three",
-      "Late Night With Seth Meyers",
-      "Seth Meyers",
-      "Spider-Man",
-      "Tom Holland",
-      "zendaya"
     ]
   }
 ]

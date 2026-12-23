@@ -1,5 +1,119 @@
 [
   {
+    "id": "fb8cd022b66595b9e8c0a179d891cda813102fcc4626955358548d0a99a2adbb",
+    "title": "This Metro by T-Mobile Holiday Deal Gets You a Free 5G Phone — Here’s How",
+    "summary": "Still searching for the perfect gift? Metro by T-Mobile is offering a free phone, including the new Samsung Galaxy A37 5G, on an eligible plan",
+    "category": "technology",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/product-recommendations/lifestyle/best-metro-by-t-mobile-deals-get-free-devices-1235682216",
+    "published_at": "2026-12-23T00:30:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/get-metro-by-tmobile.jpg?w=1534&h=900&crop=1",
+    "collection_timestamp": "2026-12-23T01:40:58.892801+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Alexis Mikulski Ruiz",
+    "tags": [
+      "Lifestyle",
+      "RS Recommends",
+      "Deals",
+      "Holiday Gift Guide",
+      "noads",
+      "Shopping"
+    ]
+  },
+  {
+    "id": "43513616aaa08aceae231e9042977ddb50c270cca29c94396af015bd501595ed",
+    "title": "From Cute AI Devices to VR Glasses, Here are Four of the Best Things Unveiled at Meta Connect 2026",
+    "summary": "Meta showed off a bunch of cool new tech, including a slew of new Ray-Ban Meta glasses, an AI device, and lightweight VR glasses",
+    "category": "technology",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/product-recommendations/tech/meta-connect-2026-products-muse-vr-glasses-ray-bans-1235682513",
+    "published_at": "2026-12-23T00:24:02+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/meta-museconnect.png?w=1600&h=900&crop=1",
+    "collection_timestamp": "2026-12-23T01:40:58.893236+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Oscar Hartzog",
+    "tags": [
+      "RS Recommends",
+      "Tech",
+      "Electronics",
+      "Meta",
+      "noads"
+    ]
+  },
+  {
+    "id": "48f7308b6f79fe4346a796df0f7c33fe6cddc759b54aa8c91620da58b34a6684",
+    "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+    "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+    "published_at": "2026-12-22T23:56:51+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
+    "collection_timestamp": "2026-12-23T01:40:58.827880+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "f48691d1cd5410a9e837ad7440df37691a77c27d96d067f446b685970c74649a",
+    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+    "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+    "published_at": "2026-12-22T22:38:03+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080",
+    "collection_timestamp": "2026-12-23T01:40:58.827399+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "783a63489bf80d415d09827a79d82830b799e48fdc93fec5aaff22d47a811e0c",
+    "title": "Holiday Deals 2026: Here’s How to Shop T-Mobile’s New Apple iPhone 18 Pro ‘On Us’ Deals",
+    "summary": "For the holidays, give the gift of upgrading to Apple's latest pro smartphone.",
+    "category": "technology",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/culture/product-recommendations/t-mobile-on-us-iphone-18-pro-best-holiday-deals-online-1236407805",
+    "published_at": "2026-12-22T22:31:25+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2025/06/063025-E-COMM-T-Mobile-2025-billboard-1548.jpg?w=1024",
+    "collection_timestamp": "2026-12-23T01:40:58.825420+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Rudie Obias",
+    "tags": [
+      "Culture",
+      "Product Recommendations",
+      "NOADS",
+      "sponsored"
+    ]
+  },
+  {
+    "id": "cfe30a37f4c8ac338948cdac5c2e764d4af19071f310b53f5244b351b9fd79e4",
+    "title": "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
+    "summary": "Crusader Kings 3 developer Paradox Interactive is getting slammed by players for openly embracing generative AI.",
+    "category": "technology",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry",
+    "published_at": "2026-12-22T21:24:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/crusader-kings-3-1.jpg",
+    "collection_timestamp": "2026-12-23T01:40:58.892243+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Elijah Gonzalez",
+    "tags": [
+      "PC",
+      "Crusader Kings",
+      "Crusader Kings 3"
+    ]
+  },
+  {
     "id": "b0e9254a283f42478cacfd669020cfe78b8403e9a2e98a92cb3a76b4e6b64e00",
     "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
     "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
@@ -88,6 +202,26 @@
     "collection_timestamp": "2026-12-22T21:24:07.218815+00:00",
     "thin": false,
     "classification_version": 2
+  },
+  {
+    "id": "cce8405ca9a75e4149b19514de12eb9fbdf3f7eb120f9f20167bc0aee9d3c442",
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "published_at": "2026-12-22T17:54:35-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-23T01:40:58.896672+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Stevie Bonifield",
+    "tags": [
+      "AI",
+      "News",
+      "Tech"
+    ]
   },
   {
     "id": "9b59f0f9db1851387de78d4b92ef18c25cef2d3a94fb9d5fc626d3d721121de1",
@@ -2855,106 +2989,5 @@
       "Gadgets",
       "Verge Shopping"
     ]
-  },
-  {
-    "id": "ea159e35cca7c17161f7052f60809e80788245c00756fe7aa95e396ab032f5ae",
-    "title": "Bluesky gets an edit button",
-    "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-    "published_at": "2026-12-15T14:15:36-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T01:30:11.627610+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jay Peters",
-    "tags": [
-      "News",
-      "Social Media",
-      "Tech"
-    ]
-  },
-  {
-    "id": "ded7e33a94230f83de9cf90753f88572fc526ab1ac81a49723545b7ecf6d6cb0",
-    "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-    "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, and the price has only dropped this […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-    "published_at": "2026-12-15T14:04:36-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T01:30:11.628068+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Brad Bourque",
-    "tags": [
-      "Deals",
-      "Gadgets",
-      "Verge Shopping"
-    ]
-  },
-  {
-    "id": "a150b7dd36cff4f42498187480bad298676a6d57024715259b3b698617140f17",
-    "title": "AI is getting smarter — and better at hiding what it’s up to",
-    "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "published_at": "2026-12-15T14:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T01:30:11.629073+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Emma Roth",
-    "tags": [
-      "AI",
-      "News",
-      "Security",
-      "Tech"
-    ]
-  },
-  {
-    "id": "53c3d4a6712bd83c7d2f252dc2f8a9b3901c754a7ec1883c39a16d4832287987",
-    "title": "Muse AI now has a Windows app",
-    "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-    "published_at": "2026-12-15T13:46:25-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T01:30:11.629581+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jay Peters",
-    "tags": [
-      "AI",
-      "Meta",
-      "Microsoft",
-      "News",
-      "Tech",
-      "Windows"
-    ]
-  },
-  {
-    "id": "0242b59df064583e14235b70f05f451337663ea92afe65f255cc334d11a65fd1",
-    "title": "1 in 3 EU businesses used AI in 2026",
-    "summary": "The use of artificial intelligence (AI) among EU enterprises is growing rapidly. In 2026, 32.5% of EU enterprises with 10 or more employees used AI technologies, up from 20.0% in 2025 and 13.5% in 2024. In 4 EU countries, more than half of enterprises used AI in 2026. The highest shares were regi...",
-    "category": "technology",
-    "source": "Eurostat News",
-    "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261215-2",
-    "published_at": "2026-12-15T10:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T01:30:11.560185+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "europe",
-    "image_policy": "none",
-    "author": "Eurostat http://ec.europa.eu/eurostat"
   }
 ]

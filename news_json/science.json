@@ -1,5 +1,51 @@
 [
   {
+    "id": "2eef7e23d5fb89674118f2a744dd001a38c2eefe14a434b0e390c061b7672043",
+    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+    "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+    "published_at": "2026-12-22T22:28:49+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-23T01:40:58.888591+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Jennifer M. Dooren",
+    "tags": [
+      "Space Launch System (SLS)",
+      "Artemis",
+      "Artemis 3",
+      "Human Spaceflight Mission Directorate",
+      "Kennedy Space Center",
+      "Missions"
+    ]
+  },
+  {
+    "id": "0476b4e99c41844d8dce5c5ed33d1fd0442eba1603eeed011ccc2dc0ed9cee0e",
+    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+    "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+    "published_at": "2026-12-22T21:57:06+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-23T01:40:58.888986+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Jessica Taveau",
+    "tags": [
+      "Humans in Space",
+      "International Space Station (ISS)"
+    ]
+  },
+  {
     "id": "87b3826ff95c3b81cc254bfdac4cd45e6226a4f5a384ea662a9d10605e0d0dd3",
     "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
     "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
@@ -949,73 +995,6 @@
     "classification_version": 2,
     "region": "us",
     "image_policy": "none"
-  },
-  {
-    "id": "55d6b58f96522a836a4b3bd8643f32af7dc779ab551f5f9a9c2f978ee199b641",
-    "title": "Hubble Reveals the Darker Side of Star Formation",
-    "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
-    "published_at": "2026-12-15T13:25:33+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T01:30:11.587403+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Absorption / Dark Nebulae",
-      "Astrophysics",
-      "Astrophysics Division",
-      "Goddard Space Flight Center",
-      "Hubble Space Telescope",
-      "Nebulae",
-      "The Universe"
-    ]
-  },
-  {
-    "id": "9d8fe2db7ab7d1ee9f008d5532ecacf5bc0376b585e1033a03ac92a0101554e0",
-    "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-    "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
-    "published_at": "2026-12-15T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T01:30:11.587701+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "APOD"
-    ]
-  },
-  {
-    "id": "be87f2d321090391bde81ba0197b94197d8bb5378de27cce8965f43df3fb4247",
-    "title": "Many Shades of Lake Magadi",
-    "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
-    "published_at": "2026-12-15T05:01:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T01:30:11.588081+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Earth Observatory",
-      "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
-      "Landsat 9",
-      "Surface Water",
-      "Water Blooms"
-    ]
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",

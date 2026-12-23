@@ -1,5 +1,103 @@
 [
   {
+    "id": "4e4dd86291adbd1a780dd0c75501e45ffe3b87c9caaafb8baacfa66505e6077e",
+    "title": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
+    "summary": "“Tomb Raider” fans are less than two months away from the release of “Legacy of Atlantis,” a reimagined version of the iconic video game franchise’s original 1996 title. And just a few weeks ago, gamers were treated to a big reveal: this remake will directly tie in to the present-day storyline planned for the next […]",
+    "category": "gaming",
+    "source": "Variety",
+    "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098",
+    "published_at": "2026-12-22T23:32:46+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/Tomb-Raider-Legacy-of-Atlantis.png",
+    "collection_timestamp": "2026-12-23T01:40:58.898434+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jennifer Maas",
+    "tags": [
+      "News",
+      "Tomb Raider",
+      "Tomb Raider: Legacy of Atlantis"
+    ]
+  },
+  {
+    "id": "88be02e7aeb26408416568f1fde3cfacea3f3f9863115baf68da23a3418dca14",
+    "title": "6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later",
+    "summary": "Freshly announced at The Game Awards, these six promising new Steam games are coming from some of gaming's best indie developers.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/wishlister-dec-22",
+    "published_at": "2026-12-22T22:47:31+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg",
+    "collection_timestamp": "2026-12-23T01:40:58.890744+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Giovanni Colantonio",
+    "tags": [
+      "Wishlister"
+    ]
+  },
+  {
+    "id": "c93bd821b43fd2116d29610abbaab97f9fffaadf5e302943368c95e98de6f5f4",
+    "title": "Where to find the ghost cats and pet cemetary in GTA 6",
+    "summary": "GTA 6's ghost cats are part of its Pet Sematary Easter egg. Here's where to find the ghost cats in GTA 6 and what to do at the pet cemetery",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg",
+    "published_at": "2026-12-22T22:30:28+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-cat-pet-sematery-easter-egg.jpg",
+    "collection_timestamp": "2026-12-23T01:40:58.891092+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Josh Broadwell",
+    "tags": [
+      "Guides",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
+    "id": "19f5dca54fc99bb79d1f30e293384bcd9ec0901ff9a3b2d61b00a56383f6a3b7",
+    "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+    "summary": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go",
+    "published_at": "2026-12-22T21:51:30+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg",
+    "collection_timestamp": "2026-12-23T01:40:58.891574+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Willa Rowe",
+    "tags": [
+      "News",
+      "Avengers: Doomsday",
+      "Marvel",
+      "Fortnite",
+      "Marvel Rivals",
+      "Monopoly Go!"
+    ]
+  },
+  {
+    "id": "4b503f53237cdac32ee8cc5e72d7b3159a08518566a6146e7be68e84072cc780",
+    "title": "The 11 Best Video Game Hidden Gems of 2026",
+    "summary": "2026 brought us a long list of deep cuts and hidden gems that will keep you playing catch-up well into 2027.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-gaming-hidden-gems-2026",
+    "published_at": "2026-12-22T21:30:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg",
+    "collection_timestamp": "2026-12-23T01:40:58.891875+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Giovanni Colantonio",
+    "tags": [
+      "Best of the Year"
+    ]
+  },
+  {
     "id": "f75e6bd9af770f541220ea5f3d5b24a0d54dfe44a07923f096b0f84ad4d8cd35",
     "title": "Grand Theft Auto 6 Officially Expands With a Surprise New Release",
     "summary": "Rockstar has announced GTA 6 action figures coming from Sideshow collectibles",
@@ -1277,42 +1375,6 @@
       "Gadgets",
       "Gaming",
       "Verge Shopping"
-    ]
-  },
-  {
-    "id": "7608be80ba5ea8c5fa32ca7b4487f1d9fb6a83ed6a5c0a799906bcf1e4f35512",
-    "title": "Metroid Ravenous Direct Announced For Early January",
-    "summary": "It looks like the first gaming broadcast of 2027 has a date, as Nintendo has confirmed a Metroid Ravenous Direct for January 7. Kicking off at 6 AM PT / 9 AM ET , this new look at the upcoming Metroid will run for around 15 minutes. First revealed during the September Nintendo Direct , Metroid Ravenous is the first new 2D entry in the series in over five years. A Switch 2 exclusive, Ravenous has an \"eat or be eaten\" mantra as Samus works her way through a labyrinthine subterranean world. After a",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/metroid-ravenous-direct-announced-for-early-january",
-    "published_at": "2026-12-15T13:56:02+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/09/NS2_1x1_MetroidRavenous_KeyArt1.jpg?w=300",
-    "collection_timestamp": "2026-12-16T01:30:11.574289+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "44846467fabca3716295f71638ea1e9bbdabf30d071c3893098449b7e4365503",
-    "title": "CD Projekt Red Wants The Witcher 4 To Be Bigger In All The Right Ways",
-    "summary": "The bar for open-world games rose with the release of Grand Theft Auto 6 this year, but if any studio is ready to meet that challenge head-on, it's The Witcher 4 developer CD Projekt Red. In November, CDPR joint CEO Michał Nowakowski spoke about how GTA 6 had been a source of inspiration , hoping fans will feel The Witcher 4 offers a similar leap forward compared to its predecessor. Speaking to GameSpot at The Game Awards, CD Projekt Red's Philipp Weber and Małgorzata Mitręga shed more light on",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/cd-projekt-red-wants-the-witcher-4-to-be-bigger-in-all-the-right-ways",
-    "published_at": "2026-12-15T13:05:29+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher-4.jpg?w=300",
-    "collection_timestamp": "2026-12-16T01:30:11.578508+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
     ]
   }
 ]
