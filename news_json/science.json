@@ -1,5 +1,42 @@
 [
   {
+    "id": "3bdcee28c52959078ee2ca983b0f0b2a67b9979995ada7bdc9a4e1a6f173f04f",
+    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+    "category": "science",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+    "published_at": "2026-12-23T21:02:02+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108262123-1770318565681-gettyimages-1329055819-bitcoin-chart.jpeg?v=1775058450&w=1920&h=1080",
+    "collection_timestamp": "2026-12-23T21:29:53.208959+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "17d875b2bed6d88537234fcd540cab952cf7eb2eacc40f9df67fd5ea820907b2",
+    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+    "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+    "published_at": "2026-12-23T17:00:09+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-23T21:29:53.314732+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Jet Propulsion Laboratory",
+    "tags": [
+      "MoonFall",
+      "Earth's Moon",
+      "Jet Propulsion Laboratory",
+      "Moon Base"
+    ]
+  },
+  {
     "id": "2594f11dbba4d2ce56db49c101751db270d18f99c93c7ce50964b8f012d8dc33",
     "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
     "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
@@ -909,67 +946,6 @@
     "classification_version": 2,
     "region": "us",
     "image_policy": "none"
-  },
-  {
-    "id": "013cdfe7a74c537d694bb885a87fd0d422d33074f66d5fed773704be735a8fad",
-    "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-    "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones",
-    "published_at": "2026-12-16T13:16:11+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.090214+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Bo Black",
-    "tags": [
-      "Stennis Space Center"
-    ]
-  },
-  {
-    "id": "c27bb0c6d75194f334a82e04fea5b2bd48362504b0780d30826af19111ea8723",
-    "title": "NASA’s Hubble Catches an Exploding Star",
-    "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
-    "published_at": "2026-12-16T13:06:22+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.090769+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "tags": [
-      "Astrophysics",
-      "Astrophysics Division",
-      "Galaxies",
-      "Goddard Space Flight Center",
-      "Hubble Space Telescope",
-      "Spiral Galaxies",
-      "Stars",
-      "Supernovae",
-      "The Universe"
-    ]
-  },
-  {
-    "id": "1bce5dfd77cd935f537ad5f05786becd8da2f74b59d3e4cee4fce518de4b8164",
-    "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-    "summary": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
-    "category": "climate",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-    "published_at": "2026-12-16T10:21:11+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T12:51:03.084846+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",

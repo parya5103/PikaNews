@@ -1,5 +1,27 @@
 [
   {
+    "id": "44acd5c8f5650134859029d565673265f5ca21948b4203fa6203cfacf2291586",
+    "title": "President Trump Marks Clint Eastwood’s Death With Clips From Infamous 2012 RNC Speech",
+    "summary": "The president praised the filmmaker for having the \"courage\" to \"spew Conservative thought\" in Hollywood.",
+    "category": "politics",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/politics-news/president-trump-clint-eastwood-death-2012-rnc-speech-1236783291",
+    "published_at": "2026-12-23T19:22:46+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-23T21:29:53.310977+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Kevin Dolak",
+    "tags": [
+      "News",
+      "Politics News",
+      "Clint Eastwood",
+      "donald trump",
+      "politics"
+    ]
+  },
+  {
     "id": "2300d9c0a6b61670aa1b5edccfb6057b1fbcefdbc3f567d5c924f25bd4c51861",
     "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
     "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
@@ -998,70 +1020,6 @@
       "g20 summit",
       "syndication",
       "Xi Xinping"
-    ]
-  },
-  {
-    "id": "970ad7df3724d4742d34489b2c2d54698e76a29cced3636897eb7561a6fcec13",
-    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-    "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-    "published_at": "2026-12-16T12:44:33+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108035702-1781012156829-108035702-1726654924066-gettyimages-2163296109-BITCOIN_2024.jpg?v=1781012172&w=1920&h=1080",
-    "collection_timestamp": "2026-12-16T12:51:03.083527+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "e12d292dfb03a663fd35c4677ee56b7b0c315385c9e2b805f823767eb47b84cb",
-    "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-    "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-    "published_at": "2026-12-16T12:00:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108558900-17955590832026-11-24t221912z_312780615_rc2juoasgt9y_rtrmadp_0_usa-thanksgiving-travel-chicago.jpeg?v=1797284771&w=1920&h=1080",
-    "collection_timestamp": "2026-12-16T12:51:03.084085+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "f8019a38b6600e1326f507ad81efb683f7325af61850b6e8adcd45bdeea9d80d",
-    "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-    "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-    "published_at": "2026-12-16T12:00:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108441771-1792585938123-gettyimages-2204055550-UKRAINE_STARLINK.jpeg?v=1792783422&w=1920&h=1080",
-    "collection_timestamp": "2026-12-16T12:51:03.084462+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "0b12d0badaed1b3f7fb5451eaa8863570cd732c5387aab24014de4acba13128a",
-    "title": "Canal+ Blasts French Government Over Tax Hike, Putting $1.1 Billion Cinema Deal at Risk",
-    "summary": "Canal+ is gearing up for a fight with the French government over a tax hike that could cost the pay-TV giant €200 million ($230 million) a year and unravel its landmark $1.1 billion deal with the French film industry. The government has surprisingly revived a measure doubling VAT on pay-TV subscriptions from 10% to 20% […]",
-    "category": "politics",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/global/canal-blasts-french-government-tax-hike-putting-cinema-deal-1236976402",
-    "published_at": "2026-12-16T11:28:28+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/09/113569-UN_BON_PETIT_SOLDAT__A_GOOD_LITLLE_SOLDIER__-_Actress_Alba_Rohrwacher.jpg",
-    "collection_timestamp": "2026-12-16T12:51:03.139064+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Elsa Keslassy",
-    "tags": [
-      "Global",
-      "Canal+",
-      "Emmanuel Macron",
-      "Maxime Saada",
-      "Stephane Brize"
     ]
   },
   {
