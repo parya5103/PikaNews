@@ -1,5 +1,19 @@
 [
   {
+    "id": "f2337648f23fe04d176f3d90034df8c950b50f441664d8d5f9dc5b5ba5ceebab",
+    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    "published_at": "2026-12-24T16:34:28+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&w=1920&h=1080",
+    "collection_timestamp": "2026-12-24T21:26:28.215774+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "19b930b9d58ea697372f71aac8e1163aa3d8b56152e11213fd0dba8d0e68bc04",
     "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
     "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
@@ -22,6 +36,26 @@
       "microsoft",
       "TRMNL",
       "XBox"
+    ]
+  },
+  {
+    "id": "49c4bdd5896c93a30a564e2a26e1e5115b001a0c35afe565821d4fd16d270d14",
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "published_at": "2026-12-24T13:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-24T21:26:28.268127+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Dominic Preston",
+    "tags": [
+      "AI",
+      "Gadgets",
+      "News"
     ]
   },
   {

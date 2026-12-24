@@ -1,5 +1,19 @@
 [
   {
+    "id": "6cce2ba5cfea3724b1ababb0256c4d8889053c3476e1a14b5d9d81d0b0741f15",
+    "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+    "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+    "category": "politics",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero",
+    "published_at": "2026-12-24T15:38:55+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png",
+    "collection_timestamp": "2026-12-24T21:26:28.208639+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "acb90711ad11b0482d9124644a49018c4354f956903b63dcdab441fc53450561",
     "title": "Quevedo & Elvis Crespo Take ‘La Graciosa’ To No. 1 on Tropical Airplay",
     "summary": "It’s Quevedo’s first trip to the summit; Crespo returns to the top after over a decade.",
@@ -926,42 +940,6 @@
     "date_unverified": false,
     "image_url": "https://image.cnbcfm.com/api/v1/image/108189500-1755857653308-gettyimages-2211696271-cfoto-bydvehic250427_npQQ6.jpeg?v=1776312379&w=1920&h=1080",
     "collection_timestamp": "2026-12-17T02:13:25.605348+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "baf7148576e0041c0b7b7a213d4f5c2eabf42c72628059054d0e40766c98d96a",
-    "title": "Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art",
-    "summary": "In an exclusive reveal to Polygon, Critical Role's Aabria Iyengar unveils beautiful concept art for Campaign 4.",
-    "category": "politics",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers",
-    "published_at": "2026-12-16T21:31:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/critical-role-campaign-4-cast-picture.jpg",
-    "collection_timestamp": "2026-12-16T21:39:15.107169+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Aimee Hart",
-    "tags": [
-      "Exclusive",
-      "Critical Role",
-      "Dungeons & Dragons",
-      "Tabletop Games",
-      "Actual Play"
-    ]
-  },
-  {
-    "id": "dfcb0ff14bb77e17c219af204565e5dc493a2853b87a7b44cd3bcdd4f113b454",
-    "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
-    "summary": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
-    "published_at": "2026-12-16T21:15:47+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108572302-1797440850078-gettyimages-2309264571-aw1a3113_4icxelqk.jpeg?v=1797450034&w=1920&h=1080",
-    "collection_timestamp": "2026-12-16T21:39:15.053354+00:00",
     "thin": false,
     "classification_version": 2
   },
