@@ -1,5 +1,110 @@
 [
   {
+    "id": "157698483630f0fb86d1468bc845390f920658a17eb7f6095eb3b518764d228a",
+    "title": "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice",
+    "summary": "Avengers: Doomsday finally gives James Marsden the Cyclops he was always meant to play — a true leader, decades after the X-Men movies sidelined him",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/avengers-doomsday-james-marsden-cyclops",
+    "published_at": "2026-12-24T15:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/intro-1580306818.jpg",
+    "collection_timestamp": "2026-12-24T16:21:12.511288+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Maria Loreto",
+    "tags": [
+      "Opinion",
+      "Movies",
+      "X-Men",
+      "Avengers: Doomsday",
+      "Marvel"
+    ]
+  },
+  {
+    "id": "15dfe67400278c8fa018dfc1963c055e208da83c970b8b518c83f438361c8392",
+    "title": "This is why Saros matters",
+    "summary": "Rahul Kohli talks about the complexity of POC antiheroes in games like Saros.",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/video/this-is-why-saros-matters",
+    "published_at": "2026-12-24T14:25:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/this-is-why-saros-matters.png",
+    "collection_timestamp": "2026-12-24T16:21:12.511996+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Simone de Rochefort",
+    "tags": [
+      "No social",
+      "Saros"
+    ]
+  },
+  {
+    "id": "ae1618941a9bac59424f131aefad7e2fe9628311570168881a19a7fb51abfc6f",
+    "title": "Disney’s 23-Minute Mickey Mouse Christmas Special Is a Holiday Comedy Masterpiece",
+    "summary": "The 2016 holiday special Duck the Halls: A Mickey Mouse Christmas Special is a hilarious special to watch on Disney Plus",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/duck-the-halls-mickey-mouse-christmas-special",
+    "published_at": "2026-12-24T13:00:19+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vs-disney-mickeyschristmascaroldisney-0-26.jpg",
+    "collection_timestamp": "2026-12-24T16:21:12.512809+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Brian VanHooker",
+    "tags": [
+      "What to Watch",
+      "Mickey Mouse",
+      "Disney",
+      "Duck the Halls: A Mickey Mouse Christmas Special",
+      "Animation"
+    ]
+  },
+  {
+    "id": "9e77b2c7d0417f025f1564153c712e4a7f1292bf6f8ab6f89a059b1e678d7ec1",
+    "title": "The Best Puzzle Games of 2026 Completely Broke Our Brains",
+    "summary": "Despite not getting much recognition at The Game Awards, 2026's fantastic slate of puzzle games is worthy of praise.",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-puzzle-games-of-2026",
+    "published_at": "2026-12-24T12:00:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/07/big-walk-press-image-7.jpg",
+    "collection_timestamp": "2026-12-24T16:21:12.513673+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Giovanni Colantonio",
+    "tags": [
+      "Best of the Year",
+      "Big Walk",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
+    "id": "acb90711ad11b0482d9124644a49018c4354f956903b63dcdab441fc53450561",
+    "title": "Quevedo & Elvis Crespo Take ‘La Graciosa’ To No. 1 on Tropical Airplay",
+    "summary": "It’s Quevedo’s first trip to the summit; Crespo returns to the top after over a decade.",
+    "category": "politics",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/chart-beat/quevedo-elvis-crespo-la-graciosa-no-1-tropical-airplay-1236413184",
+    "published_at": "2026-12-24T10:58:05+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/P108RATZ-e1796245709906.jpg?w=237&h=147&crop=1",
+    "collection_timestamp": "2026-12-24T16:21:12.433531+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Pamela Bustios",
+    "tags": [
+      "Chart Beat",
+      "Music",
+      "BBLatin",
+      "billboard charts",
+      "genre latin"
+    ]
+  },
+  {
     "id": "a9d41a26f19823142d6c7ef26e456c4e44f54a30a4b35e48612f0ba6913a1de4",
     "title": "Who am I? Plus today's other quizzes",
     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -10,6 +115,20 @@
     "date_unverified": false,
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
     "collection_timestamp": "2026-12-24T08:41:07.000998+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "f4f6b9cc5824a9cec5b3725a3afbfb0f17905bc88dc12c8fc431dfd4d69a03da",
+    "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
+    "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro",
+    "published_at": "2026-12-24T06:20:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png",
+    "collection_timestamp": "2026-12-24T16:21:12.423213+00:00",
     "thin": false,
     "classification_version": 2
   },
@@ -3760,156 +3879,6 @@
     "collection_timestamp": "2026-12-16T21:39:15.053354+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "0baac9c17ba0e0f363cb35799228ee2a002ba6ba816b308352ef8d0b7a5d2b12",
-    "title": "Isa Briones, Chris Perfetti, Susannah Flood & Tré Scott Set For Broadway’s ‘Gloria’",
-    "summary": "Gloria, Branden Jacobs-Jenkins’ Pulitzer Prize-finalist play making its Broadway premiere this spring, will star Isa Briones (HBO’s The Pitt, Broadway’s Just in Time), Susannah Flood (Broadway’s Liberation), Chris Perfetti (Abbott Elementary) and Tré Scott (A.C.T.’s Sweat). Gloria will begin previews for a limited 13-week engagement on March 17, 2027 at Broadway’s Hayes Theater, with an […]",
-    "category": "climate",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/broadway-gloria-isa-briones-susannah-flood-chris-perfetti-1237252521",
-    "published_at": "2026-12-16T20:25:38+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/gloria-1-e1797452569633.jpg",
-    "collection_timestamp": "2026-12-16T21:39:15.059876+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Greg Evans",
-    "tags": [
-      "Casting",
-      "News",
-      "Broadway",
-      "Chris Perfetti",
-      "Gloria",
-      "Isa Briones",
-      "Second Stage Theater",
-      "Susannah Flood",
-      "Tré Scott"
-    ]
-  },
-  {
-    "id": "47d5a95682debeeb053bf40fd99ad264b7fd19659b0738c098644ef631fc53ff",
-    "title": "The truth behind The Odyssey's stunts",
-    "summary": "Matt Damon and John Leguizamo reveal what it really took to pull off The Odyssey's most memorable moments.#TheOdyssey #MattDamon #JohnLeguizamo #ChristopherNolan",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/video/the-truth-behind-the-odyssey-s-stunts",
-    "published_at": "2026-12-16T20:21:08+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-truth-behind-the-odyssey-s-stunts.png",
-    "collection_timestamp": "2026-12-16T21:39:15.109212+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Terry Terrones",
-    "tags": [
-      "No social",
-      "The Odyssey"
-    ]
-  },
-  {
-    "id": "4bad0cd1c2c78e0dbffa9a1295eda5c8f4ee98e47833c3b0f52712817062ca6f",
-    "title": "GOTY 2027 Is Already Looking Seriously Competitive",
-    "summary": "The Game Awards 2027 will see serious Game of the Year competition from games like Final Fantasy 7 Revelation and God of War Laufey",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/goty-2027-game-awards-preview",
-    "published_at": "2026-12-16T20:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tga26_closeup_textless.jpg",
-    "collection_timestamp": "2026-12-16T21:39:15.109563+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Oli Welsh",
-    "tags": [
-      "GOTY Watch",
-      "The Game Awards"
-    ]
-  },
-  {
-    "id": "f8e102db5870b046b030c6aa4f7d328855be91752eb8995feb68e4c4e67dc87e",
-    "title": "How to use the Golden Emblem in Path of Exile 2",
-    "summary": "Here's how to use the Golden Emblem in Path of Exile 2, a green key item you find in Act 3, and where to find the boss who drops it.",
-    "category": "health",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/path-of-exile-poe-2-golden-emblem-oathwatch-royal-colossush-act-3",
-    "published_at": "2026-12-16T19:59:57+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/poe2_guide_goldenemblem_lead2.jpg",
-    "collection_timestamp": "2026-12-16T21:39:15.109912+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Paulo Kawanishi",
-    "tags": [
-      "Guides",
-      "Path of Exile II"
-    ]
-  },
-  {
-    "id": "9195ca594d0f34c8616ae0f5b245d9091bcbe403341cbc0252569c4be9be5ec9",
-    "title": "Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free",
-    "summary": "Executives at 1047 say they know they messed up with Splitgate and Empulse, and promise to do better on future FPS releases",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047",
-    "published_at": "2026-12-16T19:47:22+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/empulse-key-art.png",
-    "collection_timestamp": "2026-12-16T21:39:15.110514+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Patricia Hernandez",
-    "tags": [
-      "News",
-      "Splitgate",
-      "Splitgate 2",
-      "Steam",
-      "PlayStation",
-      "xbox",
-      "PC",
-      "Empulse"
-    ]
-  },
-  {
-    "id": "90efa197951a9f05df88e109f0029b2256b2fc1964751867cec8eaaf2e9eda0c",
-    "title": "All fish locations in Hollow Knight Silksong",
-    "summary": "Every fish species and where to catch them in Hollow Knight: Silksong",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/hollow-knight-silksong-fishing-locations-spots-species",
-    "published_at": "2026-12-16T19:31:13+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hollow-knight-silksong-all-fish-locations-1.jpg",
-    "collection_timestamp": "2026-12-16T21:39:15.110852+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Marloes Valentina Stella",
-    "tags": [
-      "Guides",
-      "Hollow Knight: Silksong"
-    ]
-  },
-  {
-    "id": "ab9193c02ccd540b0121346d0feafe70a3512c2702299b6599afb8daa0ba3893",
-    "title": "9 Red Light Therapy Devices (and Why They Work), According to Licensed Professionals",
-    "summary": "This FDA-approved treatment can help improve skin health and vitality while decreasing the appearance of acne, scars, and wrinkles",
-    "category": "health",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/product-recommendations/electronics/best-red-light-therapy-devices-1313419",
-    "published_at": "2026-12-16T18:57:23+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.112356+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Erin Lassner",
-    "tags": [
-      "Electronics",
-      "RS Recommends",
-      "Beauty",
-      "noads",
-      "RS Recommmends",
-      "Skincare"
-    ]
   },
   {
     "id": "b42c6182a038f1a8eaf9758ee8d8747cf7ea41612d2d649f3ec19492cf9058fe",

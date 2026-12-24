@@ -1,5 +1,48 @@
 [
   {
+    "id": "2d62df15d6bc20c64103cd84aa000210958a1e6a5bda32eeaa810d94b92cba2a",
+    "title": "Where to find the Sotoyama Ski Resort in Forza Horizon 6",
+    "summary": "Here's where to find the Sotoyama Ski Resort in Forza Horizon 6 to earn credit in your Discovery journal and complete the #SkiHoliday photo challenge.",
+    "category": "science",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find",
+    "published_at": "2026-12-24T14:48:59+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/sotoyama-ski-resort_fh6.jpg",
+    "collection_timestamp": "2026-12-24T16:21:12.511663+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Johnny Yu",
+    "tags": [
+      "Guides",
+      "Forza Horizon 6"
+    ]
+  },
+  {
+    "id": "9cb119e7f75d7822bcab86926aeda79cad6ca0b7b7b02324b5c69e3b6f830fc5",
+    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+    "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+    "published_at": "2026-12-24T10:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-24T16:21:12.491960+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Astrophysics",
+      "Astrophysics Division",
+      "Exoplanets",
+      "Goddard Space Flight Center",
+      "Hubble Space Telescope",
+      "Stars"
+    ]
+  },
+  {
     "id": "35ac7463b27d05087bc4de5b3835d83e50ca2621677c106c51c526b4d6283ebe",
     "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
     "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
@@ -867,64 +910,6 @@
       "Broadway",
       "Theater"
     ]
-  },
-  {
-    "id": "9d1ebf91a01f2242f755d41255e0323e491a5893654671d82be5b601a9819538",
-    "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-    "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
-    "published_at": "2026-12-16T21:08:26+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T02:13:25.624630+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none"
-  },
-  {
-    "id": "0baac9c17ba0e0f363cb35799228ee2a002ba6ba816b308352ef8d0b7a5d2b12",
-    "title": "Isa Briones, Chris Perfetti, Susannah Flood & Tré Scott Set For Broadway’s ‘Gloria’",
-    "summary": "Gloria, Branden Jacobs-Jenkins’ Pulitzer Prize-finalist play making its Broadway premiere this spring, will star Isa Briones (HBO’s The Pitt, Broadway’s Just in Time), Susannah Flood (Broadway’s Liberation), Chris Perfetti (Abbott Elementary) and Tré Scott (A.C.T.’s Sweat). Gloria will begin previews for a limited 13-week engagement on March 17, 2027 at Broadway’s Hayes Theater, with an […]",
-    "category": "climate",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/broadway-gloria-isa-briones-susannah-flood-chris-perfetti-1237252521",
-    "published_at": "2026-12-16T20:25:38+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/gloria-1-e1797452569633.jpg",
-    "collection_timestamp": "2026-12-16T21:39:15.059876+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Greg Evans",
-    "tags": [
-      "Casting",
-      "News",
-      "Broadway",
-      "Chris Perfetti",
-      "Gloria",
-      "Isa Briones",
-      "Second Stage Theater",
-      "Susannah Flood",
-      "Tré Scott"
-    ]
-  },
-  {
-    "id": "7a65747021fc5fa516afc9b708a3f1498b73f3beec1fe0bb9efe05d9dec24ee6",
-    "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-    "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
-    "published_at": "2026-12-16T18:53:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.089200+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none"
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",
