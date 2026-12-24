@@ -1,5 +1,19 @@
 [
   {
+    "id": "2b640a64293c1d522db60fb143bc917c37f2e425bf6320b67ddc576367f91816",
+    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+    "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+    "published_at": "2026-12-24T06:07:43+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108569288-1797007951931-gettyimages-2241812214-rosebankdemo18-10-25-8.jpeg?v=1797008082&w=1920&h=1080",
+    "collection_timestamp": "2026-12-24T08:41:07.008610+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "200c8739d3de7a88ecd7f465d1bbfaeda09c25bd4f37e726f54d66b26a457f4c",
     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
     "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
@@ -2577,34 +2591,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-16T21:39:15.057097+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "89fe91992797abed4d472177cd2afef6fa8a8a6b6aa0e9b1817ee6111ace2f98",
-    "title": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
-    "summary": "Clinical psychologist Sabrina Romanoff shares phrases for handling unsolicited advice, unfair comparisons and claims on your time during the holiday season.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
-    "published_at": "2026-12-16T18:15:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.056252+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "64b620e6c6975b773098fee03d66c07a0f598ba2acae47f94938c7b08296ae5e",
-    "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-    "summary": "Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-    "published_at": "2026-12-16T16:59:29+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.056011+00:00",
     "thin": false,
     "classification_version": 2
   }

@@ -1,5 +1,43 @@
 [
   {
+    "id": "a9d41a26f19823142d6c7ef26e456c4e44f54a30a4b35e48612f0ba6913a1de4",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo",
+    "published_at": "2026-12-24T06:22:07+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "collection_timestamp": "2026-12-24T08:41:07.000998+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "46fd57406c32dc1f6c9eb152a0f53a573fbc279fd9dfd7b0d9f17ffb95183b5e",
+    "title": "Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close",
+    "summary": "The reboot of Jumanji starring Dwayne Johnson, Kevin Hart, Karen Gillan, and Jack Black are way better than the Robin Williams original",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-jumanji-movies-dwayne-johnson-the-rock-vs-robin-williams",
+    "published_at": "2026-12-24T03:30:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/mcdjuwe_ec005.jpg",
+    "collection_timestamp": "2026-12-24T08:41:07.111827+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Brian VanHooker",
+    "tags": [
+      "Opinion",
+      "Jumanji",
+      "Jumanji: Open World",
+      "Jumanji: The Next Level",
+      "Jumanji: Wild Adventures",
+      "Jumanji: Welcome to the Jungle",
+      "Movies"
+    ]
+  },
+  {
     "id": "076ee17ad1e10df5e2f0c31324246faed26367d00d5aa73feb5bd0e92df3fc6d",
     "title": "‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers",
     "summary": "In Avengers: Doomsday, Steve Rogers loses the ability to wield Thor’s hammer, Mjolnir. Let's explore what's really happening.",
@@ -3872,62 +3910,6 @@
       "RS Recommmends",
       "Skincare"
     ]
-  },
-  {
-    "id": "bc6d77d4f657f39dad363e060c972aba7cb8ae676d026283e9f83cc380728639",
-    "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-    "summary": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
-    "category": "health",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-    "published_at": "2026-12-16T17:57:28+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.055299+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "f75d64471719fa3376ab7cb27503b27e14fc854ad6baa5c48ce5bc59e7ea717e",
-    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-    "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-    "published_at": "2026-12-16T17:52:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.054637+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "2dfab91950c92c8cf62f939e4a8205623eaa5a87d615525aedc8ff7ab2826134",
-    "title": "Arsenal agree deal to appoint Cushing as manager",
-    "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
-    "published_at": "2026-12-16T17:22:44+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
-    "collection_timestamp": "2026-12-16T21:39:15.041719+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "3f3cce1eccd3e89608be5c623f4cc3044d87d54628e042fe8122105d9507090b",
-    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-    "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department store.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-    "published_at": "2026-12-16T17:18:16+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.055802+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "b42c6182a038f1a8eaf9758ee8d8747cf7ea41612d2d649f3ec19492cf9058fe",

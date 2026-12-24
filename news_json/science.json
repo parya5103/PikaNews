@@ -1,5 +1,21 @@
 [
   {
+    "id": "35ac7463b27d05087bc4de5b3835d83e50ca2621677c106c51c526b4d6283ebe",
+    "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+    "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
+    "published_at": "2026-12-24T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-24T08:41:07.096171+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "region": "us",
+    "image_policy": "none"
+  },
+  {
     "id": "3bdcee28c52959078ee2ca983b0f0b2a67b9979995ada7bdc9a4e1a6f173f04f",
     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
     "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
@@ -909,27 +925,6 @@
     "classification_version": 2,
     "region": "us",
     "image_policy": "none"
-  },
-  {
-    "id": "652bf506bd7c8086dd28f40f70badc830bfb3a839fcda987ef7643d20c0ec922",
-    "title": "OSIRIS-APEX Sees Earth from a Distance",
-    "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance",
-    "published_at": "2026-12-16T16:45:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.089594+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "us",
-    "image_policy": "none",
-    "author": "HQ Web Team",
-    "tags": [
-      "Earth",
-      "OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification, and Security – Apophis Explorer)"
-    ]
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",

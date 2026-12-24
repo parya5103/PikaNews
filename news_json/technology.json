@@ -1,5 +1,33 @@
 [
   {
+    "id": "293d9e677be869932be07634688199d006e06ccbdbfd53397b1ea0342a0b66c7",
+    "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+    "published_at": "2026-12-24T06:41:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108577123-1798084865868-gettyimages-2308778318-ksl26089664.jpeg?v=1798085035&w=1920&h=1080",
+    "collection_timestamp": "2026-12-24T08:41:07.008958+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "a9e5fc9833c5c8d31bd241a02a4bc162633c7efc37c209004e42715181cc2385",
+    "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+    "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+    "published_at": "2026-12-24T06:00:02+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080",
+    "collection_timestamp": "2026-12-24T08:41:07.008248+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "73438afbc0081b6b8024cce5e2b67751092ac265bfdacd141cbb260cb1cdbca7",
     "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
     "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
@@ -2792,34 +2820,5 @@
     "collection_timestamp": "2026-12-16T21:39:15.054428+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "dbcd162dacc6a1418343cbdc17710321e3f7bfd70693b7f6d1a3e4aa6086f4a1",
-    "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-    "summary": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-    "published_at": "2026-12-16T16:39:42+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.055071+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "6a51cdec33269a06d363208ef775a853543664e46ce01f0e0ec8367f647bee2d",
-    "title": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
-    "summary": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while he is ruled ineligible by the NCAA, per sources.",
-    "category": "technology",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
-    "published_at": "2026-12-16T16:17:32+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.137046+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Heather Dinich"
   }
 ]

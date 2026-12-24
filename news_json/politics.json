@@ -944,48 +944,6 @@
     "classification_version": 2
   },
   {
-    "id": "f75d64471719fa3376ab7cb27503b27e14fc854ad6baa5c48ce5bc59e7ea717e",
-    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-    "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-    "published_at": "2026-12-16T17:52:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.054637+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "2dfab91950c92c8cf62f939e4a8205623eaa5a87d615525aedc8ff7ab2826134",
-    "title": "Arsenal agree deal to appoint Cushing as manager",
-    "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
-    "published_at": "2026-12-16T17:22:44+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
-    "collection_timestamp": "2026-12-16T21:39:15.041719+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "3f3cce1eccd3e89608be5c623f4cc3044d87d54628e042fe8122105d9507090b",
-    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-    "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department store.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-    "published_at": "2026-12-16T17:18:16+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.055802+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
     "id": "64c561d343cbf0936e6cefebb13da95aafe0f634a54e9903503b3e8f03451bc5",
     "title": "Human Rights Council Calls on Myanmar to Fully Comply with the International Court of Justice’s Judgement on Justice and Accountability for Rohingya Muslims and Other Minorities in Myanmar",
     "summary": "The Human Rights Council today held its fortieth special session on the situation of human rights of the Rohingya Muslims and other minorities in Myanmar following the judgment of the International Court of Justice, adopting without a vote a resolution in which it requested Myanmar to fully…",
