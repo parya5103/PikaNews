@@ -1,5 +1,30 @@
 [
   {
+    "id": "dd42d281617f712a31df2be7b5cf16542bb613b6a7d5fd56488a68ef4bb505f5",
+    "title": "5 Beloved Pop Culture Characters Who Wouldn’t Exist Without Clint Eastwood",
+    "summary": "From Boba Fett to Judge Dredd, these five iconic pop culture characters drew inspiration from Clint Eastwood.",
+    "category": "health",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/clint-eastwood-inspired-pop-culture-characters",
+    "published_at": "2026-12-23T21:30:29+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screen-shot-2026-09-11-at-10-20-44-am.jpg",
+    "collection_timestamp": "2026-12-24T01:47:32.035915+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Brian VanHooker",
+    "tags": [
+      "Polygon Lists",
+      "Star Wars",
+      "Judge Dredd",
+      "Movies",
+      "Teenage Mutant Ninja Turtles",
+      "Dirty Harry",
+      "A Fistful of Dollars",
+      "For A Few Dollars More"
+    ]
+  },
+  {
     "id": "b70559f4519ed1b11fbfe1ba1be0b2e37e860e95f432d9917ee45569df622123",
     "title": "Here’s Why Fans Think Rosalía’s Holiday Message Is a Reaction to Ex Rauw Alejandro Revealing He’s a Dad",
     "summary": "Her video caught the attention of her fans, who linked it to her former partner's recent revelation.",
@@ -59,6 +84,29 @@
     "collection_timestamp": "2026-12-23T21:29:53.189398+00:00",
     "thin": false,
     "classification_version": 2
+  },
+  {
+    "id": "7899d14d007642a44d3ed6e2fb5b3eadfbd026104d96726974ab9341f74adb31",
+    "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
+    "category": "health",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+    "published_at": "2026-12-23T16:40:44-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-24T01:47:32.039266+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Richard Lawler",
+    "tags": [
+      "News",
+      "Policy",
+      "Politics",
+      "Science",
+      "Space",
+      "SpaceX"
+    ]
   },
   {
     "id": "2ada944d8fba393eb91ef398d4f2408af34db0da03acef6df84d88ca508b2cef",
@@ -1630,21 +1678,6 @@
     "collection_timestamp": "2026-12-16T21:39:15.055299+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "96def17acef38121cf0824b84a2db751d752ea4f83cc43138c1c9562deaaba90",
-    "title": "Robert Downey Jr. going heel in 'Avengers: Doomsday' has WWE parallels",
-    "summary": "WWE stars know how the goodwill Downey earned as Iron Man could give his Doctor Doom heel turn more bite.",
-    "category": "health",
-    "source": "ESPN",
-    "url": "https://www.espn.com/wwe/story/_/id/50793430/avengers-doomsday-robert-downey-jr-doctor-doom-wwe-heel-turn",
-    "published_at": "2026-12-16T14:09:10+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.149767+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "David Dennis Jr."
   },
   {
     "id": "c3f6fd7c26975d1536e16c2175a6eee4a6213d04522d7aed21aa9c3faec0c763",

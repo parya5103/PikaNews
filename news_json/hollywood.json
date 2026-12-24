@@ -1,5 +1,66 @@
 [
   {
+    "id": "3cc422c3f6b50f5f0ea6522fef8262d1b9c23ae39866c97c9962400caf20996d",
+    "title": "Clint Eastwood Was Hollywood’s Most Economical Director",
+    "summary": "Over the years, actors like Matt Damon and Tom Hanks noted the late Oscar winner was an outlier in Hollywood: A director who was always ready for the next scene.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-features/clint-eastwood-was-hollywood-most-economical-director-1236783573",
+    "published_at": "2026-12-24T00:57:56+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-152372816-e1798073777571.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-24T01:47:32.030826+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Mia Galuppo",
+    "tags": [
+      "Movie Features",
+      "Movies",
+      "Clint Eastwood"
+    ]
+  },
+  {
+    "id": "49e98497f23cbf0548544006bbaee91679a790d2ee2a97928c448cb71b86964e",
+    "title": "Clint Eastwood: Embraced by Hollywood Even as He Rewrote Its Rules",
+    "summary": "From his early days as the cheroot-chomping, poncho-wearing gunslinger of Sergio Leone’s 1960s spaghetti Westerns to the filmmaker behind a string of Oscar-winning hits, Eastwood made it all look effortless.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-critics-appreciation-actor-director-1236783528",
+    "published_at": "2026-12-23T23:43:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2022/12/MSDUNFO_EC013-H-2022.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-24T01:47:32.031735+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "David Rooney",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "Clint Eastwood",
+      "Obituaries"
+    ]
+  },
+  {
+    "id": "052d26b9db7ff200c761d35a63d72133ab608a356be91b20e32cf3fcda9fe37b",
+    "title": "Why ‘Timberlake’ Didn’t Rescue Justin Timberlake’s Problematic Reputation",
+    "summary": "“Timberlake” seems destined to go down as a cautionary tale for its namesake’s fellow pop stars. Watching interview clips circulate on social media for all the wrong reasons — Justin demanding to know the filmmaker’s intentions up front; Justin acting less than repentant over past scandals involving Britney Spears and Janet Jackson; Justin exhibiting a […]",
+    "category": "hollywood",
+    "source": "Variety",
+    "url": "https://variety.com/2026/music/columns/timberlake-finale-review-justin-timberlake-apple-tv-1236984074",
+    "published_at": "2026-12-23T22:13:57+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/Timberlake_101_F00164F_f_4e15cd.jpg",
+    "collection_timestamp": "2026-12-24T01:47:32.041156+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Alison Herman",
+    "tags": [
+      "Columns",
+      "Justin Timberlake",
+      "Timberlake"
+    ]
+  },
+  {
     "id": "c784a445797530e3e063bac09a3c2767286c273a05782672af718dd9ee30d607",
     "title": "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
     "summary": "Robert Carradine’s family has settled their wrongful death lawsuit against the Regents of the University of California, according to People. The outlet reports, citing court documents filed in Los Angeles County Superior Court on Tuesday, that the lawyers for both parties have agreed to settle the case, which was filed in August. The settlement is […]",

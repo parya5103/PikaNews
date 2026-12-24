@@ -1,5 +1,19 @@
 [
   {
+    "id": "73438afbc0081b6b8024cce5e2b67751092ac265bfdacd141cbb260cb1cdbca7",
+    "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+    "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+    "published_at": "2026-12-23T23:58:09+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108576569-1797984878018-gettyimages-1808156686-Faisalapp1.jpeg?v=1797984894&w=1920&h=1080",
+    "collection_timestamp": "2026-12-24T01:47:31.982558+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "2a6fd4bca6a5ea53f79cb50e834579449a17ba0a1791542f1d26a11ada8d0097",
     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
     "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
@@ -2807,134 +2821,5 @@
     "thin": false,
     "classification_version": 2,
     "author": "Heather Dinich"
-  },
-  {
-    "id": "09dd7c29f6779f08f0b238f65d35a33e0ba56704fb9658bf3ed09cd807b84e71",
-    "title": "Texas Tech board chair Campbell on QB Castellanos: 'Going to play either way'",
-    "summary": "Texas Tech billionaire board chair Cody Campbell said on ESPN's \"Get Up\" on Wednesday that he believes quarterback Thomas Castellanos will play in Saturday's CFP game at Miami.",
-    "category": "technology",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/story/_/id/50799604/texas-tech-board-chair-says-castellanos-going-play",
-    "published_at": "2026-12-16T16:17:32+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.138329+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "ESPN"
-  },
-  {
-    "id": "5d6b05462154f8aaf384ae74056ee5f6eed3815ca36d0d84922ab77050c27df2",
-    "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-    "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-    "published_at": "2026-12-16T15:57:09+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.057318+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "6d83d4f996528784d08c6e57a0376e6ac5947321998868b8b8c416cf1a167dee",
-    "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-    "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-    "published_at": "2026-12-16T15:21:56-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T21:39:15.117431+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Stevie Bonifield",
-    "tags": [
-      "Apple",
-      "Gadgets",
-      "News",
-      "Tech",
-      "Wearable"
-    ]
-  },
-  {
-    "id": "49e320b1fda0731c9905d843ae31a02f93d637bfedea77602f26e2857a62ab9b",
-    "title": "Alexa is coming to the Amazon Photos app",
-    "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-    "published_at": "2026-12-16T15:06:29-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T21:39:15.117941+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Andrew Liszewski",
-    "tags": [
-      "Amazon",
-      "Amazon Alexa",
-      "Apps",
-      "News",
-      "Tech"
-    ]
-  },
-  {
-    "id": "b8ff01b7f1043965f766fec898a1278eb841bf82f90bad9f860035a4f0875d8b",
-    "title": "Solitaire Players Have Been Dealt Another Bad Hand By Microsoft",
-    "summary": "Once upon a time, Solitaire was the distraction of choice for procrastinators worldwide. It was free, came preinstalled on Windows desktops, and you could watch the falling-cards animation for hours after you finished a run. Things changed in 2013 with Windows 8, when Microsoft introduced an ad-supported version of Solitaire, but you could cough up some cash every month—or annually—to ditch the commercials. But in 2026? Microsoft Solitaire's fee to play without being bombarded by ads has doubled",
-    "category": "technology",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/solitaire-players-have-been-dealt-another-bad-hand-by-microsoft",
-    "published_at": "2026-12-16T15:05:26+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Microsoft-Gambit.jpg?w=300",
-    "collection_timestamp": "2026-12-16T21:39:15.080532+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "a7b9f0e526200c69cdd75cbbca220115ca92af254dacad15b2cb3652ad6d6412",
-    "title": "Transfers, court orders and flashes of QB brilliance: A Thomas Castellanos timeline",
-    "summary": "Four schools, big upsets and a run to the CFP with Texas Tech before being ruled ineligible.",
-    "category": "technology",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/story/_/id/50799731/thomas-castellanos-texas-tech-red-raiders-line-cfp",
-    "published_at": "2026-12-16T14:49:23+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.141399+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Andrea Adelson and Max Olson"
-  },
-  {
-    "id": "77173b012fb22b1a0ba789bd791f21320d289195c79202adc6beb24f980d3589",
-    "title": "I tested several cases for the Switch 2 and these are the best",
-    "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-    "published_at": "2026-12-16T13:31:40-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T21:39:15.119129+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Cameron Faulkner",
-    "tags": [
-      "Buying Guides",
-      "Gadgets",
-      "Gaming",
-      "Nintendo",
-      "Tech",
-      "Verge Shopping"
-    ]
   }
 ]

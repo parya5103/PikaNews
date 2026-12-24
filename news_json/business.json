@@ -1,5 +1,78 @@
 [
   {
+    "id": "200c8739d3de7a88ecd7f465d1bbfaeda09c25bd4f37e726f54d66b26a457f4c",
+    "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+    "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+    "published_at": "2026-12-24T00:40:47+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/107326322-1698772881165-IMG_8209.jpg?v=1698773377&w=1920&h=1080",
+    "collection_timestamp": "2026-12-24T01:47:31.982355+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "2ad089030b56bd7c5c93472242abac4435c21e6e0959b2f079147424f6eb86cf",
+    "title": "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
+    "summary": "Frisco King is off to a strong start on Paramount+ with 4.8 million viewers through its first three days globally, per Skydance. The company says that the latest expansion of the Taylor Sheridan creative universe, which stars Samuel L. Jackson, ranks as the No. 2 Paramount+ U.S. original series launch ever, behind only Dutton Ranch, […]",
+    "category": "business",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735",
+    "published_at": "2026-12-24T00:14:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone.jpg",
+    "collection_timestamp": "2026-12-24T01:47:31.984797+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Katie Campione",
+    "tags": [
+      "News",
+      "Ratings",
+      "Dutton Ranch",
+      "Frisco King",
+      "Taylor Sheridan",
+      "TV Ratings"
+    ]
+  },
+  {
+    "id": "66ceecdac5bd195818e77a02b9a1c6d2f9c0ff7def57057ebe1e9f752412cf5d",
+    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+    "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+    "published_at": "2026-12-23T22:19:53+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108577054-1798063525859-gettyimages-2310650600-AFP_E3C343E.jpeg?v=1798063662&w=1920&h=1080",
+    "collection_timestamp": "2026-12-24T01:47:31.982152+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "30f49257dcacd8724e468e7e1f04a6313c3f049912c252d6c9313f6818b506da",
+    "title": "Here’s How You Can Get 50% Off a MasterClass Plan Ahead of Christmas",
+    "summary": "The online education platform offers more than 200 courses on everything from fitness to cooking to business. Here's how to get it for as little as $1.66 right now",
+    "category": "business",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/product-recommendations/lifestyle/best-masterclass-deal-sale-promo-1090815",
+    "published_at": "2026-12-23T22:11:12+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2023/09/best-masterclass-deal.jpg?w=1600&h=900&crop=1",
+    "collection_timestamp": "2026-12-24T01:47:32.037268+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Alexis Mikulski Ruiz",
+    "tags": [
+      "Lifestyle",
+      "RS Recommends",
+      "Deals",
+      "noads",
+      "online courses"
+    ]
+  },
+  {
     "id": "8d93865d99f0e64deadb93713a2b74bcb122faccc1c46666b7700851a68c373e",
     "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
     "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
@@ -2532,54 +2605,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-16T21:39:15.056011+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "83320a4100ea020e0bcab5246ee1260926624b67f67f6c3f9657afc88c8504cc",
-    "title": "This compact 45W power bank with two built-in cables is down to $30",
-    "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at […]",
-    "category": "business",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-    "published_at": "2026-12-16T15:30:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-16T21:39:15.116884+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Sheena Vasani",
-    "tags": [
-      "Deals",
-      "Gadgets",
-      "Verge Shopping"
-    ]
-  },
-  {
-    "id": "a4a6003d6fac1de0bc6652b4572ed622c50c9cb7320f761c7aff384c0538ab29",
-    "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-    "summary": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-    "published_at": "2026-12-16T15:27:07+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.052060+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "5d6eddf1fcbb9f9e45893799072d44578a6d69b18a133f9da91d8b3608da0096",
-    "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
-    "summary": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming earning year.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
-    "published_at": "2026-12-16T14:00:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-16T21:39:15.056463+00:00",
     "thin": false,
     "classification_version": 2
   }
