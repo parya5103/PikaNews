@@ -1,5 +1,46 @@
 [
   {
+    "id": "6770aa4d348485b2ab1f24e21a0e460ea51624af642aedf6b04c9d4cc52d9bab",
+    "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
+    "summary": "It’s time to leave Hogwarts behind",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools",
+    "published_at": "2026-12-25T01:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/5933439/the-magicians-episode-101-screenshot-02_1200.0.jpg",
+    "collection_timestamp": "2026-12-25T01:42:20.113181+00:00",
+    "thin": true,
+    "classification_version": 2,
+    "author": "Sam Nelson",
+    "tags": [
+      "Polygon Lists",
+      "Books",
+      "Fantasy",
+      "Harry Potter",
+      "The Magicians"
+    ]
+  },
+  {
+    "id": "07530ce77ccbc345291e1ebb63847ca6cd14c7dbb4a807a84aceed461dcf9470",
+    "title": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
+    "summary": "Leon Kennedy's past heroics posed a challenge for Capcom's team as it went to work on Resident Evil: Requiem.",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared",
+    "published_at": "2026-12-25T00:30:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/resident-evil-requiem-mods.jpg",
+    "collection_timestamp": "2026-12-25T01:42:20.113730+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jason Venter",
+    "tags": [
+      "Gaming",
+      "Resident Evil Requiem"
+    ]
+  },
+  {
     "id": "4a543ecab5590cb646ed665ba2bed533d564dedc12355af900ac49c8d643acfe",
     "title": "10 Must-Play Co-Op Games for People With Real-Life Schedules",
     "summary": "Short on time but ready to game? These 10 co-op games range from one-level sessions to month-long campaigns, from Overcooked! to Gears of War: E-Day.",
@@ -3756,42 +3797,6 @@
       "Reality TV",
       "Survivor"
     ]
-  },
-  {
-    "id": "342d7c1614167df1aaa5bf01622dd8fde43bca80b5eca7561792608d42edc6d8",
-    "title": "Alan Cumming & ‘Romy & Michele 2’ Writer Agreed To Make Sandy “Gay Or Bi” In Sequel: “Sandy And I Have Both Blossomed”",
-    "summary": "After 30 years, one of Alan Cumming’s most beloved roles is getting a romantic second act in Romy & Michele 2. The 2x Golden Globe nominee, who reprises his role as successful inventor Sandy Frink in the sequel, told returning writer Robin Schiff he’d rather the character “be gay or bi” in the followup, which […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723",
-    "published_at": "2026-12-17T00:53:30+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/slack-imgs.jpg",
-    "collection_timestamp": "2026-12-17T02:13:25.610046+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Glenn Garner",
-    "tags": [
-      "News",
-      "Romy & Michele 2",
-      "Romy and Michele",
-      "Romy and Michele 2",
-      "Romy and Michele's High School Reunion"
-    ]
-  },
-  {
-    "id": "b26affbd1eedf2af05942f1d1fc4c0aaa9974917245bdd141ae660f7eca360bb",
-    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-    "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-    "published_at": "2026-12-17T00:52:38+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108189500-1755857653308-gettyimages-2211696271-cfoto-bydvehic250427_npQQ6.jpeg?v=1776312379&w=1920&h=1080",
-    "collection_timestamp": "2026-12-17T02:13:25.605348+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "b42c6182a038f1a8eaf9758ee8d8747cf7ea41612d2d649f3ec19492cf9058fe",

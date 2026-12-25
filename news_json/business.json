@@ -1,5 +1,19 @@
 [
   {
+    "id": "7fd5e4f7ae7d4aa7f9440f0216904aee13d4fa07298562ed0430c01a3bac1a22",
+    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+    "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+    "published_at": "2026-12-25T00:22:25+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
+    "collection_timestamp": "2026-12-25T01:42:20.041826+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "14a207275f3d7fff6b4750c28d239b7af67ddcbc6b968db2063c62f647ca46aa",
     "title": "Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’",
     "summary": "Valli and his colleagues believed in this ballad. They paid $4,000 to buy it back when the record company didn't want to release it.",
@@ -165,7 +179,7 @@
     "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
     "published_at": "2026-12-24T13:15:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108576951-1798050404204-gettyimages-159834376-Tim_Allen-001_AQU115-007.jpeg?v=1798050445&w=1920&h=1080",
     "collection_timestamp": "2026-12-24T16:21:12.434912+00:00",
     "thin": false,
     "classification_version": 2
@@ -2549,34 +2563,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-17T08:47:19.454516+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "555983bc2582ebec726332cd51d72678ca75a6cf94562174973928ef414880fc",
-    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-    "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-    "published_at": "2026-12-17T01:14:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108093192-1738031896254-gettyimages-2191105314-20241229_navimumbaiinternationalairport_016.jpeg?v=1738031917&w=1920&h=1080",
-    "collection_timestamp": "2026-12-17T02:13:25.607322+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "649084d28ce3b283797ca49b838eedec1ade1eed3b9403ede84a626f9da9eaba",
-    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-    "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-    "published_at": "2026-12-17T00:01:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108243682-17660765522025-12-18t164547z_2096923420_rc23jiae5pf5_rtrmadp_0_britain-boe.jpeg?v=1766076616&w=1920&h=1080",
-    "collection_timestamp": "2026-12-17T02:13:25.605958+00:00",
     "thin": false,
     "classification_version": 2
   }

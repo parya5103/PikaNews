@@ -1,5 +1,49 @@
 [
   {
+    "id": "29e1e82c2cba4901b4ec2b1e08a48d2ac491ec0497002fa69988c57a13708947",
+    "title": "Please Stop Messing With ‘Fairytale of New York’",
+    "summary": "Most holiday covers are chill, but it’s time to go Scrooge on this trend.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/music/music-news/fairytale-of-new-york-best-christmas-holiday-song-pogues-1236783842",
+    "published_at": "2026-12-25T01:16:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/ShaneMacGowan.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-25T01:42:20.109871+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Steven Zeitchik",
+    "tags": [
+      "Music",
+      "Music News",
+      "Christmas Eve",
+      "Fairytale of New York",
+      "Holiday music",
+      "The Pogues"
+    ]
+  },
+  {
+    "id": "6da1ccbe57e9c2f96ed23bd5b51cdf890a7d73eef73458a92605846bd572dcc0",
+    "title": "Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94",
+    "summary": "The journalist worked for the Los Angeles Herald Examiner and Los Angeles Times after two decades at United Press International.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/general-news/rick-du-brow-dead-los-angeles-herald-examiner-times-upi-1236783803",
+    "published_at": "2026-12-24T23:11:32+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/rick_dubrow.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-25T01:42:20.110437+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Mike Barnes",
+    "tags": [
+      "General News",
+      "News",
+      "Johnny Carson",
+      "Obituaries"
+    ]
+  },
+  {
     "id": "faf0f1d8617b53b046b64986c79bcc3b50633515eac8aaf89de0f6e850742aff",
     "title": "Pass The Clicker, Hold My Beverage: Deadline’s Top 10 New TV Shows Of 2026",
     "summary": "The era of Peak TV is long gone, yet there was still a lot of small-screen action to jump into this year, with some of the new players turning out to be truly top-notch. Welcome to Deadline’s Top 10 New TV Shows of 2026. Now, word among the Muggle chattering class is that HBO’s Harry […]",
@@ -2214,40 +2258,6 @@
       "European Union",
       "international",
       "TikTok"
-    ]
-  },
-  {
-    "id": "5eaba0f4102050722a67051810365d17c3abd2ea0ee9316d98818ce60f974efc",
-    "title": "15 Hollywood Films to Watch in January 2027: Jason Statham’s The Beekeeper 2, Lords of War to Robert Pattinson’s The Take",
-    "summary": "With 2027 just around the corner, Hollywood is gearing up for an exciting year of theatrical releases. As the new year approaches, let’s take a look at the Hollywood films set to hit cinemas in January 2027. 15 Hollywood Films to Watch in January 2027 1. The Beekeeper 2 Cast: Jason Statham , Pom Klementieff, Emmy Raver-Lampman, Yara Shahidi, Bobby Naderi, Adam Copeland Director: Timo Tjahjanto Genre: Action Thriller Release Date: January 15, 2027 The Beekeeper 2 follows retired hired gun Adam Cl",
-    "category": "hollywood",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/hollywood/15-hollywood-films-to-watch-in-january-2027-jason-stathams-the-beekeeper-2-lords-of-war-to-robert-pattinsons-the-take-1406967",
-    "published_at": "2026-12-17T00:49:47+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2026-12/1325529083_hollywood-films-jan-2027-webp.webp",
-    "collection_timestamp": "2026-12-16T21:39:15.099252+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "1137045"
-  },
-  {
-    "id": "6acdad0c7f69ac8f67f0ff16ea60311992bcc96ba658033bcd09e4c78a8a650a",
-    "title": "CAA Promotes 29 to Agent and Executive Roles",
-    "summary": "Creative Artists Agency has promoted 29 Elevate trainees to agent or executive roles. CAA Elevate is the agency’s next-generation training and practical development curriculum. Those making the jump are Matthew Bevan, Noah Bryles, Mackenzie Capetillo, Oscar Chalmers, Helen Cho, Julie Cohen, Julianna Coyle, Enzo Dallaglio, Rebecca Dawes, Connie Deng, Andrew Dominijanni, Marianna Erba, Zascha Fox, […]",
-    "category": "hollywood",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/news/caa-agent-executive-promotions-1236977332",
-    "published_at": "2026-12-17T00:00:36+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/1405689461.jpg",
-    "collection_timestamp": "2026-12-17T02:13:25.636579+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jack Dunn",
-    "tags": [
-      "News",
-      "CAA"
     ]
   }
 ]
