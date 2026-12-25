@@ -1,5 +1,30 @@
 [
   {
+    "id": "3d4391f329a5ca58eb2badfa8fc5ee893d3f3a18269863b1bb43e49860c4942b",
+    "title": "Trump Touts ‘Home Alone 2’ Cameo as Macaulay Culkin Reveals What Happened On Set",
+    "summary": "The president made the case for the sequel and his few seconds in it while taking Santa-tracking calls at Mar-a-Lago.",
+    "category": "politics",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/donald-trump-home-alone-2-cameo-macaulay-culkin-on-set-1236783968",
+    "published_at": "2026-12-25T21:21:27+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2025/12/The-Plaza-Hotel-MCDHOAL_FE003-H-2025.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-25T21:30:53.310432+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Kevin Dolak",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "donald trump",
+      "Home Alone",
+      "Home Alone 2: Lost in New York",
+      "Macaulay Culkin",
+      "Melania Trump",
+      "politics"
+    ]
+  },
+  {
     "id": "0e7dfacf9b6921c870ab7957e5a103fff22e10fa4bc5219f481668dcc03d40be",
     "title": "Green and Mean 60 Years On: How Dr. Seuss’ Animated Grinch Special Stole a Holiday and Hearts",
     "summary": "Chuck Jones Companies President Craig Kausen, Seuss Enterprises CEO Susan Brandt, Sara Karloff and creatives behind Universal theme parks’ bicoastal “Grinchmas” unwrap how the 1966 'How the Grinch Stole Christmas!' adaptation helped shape the timeless character and his poignant message for over six decades.",
@@ -31,7 +56,7 @@
     "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416",
     "published_at": "2026-12-25T13:00:00+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Courtesy-of-Chase-Freedom_Jalen-Brunson-and-Quinta-Brunson-with-Freedom-Unlimited-Card.jpg?crop=0px%2C292px%2C3646px%2C2040px&resize=1440%2C810",
     "collection_timestamp": "2026-12-25T16:27:34.541454+00:00",
     "thin": false,
     "classification_version": 2,
@@ -859,20 +884,6 @@
       "Ard",
       "Zdf"
     ]
-  },
-  {
-    "id": "2b5b8dc5d3d5719d1682581419d69e5f6112d657e048fd75c50262b3b085fea2",
-    "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-    "summary": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-    "published_at": "2026-12-17T10:30:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T14:10:33.342674+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "64c561d343cbf0936e6cefebb13da95aafe0f634a54e9903503b3e8f03451bc5",

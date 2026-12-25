@@ -1,5 +1,69 @@
 [
   {
+    "id": "2889ac7970273a364e7df655e934ccac3a9bf4f979d0e30afd9ed249b09d4249",
+    "title": "Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: “A Hole in Our Hearts That Will Never Be Filled”",
+    "summary": "The 'Today' show host's mother disappeared from her Tucson home in early February with authorities saying they believed she'd been abducted.",
+    "category": "entertainment",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970",
+    "published_at": "2026-12-25T21:15:09+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/02/GettyImages-1137745423.jpg?crop=0px%2C322px%2C3000px%2C1679px&resize=1440%2C810",
+    "collection_timestamp": "2026-12-25T21:30:53.311312+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Hilary Lewis",
+    "tags": [
+      "General News",
+      "News",
+      "Christmas",
+      "Holidays",
+      "Nancy Guthrie",
+      "Savannah Guthrie",
+      "Today"
+    ]
+  },
+  {
+    "id": "c31522049e04ec65aca6193e1853b32af3ed5dc09f5d41f57bee6a2537084402",
+    "title": "8 New TV Shows to Watch this Weekend on Netflix, HBO and AMC (December 25 – 27)",
+    "summary": "In this week's TV column, there's the release of one of the most discussed TV shows of the year, the ending of a Netflix hit, and more.",
+    "category": "entertainment",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-25-27",
+    "published_at": "2026-12-25T21:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/dominic-mclaughlin_0.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.315675+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Maria Loreto",
+    "tags": [
+      "Polygon Lists",
+      "TV"
+    ]
+  },
+  {
+    "id": "fe0a4645c504e21e38a3eec7305b075d6a9e452f9e3f34323ae27e4c13c3599d",
+    "title": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
+    "summary": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. In the first episode of HBO’s “Harry Potter” series, Nick Frost’s lovable half-giant Hagrid delivers one of the franchise’s signature lines: “You’re a wizard, Harry.” It’s up there with some of […]",
+    "category": "entertainment",
+    "source": "Variety",
+    "url": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679",
+    "published_at": "2026-12-25T21:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/nick-frost.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.323014+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jordan Moreau",
+    "tags": [
+      "News",
+      "Harry Potter",
+      "Harry Potter and the Philosopher's Stone",
+      "Nick Frost"
+    ]
+  },
+  {
     "id": "29ee5c4a736aa57d0deacc24e09f7b66efcf8e5c7349cc317f5f18a465812c9a",
     "title": "King Early Box Office Trends: Shah Rukh Khan film seeing a drop on second day in India despite Christmas",
     "summary": "King is looking at a drop on the second day at the Indian box office, with the film likely to collect under Rs. 45 crore nett. Normally, for a big opening film, a drop on the second day is expected, especially when it releases mid-week instead of on Friday. However, in the case of King, that second day is a Holiday, so a drop isn’t how it should be. The film started the day with a drop of around 30 per cent from the first day in the morning, which is pretty much standard. The noon and evening sh",
@@ -15,6 +79,251 @@
     "author": "1118947"
   },
   {
+    "id": "7c0d7837f29ecaf1278c8d39ba560476c8eaf8fb8269aa5acba8993743b44d70",
+    "title": "Alfred Hitchcock’s Most Perfect Thriller Is Leaving Netflix Soon",
+    "summary": "Psycho is worth watching even if you know the big twists",
+    "category": "entertainment",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/alfred-hitchcock-psycho-leaving-netflix",
+    "published_at": "2026-12-25T19:35:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24565949/11__844_.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.316998+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Brian VanHooker",
+    "tags": [
+      "What to Watch",
+      "Psycho",
+      "Horror"
+    ]
+  },
+  {
+    "id": "b7bc6afea04020d70df154540e1f95a33ea0d4e724cf0f21dfb8e0a5fc07fc98",
+    "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+    "summary": "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. It’s the second-biggest Christmas Eve haul after 2015’s “Star Wars: The Force Awakens” with $27.4 million. “Doomsday” will easily tower over the competition on weekend charts with projections of $120 million […]",
+    "category": "entertainment",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418",
+    "published_at": "2026-12-25T18:37:40+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.323731+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Rebecca Rubin",
+    "tags": [
+      "Box Office",
+      "News",
+      "Avengers: Doomsday",
+      "Jumanji: Open World"
+    ]
+  },
+  {
+    "id": "839dabf071813133837100363e0642a02ea99156b32e89b2e1f5bbf688581e85",
+    "title": "Stephen Chow's Martial Arts Masterpiece Is About to Disappear From Streaming",
+    "summary": "Kung Fu Hustle is leaving Tubi at the end of the month. Revisit Stephen Chow's chaotic kung fu comedy before it disappears.",
+    "category": "entertainment",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026",
+    "published_at": "2026-12-25T18:30:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kung-fu-hustle.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.318468+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Sam Hill",
+    "tags": [
+      "Movies",
+      "Kung Fu Hustle"
+    ]
+  },
+  {
+    "id": "e7a465220d99c1cdb95074cb18f9dd271482dedd131892b21ccd6c52a28d0472",
+    "title": "‘Emily In Paris’ Star Lily Collins Breaks Down “More Mature” New Love Interest In Season 6: “They Couldn’t Help Their Feelings”",
+    "summary": "SPOILER ALERT: This post spoils a major plot point of Season 6 of Emily in Paris. The sixth and final season of Netflix’s Emily in Paris introduces one final new beau for Lily Collins’ Emily Cooper, but added complications of a job switch are involved in what becomes a romantic relationship. Following a yay boo […]",
+    "category": "entertainment",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/emily-in-paris-season-6-new-love-interest-lily-collins-1237258528",
+    "published_at": "2026-12-25T18:30:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Emily_in_Paris_n_00_11_02_17R.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.231314+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Dessi Gomez",
+    "tags": [
+      "News",
+      "Emily in Paris",
+      "Lily Collins",
+      "Netflix"
+    ]
+  },
+  {
+    "id": "a2973ae727ecbf2d2962be322a6ed900e74c34e6fd6ab783c7abf452d9d479d3",
+    "title": "Netflix Drops Christmas Day Look at ‘Bridgerton’ Season 5, Announces Premiere Date",
+    "summary": "The fifth season will center around the romance between Francesca Bridgerton and Michaela Stirling.",
+    "category": "entertainment",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922",
+    "published_at": "2026-12-25T18:08:37+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/BRIDGERTON_Unit_02001R.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-25T21:30:53.312848+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Nicole Fell",
+    "tags": [
+      "TV",
+      "TV News",
+      "Bridgerton"
+    ]
+  },
+  {
+    "id": "a5550b9bb09aaae94987830e94432f07d312bdd6f7969200aef7910fe25214ac",
+    "title": "Trump Tells Troops He Prefers ‘Home Alone 2’ to the Original Because ‘I’m in It’",
+    "summary": "Donald Trump was questioned about his favorite Christmas movie, and — surprise! — it’s the one in which he makes a cameo. On a phone call with a United States service member on Christmas Eve, Trump first said his most-watched holiday film is “Jimmy Stewart,” struggling to come up with the title “It’s a Wonderful […]",
+    "category": "entertainment",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431",
+    "published_at": "2026-12-25T18:02:34+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/2311439353.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.324302+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Ethan Shanfeld",
+    "tags": [
+      "News",
+      "Donald Trump"
+    ]
+  },
+  {
+    "id": "a5cbc526fc7ec5323db56f60679967d8af6f5c4cb6e2c3ffa6abb711edd2dcc1",
+    "title": "‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’",
+    "summary": "Sources tell Rolling Stone that the tour was being discussed while interviews for the new four-part doc on Timberlake were taking place",
+    "category": "entertainment",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-features/nsync-reunion-tour-justin-timberlake-never-committed-1235677998",
+    "published_at": "2026-12-25T17:44:57+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/nsync-reunion-update.jpg?crop=0px%2C26px%2C1800px%2C1015px&resize=1600%2C900",
+    "collection_timestamp": "2026-12-25T21:30:53.320828+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jon Blistein",
+    "tags": [
+      "Music",
+      "Music Features",
+      "'NSync"
+    ]
+  },
+  {
+    "id": "05d7d1e3f11bea65842b9e2a7d8f679fb5d6abea5c05a6ab987a8313bb8ec703",
+    "title": "Jeff Headlee Dies: ‘Mountain Monsters’ Cast Member Was 69",
+    "summary": "Jeff Headlee, known for his role on the reality show Mountain Monsters, has died. His brother Cody tells TMZ Headlee had been battling health issues and died of natural causes Wednesday at his home in Beverly, Ohio. He was 69. In the show, Headlee was a key member of the Appalachian Investigators of Mysterious Sightings […]",
+    "category": "entertainment",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/jeff-headlee-dead-mountain-monsters-1237258611",
+    "published_at": "2026-12-25T17:37:56+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Jeff-headlee-Candles.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.231992+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "The Deadline Team",
+    "tags": [
+      "News",
+      "Obituaries",
+      "Jeff Headlee",
+      "Obituary"
+    ]
+  },
+  {
+    "id": "f79027e13e222ca477cde5f14668f9bf6147b1f640c2ae0959d36cedc4ea6e06",
+    "title": "Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet",
+    "summary": "The “Other Ty\" episode is one of the best of Yellowjackets season 4, exploring the cost of ambition in a time of prejudice.",
+    "category": "entertainment",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van",
+    "published_at": "2026-12-25T17:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/taissa-turner-yellowjackets.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.319076+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Aimee Hart",
+    "tags": [
+      "Analysis",
+      "Yellowjackets",
+      "TV",
+      "Thriller"
+    ]
+  },
+  {
+    "id": "9dc375f9fcc4f519bbbf6f02e675cb88162b551ef39e3b7e84b6f4fc219b2bb8",
+    "title": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
+    "summary": "It’s been nearly 30 years since J.K. Rowling’s novel “Harry Potter and the Philosopher’s Stone” debuted in the U.K., and quickly became a global sensation. Just four years later, Warner Bros. launched the film series starring Daniel Radcliffe, Emma Watson and Rupert Grint. Now, 25 years after the Wizarding World first came to life on […]",
+    "category": "entertainment",
+    "source": "Variety",
+    "url": "https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071",
+    "published_at": "2026-12-25T16:57:22+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/split-image-1000_67d84a.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.324975+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Aramide Tinubu",
+    "tags": [
+      "Reviews",
+      "TV Reviews",
+      "Harry Potter",
+      "HBO"
+    ]
+  },
+  {
+    "id": "807dac5e61a189b51d7c6044418a24304c2c991f863994d0c8ed31225a96fc19",
+    "title": "‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews",
+    "summary": "CHRISTMAS DAY UPDATE: Disney/Marvel’s Avengers: Doomsday began unwrapping more cash before its Christmas week blitz with an estimated $24.7M yesterday, the second best haul for a movie on Christmas Eve after Star Wars: The Force Awakens‘ $27.3M record for the day and ahead of 2019’s Star Wars: The Rise of Skywalker ($20.2M). That’s an awesome […]",
+    "category": "entertainment",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127",
+    "published_at": "2026-12-25T16:38:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Spider-man-and-Doomsday.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.232756+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Anthony D'Alessandro",
+    "tags": [
+      "News",
+      "Avengers: Doomsday",
+      "Dune: Part Three",
+      "Spider-Man: Brand New Day",
+      "The Angry Birds Movie 3"
+    ]
+  },
+  {
+    "id": "c257e98dd5878e62756ea544103ceda653db1b7410c5ce96bed83e342be1f1f8",
+    "title": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’",
+    "summary": "Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. “Thanks for all the love and support, our family can feel it,” Eastwood wrote in a tribute on Instagram with a photo of him as a toddler perched on his dad’s shoulders. […]",
+    "category": "entertainment",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427",
+    "published_at": "2026-12-25T16:36:57+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-72129563.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.325588+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Payton Turkeltaub",
+    "tags": [
+      "News",
+      "Clint Eastwood",
+      "Scott Eastwood"
+    ]
+  },
+  {
     "id": "ec14c72e6ae1809498112cf1a8c4bf208ca68eeff56fed0dcae511025bb28f1c",
     "title": "Athimanoharam Opening Day Box Office: Mohanlal starrer cop thriller records BANGER start of Rs 9.75 crore in Kerala",
     "summary": "Mohanlal's cop-thriller, Athimanoharam, collected Rs. 9.75 crore on its opening day at the Kerala box office. That makes it the third-biggest opening of 2026 in Kerala. It managed to surpass Patriot's opening day of Rs. 8.50 crore and trailed behind Jailer 2 (Rs. 12.75 crore) and Drishyam 3 (Rs. 11 crore). Directed by Tharun Moorthy, the movie grossed over Rs. 21 crore globally on its opening day. It is the fourth biggest opening of all time for a Malayalam film globally. The movie remained behi",
@@ -28,6 +337,68 @@
     "thin": false,
     "classification_version": 2,
     "author": "1136981"
+  },
+  {
+    "id": "f4506ec98ba6d6669cf3348c078e675981d2c582614d63869f18ec397c651d87",
+    "title": "‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series",
+    "summary": "The reviews are coming in for the highly anticipated Harry Potter and the Philosopher’s Stone series adaptation, and it is clearly a mixed bag. The first two episodes dropped this morning on HBO Max. We’ll start off with a positive review from The Guardian’s Michael Hogan, who describes the series as “the most magical TV […]",
+    "category": "entertainment",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396",
+    "published_at": "2026-12-25T16:35:25+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/09/dominic-mclaughlin.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.233454+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "The Deadline Team",
+    "tags": [
+      "News",
+      "Harry Potter",
+      "Harry Potter Series",
+      "What The Critics Are Saying"
+    ]
+  },
+  {
+    "id": "a7196fe4bcaf627bcc49b76bee25eddfbc83b9de26851b98df4e97ad2cf42dc7",
+    "title": "Everything We Know About Avengers: Secret Wars",
+    "summary": "Marvel Studios' Avengers: Secret Wars arrives in 2027, revealing what's next for the MCU after the events of Avengers: Doomsday.",
+    "category": "entertainment",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/avengers-secret-wars-release-date-cast-story",
+    "published_at": "2026-12-25T16:30:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25548889/avengers_secret_wars_logo.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.319567+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Michael McWhertor",
+    "tags": [
+      "Marvel",
+      "Avengers: Secret Wars"
+    ]
+  },
+  {
+    "id": "a3ae7c47074aa9dcff5482225f673f97bd123daabdeada39c0638c9fd7240e55",
+    "title": "How HBO’s ‘Harry Potter’ Series Introduces Paapa Essiedu’s Professor Severus Snape",
+    "summary": "SPOILER ALERT! This post contains details from the first two episodes of HBO’s Harry Potter and the Philosopher’s Stone. Harry Potter and the Philosopher’s Stone takes its time getting viewers to Hogwarts School of Witchcraft and Wizardry, which delays the introduction of some major characters, including Paapa Essideu’s Professor Severus Snape. After a unique opening, […]",
+    "category": "entertainment",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777",
+    "published_at": "2026-12-25T16:30:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/11/paapa-essiedu.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.234245+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Katie Campione",
+    "tags": [
+      "News",
+      "Harry Potter",
+      "Harry Potter & The Philosopher's Stone",
+      "HBO",
+      "Paapa Essiedu"
+    ]
   },
   {
     "id": "49f30a70ec5f75d1f09cd69983f3e517354d12fb02a6dce8008134cdd7ea53c3",
@@ -343,6 +714,28 @@
     ]
   },
   {
+    "id": "9c1e2e32f529678d08a579ac8ee74cf25c261d480389f759af57ede6b2da051c",
+    "title": "Phish’s Page McConnell Wanted to Make a Chill Solo Album. He Called Iggy Pop’s Drummer",
+    "summary": "With Urian Hackney as his co-producer — and Iggy as a collaborator — the Phish keyboardist took a no-pressure approach to his LP Dirty Keys",
+    "category": "entertainment",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-features/page-mcconnell-phish-solo-album-dirty-keys-interview-1235681868",
+    "published_at": "2026-12-25T14:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/page-mcconnell-solo-album-LEAD.jpg?w=1600&h=900&crop=1",
+    "collection_timestamp": "2026-12-25T16:27:34.567736+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Alison Weinflash",
+    "tags": [
+      "Music",
+      "Music Features",
+      "Madison Square Garden",
+      "Page McConnell",
+      "Phish"
+    ]
+  },
+  {
     "id": "89c0174306dce79e872b97d2b1f9273f9f79f69869b7b5f4cbd3cdc0092fdb24",
     "title": "NBA on Christmas Day 2026: Here’s Where to Watch Games Live Online Free",
     "summary": "The NBA holiday games tipoff with San Antonio Spurs vs. New York Knicks — watch live on Dec. 25 online free.",
@@ -368,28 +761,6 @@
     ]
   },
   {
-    "id": "9c1e2e32f529678d08a579ac8ee74cf25c261d480389f759af57ede6b2da051c",
-    "title": "Phish’s Page McConnell Wanted to Make a Chill Solo Album. He Called Iggy Pop’s Drummer",
-    "summary": "With Urian Hackney as his co-producer — and Iggy as a collaborator — the Phish keyboardist took a no-pressure approach to his LP Dirty Keys",
-    "category": "entertainment",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/music/music-features/page-mcconnell-phish-solo-album-dirty-keys-interview-1235681868",
-    "published_at": "2026-12-25T14:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-25T16:27:34.567736+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Alison Weinflash",
-    "tags": [
-      "Music",
-      "Music Features",
-      "Madison Square Garden",
-      "Page McConnell",
-      "Phish"
-    ]
-  },
-  {
     "id": "1f614da78f29f67226355fe75aa9fb9c49a2f403d0533651034946533cc9d8e9",
     "title": "Eetha Box Office: Shraddha Kapoor starrer adds Rs 24 crore in Week 3, nets Rs 127 crore in 21 days",
     "summary": "Eetha, directed by Laxman Utekar, collected Rs. 1.25 crore on its third Thursday, registering a 45 per cent drop from the previous day. The drop came due to the release of Shah Rukh Khan's King yesterday. The movie wrapped up its Week 3 at Rs. 24.60 crore. That's around a 52 per cent drop from the previous week. The running cume of Eetha reached Rs. 126.85 crore nett at the Indian box office. The movie has already emerged as a Clean Hit venture, thanks to its promising trends at the box office.",
@@ -398,7 +769,7 @@
     "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-box-office-shraddha-kapoor-starrer-adds-rs-24-crore-in-week-3-nets-rs-127-crore-in-21-days-1407128",
     "published_at": "2026-12-25T13:27:44+05:30",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.pinkvilla.com/images/2026-12/787430646_1777155399_eetha-pic-webp-2.webp",
     "collection_timestamp": "2026-12-25T16:27:34.561534+00:00",
     "thin": false,
     "classification_version": 2,
@@ -418,6 +789,67 @@
     "thin": false,
     "classification_version": 2,
     "author": "1136981"
+  },
+  {
+    "id": "004c6a225b27bb250b248171a2709cadfd86cdc405e1f0648b5e25ea4671b65c",
+    "title": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
+    "summary": "“Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once. Here’s the official description for “Bridgerton” Season 5, which will focus on the love story between […]",
+    "category": "entertainment",
+    "source": "Variety",
+    "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876",
+    "published_at": "2026-12-25T13:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/Bridgerton-Season-5.jpg",
+    "collection_timestamp": "2026-12-25T16:27:34.571418+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jennifer Maas",
+    "tags": [
+      "News",
+      "Bridgerton"
+    ]
+  },
+  {
+    "id": "cde6e793a31dca890e9b9a1ae54caa24626c8dae983962099bb472f98fe1b9fe",
+    "title": "‘Tis the Season: Where to Stream NBA Christmas Day Games",
+    "summary": "Some of the big matchups include a finals rematch between the Spurs and Knicks and the 76ers visiting the Lakers",
+    "category": "entertainment",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/stream-nba-christmas-games-lakers-76ers-knicks-spurs-online-1235682460",
+    "published_at": "2026-12-25T13:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/wembanyama.png?w=900&h=600&crop=1",
+    "collection_timestamp": "2026-12-25T16:27:34.568740+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jonathan Zavaleta",
+    "tags": [
+      "TV & Movies",
+      "TV & Movies News",
+      "Basketball",
+      "noads",
+      "RS Recommends",
+      "streaming"
+    ]
+  },
+  {
+    "id": "7e19010fb6a50bcc7702d49743935254fb528ba0c046c3a4e356f129d573bb9c",
+    "title": "2026-27 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+    "summary": "Here is Deadline’s annual list of premiere dates for new and returning TV series. Updated daily, the roster covers hundreds of broadcast, cable and streaming programs debuting in 2026 and early 2027, many still listed as TBA (to be announced). It includes series premieres, season debuts, shows returning from hiatus and some one-offs such as […]",
+    "category": "entertainment",
+    "source": "Deadline",
+    "url": "https://deadline.com/feature/2026-tv-premiere-dates-1236391902",
+    "published_at": "2026-12-25T13:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/10/2026-27-TV-premiere-dates.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.234909+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Erik Pedersen",
+    "tags": [
+      "News",
+      "premiere dates"
+    ]
   },
   {
     "id": "4304d4559af0f03754fbcb2716272e128b29ad4b7d64c7686918ff4d4f3a9c1e",
@@ -466,48 +898,6 @@
       "how to watch",
       "NOADS",
       "streaming"
-    ]
-  },
-  {
-    "id": "cde6e793a31dca890e9b9a1ae54caa24626c8dae983962099bb472f98fe1b9fe",
-    "title": "‘Tis the Season: Where to Stream NBA Christmas Day Games",
-    "summary": "Some of the big matchups include a finals rematch between the Spurs and Knicks and the 76ers visiting the Lakers",
-    "category": "entertainment",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/stream-nba-christmas-games-lakers-76ers-knicks-spurs-online-1235682460",
-    "published_at": "2026-12-25T13:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-25T16:27:34.568740+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jonathan Zavaleta",
-    "tags": [
-      "TV & Movies",
-      "TV & Movies News",
-      "Basketball",
-      "noads",
-      "RS Recommends",
-      "streaming"
-    ]
-  },
-  {
-    "id": "004c6a225b27bb250b248171a2709cadfd86cdc405e1f0648b5e25ea4671b65c",
-    "title": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
-    "summary": "“Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once. Here’s the official description for “Bridgerton” Season 5, which will focus on the love story between […]",
-    "category": "entertainment",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876",
-    "published_at": "2026-12-25T13:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Bridgerton-Season-5.jpg",
-    "collection_timestamp": "2026-12-25T16:27:34.571418+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jennifer Maas",
-    "tags": [
-      "News",
-      "Bridgerton"
     ]
   },
   {
@@ -897,29 +1287,6 @@
     ]
   },
   {
-    "id": "0d5840b84e0f6b13a4bf948bb085b0681962d56be27f37e29b88581451b17a9e",
-    "title": "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview",
-    "summary": "Artificial beams onto the big screen Friday with Mubi’s Coward, also in limited releases, and Focus Features’ arthouse gore-fest Werewulf opening wide. A24’s The Debut by Jesse Eisenberg expands to 1,227 theaters this holiday weekend. Neon is sending Artificial, the Luca Guadagnino film that Amazon produced then dropped (for its unflattering portrayal of a key […]",
-    "category": "entertainment",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246",
-    "published_at": "2026-12-24T23:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Artificial.jpg",
-    "collection_timestamp": "2026-12-25T01:42:20.045712+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jill Goldsmith",
-    "tags": [
-      "News",
-      "Artificial",
-      "Coward",
-      "Specialty Preview",
-      "The Debut",
-      "Werwulf"
-    ]
-  },
-  {
     "id": "2f466574542fd06c1e1335764284da8e93f37c9c16a5a2c367c145db9c854ab4",
     "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
     "summary": "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite,” the TV anime based on Julietta Suzuki’s supernatural romantic comedy manga. Viz Media revealed the casting on Dec. 24. Ichinose plays Hina Alucard, a […]",
@@ -941,6 +1308,29 @@
       "Julietta Suzuki",
       "Otaku Vampire's Love Bite",
       "Viz Media"
+    ]
+  },
+  {
+    "id": "0d5840b84e0f6b13a4bf948bb085b0681962d56be27f37e29b88581451b17a9e",
+    "title": "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview",
+    "summary": "Artificial beams onto the big screen Friday with Mubi’s Coward, also in limited releases, and Focus Features’ arthouse gore-fest Werewulf opening wide. A24’s The Debut by Jesse Eisenberg expands to 1,227 theaters this holiday weekend. Neon is sending Artificial, the Luca Guadagnino film that Amazon produced then dropped (for its unflattering portrayal of a key […]",
+    "category": "entertainment",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246",
+    "published_at": "2026-12-24T23:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Artificial.jpg",
+    "collection_timestamp": "2026-12-25T01:42:20.045712+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Jill Goldsmith",
+    "tags": [
+      "News",
+      "Artificial",
+      "Coward",
+      "Specialty Preview",
+      "The Debut",
+      "Werwulf"
     ]
   },
   {
@@ -3966,7 +4356,7 @@
     "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-horror-movies-2026-1235594544",
     "published_at": "2026-12-23T17:00:00+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/11/Best-Horror.jpg?w=1600&h=900&crop=1",
     "collection_timestamp": "2026-12-23T21:29:53.329357+00:00",
     "thin": false,
     "classification_version": 2,
@@ -10079,369 +10469,5 @@
       "The Angry Birds Movie 3",
       "Thurop Van Orman"
     ]
-  },
-  {
-    "id": "2cbe90527b8cc2dc8c2f73ceceb352b231426ea1c91004cca6ef6d1828e49c3c",
-    "title": "‘The Angry Birds Movie 3’ Review: Jason Sudeikis Leads a Game Voice Cast, but This Threequel Is One for the Flock-Faithful",
-    "summary": "Josh Gad, Rachel Bloom, Danny McBride and Psalm West also lend their vocal gifts to this latest installment of the hit franchise based on the popular video games.",
-    "category": "entertainment",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-reviews/the-angry-birds-movie-3-review-jason-sudeikis-josh-gad-1236778671",
-    "published_at": "2026-12-21T17:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.883442+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Frank Scheck",
-    "tags": [
-      "Movie Reviews",
-      "Movies",
-      "Danny McBride",
-      "James Austin Johnson",
-      "Jason Sudeikis",
-      "Josh Gad",
-      "Rachel Bloom"
-    ]
-  },
-  {
-    "id": "823de003429a80fd902b59dc57cb08e746765626b06e7a2f72fd654d6901f587",
-    "title": "‘The Angry Birds Movie 3’ Review: This Eco-Themed Festive Family Animation Is A Warm And Cozy ‘Digger’ For Kids",
-    "summary": "“Anger isn’t a superpower, Dad,” says the daughter of the once-volatile Red, a flightless bird sent to temper-management in the first Angry Birds movie and now a respected citizen of Bird Island. It’s a curious fact that there aren’t really any angry birds at all in this third outing, and even the ongoing feud with […]",
-    "category": "entertainment",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/the-angry-birds-movie-3-review-1237255688",
-    "published_at": "2026-12-21T17:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/AB3_TRAILER_001.jpg",
-    "collection_timestamp": "2026-12-21T18:50:49.776299+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Damon Wise",
-    "tags": [
-      "Reviews",
-      "Animation",
-      "Danny McBride",
-      "Emma Myers",
-      "Jason Sudeikis",
-      "Josh Gad",
-      "Paramount Pictures",
-      "The Angry Birds Movie 3"
-    ]
-  },
-  {
-    "id": "55f34a53032c930927d48661515a4b62895c4280ae2db92569929d3bdca33758",
-    "title": "‘The Pitt’ Season Three Trailer: Noah Wyle’s Dr. Robby Talks “Learning Some Lessons” in “Strange,” Emotional Return",
-    "summary": "\"Apparently everybody did just fine without me,\" the emergency department chief says in an extended look at the new installment, premiering Jan. 7.",
-    "category": "entertainment",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/tv/tv-news/the-pitt-season-3-trailer-noah-wyle-nice-learning-lessons-1236781354",
-    "published_at": "2026-12-21T16:44:32+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.884770+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Hilary Lewis",
-    "tags": [
-      "TV",
-      "TV News",
-      "The Pitt"
-    ]
-  },
-  {
-    "id": "9461a30c3e9ba98833a2448a90ab45b87b05f2d606140d1ca5d840446eba0ba3",
-    "title": "Lady Gaga Won’t Sing In The Witcher 4, But You’ll Be Impressed By Her Presence, Director Says",
-    "summary": "The Witcher 4 features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG? Game director Sebastian Kalemba told Bloomberg that no, she won't, though he didn't elaborate as to why. That being said, Kalemba teased that her talents will be on full display in The Witcher 4. \"I cannot reveal much, but we’ll make sure people won’t be disappointed when it comes to her presence,” Kalemba said. https://www.youtube.com/watch?v=Dfq9fCx0HTY Lady Gaga is a Tony",
-    "category": "entertainment",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says",
-    "published_at": "2026-12-21T16:32:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=300",
-    "collection_timestamp": "2026-12-21T18:50:49.781695+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Eddie Makuch",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "c4178f227a8947cf282987b9320309db8d2903531fc717ab7f6a112ce212677d",
-    "title": "Marvel Boss Kevin Feige Admits the ‘Interconnectivity of Our Movies’ Is ‘Our Gift and Our Curse’ as Film Ideas Mapped Out Through 2042",
-    "summary": "Marvel Studios president Kevin Feige admitted to The Wall Street Journal that the “interconnectivity” of the Marvel Cinematic Universe has become a curse and a blessing, which is why “Avengers: Doomsday” and “Avengers: Secret Wars” are implementing a franchise reset for the MCU starting in 2028. “The interconnectivity of our movies is our gift and […]",
-    "category": "entertainment",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/news/marvel-kevin-feige-mcu-reset-avengers-doomsday-secret-wars-1236981252",
-    "published_at": "2026-12-21T16:15:52+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD058_0c7788.jpg",
-    "collection_timestamp": "2026-12-21T18:50:49.945081+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Zack Sharf",
-    "tags": [
-      "News",
-      "Avengers: Doomsday",
-      "Kevin Feige",
-      "Marvel Studios"
-    ]
-  },
-  {
-    "id": "8e28a61024d3412f8a682210fc68f1c3082876302154ccc6a1cb612ce8ab50d4",
-    "title": "TikTok Star Courtney Michelle Sets ‘Literally Criminal’ Series at Digital Comedy Platform King Jester (EXCLUSIVE)",
-    "summary": "Social media star and actor Courtney Michelle has set a short-form digital series, “Literally Criminal,” at the newly launched comedy platform King Jester. Created by Michelle (“Based on a True Story,” “Girlwind: LIVE”) and directed by three-time Emmy Award-winning director Jesse Edwards (“The Stolen Valley,” ESPN’s “Draft Academy,” National Geographic’s “The Story of God with […]",
-    "category": "entertainment",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/courtney-michelle-literally-criminal-series-king-jester-1236981297",
-    "published_at": "2026-12-21T16:02:33+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Courtney-Michelle-Headshot.jpg",
-    "collection_timestamp": "2026-12-21T18:50:49.945784+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jennifer Maas",
-    "tags": [
-      "News",
-      "Courtney Michelle",
-      "King Jester"
-    ]
-  },
-  {
-    "id": "c1f178b329a59a49d4ed977eb1ec041f65bd6503ca1282c12837b6d943ed1fb3",
-    "title": "Hannah Stocking Stars in ‘Player’ Romantic-Revenge Microdrama, Premiering Exclusively on TikTok",
-    "summary": "Actress and digital creator Hannah Stocking is headlining another short-form microdrama — coming exclusively to TikTok. Stocking stars in “Player” from Made By Us Studios, a scripted romantic revenge thriller. The series premieres Dec. 29 on TikTok and PineDrama, TikTok’s official microdrama app. “Player” tells a story of “love, betrayal, heartbreak and revenge,” according to […]",
-    "category": "entertainment",
-    "source": "Variety",
-    "url": "https://variety.com/2026/digital/news/hannah-stocking-player-microdrama-tiktok-trailer-1236978737",
-    "published_at": "2026-12-21T16:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Hannah-Stocking.jpeg",
-    "collection_timestamp": "2026-12-21T18:50:49.946474+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Todd Spangler",
-    "tags": [
-      "News",
-      "Hannah Stocking",
-      "TikTok"
-    ]
-  },
-  {
-    "id": "73e3b165ece2ce141fbb60e0fb97fd3d7667d614d667ece722629845fb82e0be",
-    "title": "The Best TV Episodes of 2026",
-    "summary": "Hail to the hours of television that kept us gripped and jaw-dropped, unable to look away",
-    "category": "entertainment",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-episodes-of-2026-1235675518",
-    "published_at": "2026-12-21T16:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.927549+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Maria Fontoura",
-    "tags": [
-      "TV & Movies",
-      "TV & Movies Lists",
-      "Best of 2026",
-      "Year in Review"
-    ]
-  },
-  {
-    "id": "914ec1f9b51d72804428339589876b441838eb0392c544e05707a30201694586",
-    "title": "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
-    "summary": "Organizers of the Indian Sneaker Festival said the drone that crashed into Drew Taggart was not associated with their team and profusely apologized",
-    "category": "entertainment",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/music/music-news/the-chainsmokers-drew-taggart-drone-festival-1235680404",
-    "published_at": "2026-12-21T15:37:27+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.928933+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jaeden Pinder",
-    "tags": [
-      "Music",
-      "Music News",
-      "Music Festival",
-      "The Chainsmokers"
-    ]
-  },
-  {
-    "id": "c3463e7efb7be19d216cea51051d687eaabf6cf462515d138fa03a6f97ff04ab",
-    "title": "How Drake Came Back and Boldly Moved Forward",
-    "summary": "The artist returned from an extremely public feud by exploring new sounds and remaining prolific as ever",
-    "category": "entertainment",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/music/music-features/drake-comeback-iceman-trilogy-1235674610",
-    "published_at": "2026-12-21T15:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.929554+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jeff Ihaza",
-    "tags": [
-      "Music",
-      "Music Features",
-      "Drake",
-      "Voices of the Year 2026"
-    ]
-  },
-  {
-    "id": "96340d959a515d4122b50487f317b43a5988474d457774b5b330f715c955536e",
-    "title": "The Womack Sisters Tapped Into a Classic Sound — and the World Is Listening",
-    "summary": "Vintage R&B is their family legacy, and these powerhouse vocalists are bringing it back to the fore",
-    "category": "entertainment",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/music/music-features/womack-sisters-classic-soul-breakthrough-2026-1235674622",
-    "published_at": "2026-12-21T15:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.930322+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jonathan Bernstein",
-    "tags": [
-      "Music",
-      "Music Features",
-      "Bobby Womack",
-      "Sam Cooke",
-      "The Womack Sisters",
-      "Voices of the Year 2026"
-    ]
-  },
-  {
-    "id": "a5ebb8ff483721dd8588e339889422deaf9c9f6ce538d75e06d748373bd69d35",
-    "title": "Phoebe Bridgers on Her Triumphant, Phone-Free 2026 Return",
-    "summary": "After some time off the grid, she came back to the public eye with a brilliant album and a must-see tour",
-    "category": "entertainment",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/music/music-features/phoebe-bridgers-lost-weekend-tour-interview-1235674572",
-    "published_at": "2026-12-21T15:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.930998+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Angie Martoccio",
-    "tags": [
-      "Music",
-      "Music Features",
-      "Boygenius",
-      "Phoebe Bridgers",
-      "Voices of the Year 2026"
-    ]
-  },
-  {
-    "id": "e70d8db9eae7344af4b0876a6bc920c8dbd18f3d47a1fa69c2b63e676c2c5a96",
-    "title": "Mysaa Trailer Review: Rashmika Mandanna channels inner demons in a fight against hell to save her father",
-    "summary": "Mysaa, starring Rashmika Mandanna in the lead role, is slated to release in theatres on January 1, 2027, coinciding with New Year's Day. Ahead of its theatrical debut, the makers have unveiled a gritty trailer featuring the actress in a role that breaks away from her usual on-screen image. Mysaa Trailer Review Running for 2 minutes and 50 seconds, the trailer introduces a young girl who shares a strong bond with her father. However, when he goes missing and is presumed dead by everyone, she rema",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/south/mysaa-trailer-review-rashmika-mandanna-channels-her-inner-demons-in-a-fight-against-hell-to-save-her-father-1407048",
-    "published_at": "2026-12-21T14:31:10+05:30",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.917397+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "1137045"
-  },
-  {
-    "id": "6ed5a4394f972811103372e2ea33f2c1de71a93908155d33dec5b854e064ecad",
-    "title": "7 South Films Releasing in Theaters This Week: Mohanlal starrer Athimanoharam to Nandamuri Balakrishna’s Dada",
-    "summary": "South Indian cinema has lined up an exciting slate of films to watch in theaters this week. With major movies hitting the big screen, if you’re wondering what to check out, here’s a list of upcoming releases. 7 South Films Releasing in Theaters This Week 1. Athimanoharam Cast: Mohanlal , Meera Jasmine, Jagadish, Siddique, Manoj K. Jayan, Lalu Alex, Binu Pappu Director: Tharun Moorthy Genre: Family Drama Language: Malayalam Release Date: December 24, 2026 Athimanoharam follows TS Lovelajan, an un",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/south/7-south-films-releasing-in-theaters-this-week-mohanlal-starrer-athimanoharam-to-nandamuri-balakrishnas-dada-1407046",
-    "published_at": "2026-12-21T13:47:53+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2026-12/1996138847_malayalam-theater_dec-24-webp.webp",
-    "collection_timestamp": "2026-12-21T08:43:57.104432+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "1137045"
-  },
-  {
-    "id": "3c4eed9b6299321fb9c40ee1ff72a273bc11ebcbf2fb6a87b6d90e15125a9571",
-    "title": "Fortnite Characters Are Dominating The Box Office Thanks To Avengers: Doomsday And Dune",
-    "summary": "Dunesday hit the box office this weekend, as the combined pull of Avengers: Doomsday and Dune: Part Three broke new records. In the US, Doomsday opened to an eye-watering $365 million, and when combined with its worldwide take, that figure rose to $975 million. Meanwhile, Dune: Part 3 got off to a $78 million start at the US box office. Overall, it has been a very good weekend for the entertainment industry. But first, Avengers: Doomsday. The first proper Avengers movie in eight years (sorry, Th",
-    "category": "entertainment",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/fortnite-characters-are-dominating-the-box-office-thanks-to-avengers-doomsday-and-dune",
-    "published_at": "2026-12-21T13:33:04+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Doomsday.jpg?w=300",
-    "collection_timestamp": "2026-12-21T18:50:49.873211+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Entertainment,Gaming,Movies,News"
-    ]
-  },
-  {
-    "id": "2f493c6298eddadc0f5450c598ab3dca3b2ea70a900b59439ced4115d9d7ff23",
-    "title": "Dune Part 3 Opening Weekend Box Office Collections: Timothée Chalamet and Zendaya starrer collects Rs 27 crore in 3 days, including previews",
-    "summary": "Dune Part 3, starring Timothée Chalamet and Zendaya in the lead roles, recorded a promising opening weekend in India. The Hollywood space opera film collected Rs. 7.25 crore on Sunday, wrapping up its first weekend at Rs. 26.75 crore gross at the Indian box office, including Rs. 6 crore from paid previews. The IMAX exclusivity is driving its business so far. Though Dune Part 3 's first weekend might look like a dwarf figure against Avengers: Doomsday , one must note that Dune has a niche audienc",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/box-office/dune-part-3-opening-weekend-box-office-collections-timothee-chalamet-and-zendaya-starrer-collects-rs-27-crore-in-3-days-including-previews-1407044",
-    "published_at": "2026-12-21T13:10:33+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2026-12/779320663_dune-3.webp",
-    "collection_timestamp": "2026-12-21T08:43:57.106222+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "1136981"
-  },
-  {
-    "id": "2b194181569aefd019616fea7207b13cbf87d9f95f347bb6bb856950fe7d274e",
-    "title": "Top First Four Day Box Office Collections at Indian Box Office: Avengers Doomsday secures 5th spot, Who rules at No. 1?",
-    "summary": "Avengers: Doomsday wrapped up its opening weekend on a phenomenal note. The Marvel juggernaut smashed over Rs. 416 crore gross (Rs. 342.75 crore nett) in its four-day extended opening weekend at the Indian box office. That's a record weekend debut for a Hollywood film, surpassing Spider-Man: Brand New Day (Rs. 330 crore). However, among the top first four-day openers of all time in India, Doomsday secured the 5th spot. The superhero spectacle remained behind KGF Chapter 2 (Rs. 434 crore), Baahub",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/box-office/top-first-four-day-box-office-collections-at-indian-box-office-avengers-doomsday-secures-5th-spot-who-rules-at-no-1-1407043",
-    "published_at": "2026-12-21T12:49:49+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2026-12/224538031_doomsday-_2_.webp",
-    "collection_timestamp": "2026-12-21T08:43:57.108376+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "1136981"
-  },
-  {
-    "id": "9e05644c80701ab65aca3ebee8755610e3e7b8a706d56bf70bf437c05207889f",
-    "title": "Eetha Box Office Collections: Shraddha Kapoor starrer collects SUPERB Rs 15.60 crore in 3rd weekend amid Avengers Doomsday storm",
-    "summary": "Eetha recorded a phenomenal hold in its 3rd weekend, adding Rs. 15.60 crore nett to the tally, with Rs. 6.75 crore coming on Sunday. The movie registered a 52 per cent drop from the previous weekend. It took its theatrical cume to Rs. 117.85 crore nett at the Indian box office. Most of its collections are coming from Maharashtra alone, which itself is the biggest box office territory. Backed by Maddock Films, Eetha was expected to see massive drops in its third weekend because of Avengers: Dooms",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/box-office/eetha-box-office-collections-shraddha-kapoor-starrer-collects-superb-rs-15-60-crore-in-3rd-weekend-amid-avengers-doomsday-storm-1407042",
-    "published_at": "2026-12-21T12:20:43+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2026-12/147095747_1777155399_eetha-pic-webp-2.webp",
-    "collection_timestamp": "2026-12-21T08:43:57.110839+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "1136981"
-  },
-  {
-    "id": "2839bf74ed38473f1bed87fef983b43c1fe87422d778417120542db0864e52a5",
-    "title": "EXCLUSIVE Bigg Boss 20: ScoutOP reveals how grateful he is for Kaashvi, says 'She is 1000 times stronger than me'",
-    "summary": "Bigg Boss season 20 has ended with Yung DSA emerging as the winner. In an exclusive conversation with Pinkvilla, ScoutOP reveals about the support he received from partner Kaashvi, on his journey on Salman Khan-hosted show. He also opens up on his dynamics with his family, what led to their disagreements and how thankful he is for the love he has been showered on by the fans. Exclusive: ScoutOP on allegations and rumors surrounding him Speaking to Pinkvilla after the finale ended, ScoutOP said,",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/exclusives/exclusive-bigg-boss-20-scoutop-reveals-how-grateful-he-is-for-kaashvi-says-she-is-1000-times-stronger-than-me-1407041",
-    "published_at": "2026-12-21T11:41:22+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2026-12/206970022_scoutop-and-yung-dsa.webp",
-    "collection_timestamp": "2026-12-21T08:43:57.112211+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "930549"
   }
 ]

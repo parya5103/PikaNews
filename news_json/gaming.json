@@ -1,5 +1,24 @@
 [
   {
+    "id": "c4e4c6ec30f670faff9cf86964e4cd20eed80a3d6581767c04ad5ed674b29ce7",
+    "title": "Even 2026's Gentlest Video Game Had to Kill Its Darlings",
+    "summary": "Toem 2 built on the hit original with a jump button and climbing. But a level dedicated to the mechanic had to go.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/toem-2-fourth-region",
+    "published_at": "2026-12-25T19:01:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg",
+    "collection_timestamp": "2026-12-25T21:30:53.317987+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Matt Patches",
+    "tags": [
+      "Interview",
+      "TOEM 2"
+    ]
+  },
+  {
     "id": "dce67c718afb1350c8e0f6c4cbe612d323f462c770c84f6e645fe4c6fa0845b7",
     "title": "The 11 Best RPGs Under $20 in the Steam Winter Sale",
     "summary": "From Disco Elysium to Cyberpunk 2077, these 11 RPGs in the Steam Winter Sale cost under $20 and can fill your holiday break and then some",
@@ -1496,46 +1515,6 @@
       "Deals",
       "Gadgets",
       "Verge Shopping"
-    ]
-  },
-  {
-    "id": "ff5cdd41148ff1d9755dcb4889aa408877e82647617125868f97a0970d3b54ab",
-    "title": "The Lord of the Rings Is Coming to Fortnite, According to Leaks",
-    "summary": "Epic Games could bring Lord of the Rings, one of the most beloved fantasy worlds, to Fortnite this Winterfest.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/fortnite-the-lord-of-the-rings-lotr-collab-leak",
-    "published_at": "2026-12-17T11:08:45+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/image-4.png",
-    "collection_timestamp": "2026-12-17T14:10:33.366902+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Ashely Claudino",
-    "tags": [
-      "News",
-      "Fortnite",
-      "The Lord of the Rings"
-    ]
-  },
-  {
-    "id": "a1d1fe2e10d5c383d7a8244a90dbb709cee78411e8b753fe00c9951cc293afc4",
-    "title": "GTA VI had the biggest game launch in US history",
-    "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already […]",
-    "category": "gaming",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-    "published_at": "2026-12-17T09:54:28-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T15:45:28.371023+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Andrew Webster",
-    "tags": [
-      "Entertainment",
-      "Gaming",
-      "News"
     ]
   }
 ]

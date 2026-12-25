@@ -1,5 +1,27 @@
 [
   {
+    "id": "196a80cde618405fd941537ef458e074f2f2e4cd9ca3b2602af9974aad9982c7",
+    "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message",
+    "summary": "\"The wars being fought in our world, the injustices that the poor continue to endure, and the violence inflicted on the least among us all have their roots in the failure to recognize the human face\"",
+    "category": "technology",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489",
+    "published_at": "2026-12-25T21:19:39+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2311656854.jpg?w=1600&h=900&crop=1",
+    "collection_timestamp": "2026-12-25T21:30:53.320219+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Daniel Kreps",
+    "tags": [
+      "(Sub)Culture News",
+      "Culture",
+      "AI",
+      "Artificial intelligence",
+      "Pope Leo XIV"
+    ]
+  },
+  {
     "id": "cff9e892d66175f0c0971b33ba306eb32ffe7e7e4ba622e869896acf5df92a7d",
     "title": "AI is accelerating cyberattacks. The playbook looks familiar",
     "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
@@ -8,7 +30,7 @@
     "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
     "published_at": "2026-12-25T12:00:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108577295-1798124049217-gettyimages-2250677978-ai_system_error_warning_cybersecurity_bot_assistant_privacy_.jpeg?v=1798124078&w=1920&h=1080",
     "collection_timestamp": "2026-12-25T16:27:34.483566+00:00",
     "thin": false,
     "classification_version": 2
@@ -422,7 +444,7 @@
     "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
     "published_at": "2026-12-23T17:10:38+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108291541-1776230822579-gettyimages-2250757897-NETHERLANDS_FOUQUET.jpeg?v=1783337282&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T21:29:53.210016+00:00",
     "thin": false,
     "classification_version": 2
@@ -2626,90 +2648,5 @@
       "Anthropic",
       "News"
     ]
-  },
-  {
-    "id": "c928e03c4c1481adce31cc26aef911e28a6eb6ab1834da19f98b267255ae34e9",
-    "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-    "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy, or Google, while the Edge […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-    "published_at": "2026-12-17T11:32:31-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268538_Fitbit_Air_AKrales_0193.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T20:28:37.799246+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Brad Bourque",
-    "tags": [
-      "Deals",
-      "Gadgets",
-      "Verge Shopping"
-    ]
-  },
-  {
-    "id": "868e09d8bfef5a7063bcc2e9c6939bcba389f3d768406cd4aa9e55866c0d2647",
-    "title": "The Halide camera app is now faster at capturing photos",
-    "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-    "published_at": "2026-12-17T10:50:56-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/halide1_4cf5fb.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T20:28:37.799706+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Andrew Liszewski",
-    "tags": [
-      "Apple",
-      "Apps",
-      "Cameras",
-      "Gadgets",
-      "iOS",
-      "News",
-      "Tech"
-    ]
-  },
-  {
-    "id": "3910b9249a49d3898924d782c5d6f6364bcd5cf0bba49627b2e2ad51582cbba5",
-    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-    "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-    "published_at": "2026-12-17T10:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T15:45:28.370324+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Nilay Patel",
-    "tags": [
-      "AI",
-      "Apps",
-      "Decoder",
-      "Podcasts",
-      "Privacy",
-      "Security",
-      "Tech"
-    ]
-  },
-  {
-    "id": "c2fee95d87f91a1a626b8f06aa27e5293d5ea06466f635b98e0f3a45e7e77978",
-    "title": "Nearly half of the people in the EU use generative AI",
-    "summary": "In 2026, 47.9% of people aged 16-74 in the EU used generative artificial intelligence (AI) tools, indicating a jump from the 32.7% registered in 2025. Most people used them for personal purposes (41.0%), while 22.6% used them for work and 11.6% for formal education. This information comes from da...",
-    "category": "technology",
-    "source": "Eurostat News",
-    "url": "https://ec.europa.eu/eurostat/product?code=ddn-20261217-3",
-    "published_at": "2026-12-17T10:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T14:10:33.350186+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "region": "europe",
-    "image_policy": "none",
-    "author": "Eurostat http://ec.europa.eu/eurostat"
   }
 ]
