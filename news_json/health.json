@@ -96,7 +96,7 @@
     "url": "https://www.hollywoodreporter.com/lists/10-most-over-the-top-red-carpets-of-2026",
     "published_at": "2026-12-23T18:00:00+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2300288903.jpg?crop=0px%2C340px%2C6000px%2C3357px&resize=1440%2C810",
     "collection_timestamp": "2026-12-23T21:29:53.312667+00:00",
     "thin": false,
     "classification_version": 2,
@@ -1559,30 +1559,6 @@
     "collection_timestamp": "2026-12-17T08:47:19.449548+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "74a24712e14143d690bd1f63749d4b47af080d3733b6455191caf0d6e22ab61e",
-    "title": "‘Survivor’: All 49 Winners Who Outwitted, Outplayed and Outlasted Their Competition",
-    "summary": "The Hollywood Reporter has gathered together the full slate of former castaways who have won the show.",
-    "category": "health",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/lists/survivor-all-winners-list",
-    "published_at": "2026-12-17T03:54:57+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T08:47:19.461297+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "McKinley Franklin",
-    "tags": [
-      "TV",
-      "TV Features",
-      "cbs",
-      "Jeff Probst",
-      "Parvati Shallow",
-      "Reality TV",
-      "Survivor"
-    ]
   },
   {
     "id": "c3f6fd7c26975d1536e16c2175a6eee4a6213d04522d7aed21aa9c3faec0c763",

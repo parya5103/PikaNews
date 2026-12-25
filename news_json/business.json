@@ -1,5 +1,19 @@
 [
   {
+    "id": "d7008772895f5e42762f3718cb8f6f0d48b92d545446f986aaa71a704b09b469",
+    "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+    "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+    "published_at": "2026-12-25T02:26:05+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108574547-1797599317873-gettyimages-1047292596-MONGOLIA_OYU_TOLGOI.jpeg?v=1797599342&w=1920&h=1080",
+    "collection_timestamp": "2026-12-25T08:53:31.056480+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "7fd5e4f7ae7d4aa7f9440f0216904aee13d4fa07298562ed0430c01a3bac1a22",
     "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
     "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
@@ -377,7 +391,7 @@
     "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
     "published_at": "2026-12-23T17:54:37+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108577054-1798063525859-gettyimages-2310650600-AFP_E3C343E.jpeg?v=1798063662&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T21:29:53.209267+00:00",
     "thin": false,
     "classification_version": 2
@@ -2549,20 +2563,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-17T08:47:19.454307+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "befd8519d0eced5660bd25cc72fd5d59618ce763ce0824045d9de916e836451f",
-    "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-    "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-    "published_at": "2026-12-17T03:52:12+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T08:47:19.454516+00:00",
     "thin": false,
     "classification_version": 2
   }

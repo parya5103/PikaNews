@@ -1,5 +1,24 @@
 [
   {
+    "id": "aa317f2201ed38f53541c9cc757c719988f409d26a047d83ffcfdd52c8ea6c83",
+    "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+    "summary": "Set to launch in January, Prison of Husks looks to shake up the Soulslike genre by taking it back to the PS2 era.",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/prison-of-husks-fyi",
+    "published_at": "2026-12-25T02:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/prison-of-husks-art.jpg",
+    "collection_timestamp": "2026-12-25T08:53:31.107285+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Giovanni Colantonio",
+    "tags": [
+      "FYI",
+      "Steam"
+    ]
+  },
+  {
     "id": "6770aa4d348485b2ab1f24e21a0e460ea51624af642aedf6b04c9d4cc52d9bab",
     "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
     "summary": "It’s time to leave Hogwarts behind",
@@ -340,7 +359,7 @@
     "url": "https://www.hollywoodreporter.com/news/politics-news/president-trump-clint-eastwood-death-2012-rnc-speech-1236783291",
     "published_at": "2026-12-23T19:22:46+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-153294291-H-2026.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-23T21:29:53.310977+00:00",
     "thin": false,
     "classification_version": 2,
@@ -401,7 +420,7 @@
     "url": "https://www.hollywoodreporter.com/lists/10-most-over-the-top-red-carpets-of-2026",
     "published_at": "2026-12-23T18:00:00+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2300288903.jpg?crop=0px%2C340px%2C6000px%2C3357px&resize=1440%2C810",
     "collection_timestamp": "2026-12-23T21:29:53.312667+00:00",
     "thin": false,
     "classification_version": 2,
@@ -3772,30 +3791,6 @@
       "ABC",
       "Jimmy Kimmel",
       "Jimmy Kimmel Live!"
-    ]
-  },
-  {
-    "id": "74a24712e14143d690bd1f63749d4b47af080d3733b6455191caf0d6e22ab61e",
-    "title": "‘Survivor’: All 49 Winners Who Outwitted, Outplayed and Outlasted Their Competition",
-    "summary": "The Hollywood Reporter has gathered together the full slate of former castaways who have won the show.",
-    "category": "health",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/lists/survivor-all-winners-list",
-    "published_at": "2026-12-17T03:54:57+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T08:47:19.461297+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "McKinley Franklin",
-    "tags": [
-      "TV",
-      "TV Features",
-      "cbs",
-      "Jeff Probst",
-      "Parvati Shallow",
-      "Reality TV",
-      "Survivor"
     ]
   },
   {
