@@ -1,5 +1,44 @@
 [
   {
+    "id": "dce67c718afb1350c8e0f6c4cbe612d323f462c770c84f6e645fe4c6fa0845b7",
+    "title": "The 11 Best RPGs Under $20 in the Steam Winter Sale",
+    "summary": "From Disco Elysium to Cyberpunk 2077, these 11 RPGs in the Steam Winter Sale cost under $20 and can fill your holiday break and then some",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-rpgs-under-20-steam-winter-sale",
+    "published_at": "2026-12-25T14:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/persona-5-royal-gang.webp",
+    "collection_timestamp": "2026-12-25T16:27:34.564287+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Rebecca Corgan",
+    "tags": [
+      "Polygon Lists",
+      "PC"
+    ]
+  },
+  {
+    "id": "b60c926259f67c6e1e72d6b184bc48d28edcc526a22b5b36ba578762eebdbd13",
+    "title": "13 Best Video Game Remakes and Remasters of 2026",
+    "summary": "2026 was filled with great remakes and remasters. Here are the best, from The Legend of Zelda Ocarina of Time to Assassin's Creed Black Flag Resynced.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-video-game-remakes-remasters-2026",
+    "published_at": "2026-12-25T12:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/assassins-creed-black-flag-resynced-review.jpg",
+    "collection_timestamp": "2026-12-25T16:27:34.565071+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Austin Manchester",
+    "tags": [
+      "Polygon Lists",
+      "The Legend of Zelda: Ocarina of Time",
+      "Assassin's Creed Black Flag Resynced"
+    ]
+  },
+  {
     "id": "0790cc8f773ecc4355f7edacf1b1c7d6a38fb5da599111e410f20e6485ea4fd7",
     "title": "How to get the cursed knife from the ghost ship Easter egg in GTA 6",
     "summary": "The ghost ship Easter egg in GTA 6 takes you on a short trip into the sea, and you'll earn the cursed knife as a reward.",
@@ -1497,26 +1536,6 @@
       "Entertainment",
       "Gaming",
       "News"
-    ]
-  },
-  {
-    "id": "ff1368cde1bae3f8a1a6d891d7b6ca09e994219d753cf22946b137abe2bab04e",
-    "title": "GTA VI has made me obsessed with virtual photography",
-    "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-level heist planners, or efficient killers on the level of John Wick. For me, […]",
-    "category": "gaming",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-    "published_at": "2026-12-17T09:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a24c08044126-screenshotUrl.jpeg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T14:10:33.370388+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Tauriq Moosa",
-    "tags": [
-      "Entertainment",
-      "Gaming",
-      "Report"
     ]
   }
 ]

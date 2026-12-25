@@ -1,5 +1,88 @@
 [
   {
+    "id": "cff9e892d66175f0c0971b33ba306eb32ffe7e7e4ba622e869896acf5df92a7d",
+    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+    "published_at": "2026-12-25T12:00:01+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-25T16:27:34.483566+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "29a37ff168f1d28658e96236263aa774ba7ca63f8ce267c012058ae9769a4d29",
+    "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+    "published_at": "2026-12-25T08:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-25T16:27:34.569609+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Allison Johnson",
+    "tags": [
+      "Instagram",
+      "Meta",
+      "Tech",
+      "TL;DR"
+    ]
+  },
+  {
+    "id": "51fe5ffbfb45d1e98917a3a253d953639ad3a11501f3e7e67d46407e8dee3629",
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "published_at": "2026-12-25T07:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-25T16:27:34.570233+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Elizabeth Lopatto",
+    "tags": [
+      "AI",
+      "Business",
+      "Culture",
+      "Entertainment",
+      "Internet Culture",
+      "Nvidia",
+      "Policy",
+      "Politics",
+      "Tech"
+    ]
+  },
+  {
+    "id": "c9ccc608b37b344cf1f658435aaeee1a804b88479b77de3772dba48c84165a83",
+    "title": "Volkswagen is the canary in China’s automotive coal mine",
+    "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+    "published_at": "2026-12-25T07:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-25T16:27:34.570759+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Tim Stevens",
+    "tags": [
+      "Cars",
+      "Policy",
+      "Report",
+      "Transportation",
+      "Volkswagen"
+    ]
+  },
+  {
     "id": "f2337648f23fe04d176f3d90034df8c950b50f441664d8d5f9dc5b5ba5ceebab",
     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
     "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
@@ -2628,75 +2711,5 @@
     "region": "europe",
     "image_policy": "none",
     "author": "Eurostat http://ec.europa.eu/eurostat"
-  },
-  {
-    "id": "c66d06efa8f3a3a0f309ca55b48f87b8538063b617a996da5d7bc2e84a29dff0",
-    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-    "published_at": "2026-12-17T08:30:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T14:10:33.370903+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Mia Sato",
-    "tags": [
-      "AI",
-      "Business",
-      "Meta",
-      "Online Shopping",
-      "OpenAI",
-      "Policy",
-      "Report",
-      "Tech"
-    ]
-  },
-  {
-    "id": "646986fa5b3429882f0321921c8e2397d06d15da2fdab4d55c5aec6fcd864cd1",
-    "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-    "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-    "published_at": "2026-12-17T08:07:21-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T14:10:33.371424+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jess Weatherbed",
-    "tags": [
-      "Creators",
-      "Law",
-      "News",
-      "Policy",
-      "Politics",
-      "Regulation",
-      "Tech",
-      "TikTok"
-    ]
-  },
-  {
-    "id": "6577022185f062dd54b04de6e3b3bb9c4fa1ad37b5c9b2d80757b599e4c0d8e9",
-    "title": "Google is limiting Search results for users who aren’t signed in",
-    "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. The restrictions are seemingly based on […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-    "published_at": "2026-12-17T06:26:21-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T14:10:33.372671+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Jess Weatherbed",
-    "tags": [
-      "Google",
-      "News",
-      "Tech"
-    ]
   }
 ]
