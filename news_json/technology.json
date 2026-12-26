@@ -2432,50 +2432,5 @@
       "manassas production facility",
       "Micron"
     ]
-  },
-  {
-    "id": "de391af4fcb8a3fd5692b6da303ce2189af6b100d708ee8f50cdb196e5ebb1de",
-    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-    "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
-    "published_at": "2026-12-17T19:18:22+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
-    "collection_timestamp": "2026-12-17T20:28:37.804266+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Scharon Harding",
-    "tags": [
-      "AI",
-      "Tech",
-      "chatbots",
-      "generative ai",
-      "LG",
-      "Monitors"
-    ]
-  },
-  {
-    "id": "835c2b84bc2d61d9c41ebb08340cd18894b91cc3160784896c9e321dcd8981c9",
-    "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-    "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-    "published_at": "2026-12-17T18:52:44-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-18T05:02:17.169494+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Stevie Bonifield",
-    "tags": [
-      "Amazon",
-      "News",
-      "Policy",
-      "Politics",
-      "Tech"
-    ]
   }
 ]
