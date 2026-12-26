@@ -1165,7 +1165,7 @@ def _is_restricted_commercial_source(article: Dict[str, Any]) -> bool:
     return source in RESTRICTED_COMMERCIAL_SOURCE_ALIASES
 
 
-CLASSIFICATION_VERSION = 2
+CLASSIFICATION_VERSION = 3
 
 
 def _find_source_config(article):
@@ -1207,22 +1207,34 @@ def _reclassify_existing_articles(articles):
         current_category = str(article.get("category") or "").strip().casefold()
         configured_category = str(source_config.get("category") or "").strip().casefold()
         # A category that differs from the feed's default is treated as a
-        # manual/editorial correction and is intentionally left untouched.
-        if not current_category or current_category == configured_category:
-            updated_category = categorize_article(
-                article.get("title", ""),
-                article.get("summary", ""),
-                article.get("source", ""),
-                configured_category,
-                source_config.get("url", ""),
+        # manual/editorial correction and is normally left untouched. The
+        # narrow exception repairs legacy Science false positives only when
+        # the title contains an unmistakable Bitcoin/crypto or game signal.
+        updated_category = categorize_article(
+            article.get("title", ""),
+            article.get("summary", ""),
+            article.get("source", ""),
+            configured_category,
+            source_config.get("url", ""),
+        )
+        should_update = not current_category or current_category == configured_category
+        title_text = str(article.get("title") or "").casefold()
+        legacy_science_repair_signals = {
+            "business": ("bitcoin", "cryptocurrency", "crypto market", "digital asset"),
+            "gaming": ("forza", "video game", "video games", "gaming", "playstation", "xbox", "nintendo", "steam", "gta", "minecraft", "fortnite"),
+        }
+        if current_category == "science" and not article.get("category_override") and updated_category in legacy_science_repair_signals:
+            should_update = any(
+                signal in title_text
+                for signal in legacy_science_repair_signals[updated_category]
             )
-            if updated_category and updated_category != current_category:
-                article["category"] = updated_category
-                log(
-                    f"Reclassified existing story '{article.get('title', '')[:80]}' "
-                    f"from {current_category or 'uncategorized'} to {updated_category}.",
-                    "INFO",
-                )
+        if should_update and updated_category and updated_category != current_category:
+            article["category"] = updated_category
+            log(
+                f"Reclassified existing story '{article.get('title', '')[:80]}' "
+                f"from {current_category or 'uncategorized'} to {updated_category}.",
+                "INFO",
+            )
         article["classification_version"] = CLASSIFICATION_VERSION
         changed = True
     return changed
