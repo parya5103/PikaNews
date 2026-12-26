@@ -236,7 +236,7 @@ def test_existing_articles_are_reclassified_once_using_the_updated_topic_rules(t
     loaded = fetch_news.load_existing_articles()
 
     assert loaded[0]["category"] == "entertainment"
-    assert loaded[0]["classification_version"] == 2
+    assert loaded[0]["classification_version"] == 3
     assert fetch_news.master_feed_needs_repair is True
 
 
@@ -271,7 +271,7 @@ def test_one_time_reclassification_preserves_manual_category_corrections(tmp_pat
     loaded = fetch_news.load_existing_articles()
 
     assert loaded[0]["category"] == "sports"
-    assert loaded[0]["classification_version"] == 2
+    assert loaded[0]["classification_version"] == 3
 
 
 def test_bitcoin_quantum_headlines_are_business_not_science():
@@ -296,3 +296,55 @@ def test_forza_horizon_gameplay_story_is_gaming_not_science():
         source_name="Polygon",
         source_category="gaming",
     ) == "gaming"
+
+
+def test_legacy_science_feed_repairs_clear_bitcoin_and_forza_misclassifications(tmp_path, monkeypatch):
+    import json
+    from scripts import fetch_news
+
+    articles = [
+        {
+            "id": "legacy-bitcoin-science",
+            "title": "Bitcoin's four-year cycle faces a major test as quantum concerns challenge institutional demand",
+            "summary": "Bitcoin investors weigh rate hikes and quantum computing concerns.",
+            "category": "science",
+            "source": "CNBC",
+            "url": "https://www.cnbc.com/example-bitcoin-story",
+            "published_at": "2026-12-25T10:00:00+00:00",
+            "classification_version": 2,
+        },
+        {
+            "id": "legacy-forza-science",
+            "title": "Where to find the Sotoyama Ski Resort in Forza Horizon 6",
+            "summary": "Find the location in Forza Horizon 6 to earn credit in your Discovery journal.",
+            "category": "science",
+            "source": "Polygon",
+            "url": "https://www.polygon.com/example-forza-story",
+            "published_at": "2026-12-25T11:00:00+00:00",
+            "classification_version": 2,
+        },
+        {
+            "id": "manual-science-correction",
+            "title": "A manual category correction must remain untouched",
+            "summary": "This is a manually assigned science label.",
+            "category": "science",
+            "source": "Polygon",
+            "url": "https://www.polygon.com/example-manual-correction",
+            "published_at": "2026-12-25T12:00:00+00:00",
+            "classification_version": 2,
+            "category_override": True,
+        },
+    ]
+    (tmp_path / "all_articles.json").write_text(json.dumps(articles), encoding="utf-8")
+    monkeypatch.setattr(fetch_news, "NEWS_JSON_DIR", str(tmp_path))
+    fetch_news.seen_hashes.clear()
+    fetch_news.master_feed_needs_repair = False
+
+    loaded = fetch_news.load_existing_articles()
+    by_id = {article["id"]: article for article in loaded}
+
+    assert by_id["legacy-bitcoin-science"]["category"] == "business"
+    assert by_id["legacy-forza-science"]["category"] == "gaming"
+    assert by_id["manual-science-correction"]["category"] == "science"
+    assert all(article["classification_version"] == 3 for article in loaded)
+    assert fetch_news.master_feed_needs_repair is True
