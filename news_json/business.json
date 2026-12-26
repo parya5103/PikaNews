@@ -1,5 +1,19 @@
 [
   {
+    "id": "abd83465ffc2e34c963a6b1dc8a5745ea32580bf351341f8b8ace4202da37343",
+    "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+    "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+    "published_at": "2026-12-26T06:00:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/103548605-_sites-default-files-images-103548605-GettyImages-536181731-3.jpg?v=1532564139&w=1920&h=1080",
+    "collection_timestamp": "2026-12-26T07:48:01.392219+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "b427fad8d57e9a4776851b9f3a14179ead7191101d4ae1b1a115a03fee167d67",
     "title": "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
     "summary": "Jamie Lee Curtis is sharing a special Christmas Day message for those who may have a woman in the family that seems awfully similar to her character from The Bear. In a Dec. 25 Instagram post, Curtis urged her followers to show some grace to those difficult relatives who are “struggling with so many things […]",
@@ -553,7 +567,7 @@
     "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
     "published_at": "2026-12-23T14:34:02+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108576371-1797964695330-gettyimages-2280734451-2106106.jpeg?v=1797964752&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.887733+00:00",
     "thin": false,
     "classification_version": 2
@@ -567,7 +581,7 @@
     "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
     "published_at": "2026-12-23T14:05:59+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108571371-1797373572660-gettyimages-2309441048-US_RETAIL_SALES.jpeg?v=1797373729&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.887967+00:00",
     "thin": false,
     "classification_version": 2
@@ -581,7 +595,7 @@
     "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
     "published_at": "2026-12-23T13:51:38+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108576307-1797958743810-JJ_Photo_Springhouse_Scientist_0626.jpg?v=1797959150&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.886872+00:00",
     "thin": false,
     "classification_version": 2
@@ -595,7 +609,7 @@
     "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
     "published_at": "2026-12-23T13:15:02+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108575694-1797881401732-gettyimages-1228081063-HOUSING_STARTS.jpeg?v=1797881448&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.886230+00:00",
     "thin": false,
     "classification_version": 2
@@ -2422,20 +2436,6 @@
       "Business News",
       "Optimum"
     ]
-  },
-  {
-    "id": "b38f7594768506f5201360393847591c8326547eea27ee433ed25abb689dc8a5",
-    "title": "New York City Council votes on delivery bill Amazon has fought for months",
-    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "published_at": "2026-12-17T12:54:45+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T14:10:33.341811+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "80c47619aae89afea9e54e3f485401402af356a6e49868243e9ac3a946bf7dfa",

@@ -105,6 +105,20 @@
     ]
   },
   {
+    "id": "ed7e0ea035c54e97a9c15267908519257520c8eb21cbb8d89e4e95afa32ed54c",
+    "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+    "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+    "published_at": "2026-12-25T01:00:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/107273684-1689778222281-young-black-man-in-a-job-interview-2023-04-03-22-51-46-utc.jpg?v=1690293615&w=1920&h=1080",
+    "collection_timestamp": "2026-12-26T07:48:01.392570+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
     "id": "f2337648f23fe04d176f3d90034df8c950b50f441664d8d5f9dc5b5ba5ceebab",
     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
     "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
@@ -478,7 +492,7 @@
     "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
     "published_at": "2026-12-23T12:00:01+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108576477-1797974454500-gettyimages-2308901660-XGETI_TC_128723.jpeg?v=1797974494&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.887080+00:00",
     "thin": false,
     "classification_version": 2
@@ -2628,25 +2642,5 @@
     "collection_timestamp": "2026-12-17T14:10:33.342854+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "c88c3bcae87fb832268308d1d72321073ebf4f3b03ce719672d893128eedecbe",
-    "title": "You can use Claude to dictate text in other apps and websites now",
-    "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-    "published_at": "2026-12-17T13:12:25-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T20:28:37.798546+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Stevie Bonifield",
-    "tags": [
-      "AI",
-      "Anthropic",
-      "News"
-    ]
   }
 ]

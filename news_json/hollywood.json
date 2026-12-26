@@ -1,5 +1,65 @@
 [
   {
+    "id": "dbe572e3a491b55f57dd0e00e2cd7f358ef988944809370d6cb02ad86db10dd3",
+    "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+    "summary": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. In her first public statement following Clint Eastwood’s death on Dec. 22 at the age of 96, Francesca Eastwood wrote, “The best dad in the world” next to a childhood photo with her father. Francesca Eastwood’s […]",
+    "category": "hollywood",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713",
+    "published_at": "2026-12-26T06:50:22+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/FrancescaEastwood-Clint.jpg",
+    "collection_timestamp": "2026-12-26T07:48:01.394004+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Nellie Andreeva",
+    "tags": [
+      "News",
+      "Obituaries",
+      "Clint Eastwood",
+      "Francesca Eastwood"
+    ]
+  },
+  {
+    "id": "cb3c20225be212b2a8d2c36001c0697fa54955a98f478b2c0359f250c22718fa",
+    "title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
+    "summary": "The marketing exec and 'Real Housewives of Beverly Hills' star posted a video of herself in a wheelchair being helped out of a private jet.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989",
+    "published_at": "2026-12-26T04:25:15+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2024/05/Bozoma-Saint-John-Makers-Conference-GettyImages-2046705653-H-2024.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-26T07:48:01.480381+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Hilary Lewis",
+    "tags": [
+      "General News",
+      "News",
+      "Bozoma Saint John",
+      "The Real Housewives of Beverly Hills"
+    ]
+  },
+  {
+    "id": "f002870f5ac020e254eef17cf377f29ba0ea2a35097f959d2ba8bf6b203c79ca",
+    "title": "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight",
+    "summary": "You might want to forgo that romantic fire to top off your Christmas; a mandatory wood burning ban has been extended through 11:59 p.m. tonight. The Los Angeles Times reports that the no-burn day alert was initially announced for Dec. 24 by the South Coast Air Quality Management District before it was extended to include […]",
+    "category": "hollywood",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/mandatory-wood-burning-ban-in-la-county-through-christmas-1237258704",
+    "published_at": "2026-12-26T01:48:55+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2022/12/Fall-TV.jpg",
+    "collection_timestamp": "2026-12-26T07:48:01.394555+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "The Deadline Team",
+    "tags": [
+      "News"
+    ]
+  },
+  {
     "id": "8dfaa01717b1f8d046905349c0e36201fd1cfbdb2d960758bd6bc8fd95b14d43",
     "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
     "summary": "Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime anchor of NBC News’ “Today,” anchor has endured nearly a yearlong ordeal that began […]",
@@ -634,7 +694,7 @@
     "url": "https://www.hollywoodreporter.com/movies/movie-news/in-the-line-of-fire-clint-eastwood-movie-review-1236783059",
     "published_at": "2026-12-23T14:30:00+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MSDINTH_EC036.jpg?w=1392&h=780&crop=1",
     "collection_timestamp": "2026-12-23T16:29:11.952055+00:00",
     "thin": false,
     "classification_version": 2,
@@ -2340,19 +2400,5 @@
       "ABC News",
       "Robin Roberts"
     ]
-  },
-  {
-    "id": "341a36cac0d840719ef6b9c331e5ec859ba70363309589c191a859e9ecf6fbd3",
-    "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
-    "summary": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
-    "category": "hollywood",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
-    "published_at": "2026-12-17T12:55:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108569221-1797003796542-Untitled-1.jpg?v=1797018110&w=1920&h=1080",
-    "collection_timestamp": "2026-12-17T14:10:33.341974+00:00",
-    "thin": false,
-    "classification_version": 2
   }
 ]
