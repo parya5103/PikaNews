@@ -1,5 +1,92 @@
 [
   {
+    "id": "557dee676324ce2e5113e151a4e3b426e682bcce6f13e7f6071a72c7126c1f19",
+    "title": "One Of Final Fantasy 7 Rebirth's Most Iconic Scenes Was A Last-Minute Addition",
+    "summary": "Aerith's No Promises to Keep performance wasn't always part of Final Fantasy 7 Rebirth",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/final-fantasy-7-rebirth-no-promises-to-keep",
+    "published_at": "2026-12-26T14:30:54+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ff7-promises-to-keep.jpg",
+    "collection_timestamp": "2026-12-26T14:51:10.426397+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Tomas Franzese",
+    "tags": [
+      "News",
+      "Final Fantasy 7 Rebirth",
+      "Final Fantasy VII Revelation"
+    ]
+  },
+  {
+    "id": "c0ed9f8cc359bdfe92fedbe0d6c3d8c74248b2639815806131d30df8bfcbfe4b",
+    "title": "The scene that made them all STOP",
+    "summary": "Which Fire Emblem: Fortune's Weave scene is Jimmie Yamaguchi talking about?",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/video/the-scene-that-made-them-all-stop",
+    "published_at": "2026-12-26T13:28:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-scene-that-made-them-all-stop.png",
+    "collection_timestamp": "2026-12-26T14:51:10.427129+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Simone de Rochefort",
+    "tags": [
+      "No social",
+      "Fire Emblem: Fortune's Weave"
+    ]
+  },
+  {
+    "id": "9f5ef986bdd956dc3318b7428765cdc8adc1a101f55ec638e566cc520b9c955a",
+    "title": "Chohan taken to hospital after collision with team-mate",
+    "summary": "English spinner Jafer Chohan is taken to hospital after colliding with Sydney Sixers team-mate Lachlan Shaw during a Big Bash game.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo",
+    "published_at": "2026-12-26T13:12:51+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7206/live/07121b90-012d-11f2-857b-116d6e26972c.jpg",
+    "collection_timestamp": "2026-12-26T14:51:10.351812+00:00",
+    "thin": false,
+    "classification_version": 2
+  },
+  {
+    "id": "e85baf5c3d8cf0aa3c367a4977147b228151cd2ec05c5d3e4fc9ecb1bc915761",
+    "title": "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
+    "summary": "Visai Games reveals how its latest game, the perspective-shifting Veera, was born from a love of Captain Toad and Indian history.",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/veera-visai-games-interview",
+    "published_at": "2026-12-26T13:00:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-child-and-adult.jpg",
+    "collection_timestamp": "2026-12-26T14:51:10.427861+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Giovanni Colantonio",
+    "tags": [
+      "Interview",
+      "Veera"
+    ]
+  },
+  {
+    "id": "f1e7ccd2cec6771be10bad852a29ace2e7adf5100b0c96f96cb337b81cc58e7d",
+    "title": "Who will win the NFC North? Best bets to take the division",
+    "summary": "Three weeks remain in the NFL regular season. Who will come out on top in the hotly contested NFC North?",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/espn/betting/story/_/id/50865388/nfl-bets-nfc-north-playoff-race-bears-lions-vikings",
+    "published_at": "2026-12-26T09:01:20+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-26T14:51:10.455487+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "ESPN"
+  },
+  {
     "id": "7347d488706ecaad3461df3b3dfe901f8d1971970df917e315c218262bde984a",
     "title": "Who am I? Plus today's other quizzes",
     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -12,6 +99,21 @@
     "collection_timestamp": "2026-12-26T07:48:01.378105+00:00",
     "thin": false,
     "classification_version": 2
+  },
+  {
+    "id": "a69e93dadfbcd40a370ed45aa32aa2a2dbfbcc1690f94729b2bd4dcaa075be03",
+    "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Salah? Is Pulisic the answer?",
+    "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they do,",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+    "published_at": "2026-12-26T04:08:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-26T14:51:10.457514+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Iain Macintosh"
   },
   {
     "id": "3835da1618f7ede3ca35aeefebb6b1c4420e34dc563fadc69fe9b124df3cd34d",
@@ -553,6 +655,21 @@
       "billboard charts",
       "genre latin"
     ]
+  },
+  {
+    "id": "756f520bb3d75ad495acd847b116085cf84f6946b7888bb2a74c1406dd645f87",
+    "title": "A 12-player blockbuster? Cy Young signings? Ranking the biggest MLB Christmas week moves",
+    "summary": "Who says the baseball offseason slows down for the holidays? Let's remember some free agent signings and trades.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/mlb/story/_/id/47391685/mlb-offseason-2025-26-rankings-biggest-christmas-week-trades-signings-yamamoto-mcgwire-zito",
+    "published_at": "2026-12-24T08:51:49+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-26T14:51:10.456274+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Kiley McDaniel"
   },
   {
     "id": "a9d41a26f19823142d6c7ef26e456c4e44f54a30a4b35e48612f0ba6913a1de4",
@@ -3484,219 +3601,6 @@
       "Epstein Files",
       "jeffrey epstein"
     ]
-  },
-  {
-    "id": "e1586c6d9be05621ba8654982ff2ea38e3a466389a19fea0e143be850ab08ab3",
-    "title": "Sex Pistols’ Steve Jones ‘Raring to Go’ After Hospitalization, Band’s Final 2026 Gigs Happening",
-    "summary": "After guitarist's \"health issue\" forced cancelation of two of final four shows with Frank Carter, punk band will play tour's last two gigs in London this weekend",
-    "category": "health",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-final-2026-shows-happening-1235677992",
-    "published_at": "2026-12-17T15:34:16+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2300288369.jpg?w=1600&h=900&crop=1",
-    "collection_timestamp": "2026-12-17T15:45:28.367356+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Daniel Kreps",
-    "tags": [
-      "Music",
-      "Music News",
-      "Sex Pistols",
-      "Steve Jones"
-    ]
-  },
-  {
-    "id": "3aa729a02a7f707bb8e9ae3ba0e604c069f52c6d23a593bdac1bd6a522608067",
-    "title": "How to defeat Plasmidia in Hollow Knight Silksong",
-    "summary": "Here's how to beat the Plasmidia boss in Hollow Knight: Silksong's Undersea region",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/hollow-knight-silksong-plasmidia-boss-location-how-to-beat",
-    "published_at": "2026-12-17T15:12:12+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hollow-knight-silksong-plasmidia-1.jpg",
-    "collection_timestamp": "2026-12-17T15:45:28.364665+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Marloes Valentina Stella",
-    "tags": [
-      "Guides",
-      "Hollow Knight: Silksong"
-    ]
-  },
-  {
-    "id": "2f23a2367f00646d2c73753af221f5168fa7d09c59c8ffe1330aae5c179ecb5c",
-    "title": "“Netflix Tax” Was “Never Government Proposal” For Funding BBC, Culture Minister Says",
-    "summary": "The so-called “Netflix tax” was “never” a government proposal for BBC funding, according to the UK minister responsible for culture. Despite recent reports that the “Netflix tax” was the government’s preferred option, Ian Murray described this idea to Deadline as “speculation upon speculation that ended up in the press.” A report that extending the £180 […]",
-    "category": "politics",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/netflix-tax-never-government-policy-bbc-culture-minister-1237253091",
-    "published_at": "2026-12-17T15:11:49+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2017857220.jpg",
-    "collection_timestamp": "2026-12-17T15:45:28.346465+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Max Goldbart",
-    "tags": [
-      "News",
-      "BBC",
-      "Ian Murray",
-      "Netflix Tax"
-    ]
-  },
-  {
-    "id": "67a60bbb31ac78b5177ee920fb9bc3401bd8152170f37621e281df89cdf6c249",
-    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-    "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-    "published_at": "2026-12-17T15:08:21+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108555162-1795094345284-gettyimages-2305289157-ANTHROPIC_IPO.jpeg?v=1795094366&w=1920&h=1080",
-    "collection_timestamp": "2026-12-17T15:45:28.344416+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "acc065b8148eaaef67bbedff4f3093fe9bb7340be247c65f41f0da562450d4f1",
-    "title": "'Dune: Part Three’ Ending Explained: What Really Happens to Paul and Chani",
-    "summary": "Dune: Part Three concludes the story of Paul and Chani. It also hints at the future of the franchise.",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/dune-part-three-ending-explained-paul-chani",
-    "published_at": "2026-12-17T15:00:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dun3-t3-0057r.jpeg",
-    "collection_timestamp": "2026-12-17T15:45:28.365839+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Maria Loreto",
-    "tags": [
-      "Explainer",
-      "Movies",
-      "Dune: Part Three"
-    ]
-  },
-  {
-    "id": "74ceb47f092d8499a4d6a504701e9f77bd68e5caa27901d19889fb955c150cd3",
-    "title": "Julia Wolf Talks Obsession, Fandom, and Staying Independent: ‘I Was Rejected by Everyone. Now I’ll Never Go Back’",
-    "summary": "Julia Wolf isn’t your average witch. The Long Island native, who hired an Etsy witch ahead of her tour and admits to “dabbling” in the practice herself, credits her success to two things: manifestation and fans. She saw the evidence in October at New York’s Irving Plaza, where she played two sold out shows on […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/music/news/julia-wolf-obsession-independent-1236977628",
-    "published_at": "2026-12-17T15:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Julia-Wolf-lamb-Press-Photo-1-Adam-Powell-e1797477498172.jpg",
-    "collection_timestamp": "2026-12-17T15:45:28.374160+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Karla Cote",
-    "tags": [
-      "News",
-      "Julia Wolf"
-    ]
-  },
-  {
-    "id": "5b7171e6f2af5952fd6e8a0cae9a4e25579e97a67945ce1169d259d28df44694",
-    "title": "Lawmakers Will Seek To Override Donald Trump’s Veto Of Bill To Release More Jeffrey Epstein Files",
-    "summary": "House lawmakers were expected to vote on Thursday morning to override Donald Trump’s veto of a bill to force the Justice Department to release additional files in its investigation of Jeffrey Epstein. The legislation passed overwhelmingly in both chambers, and lawmakers on both sides of the aisle expressed dismay at Trump’s move. “I will definitely […]",
-    "category": "politics",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/trump-epstein-files-veto-1237253078",
-    "published_at": "2026-12-17T14:19:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2025/07/GettyImages-2222248274.jpg",
-    "collection_timestamp": "2026-12-17T15:45:28.350905+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Ted Johnson",
-    "tags": [
-      "News",
-      "Politics",
-      "Congress",
-      "Donald Trump",
-      "ElectionLine",
-      "Jeffrey Epstein"
-    ]
-  },
-  {
-    "id": "30f33bae5972e8f6d2f8619e24291050c100c2f2c8783429e5ab89bde412da30",
-    "title": "Justin Trudeau Describes How He and Katy Perry ‘Just Sort of Clicked’ When They First Met, Says Their Relationship Is ‘Fabulous’",
-    "summary": "The former Canadian Prime Minister also said that meeting later in life was perfect for both of them because \"you know exactly who you are.\"",
-    "category": "politics",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/music/pop/justin-trudeau-katy-perry-just-clicked-relationship-fabulous-1236408993",
-    "published_at": "2026-12-17T13:42:33+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.billboard.com/wp-content/uploads/2026/04/the-temper-trap-2026-1800-cr-alberto-zimmermann.jpg?w=237&h=147&crop=1",
-    "collection_timestamp": "2026-12-17T14:10:33.340106+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Gil Kaufman",
-    "tags": [
-      "Music",
-      "Pop",
-      "genre pop",
-      "Music News"
-    ]
-  },
-  {
-    "id": "701f21a36ee6a6bc91b4c18ccd896c225ba59e639d48ae17c24d5452bcc0d01e",
-    "title": "Leonardo DiCaprio Narrating Doc About Chief Raoni With Angelina Jolie on Board as Executive Producer",
-    "summary": "Leonardo DiCaprio is narrating a doc about Chief Raoni Metukire, the iconic Kayapó indigenous leader and Amazon conservation advocate who died on Dec. 14 in Peixoto de Azevedo, Mato Grosso, at an estimated age of 94. Brazil has declared three days of national mourning for Raoni whom DiCaprio has praised for having “dedicated his life […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/global/leonardo-dicaprio-doc-chief-raoni-angelina-jolie-1236977704",
-    "published_at": "2026-12-17T13:38:42+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Chief-Raoni.jpg",
-    "collection_timestamp": "2026-12-17T15:45:28.375736+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Nick Vivarelli",
-    "tags": [
-      "Global",
-      "News",
-      "Angelina Jolie",
-      "Leonardo Dicaprio"
-    ]
-  },
-  {
-    "id": "99e7a3cb9ce75f96c81641fb94356a0a97e7ea38fbcc4ef4ac6470f46206b2ff",
-    "title": "Leonardo DiCaprio Narrating Doc About Chief Raoni With Angelina Jolie on Board as Executive Producer",
-    "summary": "Leonardo DiCaprio is narrating a doc about Chief Raoni Metukire, the iconic Kayapó indigenous leader and Amazon conservation advocate who died on Dec. 14 in Peixoto de Azevedo, Mato Grosso, at an estimated age of 94. Brazil has declared three days of national mourning for Raoni whom DiCaprio has praised for having “dedicated his life […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/news/leonardo-dicaprio-doc-chief-raoni-angelina-jolie-1236977704",
-    "published_at": "2026-12-17T13:38:42+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Chief-Raoni.jpg",
-    "collection_timestamp": "2026-12-17T14:10:33.373942+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Nick Vivarelli",
-    "tags": [
-      "News",
-      "Angelina Jolie",
-      "Leonardo Dicaprio"
-    ]
-  },
-  {
-    "id": "4d5ec3a5a889a496d796a3359103ace756a1c70d1c5308dfb51ace149fafa99b",
-    "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-    "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-    "published_at": "2026-12-17T13:22:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108189500-1755857653308-gettyimages-2211696271-cfoto-bydvehic250427_npQQ6.jpeg?v=1776312379&w=1920&h=1080",
-    "collection_timestamp": "2026-12-17T14:10:33.343664+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "c19bb2e0f014ab88f0b40dc98a0821e39358da55ee8a9c38a249d93a9c5244f7",

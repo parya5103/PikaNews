@@ -1,5 +1,28 @@
 [
   {
+    "id": "612904ef68f6ff2bb6fe061a8defd64a55063fa07ac8689b480825e2b782a0cf",
+    "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+    "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+    "published_at": "2026-12-26T07:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-26T14:51:10.432377+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Andrew J. Hawkins",
+    "tags": [
+      "BMW",
+      "Cars",
+      "Electric Cars",
+      "Mercedes-Benz",
+      "Transportation",
+      "Volvo"
+    ]
+  },
+  {
     "id": "196a80cde618405fd941537ef458e074f2f2e4cd9ca3b2602af9974aad9982c7",
     "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message",
     "summary": "\"The wars being fought in our world, the injustices that the poor continue to endure, and the violence inflicted on the least among us all have their roots in the failure to recognize the human face\"",
@@ -2527,119 +2550,6 @@
     "date_unverified": false,
     "image_url": "https://image.cnbcfm.com/api/v1/image/108563855-1796320915302-gettyimages-669417408-CHARLES_SCHWAB_EARNS.jpeg?v=1796320929&w=1920&h=1080",
     "collection_timestamp": "2026-12-17T15:45:28.343404+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "8236917cf29bd695f101906023a8230d3b51d086cb1b95bc5d273a87b3f6d0d0",
-    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-    "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-    "published_at": "2026-12-17T14:30:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/106875153-1619623289180-jpm.PNG?v=1619623342&w=1920&h=1080",
-    "collection_timestamp": "2026-12-17T15:45:28.344078+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "0965c33fdf8bce3c47e41cc7ee678f232960ecaa871b2046853bf5d835e85a67",
-    "title": "He Wrote ‘Artificial.’ He Thinks We’re Already Doomed.",
-    "summary": "When comedy writer Simon Rich first sounded the alarm about an AI apocalypse, everyone thought he was nuts. Now that the world is listening, he’s worried it may be too late.",
-    "category": "technology",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-features/simon-rich-interview-artificial-1236777324",
-    "published_at": "2026-12-17T14:30:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MS_SimonRich_220-SPLASH-2026.jpg?w=1440&h=810&crop=1",
-    "collection_timestamp": "2026-12-17T15:45:28.361468+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Lacey Rose",
-    "tags": [
-      "Movie Features",
-      "Movies",
-      "Artificial",
-      "Simon Rich"
-    ]
-  },
-  {
-    "id": "5847613690cbdfaa911861a621de32220f2fbf3f4c6497b36ff37e9f2cfbb887",
-    "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-    "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-    "published_at": "2026-12-17T14:15:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T20:28:37.797738+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Sheena Vasani",
-    "tags": [
-      "Deals",
-      "Gadgets",
-      "Verge Shopping"
-    ]
-  },
-  {
-    "id": "4d9fb7e65378b769806423238a03d670a6954c98306f0fe42530e1c3ed35a1dc",
-    "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-    "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app",
-    "published_at": "2026-12-17T14:10:45+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
-    "collection_timestamp": "2026-12-17T15:45:28.376586+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Nick Indge",
-    "tags": [
-      "Tech",
-      "benchmarks",
-      "ROG Ally",
-      "rust",
-      "XBox",
-      "xbox rog ally"
-    ]
-  },
-  {
-    "id": "0a4658a15856ab448e1885451c7ed2e02f8fcf6977fdd4da867fc3b4c34d80bc",
-    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-    "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "published_at": "2026-12-17T13:53:08-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T20:28:37.798189+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Robert Hart",
-    "tags": [
-      "AI",
-      "OpenAI",
-      "Privacy",
-      "Tech"
-    ]
-  },
-  {
-    "id": "748952eeaef047d1e6e5c9399acb5913a58f3daccde3a267f14ba83a037ff005",
-    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-    "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-    "published_at": "2026-12-17T13:51:23+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108374084-1791384600910-gettyimages-2084953035-2024-3-144.jpeg?v=1791384615&w=1920&h=1080",
-    "collection_timestamp": "2026-12-17T14:10:33.342854+00:00",
     "thin": false,
     "classification_version": 2
   }
