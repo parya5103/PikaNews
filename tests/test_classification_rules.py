@@ -272,3 +272,27 @@ def test_one_time_reclassification_preserves_manual_category_corrections(tmp_pat
 
     assert loaded[0]["category"] == "sports"
     assert loaded[0]["classification_version"] == 2
+
+
+def test_bitcoin_quantum_headlines_are_business_not_science():
+    assert classify_article(
+        "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+        "Bitcoin investors weigh possible rate hikes and quantum computing concerns.",
+        source_name="CNBC",
+        source_category="business",
+    ) == "business"
+    assert classify_article(
+        "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+        "Findings appeared to ease investor fears about the Bitcoin network.",
+        source_name="CNBC",
+        source_category="business",
+    ) == "business"
+
+
+def test_forza_horizon_gameplay_story_is_gaming_not_science():
+    assert classify_article(
+        "Where to find the Sotoyama Ski Resort in Forza Horizon 6",
+        "Find the location in Forza Horizon 6 to earn credit in your Discovery journal.",
+        source_name="Polygon",
+        source_category="gaming",
+    ) == "gaming"
