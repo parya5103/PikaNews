@@ -791,49 +791,6 @@
     "image_policy": "none"
   },
   {
-    "id": "57683d91099bd15f7b49dc6c50f6d6a80fd06f664c96f0a6672839503e15f230",
-    "title": "Northern Coalsack Nebula",
-    "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula",
-    "published_at": "2026-12-17T17:13:58+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T20:28:37.776943+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "region": "us",
-    "image_policy": "none",
-    "author": "HQ Web Team",
-    "tags": [
-      "Nebulae"
-    ]
-  },
-  {
-    "id": "93378a5a49b537b6f9c4ad0ab24405c9f5cf74ade7508c4660dc91eec3836ed5",
-    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-    "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
-    "published_at": "2026-12-17T16:52:46+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T20:28:37.777306+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Rachel H. Kraft",
-    "tags": [
-      "General",
-      "Artemis",
-      "Humans in Space",
-      "Moon Base"
-    ]
-  },
-  {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",
     "title": "New study demonstrates the impacts of multiple stressors on reef-building corals",
     "summary": "New research shows Staghorn Coral may prove resilient to a single environmental stressor, but prove less resilient when facing a combination of stressors simultaneously.",

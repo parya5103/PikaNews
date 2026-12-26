@@ -1,5 +1,47 @@
 [
   {
+    "id": "2eb74187f523ed0d6ffc186da9eed9c1d080b2dff8d57f4e607602a98498ea81",
+    "title": "2026’s Weirdest Little Guys in Video Games, Ranked",
+    "summary": "From scholarly body-snatchers to killer clowns, games turned out a bumper crop of eccentric characters this year",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-video-game-weirdos-2026",
+    "published_at": "2026-12-26T15:30:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/biddy-blas.avif",
+    "collection_timestamp": "2026-12-26T19:22:54.992881+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Jen Glennon",
+    "tags": [
+      "Best of the Year",
+      "Star Wars: Galactic Racer",
+      "Grand Theft Auto 6",
+      "Fire Emblem: Fortune's Weave",
+      "Mina the Hollower",
+      "Pragmata"
+    ]
+  },
+  {
+    "id": "9f0315eb227ff2de7d1fed1cbcbe7196cebd184b2a86a975bb49b33666566c17",
+    "title": "Every Free Game on Steam Right Now (Dec. 25-Jan. 1)",
+    "summary": "Check out the free games you can try out this week across all digital platforms.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1",
+    "published_at": "2026-12-26T15:20:33+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/steam-warhammer-space-marine.jpg",
+    "collection_timestamp": "2026-12-26T19:22:54.993394+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Ashely Claudino",
+    "tags": [
+      "Gaming",
+      "Steam"
+    ]
+  },
+  {
     "id": "045f371b29e6ebeb701b42f4e15d3dc85a402da20db8a7ffd444025502569479",
     "title": "6 Upcoming Steam Games to Wishlist After Christmas",
     "summary": "Now that your holiday shopping is done, it's time to window shop for upcoming Steam games that you can add to your wishlist today.",
@@ -1307,25 +1349,6 @@
     "tags": [
       "Guides",
       "Grand Theft Auto 6"
-    ]
-  },
-  {
-    "id": "ec51afd20aac12d5a8f25fcf885813e48ab61ea6824b46f188a0c789ffb88471",
-    "title": "Sega’s Massive Like a Dragon Spinoff Is Officially Playable Now Ahead of 2027 Release",
-    "summary": "Stranger Than Heaven, the latest from Yakuza developer RGG Studios, just got a free prologue on PS5 and Xbox.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/stranger-than-heaven-playable-prologue-released",
-    "published_at": "2026-12-17T17:52:58+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/screenshot-2026-05-06-at-3-53-56-pm.jpg",
-    "collection_timestamp": "2026-12-17T20:28:37.793248+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Elijah Gonzalez",
-    "tags": [
-      "Gaming",
-      "Stranger Than Heaven"
     ]
   }
 ]

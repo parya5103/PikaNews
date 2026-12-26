@@ -1,5 +1,34 @@
 [
   {
+    "id": "e43888c0eba7a99bd8f96c1a7d6f76cefdef4c6fca04e7efbcd7a2c8575662d8",
+    "title": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
+    "summary": "'Werwulf,' 'Mr. Irrelevant' and 'Artificial' also opened in theaters over the festive frame.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018",
+    "published_at": "2026-12-26T17:33:21+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDJUOP_SP009-H-2026.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-26T19:22:54.972460+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Ryan Gajewski",
+    "tags": [
+      "Movie News",
+      "Movies",
+      "Artifical",
+      "Avengers: Doomsday",
+      "box office",
+      "Christmas",
+      "Dune: Part Three",
+      "Jumanji: Open World",
+      "Mr. Irrelevant",
+      "The Angry Birds Movie 3",
+      "The Debut",
+      "Werwulf"
+    ]
+  },
+  {
     "id": "dbe572e3a491b55f57dd0e00e2cd7f358ef988944809370d6cb02ad86db10dd3",
     "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
     "summary": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. In her first public statement following Clint Eastwood’s death on Dec. 22 at the age of 96, Francesca Eastwood wrote, “The best dad in the world” next to a childhood photo with her father. Francesca Eastwood’s […]",
@@ -2264,26 +2293,6 @@
       "Dustin Hoffman",
       "Hook",
       "Robin Williams"
-    ]
-  },
-  {
-    "id": "56332cc5e80cc14a94d86f346c8992eef21ec0c21e755194fac2603d5bc38ca3",
-    "title": "What Is L.A. Without Hollywood?",
-    "summary": "Tinseltown may still go the way of Motor City. Luckily, we’ve got plenty of space for robot training.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-features/what-los-angeles-without-hollywood-1236777386",
-    "published_at": "2026-12-17T18:00:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T20:28:37.776270+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Matthew Specktor",
-    "tags": [
-      "Movie Features",
-      "Movies",
-      "A.I."
     ]
   }
 ]

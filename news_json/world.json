@@ -1,5 +1,42 @@
 [
   {
+    "id": "f016230da3117e38009d1331fcd789197a6e53e43c2617f753b38309716d1330",
+    "title": "8 Must-Play JRPGs For People With Real-Life Schedules",
+    "summary": "Busy schedule, long JRPG backlog? These eight games fit short sessions with chapter breaks, adjustable battles, and easy saves.",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/low-commitment-jrpgs",
+    "published_at": "2026-12-26T16:41:42+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/chained-echoes-key-art-cropped.png",
+    "collection_timestamp": "2026-12-26T19:22:54.989861+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Rebecca Corgan",
+    "tags": [
+      "Polygon Lists",
+      "Final Fantasy"
+    ]
+  },
+  {
+    "id": "a1eb1f8f710ac5f0647258bc299c24be0385ad62f49a0a3995ae212e47470032",
+    "title": "Did Robert Downey Jr. Just Tease A Bunch Avengers: Secret Wars Cameos?",
+    "summary": "Doom's Christmas list sure does feature a lot of characters who didn't appear in Avengers: Doomsday",
+    "category": "health",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease",
+    "published_at": "2026-12-26T15:51:41+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg",
+    "collection_timestamp": "2026-12-26T19:22:54.991558+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Tomas Franzese",
+    "tags": [
+      "Marvel"
+    ]
+  },
+  {
     "id": "82fda294d79fd6a532d3a78ca881fa0ed47fdb75a510bb347d13d45b54521c6f",
     "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
     "summary": "The song has spent 14 non-consecutive weeks at the summit over the years.",
@@ -19,6 +56,25 @@
       "Billboard UK",
       "Billboard UK Charts",
       "genre pop"
+    ]
+  },
+  {
+    "id": "d7c2749be164024c01b228b607ee31e2a051791db2884cecf1256a83d76010c0",
+    "title": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
+    "summary": "A new Elden Ring release takes as closer look at FromSoftware's world design and how the RPG developer pulled off its amazing open world",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt",
+    "published_at": "2026-12-26T15:30:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25505194/cerulean_coast_elden_ring_24.jpg",
+    "collection_timestamp": "2026-12-26T19:22:54.992098+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Patricia Hernandez",
+    "tags": [
+      "Elden Ring",
+      "Elden Ring"
     ]
   },
   {
@@ -3590,74 +3646,6 @@
     "tags": [
       "Feature",
       "Avengers: Doomsday"
-    ]
-  },
-  {
-    "id": "04dcc34b0d3a3cf57afa9f0e2f744126e8cc22e04e3deef6b9b5b2dc5e82bcab",
-    "title": "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
-    "summary": "\"He’s a man who deserves high praise, and we’re very grateful,\" Mo Chara said of the rapper.",
-    "category": "health",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/music/music-news/macklemore-surprises-kneecap-crowd-dublin-show-performance-1236409170",
-    "published_at": "2026-12-17T17:17:45+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.billboard.com/wp-content/uploads/2026/09/macklemore-jake-magraw-billboard-1800.jpg?w=237&h=147&crop=1",
-    "collection_timestamp": "2026-12-17T20:28:37.720243+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Hannah Dailey",
-    "tags": [
-      "Music",
-      "Music News",
-      "genre hiphop",
-      "Israel-Gaza",
-      "nsfs"
-    ]
-  },
-  {
-    "id": "050126cffafb624318f7a7b1c96b0473cd2c8a9a0563e131a71f1570396ceb8e",
-    "title": "Congress found a guy they’re madder at than Jensen Huang",
-    "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
-    "category": "politics",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "published_at": "2026-12-17T16:56:23-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T23:48:52.639890+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Lauren Feiner",
-    "tags": [
-      "AI",
-      "Nvidia",
-      "Policy",
-      "Politics",
-      "Report",
-      "Tech"
-    ]
-  },
-  {
-    "id": "daeb03c063b1209970b1c46f2947b3c063cab1f778e1b5f519b831aa0b7612dd",
-    "title": "‘Disgust’: Republicans Slam Trump as Congress Overrides Epstein Veto",
-    "summary": "The president’s party voted overwhelmingly to override his attempt to block more transparency into Epstein files",
-    "category": "politics",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/politics/politics-news/republicans-slam-trump-veto-epstein-files-bill-1235678086",
-    "published_at": "2026-12-17T16:38:42+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T20:28:37.796360+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Nikki McCann Ramirez",
-    "tags": [
-      "Politics",
-      "Politics News",
-      "controversy",
-      "Donald Trump",
-      "Epstein Files",
-      "jeffrey epstein"
     ]
   },
   {
