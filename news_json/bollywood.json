@@ -1,5 +1,28 @@
 [
   {
+    "id": "23a9633d3948f0e92c6c39681559f7d22f4a98daae6121ac5f2558a474c44ffc",
+    "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Following Legal Notice and Indian Politician’s Attack",
+    "summary": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller “King,” confirming that a sequence has been removed from the film two days after it opened in theaters. In a post on X on Saturday, Khan said the film was made purely to entertain and that if any part of […]",
+    "category": "bollywood",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527",
+    "published_at": "2026-12-26T11:05:10+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/King-trailer-image-grab.jpg",
+    "collection_timestamp": "2026-12-26T16:58:14.214953+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Naman Ramachandran",
+    "tags": [
+      "Asia",
+      "Global",
+      "News",
+      "King",
+      "Shah Rukh Khan",
+      "Siddharth Anand"
+    ]
+  },
+  {
     "id": "ebc26ecd7b5e2b2348a27535b9ca1b29ea1f07c4e59abe48be9f0fc8586698f6",
     "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
     "summary": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title role — echoing his real-world nickname, “King Khan” — Siddharth Anand’s unpleasant action outing “King” is more meta-text than actual […]",
@@ -11,7 +34,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/SRK-King-poster.jpg",
     "collection_timestamp": "2026-12-24T21:26:28.270192+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Siddhant Adlakha",
     "tags": [
       "News",

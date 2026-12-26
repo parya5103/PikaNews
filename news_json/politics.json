@@ -1,5 +1,27 @@
 [
   {
+    "id": "82fda294d79fd6a532d3a78ca881fa0ed47fdb75a510bb347d13d45b54521c6f",
+    "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
+    "summary": "The song has spent 14 non-consecutive weeks at the summit over the years.",
+    "category": "politics",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537",
+    "published_at": "2026-12-26T15:48:59+00:00",
+    "date_unverified": false,
+    "image_url": "https://i.imgur.com/2HpFicp.png",
+    "collection_timestamp": "2026-12-26T16:58:14.132623+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Thomas Smith",
+    "tags": [
+      "Chart Beat",
+      "Music",
+      "Billboard UK",
+      "Billboard UK Charts",
+      "genre pop"
+    ]
+  },
+  {
     "id": "3d4391f329a5ca58eb2badfa8fc5ee893d3f3a18269863b1bb43e49860c4942b",
     "title": "Trump Touts ‘Home Alone 2’ Cameo as Macaulay Culkin Reveals What Happened On Set",
     "summary": "The president made the case for the sequel and his few seconds in it while taking Santa-tracking calls at Mar-a-Lago.",
@@ -11,7 +33,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2025/12/The-Plaza-Hotel-MCDHOAL_FE003-H-2025.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-25T21:30:53.310432+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Kevin Dolak",
     "tags": [
       "Movie News",
@@ -36,7 +58,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GrinchColumnArt.jpg?w=1440&h=810&crop=1",
     "collection_timestamp": "2026-12-25T16:27:34.539901+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Abbey White",
     "tags": [
       "TV",
@@ -59,7 +81,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Courtesy-of-Chase-Freedom_Jalen-Brunson-and-Quinta-Brunson-with-Freedom-Unlimited-Card.jpg?crop=0px%2C292px%2C3646px%2C2040px&resize=1440%2C810",
     "collection_timestamp": "2026-12-25T16:27:34.541454+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Alex Weprin",
     "tags": [
       "Business",
@@ -81,7 +103,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png",
     "collection_timestamp": "2026-12-24T21:26:28.208639+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "acb90711ad11b0482d9124644a49018c4354f956903b63dcdab441fc53450561",
@@ -95,7 +117,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/P108RATZ-e1796245709906.jpg?w=237&h=147&crop=1",
     "collection_timestamp": "2026-12-24T16:21:12.433531+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Pamela Bustios",
     "tags": [
       "Chart Beat",
@@ -117,7 +139,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-153294291-H-2026.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-23T21:29:53.310977+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Kevin Dolak",
     "tags": [
       "News",
@@ -139,7 +161,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.886444+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e52d93b6d0c63895501cbb8bdc7493d4bc0217ad9c01370707df68ce921c5b46",
@@ -153,7 +175,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T16:29:11.888216+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "75e665743b4ab2c4e7133bd66c3167a72eed32f70a1c760a34e372623068a260",
@@ -167,7 +189,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108566194-1796727676948-gettyimages-2308116910-Gargano_Atre12062026_0414JPG.jpeg?v=1796727844&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T08:40:22.557401+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "90e9ddc8c776fc3f0324de250817607f6c14b216d1c03d2ac9a8b04714132623",
@@ -181,7 +203,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-23T08:40:22.541735+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "735f11ca86b3671d3d18f9de8e5f1d01c659f9e3cb663693384223f0ef1f3b56",
@@ -195,7 +217,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/JEEP.jpg",
     "collection_timestamp": "2026-12-23T08:40:22.559918+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Anthony D'Alessandro",
     "tags": [
       "News",
@@ -214,7 +236,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T08:40:22.556667+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3454c66363cc0063c952173dcd7afd49f994024f07fe15744799fc29902a9665",
@@ -228,7 +250,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108576301-1797958083262-Israel_Trump.jpg?v=1797958182&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T21:24:07.218481+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "1c9417e29549a954f65e162dc07dbc7f48e5074198ef6a4e7dcc1774bb425bcf",
@@ -242,7 +264,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/millions-of-immersive-experiences-on-roblox-2.png",
     "collection_timestamp": "2026-12-22T21:24:07.338701+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Michael McWhertor",
     "tags": [
       "News",
@@ -261,7 +283,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/phoebe-bridgers-electric-lady-screenshot-billboard-1800.jpg?w=237&h=147&crop=1",
     "collection_timestamp": "2026-12-22T21:24:07.213397+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Hannah Dailey",
     "tags": [
       "Music",
@@ -283,7 +305,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.216413+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "dfafe903d0d6b16439df0fcef83e441c726a5a9c30dfd3a26e683c20f78691f1",
@@ -297,7 +319,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.202484+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7a38324486feae749edc4ea66b255a54f9dddb9f875113b91e8bb9a0fbe83783",
@@ -311,7 +333,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.035123+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7f4acb2876466586cd0417ecbb6abb75014a692e9181b96c693f849ef2bce962",
@@ -325,7 +347,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/598a/live/61e17560-fdf0-11f1-aeca-836e7cd560a6.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.030772+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "718e1607d5fa20b7d688df1c653754761f0ac291a086068e323669302ea310d9",
@@ -339,7 +361,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Gene-Jankowski.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-22T07:54:54.288544+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Abid Rahman",
     "tags": [
       "General News",
@@ -360,7 +382,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108544604-1794070382463-gettyimages-2303241126-nikoubazl-antitrum261105_npznO.jpeg?v=1794070406&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T07:54:54.232411+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "4a296119700349086cc750baa0e40d655f3e8d7edfcd5da4dcc289de4ee32929",
@@ -374,7 +396,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108072563-1733499230878-gettyimages-2188546807-14.jpeg?v=1735836712&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T07:54:54.233364+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d22d87839bb131992973982ba0f07c2856fc2bafb372f217e50fbba63e307530",
@@ -388,7 +410,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/Larry-Herbert.jpg",
     "collection_timestamp": "2026-12-22T07:54:54.236328+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Nellie Andreeva",
     "tags": [
       "News",
@@ -409,7 +431,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108130775-1744379250381-gettyimages-2194898632-rollins_hearing_162_012325.jpeg?v=1745598225&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T01:18:29.943437+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3133d595486aa6ccc30f5e4c04e9925cf0941777de9fc410da9a11cb208edd8c",
@@ -423,7 +445,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-22T01:18:30.073296+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Gaby Del Valle",
     "tags": [
       "Analysis",
@@ -446,7 +468,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.926923+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "John Avlon",
     "tags": [
       "Political Commentary",
@@ -472,7 +494,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T08:43:57.047668+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9fe189b7838ee5c96687b293c543d40379635b19442b9b564f0be8f718310902",
@@ -486,7 +508,7 @@
     "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/trump-approval-ratings-drop.jpg?w=1600&h=900&crop=1",
     "collection_timestamp": "2026-12-20T15:12:09.281341+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Tessa Stuart",
     "tags": [
       "Politics",
@@ -507,7 +529,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.294380+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Dan Murphy"
   },
   {
@@ -522,7 +544,7 @@
     "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-12.20.02-AM.png?w=1363&h=715&crop=1",
     "collection_timestamp": "2026-12-20T06:16:25.349654+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "William Vaillancourt",
     "tags": [
       "TV & Movies",
@@ -546,7 +568,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-11.55.31-PM.png",
     "collection_timestamp": "2026-12-20T06:16:25.276149+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Ted Johnson",
     "tags": [
       "Late Night TV",
@@ -573,7 +595,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108569277-1797006835670-gettyimages-2277874313-capitol-blue-skies-03.jpeg?v=1797007033&w=1920&h=1080",
     "collection_timestamp": "2026-12-19T20:11:54.643827+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d98a9f810fce9bdafcbd8e2ebf1cb43a42288655fda54ef2f99afa26e2fc1451",
@@ -587,7 +609,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.647178+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c6d84ef54be508189f6a26f7130c3a0cb0e7337789d67edeabc3032bbcee06e6",
@@ -601,7 +623,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.647414+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f248d236440a068ebc1d0e0666ba9bc80a529eb234712eabdf888f306b4ee4f2",
@@ -615,7 +637,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png",
     "collection_timestamp": "2026-12-19T20:11:54.634027+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "1045ad3484eb59b2ffce8d0e9f6267c0799ed19dbca3de4f49ab70655a85e591",
@@ -629,7 +651,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc6b/live/a54b8ca0-fac1-11f1-ae35-e9a3296410f4.jpg",
     "collection_timestamp": "2026-12-18T11:09:05.746967+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ff5be272d582b02f22c5fbd17c34a2b13218ce354cd4331f20babf837348817a",
@@ -643,7 +665,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T23:48:52.519865+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "dab4eaa5f6354fd326a7f53b8000e690334dd74b643f7c4060c4b7510897f362",
@@ -657,7 +679,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T23:48:52.522132+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "84d6d840928b6ecafdeaf290333cdf30da07c9260a526f4a5de38647f49ab477",
@@ -671,7 +693,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-18T05:02:17.066345+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "91a07c13af77031a33dd52bdaff45f352597a702d857ba06e675444f0eb44974",
@@ -685,7 +707,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T20:28:37.721415+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "720714359d7088cfa48623ee19d4bffdfb81c891bc85b1c5acef87feb4a893df",
@@ -699,7 +721,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T20:28:37.721230+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d807653e93305b92a10dd7722eb2588617bea498aff848718cb4856db009b267",
@@ -713,7 +735,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2025/07/GettyImages-2222248274.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.726843+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Ted Johnson",
     "tags": [
       "News",
@@ -736,7 +758,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-17T23:48:52.639890+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Lauren Feiner",
     "tags": [
       "AI",
@@ -759,7 +781,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T20:28:37.796360+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Nikki McCann Ramirez",
     "tags": [
       "Politics",
@@ -782,7 +804,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-08T10:47:32.643649+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "global",
     "image_policy": "none",
     "author": "ungeneva.org"
@@ -799,7 +821,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-04T21:57:20.063408+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "global",
     "image_policy": "none",
     "author": "ungeneva.org"
@@ -816,7 +838,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-04T21:57:20.065017+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "global",
     "image_policy": "none",
     "author": "ungeneva.org"

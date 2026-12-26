@@ -1,5 +1,18 @@
 {
-  "failed_sources": [],
-  "timestamp": "2026-12-26T14:51:12.879936+00:00",
-  "total_failed": 0
+  "failed_sources": [
+    {
+      "name": "ESPN",
+      "url": "https://www.espn.com/espn/rss/news",
+      "category": "sports",
+      "error": "Failed to fetch"
+    },
+    {
+      "name": "Polygon",
+      "url": "https://www.polygon.com/rss/index.xml",
+      "category": "gaming",
+      "error": "Failed to fetch"
+    }
+  ],
+  "timestamp": "2026-12-26T16:58:15.086413+00:00",
+  "total_failed": 2
 }

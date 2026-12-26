@@ -11,7 +11,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7206/live/07121b90-012d-11f2-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-26T14:51:10.351812+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f1e7ccd2cec6771be10bad852a29ace2e7adf5100b0c96f96cb337b81cc58e7d",
@@ -25,7 +25,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.455487+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -40,7 +40,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
     "collection_timestamp": "2026-12-26T07:48:01.378105+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a69e93dadfbcd40a370ed45aa32aa2a2dbfbcc1690f94729b2bd4dcaa075be03",
@@ -54,7 +54,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.457514+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Iain Macintosh"
   },
   {
@@ -69,7 +69,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD042_f31521_26f7ba.jpg",
     "collection_timestamp": "2026-12-26T01:36:51.642796+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Tom Tapp",
     "tags": [
       "News",
@@ -92,7 +92,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2022/01/Obituary-Placeholder.jpg",
     "collection_timestamp": "2026-12-25T21:30:53.322155+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Cynthia Littleton",
     "tags": [
       "News",
@@ -111,7 +111,7 @@
     "image_url": "https://www.pinkvilla.com/images/2026-12/785030702_mickey-j-meyer-retires-from-composing.webp",
     "collection_timestamp": "2026-12-25T16:27:34.544567+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "930549"
   },
   {
@@ -126,7 +126,7 @@
     "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/can-dems-keep-young-men.jpg?w=1600&h=900&crop=1",
     "collection_timestamp": "2026-12-25T16:27:34.568175+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Eli Thompson",
     "tags": [
       "Political Commentary",
@@ -148,7 +148,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-king-of-latveria-art-marvel-super-heroes-commander-880-ac011c2d-d4d9-4f17-a1fb-7e30d25ca249-art.jpg",
     "collection_timestamp": "2026-12-25T16:27:34.565642+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Ryan Epps",
     "tags": [
       "Polygon Lists",
@@ -171,7 +171,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c13a/live/ea681960-fee6-11f1-9f6b-0f12987c0a22.jpg",
     "collection_timestamp": "2026-12-24T21:26:28.210626+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "756f520bb3d75ad495acd847b116085cf84f6946b7888bb2a74c1406dd645f87",
@@ -185,7 +185,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.456274+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Kiley McDaniel"
   },
   {
@@ -200,7 +200,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
     "collection_timestamp": "2026-12-24T08:41:07.000998+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f4f6b9cc5824a9cec5b3725a3afbfb0f17905bc88dc12c8fc431dfd4d69a03da",
@@ -214,7 +214,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png",
     "collection_timestamp": "2026-12-24T16:21:12.423213+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "dd42d281617f712a31df2be7b5cf16542bb613b6a7d5fd56488a68ef4bb505f5",
@@ -228,7 +228,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screen-shot-2026-09-11-at-10-20-44-am.jpg",
     "collection_timestamp": "2026-12-24T01:47:32.035915+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Brian VanHooker",
     "tags": [
       "Polygon Lists",
@@ -253,7 +253,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/P105V1N9-e1797977245855.jpg?w=237&h=147&crop=1",
     "collection_timestamp": "2026-12-23T21:29:53.202005+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Frank Rojas",
     "tags": [
       "Latin",
@@ -274,7 +274,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2300288903.jpg?crop=0px%2C340px%2C6000px%2C3357px&resize=1440%2C810",
     "collection_timestamp": "2026-12-23T21:29:53.312667+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Kirsten Chuba",
     "tags": [
       "Lifestyle",
@@ -300,7 +300,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
     "collection_timestamp": "2026-12-23T21:29:53.189398+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7899d14d007642a44d3ed6e2fb5b3eadfbd026104d96726974ab9341f74adb31",
@@ -314,7 +314,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-24T01:47:32.039266+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Richard Lawler",
     "tags": [
       "News",
@@ -337,7 +337,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-9.47.44-PM.png?w=670&h=382&crop=1",
     "collection_timestamp": "2026-12-23T16:29:11.948236+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Kimberly Nordyke",
     "tags": [
       "Movie News",
@@ -359,7 +359,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a2ff/live/69f62690-fed3-11f1-b462-6bbda1ac84cb.png",
     "collection_timestamp": "2026-12-23T16:29:11.876264+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "06cdff9d6636f783bbb15f2747b61ab653c8e7d1f19faaf84275a82f1cdfa2a2",
@@ -373,7 +373,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
     "collection_timestamp": "2026-12-23T08:40:22.542968+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7af5ea657aa322d3321eaafd799c4c571f8963adc72c4e95fc3d8cc5906bc4f4",
@@ -387,7 +387,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T08:40:22.552291+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Anna Chan",
     "tags": [
       "Music",
@@ -407,7 +407,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2022/11/ClintEastwood1.jpg",
     "collection_timestamp": "2026-12-23T08:40:22.676276+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jordan Moreau",
     "tags": [
       "Lists",
@@ -427,7 +427,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/06/2278875396-e1781199939766.jpg?w=237&h=147&crop=1",
     "collection_timestamp": "2026-12-23T01:40:58.824615+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Michael Saponara",
     "tags": [
       "Music",
@@ -448,7 +448,7 @@
     "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/ruby-franke-denied-parole.jpg?crop=0px%2C37px%2C1800px%2C1014px&resize=1600%2C900",
     "collection_timestamp": "2026-12-23T01:40:58.894118+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Larisha Paul",
     "tags": [
       "(Sub)Culture News",
@@ -469,7 +469,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/alvaro-de-luna-cr-warner-music-spain-press-billboard-1800.jpg?w=1024",
     "collection_timestamp": "2026-12-22T21:24:07.207702+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Tere Aguilera",
     "tags": [
       "Latin",
@@ -490,7 +490,7 @@
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.363575+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jeremy Hsu",
     "tags": [
       "Tech",
@@ -515,7 +515,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2309922275.jpg?crop=0px%2C381px%2C5000px%2C2798px&resize=1440%2C810",
     "collection_timestamp": "2026-12-22T21:24:07.318336+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Mariel Turner",
     "tags": [
       "Music",
@@ -537,7 +537,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/09/DSC1701u3.jpg?w=237&h=147&crop=1",
     "collection_timestamp": "2026-12-22T21:24:07.209636+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Isabela Raygoza",
     "tags": [
       "Latin",
@@ -558,7 +558,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/Skydance-NYC-Headquarters.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.362084+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Todd Spangler",
     "tags": [
       "News",
@@ -577,7 +577,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.200879+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "fc87f02bd054f5f53f1c18558b8f865e386dbece4368d5c9cc859cb53af0066f",
@@ -591,7 +591,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2024/04/GettyImages-1424146818-e1712350299755.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.121803+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Mya Copeland",
     "tags": [
       "News",
@@ -612,7 +612,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/Owl-Called-Maxwell.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.122207+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Nick Vivarelli",
     "tags": [
       "Global",
@@ -633,7 +633,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T15:46:39.048705+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "europe",
     "image_policy": "none",
     "author": "Eurostat http://ec.europa.eu/eurostat"
@@ -650,7 +650,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/380f/live/c9125640-fd4c-11f1-846a-eb263a05727a.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.030571+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "77f703d5d509bf5a3945b996cb2d1063b846e92cdb74fd45baa59aaab7760cc4",
@@ -664,7 +664,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg",
     "collection_timestamp": "2026-12-22T07:54:54.225751+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d28e723bb04d40b3e60950af496331fbcac74a08c3b3bcfb538e6257aa155a00",
@@ -678,7 +678,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
     "collection_timestamp": "2026-12-22T07:54:54.226680+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "158d732d9c9b6f6fbc49e7a3442b0588ff2b9755ad0aa94b1fc6ac9819a1a7e4",
@@ -692,7 +692,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/Gene-Jankowski-e1797903058533.png",
     "collection_timestamp": "2026-12-22T07:54:54.304736+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Michael Schneider",
     "tags": [
       "News",
@@ -715,7 +715,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/Peter-Sorel-obit.jpg",
     "collection_timestamp": "2026-12-22T01:18:29.949486+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Erik Pedersen",
     "tags": [
       "News",
@@ -740,7 +740,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD062.jpg",
     "collection_timestamp": "2026-12-22T01:18:29.952919+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Anthony D'Alessandro",
     "tags": [
       "News",
@@ -760,7 +760,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/08/GettyImages-2275253670.jpg",
     "collection_timestamp": "2026-12-22T01:18:29.957990+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Denise Petski",
     "tags": [
       "News",
@@ -781,7 +781,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/mcdsupe_wb039.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.923183+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Willa Rowe",
     "tags": [
       "News",
@@ -802,7 +802,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.928207+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jon Blistein",
     "tags": [
       "Music",
@@ -823,7 +823,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.762865+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "1afaa275717d908c8bc104b47edc75994d6f0aa2934cf883bb2484b438669a5d",
@@ -837,7 +837,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/623a/live/f3f3d170-fd1c-11f1-adc9-23e6e114da34.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.748401+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e42b9973972f5facf472aa4bc4ef2fb45e33b95e7ac07253695990646cacc409",
@@ -851,7 +851,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/623a/live/f3f3d170-fd1c-11f1-adc9-23e6e114da34.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.749804+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "1892c591661e848dedd321230a2ecfd68b1c58e352f90c94c3aa6bb18786dca4",
@@ -865,7 +865,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
     "collection_timestamp": "2026-12-21T08:43:57.042608+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "be8a9ba15355f2cb1e26f1f828d18009096842b4deedb257a3b8fc7c0588bb52",
@@ -879,7 +879,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2020/04/GettyImages-1462923099.jpg",
     "collection_timestamp": "2026-12-21T08:43:57.120722+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Chris Morris",
     "tags": [
       "News",
@@ -901,7 +901,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-072026-c32e54dc0c884527bec953d8a23aaf8d.jpg",
     "collection_timestamp": "2026-12-21T08:43:57.116145+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Ryan Epps",
     "tags": [
       "Feature",
@@ -921,7 +921,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/RDS1480_comp_FRA_v0189.1037-H-2026.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-21T01:58:04.879905+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Kimberly Nordyke",
     "tags": [
       "Movie News",
@@ -942,7 +942,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Bozoma-Saint-John-getty-H-2026.png?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-20T22:44:21.627176+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Carly Thomas",
     "tags": [
       "General News",
@@ -962,7 +962,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/Dune-Three.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.020311+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Glenn Garner",
     "tags": [
       "News",
@@ -986,7 +986,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108574856-1797620958488-108349990-1786738594789-20260702_192510.jpg?v=1797630960&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T19:33:05.017465+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "138b20635d1b521bc5e3f97bcf40f791f55f1689ba6bf61ba56f9b332a93f0de",
@@ -1000,7 +1000,7 @@
     "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/signed_complaint_mangione-8-up_wide-copy-Enhanced-SR-copy.jpg?crop=416px%2C0px%2C1949px%2C1094px&resize=1600%2C900",
     "collection_timestamp": "2026-12-20T15:12:09.282581+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Lorena O’Neil",
     "tags": [
       "(Sub)Culture Features",
@@ -1020,7 +1020,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108574644-1797608485529-gettyimages-1832174411-xmas_newyear-71.jpeg?v=1797608561&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T15:12:09.214154+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "94b681b307c50516a33bbdc83a1cc16ea2bdefe49b1df058ba672c22b7ab571f",
@@ -1034,7 +1034,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.296064+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Adam Schefter"
   },
   {
@@ -1049,7 +1049,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.294752+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "655ff9ffbb1fb2455f04224115e83c3e09c41baff1a475769753159000e5141e",
@@ -1063,7 +1063,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.298819+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Mike Reiss"
   },
   {
@@ -1078,7 +1078,7 @@
     "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-3.11.55-AM.png?w=1365&h=767&crop=1",
     "collection_timestamp": "2026-12-20T08:42:01.212498+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "William Vaillancourt",
     "tags": [
       "Music",
@@ -1101,7 +1101,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
     "collection_timestamp": "2026-12-20T08:42:01.150281+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "1dd9105dd56a7eb1d45ef6057689469a74737354637641768343fa15d666e678",
@@ -1115,7 +1115,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/Saturday-Night-Live-Timothee-Chalamet-1.jpg",
     "collection_timestamp": "2026-12-20T06:16:25.351799+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "William Earl",
     "tags": [
       "News",
@@ -1137,7 +1137,7 @@
     "image_url": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762249_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T06:23:00.833774+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Tim MacMahon"
   },
   {
@@ -1152,7 +1152,7 @@
     "image_url": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762239_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T06:23:00.835103+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Nick Suss and Courtney Cronin"
   },
   {
@@ -1167,7 +1167,7 @@
     "image_url": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762052_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.491590+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Max Olson"
   },
   {
@@ -1182,7 +1182,7 @@
     "image_url": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762151_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.492468+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Alex Scarborough"
   },
   {
@@ -1197,7 +1197,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ca2/live/3a226be0-fbdb-11f1-b5f9-8b264c658e18.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.628617+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ccc105c1073ae95748d32f66c3ccc85d3cd6e15f61ebc852028f82678e9dac8d",
@@ -1211,7 +1211,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75bf/live/d6961e80-fbb9-11f1-8aa7-cd9aa2e3332e.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.627848+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "72f68f2e87fb6fb6ad820c522b9ea6a0fdc32ae4d2909d825e96aa11b326f01a",
@@ -1225,7 +1225,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/23awards_playbook_script_embeds_w_main-SPLASH-2026.jpg?w=1440&h=810&crop=1",
     "collection_timestamp": "2026-12-19T20:11:54.742841+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Trey Williams",
     "tags": [
       "Movie Features",
@@ -1247,7 +1247,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/Young-Mazino-and-Christopher-Eccleston.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.651945+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Andreas Wiseman",
     "tags": [
       "News",
@@ -1268,7 +1268,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/wilroy-e1797692439431.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.654392+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Greg Evans",
     "tags": [
       "News",
@@ -1291,7 +1291,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.502848+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Adam Rank"
   },
   {
@@ -1306,7 +1306,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.644082+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f7bdba8172bb27be413dabb2ae495f99fe55ae94b171ba8a228a7a5cf6ebc0c9",
@@ -1320,7 +1320,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.646472+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f2799312d5ef9abb1a380aa215680a9b310156c1782a2ff06c108c13cfe8f196",
@@ -1334,7 +1334,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc92/live/26feab90-fb91-11f1-a1d8-b3d45388d01f.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.631867+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "048cb81be81282866e03746b4c82f3beea30a19cc4f1926b6e9cbef7ade1314b",
@@ -1348,7 +1348,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.644813+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "aed17aae7fbec9e5000af676336c6e3abb4381344d986bc168a0e635dc94151f",
@@ -1362,7 +1362,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/512b/live/db5b4890-fac5-11f1-ae35-e9a3296410f4.jpg",
     "collection_timestamp": "2026-12-18T11:09:05.745497+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ecb92fdf7a39b6c54a91502f4bdd4d2345da90f98f76369a330ae06afbd95258",
@@ -1376,7 +1376,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
     "collection_timestamp": "2026-12-18T11:09:05.746058+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "0447967ff86f4eaa88ca609f128cc70174c97c092c661ce310cd7ce000bc9c8d",
@@ -1390,7 +1390,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c37/live/b090d4d0-f3c3-11f1-aa6d-cfaee771ca81.png",
     "collection_timestamp": "2026-12-18T11:09:05.747241+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3b2c2e47b5e84d26d060803c84f1c96b851782cd9c0ad3aef4364839dce5f79b",
@@ -1404,7 +1404,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/BUK_4227-e1797565288344.jpg",
     "collection_timestamp": "2026-12-18T05:02:17.068583+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Anthony D'Alessandro",
     "tags": [
       "News",
@@ -1425,7 +1425,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD064.jpg",
     "collection_timestamp": "2026-12-18T05:02:17.171223+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jordan Moreau",
     "tags": [
       "Lists",
@@ -1444,7 +1444,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Robert-Pattinson-and-Matt-Reeves-Split-Getty-H-2026.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-18T05:02:17.163309+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Aaron Couch",
     "tags": [
       "Movie News",
@@ -1467,7 +1467,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2023/01/GettyImages-1341510578.jpg",
     "collection_timestamp": "2026-12-18T05:02:17.074526+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Dominic Patten",
     "tags": [
       "Legal",
@@ -1494,7 +1494,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/09/macklemore-jake-magraw-billboard-1800.jpg?w=237&h=147&crop=1",
     "collection_timestamp": "2026-12-17T20:28:37.720243+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Hannah Dailey",
     "tags": [
       "Music",
@@ -1518,7 +1518,7 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "80a9396a16949d3598d025b628835c1058e523dab223cf683a90b51b9befaed2",
@@ -1534,6 +1534,6 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   }
 ]

@@ -11,7 +11,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T07:48:01.481251+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "tags": [
@@ -30,30 +30,11 @@
     "image_url": null,
     "collection_timestamp": "2026-12-25T08:53:31.098675+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "tags": [
       "APOD"
-    ]
-  },
-  {
-    "id": "2d62df15d6bc20c64103cd84aa000210958a1e6a5bda32eeaa810d94b92cba2a",
-    "title": "Where to find the Sotoyama Ski Resort in Forza Horizon 6",
-    "summary": "Here's where to find the Sotoyama Ski Resort in Forza Horizon 6 to earn credit in your Discovery journal and complete the #SkiHoliday photo challenge.",
-    "category": "science",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find",
-    "published_at": "2026-12-24T14:48:59+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/sotoyama-ski-resort_fh6.jpg",
-    "collection_timestamp": "2026-12-24T16:21:12.511663+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Johnny Yu",
-    "tags": [
-      "Guides",
-      "Forza Horizon 6"
     ]
   },
   {
@@ -68,7 +49,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-24T16:21:12.491960+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "tags": [
@@ -92,23 +73,9 @@
     "image_url": null,
     "collection_timestamp": "2026-12-24T08:41:07.096171+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
-  },
-  {
-    "id": "3bdcee28c52959078ee2ca983b0f0b2a67b9979995ada7bdc9a4e1a6f173f04f",
-    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-    "category": "science",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-    "published_at": "2026-12-23T21:02:02+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108262123-1770318565681-gettyimages-1329055819-bitcoin-chart.jpeg?v=1775058450&w=1920&h=1080",
-    "collection_timestamp": "2026-12-23T21:29:53.208959+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "17d875b2bed6d88537234fcd540cab952cf7eb2eacc40f9df67fd5ea820907b2",
@@ -122,7 +89,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T21:29:53.314732+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Jet Propulsion Laboratory",
@@ -145,7 +112,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T16:29:11.952510+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Jet Propulsion Laboratory",
@@ -168,7 +135,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T16:29:11.952864+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "HQ Web Team",
@@ -188,7 +155,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T16:29:11.897009+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "europe",
     "image_policy": "none",
     "author": "Eurostat http://ec.europa.eu/eurostat"
@@ -205,23 +172,9 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T08:40:22.650004+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
-  },
-  {
-    "id": "b40f1ea2d78d828915d8c6f804a151709e75861e50f3cfb78c55904e66fc8ceb",
-    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-    "category": "science",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-    "published_at": "2026-12-23T00:08:53+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-23T16:29:11.887513+00:00",
-    "thin": false,
-    "classification_version": 2
   },
   {
     "id": "2eef7e23d5fb89674118f2a744dd001a38c2eefe14a434b0e390c061b7672043",
@@ -235,7 +188,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T01:40:58.888591+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Jennifer M. Dooren",
@@ -260,7 +213,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T01:40:58.888986+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Jessica Taveau",
@@ -281,7 +234,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.326205+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Jessica Taveau",
@@ -322,7 +275,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.326661+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "HQ Web Team"
@@ -339,7 +292,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T07:54:54.290761+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -355,7 +308,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:30.053770+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -371,7 +324,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:30.054403+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Jessica Taveau",
@@ -393,7 +346,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:30.055051+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Laura Aguiar",
@@ -415,7 +368,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:30.055612+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Briana R. Zamora",
@@ -437,7 +390,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:30.055956+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -453,7 +406,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:30.056329+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -469,7 +422,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:30.056906+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "HQ Web Team",
@@ -490,7 +443,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.886080+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Jet Propulsion Laboratory",
@@ -513,7 +466,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-22T01:18:30.074989+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Andrew Liszewski",
     "tags": [
       "NASA",
@@ -535,7 +488,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.886423+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -551,7 +504,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T08:43:57.099344+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -567,7 +520,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T06:16:25.344035+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -583,7 +536,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.748259+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -599,7 +552,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.748748+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Norman Schaeffler",
@@ -621,7 +574,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.749812+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Daniel Boyette",
@@ -647,7 +600,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.647889+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8560f503a958d89d2245b67d9883f7294c11c03c9ace9c4c53c683567ee8a75a",
@@ -661,7 +614,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.750386+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Diana Fitzgerald",
@@ -685,7 +638,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.750738+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "HQ Web Team",
@@ -705,7 +658,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.751033+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -721,7 +674,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.751898+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Loura Hall",
@@ -744,7 +697,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.752295+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Loura Hall",
@@ -764,7 +717,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-18T11:09:05.809959+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -780,7 +733,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-18T11:09:05.810248+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -796,7 +749,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-18T11:09:05.810459+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -812,7 +765,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T23:48:52.625232+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Jennifer M. Dooren",
@@ -833,7 +786,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T23:48:52.625627+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none"
   },
@@ -849,7 +802,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T20:28:37.776943+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "HQ Web Team",
@@ -869,7 +822,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T20:28:37.777306+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Rachel H. Kraft",
@@ -894,7 +847,7 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9b347aaf8c41cdb5b094b3c9e486bef9ca75823a6b198f75b00f7fa98253c611",
@@ -910,7 +863,7 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2fd8e5c6911b87714f6310a8aab9ff0da7eb0e6a307d388a259a3717d46b5207",
@@ -926,7 +879,7 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9a3fc88c0f249c795609981f5b7483484062c7034acc0c463e0b73acdbd69672",
@@ -942,7 +895,7 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a1f2d96a04dd9da0628d0ecc0a9cc4e5f6c642039dca6b5fbdcf165a22805143",
@@ -958,7 +911,7 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f8b3736b7448a6c97cc675b2c1682fe07a71d68b37bd71e5235642b0e89c0dba",
@@ -974,7 +927,7 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9e8eb39b197663527e2a586f47f7e64fd9b2c948fe86337e26ac7491db06a75f",
@@ -990,6 +943,6 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   }
 ]

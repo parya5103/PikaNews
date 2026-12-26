@@ -1,5 +1,19 @@
 [
   {
+    "id": "3cfed4c5b041010be3b91dfac1501d233dfd52ad44be5590001ea15ebb1f279e",
+    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+    "published_at": "2026-12-26T16:55:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108577490-1798303854860-2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_3_USA-DEFENCE-CUBA_1.JPG?v=1798304073&w=1920&h=1080",
+    "collection_timestamp": "2026-12-26T16:58:14.133797+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "7794c00ce5b32926aa803bf5e5ec87062b91800df81c444053e3fe9e1e32b7d4",
     "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
     "summary": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
@@ -11,7 +25,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108572391-1797446266286-261118_DECISION_COACH.png?v=1797449862&w=1920&h=1080",
     "collection_timestamp": "2026-12-26T14:51:10.360520+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "452b2007bdb13548479d3cbc3c10a97063088928421a42041914c7837e97d07b",
@@ -25,7 +39,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108140490-1746283733049-BUFFETT_3.jpg?v=1747341825&w=1920&h=1080",
     "collection_timestamp": "2026-12-26T14:51:10.360187+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "bd8003c3e09ccfbe83019c3826120d7cffb0bd1289b6ecf0427f369b4fdc8db9",
@@ -39,7 +53,7 @@
     "image_url": "https://www.pinkvilla.com/images/2026-12/58034519_samantha-celebrates-christmas-with-little-dev.webp",
     "collection_timestamp": "2026-12-26T14:51:10.419769+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "930549"
   },
   {
@@ -54,7 +68,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-26T14:51:10.431805+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Justine Calma",
     "tags": [
       "Analysis",
@@ -76,7 +90,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/103548605-_sites-default-files-images-103548605-GettyImages-536181731-3.jpg?v=1532564139&w=1920&h=1080",
     "collection_timestamp": "2026-12-26T07:48:01.392219+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b427fad8d57e9a4776851b9f3a14179ead7191101d4ae1b1a115a03fee167d67",
@@ -90,7 +104,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2024/08/Jamie-Lee-Curtis-The-Bear-01.jpg",
     "collection_timestamp": "2026-12-26T01:36:51.641089+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Lynette Rice",
     "tags": [
       "News",
@@ -111,7 +125,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-02T115057.348.jpg?w=1440&h=810&crop=1",
     "collection_timestamp": "2026-12-26T01:36:51.726840+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Kevin Dolak",
     "tags": [
       "General News",
@@ -132,7 +146,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108574547-1797599317873-gettyimages-1047292596-MONGOLIA_OYU_TOLGOI.jpeg?v=1797599342&w=1920&h=1080",
     "collection_timestamp": "2026-12-25T08:53:31.056480+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7fd5e4f7ae7d4aa7f9440f0216904aee13d4fa07298562ed0430c01a3bac1a22",
@@ -146,7 +160,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
     "collection_timestamp": "2026-12-25T01:42:20.041826+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "14a207275f3d7fff6b4750c28d239b7af67ddcbc6b968db2063c62f647ca46aa",
@@ -160,7 +174,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/01-four-seasons-1963-billboard-1800.jpg?w=237&h=147&crop=1",
     "collection_timestamp": "2026-12-24T21:26:28.213879+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Paul Grein",
     "tags": [
       "Chart Beat",
@@ -182,7 +196,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108029121-1725466612391-gettyimages-2126124799-cros-notitle240402_npyDd.jpeg?v=1753906816&w=1920&h=1080",
     "collection_timestamp": "2026-12-24T21:26:28.216041+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9febe19c8ff200c0bbdaab2ae4d0c0410efc35d5175bae81667fd0ae6e2a51af",
@@ -196,7 +210,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/nfl-holiday-games-schedule-times-entertainment.jpg",
     "collection_timestamp": "2026-12-24T21:26:28.220963+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Armando Tinoco",
     "tags": [
       "News",
@@ -223,7 +237,7 @@
     "image_url": "https://www.pinkvilla.com/images/2026-12/852633113_kanye-west-declares-wedding-with-bianca-censori.webp",
     "collection_timestamp": "2026-12-24T16:21:12.502195+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "930549"
   },
   {
@@ -238,7 +252,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108574741-1797614755985-gettyimages-2214390430-516a4548.jpeg?v=1797614780&w=1920&h=1080",
     "collection_timestamp": "2026-12-24T16:21:12.434474+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a58dc6dbb1934f256bae75a4228152fea1842802cdb21ec7ab5e11da2d45a069",
@@ -252,7 +266,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/10/powderfinger-horsemen-2026-1800-cr-giulia-giannini-gcgauran.jpg?w=1024",
     "collection_timestamp": "2026-12-24T16:21:12.431634+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Lars Brandle",
     "tags": [
       "Music",
@@ -273,7 +287,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/Lakers_0fd677.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.435897+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Dade Hayes",
     "tags": [
       "News",
@@ -298,7 +312,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2302359755-e1794220680799.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.436962+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Max Goldbart",
     "tags": [
       "News",
@@ -317,7 +331,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108576951-1798050404204-gettyimages-159834376-Tim_Allen-001_AQU115-007.jpeg?v=1798050445&w=1920&h=1080",
     "collection_timestamp": "2026-12-24T16:21:12.434912+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c02c9063db969e438fafe0b0d7ba4f13766ae4860438153efe61809861ddfca1",
@@ -331,7 +345,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2303452828.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.523739+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "K.J. Yossman",
     "tags": [
       "Global",
@@ -351,7 +365,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108569288-1797007951931-gettyimages-2241812214-rosebankdemo18-10-25-8.jpeg?v=1797008082&w=1920&h=1080",
     "collection_timestamp": "2026-12-24T08:41:07.008610+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "200c8739d3de7a88ecd7f465d1bbfaeda09c25bd4f37e726f54d66b26a457f4c",
@@ -365,7 +379,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/107326322-1698772881165-IMG_8209.jpg?v=1698773377&w=1920&h=1080",
     "collection_timestamp": "2026-12-24T01:47:31.982355+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2ad089030b56bd7c5c93472242abac4435c21e6e0959b2f079147424f6eb86cf",
@@ -379,7 +393,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone.jpg",
     "collection_timestamp": "2026-12-24T01:47:31.984797+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Katie Campione",
     "tags": [
       "News",
@@ -402,7 +416,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108577054-1798063525859-gettyimages-2310650600-AFP_E3C343E.jpeg?v=1798063662&w=1920&h=1080",
     "collection_timestamp": "2026-12-24T01:47:31.982152+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "30f49257dcacd8724e468e7e1f04a6313c3f049912c252d6c9313f6818b506da",
@@ -416,7 +430,7 @@
     "image_url": "https://www.rollingstone.com/wp-content/uploads/2023/09/best-masterclass-deal.jpg?w=1600&h=900&crop=1",
     "collection_timestamp": "2026-12-24T01:47:32.037268+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Alexis Mikulski Ruiz",
     "tags": [
       "Lifestyle",
@@ -438,7 +452,21 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108576671-1798018445221-gettyimages-2310393466-ANTHROPIC_NASDAQ_100.jpeg?v=1798018465&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T21:29:53.211164+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
+  },
+  {
+    "id": "3bdcee28c52959078ee2ca983b0f0b2a67b9979995ada7bdc9a4e1a6f173f04f",
+    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+    "published_at": "2026-12-23T21:02:02+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108262123-1770318565681-gettyimages-1329055819-bitcoin-chart.jpeg?v=1775058450&w=1920&h=1080",
+    "collection_timestamp": "2026-12-23T21:29:53.208959+00:00",
+    "thin": false,
+    "classification_version": 3
   },
   {
     "id": "a5f844a9a50706e843c7efc6808e34269159a8302352adaf8a3c20835743865e",
@@ -452,7 +480,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108432771-1792420713935-gettyimages-2300899125-es2_6954_csisntth.jpeg?v=1792420777&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T21:29:53.208606+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2c6ce504f606b20f05e6b82f14a2cbc0d513f0f8ba39776e50e94c043001e745",
@@ -466,7 +494,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108268450-1771854657817-gettyimages-526243022-img_6011.jpeg?v=1776098442&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T21:29:53.210345+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "627af1e6a2925d03d0b0c338616de0f58a4335bf6c03ac7ecd4ee7209d061459",
@@ -480,7 +508,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108527173-17939031852025-04-11t081630z_353253419_rc2zudaxjbzh_rtrmadp_0_ukraine-crisis-pokrovsk-starlink.jpeg?v=1793903207&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T21:29:53.209608+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a266a7ba6c1b86689d8bfdf978121f90bc11acaab46d152716c1f12460377980",
@@ -494,7 +522,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/10/David-Ellison-Ynon-Kreiz.jpg",
     "collection_timestamp": "2026-12-23T21:29:53.215640+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jill Goldsmith",
     "tags": [
       "News",
@@ -515,7 +543,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108577054-1798063525859-gettyimages-2310650600-AFP_E3C343E.jpeg?v=1798063662&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T21:29:53.209267+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e5303a319fc2a7f4efc60fd128df74ef56f27e603e951adbcc0fb06fabdfe422",
@@ -529,7 +557,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108576418-1797969193145-gettyimages-1605008316-pi-2712991.jpeg?v=1797969205&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T21:29:53.210767+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b0252ac5473f494bf062d6bb158c82a59067a649298208b443196cb807d94b10",
@@ -543,7 +571,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108564525-1796391012941-108564525-1796390871514-gettyimages-2308139588-l1092271_copy_sqewo1xb.jpg?v=1796391050&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.886634+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c3c9543307e0cbd6bc09d195f0bf07d12aa4d4c5aa3408ebbc26d103f537b653",
@@ -557,7 +585,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/107337817-1700658223362-gettyimages-1795562588-BIZ-CHEWY-LAYOFFS-FL.jpeg?v=1719835164&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.887302+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "45447c84eed8378047a3e5cf9e29f2830b88c217c51c4bb2b88ec08f8bd66112",
@@ -571,7 +599,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-23T21:29:53.331369+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Andrew J. Hawkins",
     "tags": [
       "Autonomous Cars",
@@ -593,7 +621,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108576671-1798018445221-gettyimages-2310393466-ANTHROPIC_NASDAQ_100.jpeg?v=1798018465&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.888429+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "db840bb667e77d85ef26c0203916955c14621513e153d73e5e7f9935ca2d7a88",
@@ -607,7 +635,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108571366-1797373343281-gettyimages-2309437349-US_RETAIL_SALES.jpeg?v=1797373421&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.885768+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "14acbb2b1b76a91012c7641dfddb44684499891008f24ea088f8782a3f01cfe2",
@@ -621,7 +649,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108413955-1792066509537-gettyimages-2299722149-AFP_D3CD3AW.jpeg?v=1793742846&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.885998+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "411ee6bdcfac25fb6cdf870e0e259aa41731f9fb06e181c56cfe306ce3ef889b",
@@ -635,7 +663,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108576371-1797964695330-gettyimages-2280734451-2106106.jpeg?v=1797964752&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.887733+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5adf79ab10fc169cd73fa943c86029be24bf160b28b4713c8031e2be9897e942",
@@ -649,7 +677,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108571371-1797373572660-gettyimages-2309441048-US_RETAIL_SALES.jpeg?v=1797373729&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.887967+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "07927ce1f78f49c62433cc4fb3a97915f9a43c3229d117a671b780cbc4660d92",
@@ -663,7 +691,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108576307-1797958743810-JJ_Photo_Springhouse_Scientist_0626.jpg?v=1797959150&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.886872+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "848316672d00fc1d70ea719c7bebc117fcd161eb88ce802093725c3441f9691c",
@@ -677,7 +705,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108575694-1797881401732-gettyimages-1228081063-HOUSING_STARTS.jpeg?v=1797881448&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.886230+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "99b7406fbaaf73fc673bf335a06c6b878f9a365fb225f882d5f8ca9e0f69de36",
@@ -691,7 +719,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-23T16:29:11.982000+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Victoria Song",
     "tags": [
       "AI",
@@ -715,7 +743,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f44e/live/dc2b4730-fa1f-11f1-a380-ff5aea4ad335.jpg",
     "collection_timestamp": "2026-12-23T08:40:22.542205+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "16591f08ea870f79a5176ebc9694a4da861979ac770b81fa66c067d0320397d1",
@@ -729,7 +757,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108550290-1794503934728-gettyimages-2304264858-media-notitle261112_nppF3.jpeg?v=1794504001&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T08:40:22.556978+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b898bcda547b896e9ff1c98320c34d753cd44e4acbd77fed125aaeecb5b5d3fc",
@@ -743,7 +771,21 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108575376-1797854008958-gettyimages-536044240-mumbai1431.jpeg?v=1797854019&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T08:40:22.558072+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
+  },
+  {
+    "id": "b40f1ea2d78d828915d8c6f804a151709e75861e50f3cfb78c55904e66fc8ceb",
+    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+    "published_at": "2026-12-23T00:08:53+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-23T16:29:11.887513+00:00",
+    "thin": false,
+    "classification_version": 3
   },
   {
     "id": "f8bb15c9a6a88fa6a7ede943fc5edafe8fc05a2fc74b1b0c228c5c9a4e67b2b5",
@@ -757,7 +799,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108437537-1792505935354-gettyimages-2285488530-US_STOCKS.jpeg?v=1792505956&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T01:40:58.828160+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3ca7367b0778876a05944107377e200143d5ae04a4a8f5d365dbb7408eb09482",
@@ -771,7 +813,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108571545-1797397509362-gettyimages-2207175516-img_0713.jpeg?v=1797914056&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T01:40:58.827655+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "705454f1e057ac38672981762ed9a0da7a7e336486d7cad481a0503be0601d35",
@@ -785,7 +827,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/107113455-NUP_198430_00728r.jpg?v=1697496177&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T01:40:58.828476+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d7cdf3aad3d4f98e686d911f60b6fe536ef84245802bf155c66dfce330555d18",
@@ -799,7 +841,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T01:40:58.887487+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Etan Vlessing",
     "tags": [
       "Business",
@@ -820,7 +862,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108576416-1797968803874-Screenshot_2026-12-22_at_24532_PM.png?v=1797968941&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T21:24:07.215702+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "65dd2585050bb767f8d788f59b4127d71f69776d9c93524f1ba59f9154c112db",
@@ -834,7 +876,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108568737-17969433472026-12-10t220141z_1724627548_rc295pau3bye_rtrmadp_0_nvidia-ceo.jpeg?v=1796943381&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T21:24:07.215365+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f63bb7dc0d3946ec0892ccc80a176c3e96675933f425bcf613f4f85e8f24d1aa",
@@ -848,7 +890,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.219147+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "79bca1b7b8aa712e358c2d36b88283427a3ab7c6622b77d6c1bb0e65cfddfde8",
@@ -862,7 +904,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.218160+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "4beed6589bc9b816eace5df77d9916e79fa4a6d902bd657e87f84963ab08ad5c",
@@ -876,7 +918,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.217400+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e6c8ae34ae9800b260d65bd56d19197df5896d11866743afa4f6b069431c854b",
@@ -890,7 +932,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/11/Listen-New-York-Times-Op-Docs.png",
     "collection_timestamp": "2026-12-22T21:24:07.228207+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Matthew Carey",
     "tags": [
       "Documentary",
@@ -914,7 +956,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.216062+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b9fff26f2114f652353a8d97ffd1f17703d48f78ad5fb3b43c7eeed15b980b41",
@@ -928,7 +970,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.219545+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "89895e395b53722eae6579da37e87bc1275e45590c91e88ce14ffeb1753c93cc",
@@ -942,7 +984,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.217713+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "aa32e107ea9554bdc90de8a356c635cccd0bb630791cf8e001f8b89aba0ee6a2",
@@ -956,7 +998,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/105442210-1536596406700_95a4143.jpg?v=1571919091&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T15:46:39.040604+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "82a78e0b133fd63d5032399101caad1ecfc3ef8ab0a04ec3e948fbe37ba9e483",
@@ -970,7 +1012,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108575664-1797878586460-gettyimages-2310393861-ANTHROPIC_NASDAQ_100.jpeg?v=1797878709&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T15:46:39.040441+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5cc3e98a68d8e807f0eabbff9fefa629ba18b92254e3b5b40a4ed9bc57167aef",
@@ -984,7 +1026,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108569687-17970279642026-12-11t222340z_65246517_rc2x5pacacdt_rtrmadp_0_usa-congress-shutdown.jpeg?v=1797027997&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T15:46:39.040986+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5f73b91a3716ca45928521cf53783491f5ad5e9b85563772315899ca1ae819f2",
@@ -998,7 +1040,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2025/06/GettyImages-2173433544.jpg?w=1440&h=810&crop=1",
     "collection_timestamp": "2026-12-22T15:46:39.095204+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Etan Vlessing",
     "tags": [
       "Business",
@@ -1019,7 +1061,7 @@
     "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2307349213.jpg?w=1600&h=900&crop=1",
     "collection_timestamp": "2026-12-22T15:46:39.113933+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Charisma Madarang",
     "tags": [
       "Music",
@@ -1046,7 +1088,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/05/Versant.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.044156+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jill Goldsmith",
     "tags": [
       "News",
@@ -1068,7 +1110,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T15:46:39.039895+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "06d6619e476875cea0a7d363d4152f9e84defe4585d93e8089d1e19cc054980f",
@@ -1082,7 +1124,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/Conbody-vs-Everybody_011.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.047618+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Melanie Goodfellow",
     "tags": [
       "Festivals",
@@ -1103,7 +1145,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T15:46:39.048959+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "europe",
     "image_policy": "none",
     "author": "Eurostat http://ec.europa.eu/eurostat"
@@ -1120,7 +1162,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-22T15:46:39.117056+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "David Pierce",
     "tags": [
       "Apps",
@@ -1140,7 +1182,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108575457-1797863540628-gettyimages-2212010457-AFP_43VN24T.jpeg?v=1797863741&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T07:54:54.233139+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5378614cb32df1b22227bca83d046b52f84629a88e71d2540da9a6df26a84fe3",
@@ -1154,7 +1196,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108575804-1797890285749-gettyimages-2309979451-kdr_2307_knk4eblg.jpeg?v=1797899898&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T07:54:54.232888+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6bbed0f79d6c8e336c2bf33c2434ea7f3416370c98604fef7a95364f84476147",
@@ -1168,7 +1210,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1797770094&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T01:18:29.942717+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "71959e4265aeb452f3f5d8a1dd1fa9ecbd17ee1f1be5a53368ab0ce6083414e1",
@@ -1182,7 +1224,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108575804-1797890285749-gettyimages-2309979451-kdr_2307_knk4eblg.jpeg?v=1797899898&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T01:18:29.942390+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "568d4b7c9d55bd84c8f317074f0d19ecd17c2c9f34529b66067cda1051ff5811",
@@ -1196,7 +1238,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2023/10/GettyImages-2255584-e1796847889308.jpg",
     "collection_timestamp": "2026-12-22T01:18:30.077570+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Steven J. Horowitz",
     "tags": [
       "News",
@@ -1216,7 +1258,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/107109967-1661524568032-NUP_198430_00186r.jpg?v=1690933351&w=1920&h=1080",
     "collection_timestamp": "2026-12-22T01:18:29.944183+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e6bc55e0cb930ae018bfeb515017c5e8e5e6efeefedb75a04bdbb7fff54a9081",
@@ -1230,7 +1272,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:29.944825+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b62427d2aae3fccea078b1166a516cc372e3943cc6d2f7a3b2baa27dab01a8f9",
@@ -1244,7 +1286,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:29.943113+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "957b0143c0bf70eb8e796aa6407e65a8b5998691197588b36993477fa93b966e",
@@ -1258,7 +1300,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T07:54:54.232187+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2830f2c7ba16e246381173f72c92b4341df60a62e42ff4e514f1d283bb5dd2ef",
@@ -1272,7 +1314,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:29.943856+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f1a638bebc1e6b1f33cb4a4fcec42529eb699d725b7fd5a719a814415faf82d5",
@@ -1286,7 +1328,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:29.946052+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "11ba45e8dca902241c8108e2cb655df2090aff46cc5ced7a46f3dc6767198627",
@@ -1300,7 +1342,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108551965-1794838276373-gettyimages-2305307388-vcg111682496861.jpeg?v=1794838318&w=1920&h=1080",
     "collection_timestamp": "2026-12-21T18:50:49.761884+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c0c155ecd8c48a8baecbfddc970f10568e8af2d01bbe305fa9eef79eeee31906",
@@ -1314,7 +1356,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108420806-1792173008957-gettyimages-1681128753-dji_0668.jpeg?v=1793974436&w=1920&h=1080",
     "collection_timestamp": "2026-12-21T18:50:49.763204+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "bdcf8712a7ab84bc27561c64526075f97855db5c0ffaf53f5e22d42a21356a54",
@@ -1328,7 +1370,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-833852154-e1797877181194.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.940278+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Chris Willman",
     "tags": [
       "News",
@@ -1349,7 +1391,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.763526+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2caff60107b41fbed1759c0c7fbb526ec2916d8b03d71123fa2017439ab39ce2",
@@ -1363,7 +1405,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.762525+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2fe1a33e757fd4736007100c3a478e535e9acb37b1fc204058ab99e604f013de",
@@ -1377,7 +1419,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.765546+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b65fdfa6ce0846afa06e168a2ae86788fe6e41dd76e7f879f63309e30b9da971",
@@ -1391,7 +1433,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.764787+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "696440fdf8ab7d168e55f8a951d4d61ae90825fbf96d919dd3a77539e3aaa6b6",
@@ -1405,7 +1447,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.765858+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d171c3e439ec0cd19b5aa63549a3c80deb03afae2b7d37c12e498d647badd5cf",
@@ -1419,7 +1461,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.762209+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a20032e1c82c6df11d64e7fa3d0884072e6638f71a61dced398641fbaed2e6f3",
@@ -1433,7 +1475,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.766194+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a3435b0258d737b735288829c807f7f2b6cec23ce330e5e34744e0a1125f9db9",
@@ -1447,7 +1489,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.764176+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "de3e22806cada385488da883156e3b728072a7db4325da2140ba7d4a9675a8e4",
@@ -1461,7 +1503,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T01:18:29.945197+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d57bc131e0ed0b3896b1964c2b1b1df292f5ba22a4ef2e6e932d527095dd248a",
@@ -1475,7 +1517,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-21T18:50:49.933398+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Stevie Bonifield",
     "tags": [
       "Crypto",
@@ -1496,7 +1538,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.765225+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "087f1f2b69ba2430cf75525712d95c606dc062df8026c3db9bec04cf818ce462",
@@ -1510,7 +1552,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&w=1920&h=1080",
     "collection_timestamp": "2026-12-21T08:43:57.047070+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ce3ba2c578a2bc19c1e9f000febacba7de5b7d3667ef63c5e0403ab41ec0416f",
@@ -1524,7 +1566,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108569854-1797210219577-gettyimages-2305542874-wh_briefing_250_112026.jpeg?v=1797210358&w=1920&h=1080",
     "collection_timestamp": "2026-12-21T08:43:57.046691+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7dc6417a380cb8d8f32356e806327e06226fbccf7abb882e3d63618873445efc",
@@ -1538,7 +1580,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108369147-1790647542264-gettyimages-2157278032-dscf6129.jpeg?v=1790647584&w=1920&h=1080",
     "collection_timestamp": "2026-12-21T08:43:57.046886+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "dc6155725980a80d6dbf1778c85807fe20e1171b833406f5ba9835a41ab49438",
@@ -1552,7 +1594,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080",
     "collection_timestamp": "2026-12-21T08:43:57.047253+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5f3a1b394e382be0bd91f3a328c8517aa9652f332a7cd6eccf4d22d655511306",
@@ -1566,7 +1608,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108549236-1794422029821-CNBC_INVSTNG_CLB_BB_110626_0338.JPG?v=1794423061&w=1920&h=1080",
     "collection_timestamp": "2026-12-21T01:58:04.827074+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "fe66bb73fb9c2bda4b1356ab0b7f018430209b730a4331f9dbbad8162ad7a16f",
@@ -1580,7 +1622,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108551595-17946921552026-11-14t212643z_1486324575_rc2xnoaitehx_rtrmadp_0_space-spacex-starship.jpeg?v=1794692167&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T22:44:21.560160+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5a499a06af8dd7b726f07bf31eaa97f3217433792775c6f1695a7a85a1807668",
@@ -1594,7 +1636,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108076687-1734391488382-gettyimages-2189787781-AFP_36QG7W3.jpeg?v=1734391610&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T19:33:05.017684+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "57838557b35dfde86e009c74f42487b94af732003dd6a2dfdd6d4a32b924c7e0",
@@ -1608,7 +1650,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday-and-Dune-Part-Three.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.021372+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Anthony D'Alessandro",
     "tags": [
       "News",
@@ -1628,7 +1670,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108205662-1759237536365-gettyimages-2227934490-_90a3229_lypxmfc9.jpeg?v=1797547409&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T15:12:09.213399+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "be19f883018c457ee66bee3f7ae0718252dc8b2ee88a0f8f54014c84096f39aa",
@@ -1642,7 +1684,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108573791-1797539275219-gettyimages-2282610254-dsc03018.jpeg?v=1797539284&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T15:12:09.213911+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d80b818d6eca550b3e617e595d848690538915fb8e9dd8dd53fa951d613bc09c",
@@ -1656,7 +1698,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108565201-1796477991724-gettyimages-2307085204-AFP_D93J39G.jpeg?v=1797771234&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T15:12:09.212498+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ca868a3a46a111c6d96bda6820d0d60927d0178638ded6c0191fc0b6f78a2025",
@@ -1670,7 +1712,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108572495-1797450775968-gettyimages-2207125133-20250324nike3kl.jpeg?v=1797450972&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T15:12:09.212714+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8924eb538d236c322c7f4d9a758879ab63baa36304fd3e458b2094d30e680ded",
@@ -1684,7 +1726,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108212554-1760549145375-gettyimages-1330558514-cc_getty_commbank189.jpeg?v=1797640947&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T15:12:09.212944+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f777e5772d829fdf89c86ab201cc9ef2c1354c3ecb8941be2ae0eca7b0ba4f67",
@@ -1698,7 +1740,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108355293-1787851102175-gettyimages-1523426480-delta737_23_01.jpeg?v=1787851108&w=1920&h=1080",
     "collection_timestamp": "2026-12-20T15:12:09.213154+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "090817dad6603f1573ce327088fbe790c1275e32456a837a92ded87ecf511430",
@@ -1712,7 +1754,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108567410-17968362202026-12-09t170649z_1235528312_rc2d4pa4ecpt_rtrmadp_0_usa-stocks.jpeg?v=1796836295&w=1920&h=1080",
     "collection_timestamp": "2026-12-19T20:11:54.646707+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b7b5d6988ff1bb08dc69393ff58dc64531ddc66a30fa418cc04e30320f6edf12",
@@ -1726,7 +1768,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108574638-1797607308310-gettyimages-2203575344-rjtls033d.jpeg?v=1797607410&w=1920&h=1080",
     "collection_timestamp": "2026-12-19T20:11:54.646213+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d216aede7879e0ea918d98c8c7f8a6a6521f669419938df15d96011ca2e95549",
@@ -1740,7 +1782,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108572610-1797458246957-Gen_Z_30_v2.png?v=1797458392&w=1920&h=1080",
     "collection_timestamp": "2026-12-19T20:11:54.645937+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ba3d1dd0b057bf318733bb6413685c537b7703bc78d9d9f7868258de3325b874",
@@ -1754,7 +1796,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.644344+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "af936e259dbff3852ca4cb716c8c30b5ebd4bdf6ebd9043a6bdac83d1eac93ef",
@@ -1768,7 +1810,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.645047+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c6e82eb0ef30cb9aa636702a8795efb7d1f47db1d4f503a800663fbd514218bc",
@@ -1782,7 +1824,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.646934+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ad5e0fd8f7ff1ea2d69a4d1f769b74743109a2e3d7e6699b9a71ec32f0f4cad2",
@@ -1796,7 +1838,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.644579+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "88d4d7d2bd1b0d81fec7e214cacebb8cf12c2d5f887e3b30117313ec4bddd17d",
@@ -1810,7 +1852,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.648717+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "17ca0a4715b87be880ff33030473f86dbe5470320a2b2e0420c084d58e867a2b",
@@ -1824,7 +1866,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.648952+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ed6e35718a9f8ce9d1303f7a11ccaa57ac44daf53754d38021af5b9d90134155",
@@ -1838,7 +1880,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.648221+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3537378c78c1565c5074010a3e1c259d89387155accc66fa76ee58e7cb569693",
@@ -1852,7 +1894,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-19T20:11:54.804634+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jay Peters",
     "tags": [
       "AI",
@@ -1873,7 +1915,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.647650+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9ebd2c972534e63b31f61d5aad44d4da15eb17ac5038ecb44540434f31a2e873",
@@ -1887,7 +1929,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.649699+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2f5bc4e8734d2a19c333cb2ba3a9031c94fb683300ad79bb2589827bde7e26f5",
@@ -1901,7 +1943,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.645544+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "447aba82edfe8dceb45209bbe04741fed2a558b9d7f311f71c0f7c1d65de5f03",
@@ -1915,7 +1957,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.645703+00:00",
     "thin": true,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6f5bfcfaa9d8205ae5d761909127c872ed4a0aed930cb74132ee4cef1c27d2a3",
@@ -1929,7 +1971,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.649925+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e5406b5a83b1ff474d2536ecc14556f731eb55be96169d3f61bfdfb2827ff976",
@@ -1943,7 +1985,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
     "collection_timestamp": "2026-12-18T11:09:05.752347+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f8464224eac8385c442bde829b2779fe40480a887513e03b76630d477cd4d185",
@@ -1957,7 +1999,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108224441-1762889943625-108224441-1762889862786-gettyimages-1248465332-230317-b7067-pp.jpg?v=1762889953&w=1920&h=1080",
     "collection_timestamp": "2026-12-18T11:09:05.752575+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ecdb1bae06ddd036f2d6f8346eca2842fc41c261890fa6695ddbee8f4be43feb",
@@ -1971,7 +2013,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-18T11:09:05.753134+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "cf5605a4607112dd14e01928ca5467dedcc741d62d0244666539977b09d8a1db",
@@ -1985,7 +2027,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/107226486-1681757677012-gettyimages-1482879204-0j5a6393_hz7tjqkp.jpeg?v=1784920798&w=1920&h=1080",
     "collection_timestamp": "2026-12-18T05:02:17.066901+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8f79a06cd090bd422ecf987476cf929a428d7f68d618dd507e778af26cd8ba7f",
@@ -1999,7 +2041,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
     "collection_timestamp": "2026-12-18T05:02:17.065489+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3fee57a9f9c18315345509db680443bdc386bbaa4c1855e21ef004044efb78e4",
@@ -2013,7 +2055,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108573467-1797527051300-108573467-1797526914080-gettyimages-2305215361-TOMORROWX_SUMMIT.jpeg?v=1797527068&w=1920&h=1080",
     "collection_timestamp": "2026-12-18T05:02:17.065877+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "86ebc018f46e0ea0ee6e1f9e2175ceb891fb7a5d52230953fa95d138c4fb9aa9",
@@ -2027,7 +2069,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108555014-1795079642832-gettyimages-2215845730-AFP_47TW9CP.jpeg?v=1795079673&w=1920&h=1080",
     "collection_timestamp": "2026-12-17T23:48:52.520518+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f4c39b90488705334d862909578290f1789c217c7f9ba508062a927f90a880bc",
@@ -2041,7 +2083,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080",
     "collection_timestamp": "2026-12-17T23:48:52.521482+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6080ad0f794f7a4d47c9287bbb51c87cc0589059c67d9358f4ccd0c37bc574f8",
@@ -2055,7 +2097,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080",
     "collection_timestamp": "2026-12-17T23:48:52.520171+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "474095e8a6fc68eaeff9e537aa7c2f3d713ae12e1a9afa5bc6700dcee97dc1bf",
@@ -2069,7 +2111,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/107109966-NUP_198430_00164r.jpg?v=1695081285&w=1920&h=1080",
     "collection_timestamp": "2026-12-17T23:48:52.523529+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "95699370d59e8984bee29a729a89d1354d42dc903c92c70c6cfff1ade30ec18f",
@@ -2083,7 +2125,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108573912-1797547292121-Glemway.jpg?v=1797548907&w=1920&h=1080",
     "collection_timestamp": "2026-12-17T23:48:52.520840+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6bf39f97da7bc3d53aa503fca2ed988fb432fe637c3cdfc7464ce69cbc2276fc",
@@ -2097,7 +2139,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108240031-1765391623150-gettyimages-2244450286-NIKE.jpeg?v=1776268376&w=1920&h=1080",
     "collection_timestamp": "2026-12-17T23:48:52.522774+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f7a8862a5354135477a3624742ca2100d521deaa67e74e7f747cc4082e233287",
@@ -2111,7 +2153,7 @@
     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
     "collection_timestamp": "2026-12-17T23:48:52.650290+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Scharon Harding",
     "tags": [
       "AI",
@@ -2136,7 +2178,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T23:48:52.521157+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ad1258518cb7a85bb54ba346ac70f2aa02d80f0f93d691de6406c618d8484705",
@@ -2150,7 +2192,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T23:48:52.522461+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "567b0ad4edecb6d9b84dfea34f1bd8a8ff64233f01e2c5378d196d66056cd62e",
@@ -2164,7 +2206,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108571195-1797362571202-gettyimages-2310049516-kbd10411_ycuc7oss.jpeg?v=1797362628&w=1920&h=1080",
     "collection_timestamp": "2026-12-17T20:28:37.722288+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "80eb801c30177207905176c8c343adf576ca37b0917dbeb934f2ab6ec31cfbbd",
@@ -2178,7 +2220,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080",
     "collection_timestamp": "2026-12-17T20:28:37.722531+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9b07fc6b749c0efb064ee35bd3beeb80c7ad6a4c01e39e42d4d5a7c44c596c06",
@@ -2192,7 +2234,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/Optimum.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.727276+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Dade Hayes",
     "tags": [
       "News",
@@ -2215,7 +2257,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2026/12/TCA_05370_RC.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.728059+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Anthony D'Alessandro",
     "tags": [
       "News",
@@ -2235,7 +2277,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T20:28:37.721766+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c92ec3dde8cd461f32bfcb0642478f80164e6460589b6a8a331784af626812dd",
@@ -2249,7 +2291,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-17T23:48:52.637315+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jennifer Pattison Tuohy",
     "tags": [
       "CES",
@@ -2270,7 +2312,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T20:28:37.721600+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c5c1230a02d8b847c0b7b6a0db86bad7e22a6e86cb0495e61c4eb408e6c2ad03",
@@ -2284,7 +2326,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T20:28:37.722888+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a40f3f7f0d2b4db1ab7fe1323cbf722c3f1d6684f054267ebf623fe1e3c49a55",
@@ -2298,7 +2340,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T20:28:37.722700+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "295d5304ff7167fca8ff727e8d51bb491ebfbde4f436d2a50a3ae88855791f1c",
@@ -2312,7 +2354,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T20:28:37.722124+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "80c47619aae89afea9e54e3f485401402af356a6e49868243e9ac3a946bf7dfa",
@@ -2326,7 +2368,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T14:10:33.351213+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "europe",
     "image_policy": "none",
     "author": "Eurostat http://ec.europa.eu/eurostat"

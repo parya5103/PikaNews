@@ -1,5 +1,75 @@
 [
   {
+    "id": "9221e90f6e991cfe3d5824f1eb5aaea9e57f482534f2d19709e1180950402f0c",
+    "title": "Garnacho wants to leave Villa in January - Emery",
+    "summary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo",
+    "published_at": "2026-12-26T16:51:39+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg",
+    "collection_timestamp": "2026-12-26T16:58:14.123370+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "aa0a5b516291258c870d69ef94aac67e8602ab7e4a0ccf17b1e8e20bc7bb9577",
+    "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+    "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
+    "published_at": "2026-12-26T16:28:27+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
+    "collection_timestamp": "2026-12-26T16:58:14.122332+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "e1e1dd2afccff9e59f9025a7879dc7079385c7fc2948aded4b09b16cb54b1ff8",
+    "title": "Bavuma battles before England dismiss South Africa for 247",
+    "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o",
+    "published_at": "2026-12-26T16:04:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce11/live/b94b7dd0-013a-11f2-a84a-8b8cbb0ee789.jpg",
+    "collection_timestamp": "2026-12-26T16:58:14.121949+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "2020937963bfccf97e1b1da456f6940c6034d0037e220828a058d2c6c672e378",
+    "title": "Lulamba becomes joint-youngest King George winner",
+    "summary": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo",
+    "published_at": "2026-12-26T15:59:30+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b3/live/d87ee1d0-0142-11f2-a84a-8b8cbb0ee789.jpg",
+    "collection_timestamp": "2026-12-26T16:58:14.122660+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "47c997dcac7eb94a6b5a568ae2e765002cfabf69d56226c67efb61ab0c6d309c",
+    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+    "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
+    "published_at": "2026-12-26T15:56:53+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
+    "collection_timestamp": "2026-12-26T16:58:14.123028+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "77daf12cd16fea549f9988687ffa12668e47de9a4959759a2c4ea25079fbbff0",
     "title": "England captain Root returns after injury scare",
     "summary": "England captain Joe Root is able to return after a huge injury scare on the first day of the second Test against South Africa.",
@@ -11,7 +81,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/52e1/live/76a433b0-012f-11f2-b23c-992667df8a33.jpg",
     "collection_timestamp": "2026-12-26T14:51:10.350831+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f127e0d2edbdbb619d1a51dcca27ca3e27414b7bab289ea24562fb9227b70945",
@@ -25,7 +95,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec28/live/d5f69a00-0126-11f2-83aa-1be806eb3ef7.png",
     "collection_timestamp": "2026-12-26T14:51:10.351582+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "78a8ec12f60aac2ddec9e5de4ac79c844ffc58b1accf88a9d7f5f5116a8fe646",
@@ -39,7 +109,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/616c/live/15f34a70-011a-11f2-a460-354617f065bd.jpg",
     "collection_timestamp": "2026-12-26T14:51:10.353122+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "935836bd3fde64d4f324c79e8d0abbdf1df6538975b8778c5b67145d7272333a",
@@ -53,7 +123,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
     "collection_timestamp": "2026-12-26T14:51:10.351343+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8c3dc7b738f03480a9cc07582dda36f0833827bdf7ad3faf2cd7461c429cca62",
@@ -67,7 +137,7 @@
     "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1223%2Fr1763685_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-26T14:51:10.447443+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Matt Bowen, Pamela Maldonado, Ben Solak and Seth Walder"
   },
   {
@@ -82,7 +152,7 @@
     "image_url": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764200_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-26T14:51:10.441764+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Nick Suss and Jeff Legwold"
   },
   {
@@ -97,7 +167,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.447039+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder"
   },
   {
@@ -112,7 +182,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.452193+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN staff"
   },
   {
@@ -127,7 +197,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.455873+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Andre Snellings"
   },
   {
@@ -142,7 +212,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.448657+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Brady Henderson and Sarah Barshop"
   },
   {
@@ -157,7 +227,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-26T14:51:10.350564+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "89be276dbf383a123b9c4ebb32ee116add109b723771f14f6397cad463b92638",
@@ -171,7 +241,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.447838+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Michael F. Florio"
   },
   {
@@ -186,7 +256,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.448229+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Mike Clay"
   },
   {
@@ -201,7 +271,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.450217+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Tom Rostance"
   },
   {
@@ -216,7 +286,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.450627+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Ryan O'Hanlon"
   },
   {
@@ -231,7 +301,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.449813+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN staff"
   },
   {
@@ -246,7 +316,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.451421+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Anthony Gharib"
   },
   {
@@ -261,7 +331,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b46d/live/98565230-fde8-11f1-aeca-836e7cd560a6.jpg",
     "collection_timestamp": "2026-12-26T14:51:10.352046+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "edd788398b4eee16360e539008521a2438d890c9e6d8c13eac16e69cba733d26",
@@ -275,7 +345,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.449044+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Adam Rittenberg"
   },
   {
@@ -290,7 +360,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.449434+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -305,7 +375,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
     "collection_timestamp": "2026-12-26T07:48:01.377270+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f8c959dbf0b0761c9e643cef01da8f5a2394c9cdb8208f8b2af85800267639b1",
@@ -319,7 +389,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
     "collection_timestamp": "2026-12-26T07:48:01.377694+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "78b61dcd22225eab3cfe8ba4205fecb9ee670c3ccc1f49d54782ceae69b8980d",
@@ -333,7 +403,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.457094+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -348,7 +418,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.442272+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Dave McMenamin"
   },
   {
@@ -363,7 +433,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.442727+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Rob Demovsky and Courtney Cronin"
   },
   {
@@ -378,7 +448,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.443140+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Sarah Barshop"
   },
   {
@@ -393,7 +463,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.443998+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Todd Archer and Michael Dirocco"
   },
   {
@@ -408,7 +478,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.444443+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Nick Suss"
   },
   {
@@ -423,7 +493,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.444889+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jeff Legwold"
   },
   {
@@ -438,7 +508,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.445321+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Kris Rhim"
   },
   {
@@ -453,7 +523,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.445725+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "John Keim"
   },
   {
@@ -468,7 +538,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.446209+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Courtney Cronin and Rob Demovsky"
   },
   {
@@ -483,7 +553,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.451021+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Brett Okamoto"
   },
   {
@@ -498,7 +568,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
     "collection_timestamp": "2026-12-09T22:19:23.671230+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "563b342a3e5850dddc16b1eb0e0f0bf2d3ed799745f9a5a32bc85feeaeb488c4",
@@ -512,7 +582,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
     "collection_timestamp": "2026-12-25T16:27:34.480997+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Rudie Obias",
     "tags": [
       "Culture",
@@ -537,7 +607,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg",
     "collection_timestamp": "2026-12-25T16:27:34.470556+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6a0735a20f946409156e27ec04d3d41320fa8b8efa94799bd02cf2de67446b05",
@@ -551,7 +621,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
     "collection_timestamp": "2026-12-25T16:27:34.469967+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7ca975d62c09a2abab5d48e95c8c3450b47317ac4b52071cc1b02b4ae1ddd9ee",
@@ -565,7 +635,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
     "collection_timestamp": "2026-12-25T16:27:34.470290+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e08974f05b2a6b0bbdd9c59a4a2942415740c27e9ea910ea2dc260667a5d2bdf",
@@ -579,7 +649,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bc8/live/1d165370-fa0c-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-25T08:53:31.049665+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "83cfeaa3060c6623919cb5ccf57b893a431b173facddd58066e8c7ccbbc7232f",
@@ -593,7 +663,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4d4/live/dffea820-fe16-11f1-946f-6352b676968a.jpg",
     "collection_timestamp": "2026-12-25T08:53:31.049886+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "094f5bc84db9076e49a590c5ab048f6c07e2857dcb8b08c278683fe5ba5b917d",
@@ -607,7 +677,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28a6/live/d7a8a740-feeb-11f1-9d10-b1d652b84ce0.jpg",
     "collection_timestamp": "2026-12-25T08:53:31.050118+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9267073157184cb43991850d4ac6b45c0c8793e90c42bb22932a1bcfa7b40ba3",
@@ -621,7 +691,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4833/live/bde21e70-fff1-11f1-aa45-d19e6619669c.jpg",
     "collection_timestamp": "2026-12-25T01:42:20.030508+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b774ffb22c00d2c556dd3b49856935a9b7180e12f642bd887701e33335e5e454",
@@ -635,7 +705,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
     "collection_timestamp": "2026-12-25T01:42:20.029832+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f806d63e3a0a790742c206add6cee39955a6bf5c486f6d005c33b7b2b38429f8",
@@ -649,7 +719,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/bc297d80-ffe7-11f1-bbfa-9bd082d2a0da.jpg",
     "collection_timestamp": "2026-12-25T01:42:20.030197+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6001cd9923bbc25ee666eeabefcc354ac1f48aebd33e00d85d6d5a8c6ad074d3",
@@ -663,7 +733,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png",
     "collection_timestamp": "2026-12-24T21:26:28.206394+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "377ed0c273d227508e1333eba85c53c5acccbc610c5eaf043a93503e2066720b",
@@ -677,7 +747,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg",
     "collection_timestamp": "2026-12-25T08:53:31.052248+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7702aee98d37aa7d05a1a48bf44e595d3323c2cce9cfb011579e3172c3f8151a",
@@ -691,7 +761,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg",
     "collection_timestamp": "2026-12-24T21:26:28.206573+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7e163f8da26aeae419aca723cbbedbee0184eb5a53e8196e6e2c065e8999cb8c",
@@ -705,7 +775,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4744/live/571af340-fed1-11f1-839e-310ed0f73c2d.jpg",
     "collection_timestamp": "2026-12-24T21:26:28.207845+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "cb23307b15c97cb1bf8ed2065e1ad39fd0c4487cbab289a7e8404b1889334e25",
@@ -719,7 +789,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
     "collection_timestamp": "2026-12-24T21:26:28.206140+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7ae07783270b59ed9eae7fb6f1c7bd7c0e0790d0695f628deff2c87b3dce5983",
@@ -733,7 +803,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/Boxing-Jake-Paul-vs.-Cedric-Doumbe-Getty-VR-Featured.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.523164+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Rudie Obias",
     "tags": [
       "News",
@@ -757,7 +827,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/207f/live/4aee2110-fa25-11f1-91c1-c7d81c9d339a.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.422124+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "58e3397b7357f440ee3653f5ed7c78650497c0410fc73deb077a0725d4aebbc9",
@@ -771,7 +841,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1989/live/5f2a3920-ffa7-11f1-ac92-95e673322aa2.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.428958+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "758becdffa26955f9fb3023878c5254036f038146e4825c703ffa158efccdc71",
@@ -785,7 +855,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2025/08/justin-timberlake-iheartradio-2024-billboard-1800.jpg?w=1024",
     "collection_timestamp": "2026-12-24T16:21:12.432587+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Andrew Unterberger",
     "tags": [
       "Music",
@@ -807,7 +877,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108576894-1798045766284-gettyimages-2284010441-AFP_B99C8FE.jpeg?v=1798045787&w=1920&h=1080",
     "collection_timestamp": "2026-12-24T16:21:12.434685+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7365b13d6d307bb9e1fb85d5948d69319203306df139db4f76f363785a76e554",
@@ -821,7 +891,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png",
     "collection_timestamp": "2026-12-24T16:21:12.422644+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e9c901bfd7aaeb7f38acd2d724a95227d2577502ba01864b46435aea2b9749e8",
@@ -835,7 +905,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f4f/live/56d68fd0-ff98-11f1-9dfe-497ae87e6995.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.421883+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "87e51c0b0e3e4c5ae9a6d9ddb09e76d89559270a5685b939c6271da6fa0a0557",
@@ -849,7 +919,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e62/live/fe36af50-ff96-11f1-9dfe-497ae87e6995.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.423970+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d9608521a93f58114c530d13ee9777971200b4583ee046387b87a6a90824704a",
@@ -863,7 +933,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.424198+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a5ff5ceea44d4be7a318377c4f0eabc8e7d01e8c3c8424da867f6a391037ec82",
@@ -877,7 +947,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.421605+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9a519ea156d5270fae37524c53e325db01edbdab108dec3a86a29bf6d269657a",
@@ -891,7 +961,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.426043+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "38e9a69f502dfbfcbe9e091da87a5a3554619e2db5b19622d906d602729dec39",
@@ -905,7 +975,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.422370+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c225b5aff53fa96117c3f81fe1dd4c117395294690f5e10628c12d1cc2383592",
@@ -919,7 +989,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.454702+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Michael Voepel"
   },
   {
@@ -934,7 +1004,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.455085+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Charlie Creme"
   },
   {
@@ -949,7 +1019,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f52/live/a7f8c7e0-fe1a-11f1-8a12-ff4890b186c7.png",
     "collection_timestamp": "2026-12-24T16:21:12.429279+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b7b6481a92978602c5445b6d414ccf51461cb522b50d5420d821427a802fb7c0",
@@ -963,7 +1033,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ce3/live/e0c5f990-f8a1-11f1-bf9a-b5a2f62eb40e.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.423494+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9b33a11a2996a08b223e3a6cb6db9d709281508e0511adc4be4cc4bd3648f0e0",
@@ -977,7 +1047,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.428729+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "4539b4fe7aa3b7fe64e7a7e9f748fcef0f4d7570adfb4f93ac077e07ae7ed155",
@@ -991,7 +1061,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b2/live/5d986ad0-e988-11f1-9d1c-4dcc8fcde666.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.422976+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "0cdcdab9b63bcb61974dba77d6d187ff7e3e5df39bdfa3467f39c34d4b905b6f",
@@ -1005,7 +1075,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ca7/live/30d05540-fe04-11f1-8035-77e944f4cbcf.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.427605+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c48d416751f2525288908eaf7879e31f732b9aec25f34571eef9cd4506c36ee3",
@@ -1019,7 +1089,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10df/live/a8b50b60-febc-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.424689+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3dfc10b81036eb74e7ca83522bcfd5a214f155017804a02112f05b0a2a6f68b1",
@@ -1033,7 +1103,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png",
     "collection_timestamp": "2026-12-24T16:21:12.427207+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "17c540ed53980ff080ae64f95b100d5ffda1aff8d44e0fdd0eb326cd5b8d7f99",
@@ -1047,7 +1117,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.453924+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jeff Borzello"
   },
   {
@@ -1062,7 +1132,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-26T14:51:10.454323+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Joe Lunardi"
   },
   {
@@ -1077,7 +1147,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ef1/live/cf1998d0-ff6f-11f1-a488-855f30e7abab.jpg",
     "collection_timestamp": "2026-12-24T08:41:06.999929+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8a8b0efe64d5ff8281f83f9a91c8495b5bac20d943e99c5120b793a3658f5d40",
@@ -1091,7 +1161,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0333/live/4b92a6f0-f88f-11f1-8195-9b194497d3ab.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.426937+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "4bf6cb8df73511e615de5c3079c6fe9886461459eed784c26c818e2f0caad7d9",
@@ -1105,7 +1175,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a5/live/379d55f0-fec0-11f1-b629-6b90790b66f4.jpg",
     "collection_timestamp": "2026-12-24T08:41:07.003295+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "0a18463f5c614b2bcb41454833a5d3e4a0e1e7b9cc787e655dad68aa6e7e4728",
@@ -1119,7 +1189,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e799/live/ee663b20-febc-11f1-857b-116d6e26972c.png",
     "collection_timestamp": "2026-12-24T08:41:06.996890+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "69c8fed7e74e229ad45a22ecf4ed0460d92a1d803f0b89394ed51e17482d0cbf",
@@ -1133,7 +1203,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-24T08:41:06.999566+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3d0812d68e961cfb03017ae94dbb56a1265d63eccb62e36296d721f239ae283d",
@@ -1147,7 +1217,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png",
     "collection_timestamp": "2026-12-24T08:41:06.996065+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f3298fe97acdbf0a56bb36ebbf90466090e27ee1057d9544b9e6f854e6e58414",
@@ -1161,7 +1231,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed1a/live/df39b260-f24d-11f1-ab47-41c52e61b6df.jpg",
     "collection_timestamp": "2026-12-24T08:41:06.996499+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "47d9f76714708c8ba7e8d60098d5dbe194fd77a32f0720c145dd127becc71407",
@@ -1175,7 +1245,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Jake-Paul-vs.-Cedric-Doumbe-Livestream-Where-to-Watch-the-Christmas-Eve-Boxing-Match-Online-MAIN.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-24T01:47:32.030474+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Erin Lassner",
     "tags": [
       "TV",
@@ -1198,7 +1268,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94da/live/99bd6650-ff27-11f1-bc76-03f2d107c95c.jpg",
     "collection_timestamp": "2026-12-24T01:47:31.974261+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "0b1eae941ce743d4cabfaf4b03c5e1aac62c26e87e1db4dcbb8f1f5ccc380871",
@@ -1212,7 +1282,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/529f/live/1fc9cc20-ff19-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-24T01:47:31.972413+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ffaff1cfed32a6acaaae4a80a33d5e5fde86e4e8f3f908f85645166f0c75fde9",
@@ -1226,7 +1296,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg",
     "collection_timestamp": "2026-12-24T01:47:31.974466+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d8c1a54f08ee4e2ab844efc02a47b3a851821028877b0a02cfb5d742719f2758",
@@ -1240,7 +1310,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png",
     "collection_timestamp": "2026-12-24T01:47:31.974075+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "58158171ff67d71d397b61320a3d99a6a648047506b6b3d9fbd2bd7f98f41aaa",
@@ -1254,7 +1324,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a6/live/a782a540-ff11-11f1-bf10-d565debcc287.jpg",
     "collection_timestamp": "2026-12-24T01:47:31.972671+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "039ce49e850e0bc4d67f05414f901ceaa096fdd931219617e3655545f215156a",
@@ -1268,7 +1338,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/Get-Fubo-free-trial.jpg?w=447&h=447&crop=1",
     "collection_timestamp": "2026-12-23T21:29:53.199847+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Tim Chan",
     "tags": [
       "Culture",
@@ -1290,7 +1360,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
     "collection_timestamp": "2026-12-23T21:29:53.190667+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7ce2d3f4357401d9a2f08c9779b07400beebe0295d6a0aca1778038c4c084c1d",
@@ -1304,7 +1374,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed03/live/6992b160-fef5-11f1-b2da-2b3f653cd9b4.jpg",
     "collection_timestamp": "2026-12-23T21:29:53.189793+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8643f9da4367cb2a82c73bb572b3859605a1ada634010378e38546219d38b2fe",
@@ -1318,7 +1388,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b11/live/aa650050-fef3-11f1-b2da-2b3f653cd9b4.jpg",
     "collection_timestamp": "2026-12-23T21:29:53.190221+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e378b6897ab910ece66c530cae54df9579e99813f12227f69b6fbc140f9933d8",
@@ -1332,7 +1402,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.874763+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8963bff047fab59367f9efcc87ef49314790e14cbb142f1404df5f05a4328205",
@@ -1346,7 +1416,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a11d/live/d62229c0-fea8-11f1-9254-ef00a0bb8b1e.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.877232+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c56f9f10608556cf8ab5cade6cf942a77267fc4ada853a11d2807768231d3194",
@@ -1360,7 +1430,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04a7/live/e2ffbca0-fee6-11f1-9f6b-0f12987c0a22.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.878610+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c27844bc363e9c85c26ea79bbd4c1f55171ed2a552ffd32a89c758d787258155",
@@ -1374,7 +1444,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe03/live/89983240-fed8-11f1-839e-310ed0f73c2d.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.880545+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f23037bf9f95581664eed7e4050aea8ba93558fbdb79e6e17df25aabf078eed1",
@@ -1388,7 +1458,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d0a/live/191aa7b0-fee1-11f1-9964-5fae67907ab3.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.876992+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "215c2e029d5df4bbb71a1cea826c21ef2d0b902fc4b7ea6cc6457c7892d66fec",
@@ -1402,7 +1472,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c234/live/3971e8b0-fedd-11f1-9964-5fae67907ab3.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.877459+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b9e83ffed34f0ffcd3255a91fb1a5987f517ac093cb101445899468b99174b11",
@@ -1416,7 +1486,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png",
     "collection_timestamp": "2026-12-23T16:29:11.878389+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "26b201fc0e5410b1c8152f7c39d88de0d4f5d492c5ec6981ec024652bbbd7f1d",
@@ -1430,7 +1500,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png",
     "collection_timestamp": "2026-12-23T16:29:11.880327+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9f2ca2109db3efc69d4999e85f520d7c3f5f6e2dc5c6505190521c3b0f1bd588",
@@ -1444,7 +1514,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71f0/live/4c452990-fedb-11f1-b22e-29d81ddef0d3.png",
     "collection_timestamp": "2026-12-23T16:29:11.880769+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "255566127983d81554cb2cb37697bbf3f9cb802111e8e4f3a48ea9ac003d0d56",
@@ -1458,7 +1528,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1c0/live/f451a4c0-fed0-11f1-839e-310ed0f73c2d.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.874513+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f5c9507745443e970dc4de58fc94d9c16a56ba22255a604e0927ddb5dcf95b13",
@@ -1472,7 +1542,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.875320+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f78e96e837ba9dae690a864b1b0c862436c124ead845a4d93862a6b5af38bca9",
@@ -1486,7 +1556,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4838/live/0f736400-fecc-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.879128+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b408760e1c4f5d4ff12959886abc3cdc935063dcfa4c80c8bf9ab8eced76a295",
@@ -1500,7 +1570,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f365/live/60e1f410-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.875069+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "02fc1f546c4b7d1e0a2c319fa3d7c94ebdeab9ff6934ce27cf5301cf23200cc0",
@@ -1514,7 +1584,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a66e/live/bb46e000-fec6-11f1-9636-1b6afc693e7b.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.876748+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3c85252e286cca799e1ab879689787ca2342d6065250a36a279185976ec34007",
@@ -1528,7 +1598,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60be/live/47716b30-fdfb-11f1-9c21-952c94c219bc.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.878159+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "62ba358fb2ea524c8987ff2148959cb6391c859526baafea47f1d5d657a335ae",
@@ -1542,7 +1612,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png",
     "collection_timestamp": "2026-12-23T16:29:11.874258+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e9cd248549220645ee26e2584bf779244d03bb447db8ca09ffc5d7f5ef7eae49",
@@ -1556,7 +1626,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e3b/live/2dd72ee0-fec7-11f1-857b-116d6e26972c.png",
     "collection_timestamp": "2026-12-23T16:29:11.878918+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2f1248bc24aca6f9bc2d65f1c711b405badbeabec8ef5f97293e11b1bda16064",
@@ -1570,7 +1640,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b211/live/2ffe9730-fed1-11f1-839e-310ed0f73c2d.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.873989+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9356c0a55ed76267f4bd9fef3b63e48b35b61d437822ef40b55041d90cc0f9e5",
@@ -1584,7 +1654,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b211/live/2ffe9730-fed1-11f1-839e-310ed0f73c2d.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.880122+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "155695df891b08226849cd9e78032f62135de22d688afbade050926d960cb826",
@@ -1598,7 +1668,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30a/live/908554d0-fcc5-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-23T08:40:22.547129+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "fc584c62d8542771f371f2ecba17e10c45fa241c0d82e5ef1c0a2ba4c324b45f",
@@ -1612,7 +1682,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1293/live/16684270-fea0-11f1-a986-a1980be45793.jpg",
     "collection_timestamp": "2026-12-23T08:40:22.542621+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8ab9738d70e845eec57286a00756c23620e878e07848d98897b9b215dc17b548",
@@ -1626,7 +1696,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.876501+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c8c3d943d558bb40ed8949b4c1ad926dd0798687897aa3b79156d9ebb9ca5eab",
@@ -1640,7 +1710,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b1a/live/8a48b280-f3e0-11f1-94b2-059a0e9e9603.png",
     "collection_timestamp": "2026-12-23T08:40:22.546794+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "07433bb6b2c2fcf7618fda45d891887b09b2a61ed123095b97a0f9feb4b56f1b",
@@ -1654,7 +1724,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/GettyImages-2249106548-e1797904934683.jpg?w=237&h=147&crop=1",
     "collection_timestamp": "2026-12-23T01:40:58.824010+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Frank Rojas",
     "tags": [
       "Latin",
@@ -1675,7 +1745,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c96a/live/6437cc90-fe60-11f1-8b9c-51a845b9d6e0.jpg",
     "collection_timestamp": "2026-12-23T08:40:22.544909+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "087b19b0ad77b33af9e1c00d538e266b8cdcb44c1c8164c6c48ce2d00f5b93e4",
@@ -1689,7 +1759,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c96a/live/6437cc90-fe60-11f1-8b9c-51a845b9d6e0.jpg",
     "collection_timestamp": "2026-12-23T01:40:58.820030+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "dfbd2a9acc712ba25f79aebb57c8e9a50595078cf48636e4782497cc1f26b78a",
@@ -1703,7 +1773,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6109/live/73aca990-fe45-11f1-a1c3-f32b9e31c188.jpg",
     "collection_timestamp": "2026-12-23T01:40:58.820653+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f216c24db91ad415c916d3daf9cfa50a5ef244f417a269f93e8320363ff3e1bb",
@@ -1717,7 +1787,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ff/live/6893cb20-fe49-11f1-b462-6bbda1ac84cb.png",
     "collection_timestamp": "2026-12-23T01:40:58.820417+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "fcd839a83c6b03117d07d483eed264d471254454013ffcc4dd1874f162f1305a",
@@ -1731,7 +1801,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4cb/live/de0635e0-fe4a-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.197048+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "10faca0bcd34d924e34d5436cca2acb8da1878aede498933d56c42ad3234809d",
@@ -1745,7 +1815,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/960e/live/c21b5e70-fe48-11f1-a920-f130f17cd0c3.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.200531+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8d0edf1d7f70d76fc2c359b425de952f1cae27c8218c94df7596fa9064645b42",
@@ -1759,7 +1829,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.198127+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "08336904badea15aae7019062c3fad5cee67c7eae03da65b19ea6e3962ea441b",
@@ -1773,7 +1843,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.197794+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a1d48173b9166dcc3f3316edfa7637daeae005dfbd8aa8e958d8fc71893e6010",
@@ -1787,7 +1857,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/Get-Fubo-free-trial.jpg?w=447&h=447&crop=1",
     "collection_timestamp": "2026-12-22T21:24:07.210440+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Tim Chan",
     "tags": [
       "Culture",
@@ -1810,7 +1880,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.198524+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b32ced3feaa39be674bb4536bf6007d4a22a5a2577bbe7b6263df47a8cb416a4",
@@ -1824,7 +1894,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
     "collection_timestamp": "2026-12-22T21:24:07.197427+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e725b2be0c7f8795c2d7e02fa5e3e469623772c42a397732d0f920c879ed63dd",
@@ -1838,7 +1908,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/646d/live/b4043e80-fe28-11f1-8a12-ff4890b186c7.jpg",
     "collection_timestamp": "2026-12-23T01:40:58.818463+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "1328a5d99790dd602641f99c904412c7fd4ac4c80c817c6e4efcb695309817c5",
@@ -1852,7 +1922,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.323452+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Fred Lief",
     "tags": [
       "General News",
@@ -1893,7 +1963,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.201572+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "30e12fe8c8fe52395b8bd3cd2dbcd5bbffa3d3e0b09f8f6ea93236864dfb7ec1",
@@ -1907,7 +1977,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c61/live/28ac7840-fe26-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.201947+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ec5c01c55bfbc0e112aa53584d210a8f67a78e43d5efbb200a03115f0588df36",
@@ -1921,7 +1991,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
     "collection_timestamp": "2026-12-22T15:46:39.031533+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "076d25f8a7dd935109a12dbbab46cbb0ff28875b8ed2b42fe08c9e9dcffb727c",
@@ -1935,7 +2005,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.196672+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "12f6c75331a00a3635fc9e0aa09f0d3aec63530c6ef95ffea5885585ea62cdbc",
@@ -1949,7 +2019,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d1e/live/8de36600-fe13-11f1-946f-6352b676968a.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.032901+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "04cb851dbed8b78cc7e9586d07b998fd0b2346af583335b19f3ad2fd58946281",
@@ -1963,7 +2033,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5047/live/a6034c60-fe0d-11f1-946f-6352b676968a.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.031341+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "50c3dc523a7dfa2955fcf6e89f0c92271015b95c4342788858950ed11f6a1abb",
@@ -1977,7 +2047,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fb7/live/79b55ba0-fe0b-11f1-946f-6352b676968a.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.030950+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5da7974bd0901bebd567805e4605acb0e5c2b273cb572492f3d8f07a4f26611a",
@@ -1991,7 +2061,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.032082+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f1955413b7a75c136fdae508a30468504109d7541d99521968e4d31c84cdbe24",
@@ -2005,7 +2075,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e09/live/74e06e40-fdfb-11f1-9c21-952c94c219bc.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.033069+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b28c95f806b75317c5d04238de45a5c139bee09a80779d9174f0334d64d8efc4",
@@ -2019,7 +2089,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5620/live/82f2a710-fd69-11f1-9a65-0bf1ce1069b4.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.032699+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "0514d87ac69a078c136ad0b3702d852ce0d40ba325f5d023f323293bef305390",
@@ -2033,7 +2103,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d06c/live/9cacadd0-fe05-11f1-8035-77e944f4cbcf.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.204137+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "202b1e10ce51eaf1acceee628421a82d62ce51a61ec00d314484da9a34e8d097",
@@ -2047,7 +2117,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d06c/live/9cacadd0-fe05-11f1-8035-77e944f4cbcf.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.035500+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "89ab5ba6b1e803145d43329403579fa7b480bfec2cde5761a9d40f518cee170c",
@@ -2061,7 +2131,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0865/live/b1595be0-fdfe-11f1-b16b-6d56b4275ee4.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.030134+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "52ba5c5061afd75daa2710642d44bd3afb503216fdaf3cf328c756b1c610bdbf",
@@ -2075,7 +2145,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6c8/live/d2e31450-fdf8-11f1-9c21-952c94c219bc.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.035322+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d5103841efbc94bef6a3c3a93da10491cb9787c91cbfe449d0fb87066ede20be",
@@ -2089,7 +2159,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d389/live/8dd69160-fdea-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.032466+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "60fa97c51976e6aa1d9f3c86bfeaf4342f3e4efb36b6561f777b711845a0c330",
@@ -2103,7 +2173,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.030350+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7d887515bde487f68907af0e55d045b00d290b16f5f14c0ae29bc62010df3d21",
@@ -2117,7 +2187,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.029900+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f8ad1d27bc5727f3100838e014200c42d87893f14770a5583a0d41d72ce50c0f",
@@ -2131,7 +2201,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.034919+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2d5ca159bf4f10c32edccccd799422efac6c890d7e040c1ad7e568f6742b6eab",
@@ -2145,7 +2215,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4246/live/7ba90dc0-fde9-11f1-aeca-836e7cd560a6.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.031136+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "04d4869bd68fdfa568771ff9e4f99c5f11949cf4fa9a420482f1aab392df6f94",
@@ -2159,7 +2229,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.033301+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "4e284ee22ff253e0456a1853893dea89416f554740466e91783c3c150770a612",
@@ -2173,7 +2243,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645e/live/19a0d740-fde7-11f1-aeca-836e7cd560a6.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.031711+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "186b4b48b23558e659995295b29d7de09140514be1386f3cd7afd1510c736658",
@@ -2187,7 +2257,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21a9/live/93941ac0-fdde-11f1-b2ba-512104b4ad08.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.033734+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a246f07b128f3ebe4e20d6a1236b5ef912b3391787501a836aa4bd08a5f93d41",
@@ -2201,7 +2271,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72b/live/895b7c70-fddd-11f1-b2ba-512104b4ad08.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.033921+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3f2d2dffa58e359c07b59bffdad17da6b9e402312f8fa81a83d32b5349745e78",
@@ -2215,7 +2285,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21e0/live/27f6a460-fd37-11f1-bbf3-2f61110603a9.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.033488+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "35aa222ecbfc13c79a62bea0eeac6150356e4074ad1171af098c58fa1b2150be",
@@ -2229,7 +2299,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0319/live/7c7d2810-fd64-11f1-9a65-0bf1ce1069b4.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.031907+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8788aa6ea94587dadbc1d34a073e1224149648a8b435a47f442d66087c23a510",
@@ -2243,7 +2313,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b152/live/bbb81120-fd41-11f1-857b-116d6e26972c.png",
     "collection_timestamp": "2026-12-22T07:54:54.225463+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "da11c03363118b67ecc61ebda4c90b8b81b1082c99ddbe2e76605bee7ff3c457",
@@ -2257,7 +2327,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a42/live/f0b5cfd0-f7be-11f1-9602-df1e2a6c7f07.jpg",
     "collection_timestamp": "2026-12-22T07:54:54.226027+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f8a1bcd9aa54290cef9c6bd5ea439276c3b945870d2ec32792df1346df638ba7",
@@ -2271,7 +2341,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c086/live/f83a0630-fd96-11f1-bffd-33d8b8a4049a.jpg",
     "collection_timestamp": "2026-12-22T01:18:29.927341+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b8e00cd871023410f6fa2e1d0f3fc83cf0ac6413d0135b114a4859c8c11e464b",
@@ -2285,7 +2355,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-22T07:54:54.225175+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d79e2bc1f0414ffd65305cf65ed45a4be4f47116f1995e1113193f3752856888",
@@ -2299,7 +2369,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-22T01:18:29.925298+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "30387558cc9aeaaa9df44264dcb79d42cc51adbae1d3ecdfb20c7395800f3c1f",
@@ -2313,7 +2383,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png",
     "collection_timestamp": "2026-12-22T01:18:29.926883+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "042de7414c85ba73d68807adb4f7fcf9eab4a7f039d8e19b5480daf07f269d9d",
@@ -2327,7 +2397,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2499/live/9ae41f10-fd92-11f1-9c9f-3f809446a442.jpg",
     "collection_timestamp": "2026-12-22T01:18:29.926104+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b0c53a15f2dd75767a8e31896bdae24f5e7f8a6be5c39a8c3fcbe7f0433db521",
@@ -2341,7 +2411,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-22T01:18:29.926482+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b0cc7ad65bfa76f047560b395240e7fa84efc9c063e218c3238968a85822c2ec",
@@ -2355,7 +2425,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/358a/live/3b36cd00-f9b5-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.429587+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "876b6d2d0644b64af8ff3533fb6c4752aaa2fa52f83411ab186f9e05290bd495",
@@ -2369,7 +2439,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39e3/live/e299ac30-fa22-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.035677+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5cdf4f232acd2e781a494da4479849d59b1720493b6d3746382bf6679391faec",
@@ -2383,7 +2453,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
     "collection_timestamp": "2026-12-22T01:18:29.925707+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "4fb07ad7e33a7707dcaa0fcd91055d815781676a9047e18a67d2d1e7ba81234d",
@@ -2397,7 +2467,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8783/live/4b296000-fd80-11f1-b462-6bbda1ac84cb.png",
     "collection_timestamp": "2026-12-22T01:18:29.928181+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "05f704cc99bed1917d4abe99dfb757c9c9eb84404b956dc36b83031405301de4",
@@ -2411,7 +2481,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e704/live/774cfc80-fd6e-11f1-9a65-0bf1ce1069b4.jpg",
     "collection_timestamp": "2026-12-22T01:18:29.927696+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "66e4fce4c734ef2c16e6046b76da17cad5e3e19dd3dbdcd9a7510a8d51c38165",
@@ -2425,7 +2495,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2764/live/b35e1cb0-fd26-11f1-adc9-23e6e114da34.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.750145+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3a7393427c3c16957c2fcf6828d4ca28679fb6770d8e8796382cdb97f0d3b64f",
@@ -2439,7 +2509,7 @@
     "image_url": "https://deadline.com/wp-content/uploads/2024/01/Tiger-Woods.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.771931+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jill Goldsmith",
     "tags": [
       "News",
@@ -2460,7 +2530,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4988/live/2aa62240-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.743281+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "858ce14c81a6f28af0247a2dc426fb5e199e28b9569e694709b20ff8ac9d09fb",
@@ -2474,7 +2544,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37a3/live/6bb971d0-fd5c-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-22T01:18:29.928826+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d5eea939efdb20b59fd1789459c9c33ff92db033d687835bc5e6395cbf1a3e48",
@@ -2488,7 +2558,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
     "collection_timestamp": "2026-12-22T07:54:54.226306+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a3e64f32eff1ca62f27188de4863fe208dfcd568072b55487cc7270438b511c6",
@@ -2502,7 +2572,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.742206+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "51f446bd3aed5d08e1631214bab347708b235ae03d555e621dfeb1c2a40576f0",
@@ -2516,7 +2586,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/801b/live/1e0edbd0-fd4f-11f1-846a-eb263a05727a.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.743611+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a66db42126f6a9a8159295cdfde47a0dc90b53302b833c890b912fae2446defa",
@@ -2530,7 +2600,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.931605+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Julyssa Lopez",
     "tags": [
       "Music",
@@ -2551,7 +2621,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ff5/live/25a703e0-fb1a-11f1-ba4c-1bc97b323afe.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.746492+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "94a51717a5f107e72ea74c1b5bcec3542ccd46a4334f6350a618fc45533fd5e3",
@@ -2565,7 +2635,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b3a/live/400bbab0-fd44-11f1-846a-eb263a05727a.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.744730+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b3e02c6a2f39c6611dcbfd5b38d70290957e52e339a13e3c74fd8cab6fe7067e",
@@ -2579,7 +2649,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8aeb/live/f7272bb0-fd4b-11f1-846a-eb263a05727a.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.744404+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "468dd0b6514edb7ab9f2956d2a90265b836f5d6fa010b35e191ca9665848b3bc",
@@ -2593,7 +2663,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.741446+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b156acaf4d4cc3f5b36ea8678cbc32923394aa34355ed5fddeb24d7684ba3ef6",
@@ -2607,7 +2677,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cf8/live/ce0e6320-6633-11f0-af20-030418be2ca5.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.744066+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "97b8ceb60c3a0cde40b3e2190791f87e57a5622b743ffa512529e6e5ab0248fd",
@@ -2621,7 +2691,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5a5/live/70cea7e0-fd3d-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.745409+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "84bf7aa2929baad6ab4c9556f93417ead26a80462fb23f9c0651dd0579e9ef0b",
@@ -2635,7 +2705,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d74e/live/91fb3510-fd4b-11f1-846a-eb263a05727a.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.741820+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "4cec9c094b29cc8eff04bf97f5e8c38287bfee9d7937e737b10003895c3a0fb3",
@@ -2649,7 +2719,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d52/live/3c4ff190-fd4c-11f1-846a-eb263a05727a.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.747156+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "0be3d202d8f201268dba1618c9981906d8d7c8b161eb8ecc1c9fa71374a3b79b",
@@ -2663,7 +2733,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8e2/live/cb4d1090-fd37-11f1-bbf3-2f61110603a9.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.745074+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d01447ae91ee38db571cac783c1fac294049d7ac1e7b326da3c286c08c4885a3",
@@ -2677,7 +2747,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0418/live/f1c66c50-fd2b-11f1-92be-130b135e015a.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.742575+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "201d2d49c0cb5dea134b71147760839a1aa8f23360badd54a9216c0019910c96",
@@ -2691,7 +2761,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1a/live/96840240-fd2f-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.745751+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "4a57e670d0d03c66e5a27fbcb2af840aef95a2835adb8529561332b1df5cfb5e",
@@ -2705,7 +2775,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.742913+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e097b3359ff10ede7c159030b1292e802f2ed2f4c55b695331b94c96543f6c92",
@@ -2719,7 +2789,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c9d/live/d7a62310-fd26-11f1-adc9-23e6e114da34.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.747701+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "62c52fb0e43518022e7ad8900421571d716f2f8bff7c7220804500ee3c3a5ad5",
@@ -2733,7 +2803,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbd/live/0e07c840-fc6a-11f1-833b-81c7d06cc3f7.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.748075+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f23c4af5b364b9474872443742fe39e11117997ba0d96976f0f37c88844b98ac",
@@ -2747,7 +2817,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/599f/live/73d66870-fd23-11f1-adc9-23e6e114da34.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.746821+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b8ff93cc3f3c051f0e749a79ddd3ea583814f4d73e5a07616c35d094d1a90111",
@@ -2761,7 +2831,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3d5/live/98028e30-e410-11f1-b37c-b3a71d7200af.jpg",
     "collection_timestamp": "2026-12-21T08:43:57.042895+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f16741cd5f4920ed207ee8b1f32f87f7a93ba8fc65fa3b13812391a9219a61d9",
@@ -2775,7 +2845,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg",
     "collection_timestamp": "2026-12-21T08:43:57.042423+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8acd454a438898b0b56f80b101be2631fc62eb3b1126aafd881f4190e28cb8ca",
@@ -2789,7 +2859,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c077/live/ce3e1170-fcf4-11f1-b462-6bbda1ac84cb.png",
     "collection_timestamp": "2026-12-21T08:43:57.041973+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "123f6f696c378dc847f598f7a65130eafe8968ab8d2aae98c8278864958b70c2",
@@ -2803,7 +2873,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e226/live/27604720-fc8f-11f1-9ed3-398e6ca8259e.jpg",
     "collection_timestamp": "2026-12-21T08:43:57.041690+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "92cef20d6c217ad29c9fd0cd240fe4822c8a43afe3fddede10bd0fef9cd15ec4",
@@ -2817,7 +2887,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a6b/live/db7d3340-fc98-11f1-8610-e764a7a3660d.jpg",
     "collection_timestamp": "2026-12-21T08:43:57.043264+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6138272612fd51ef22e97e302c3d8951752666ac410979364deda7cbe23ae23c",
@@ -2831,7 +2901,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-21T01:58:04.823114+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "fc61ae4d2113640a0869c6f9ba325f1bbe60cf00bc9611b83c4033282e93f33a",
@@ -2845,7 +2915,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1736/live/00df1b00-fcce-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-21T01:58:04.822764+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "41ff6d32dc726bccddb2bd8a971e609dd9f92d6f74e1afa82efc591019d7ab6a",
@@ -2859,7 +2929,7 @@
     "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptyq67.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.551420+00:00",
     "thin": true,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "176b120bc85351e899b46be2fb68fb925ceb5642a4c802ae8bac6cb5b206e330",
@@ -2873,7 +2943,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/723d/live/7affde80-fcc2-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.746111+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a66b3953a2e1d8cef8415eae215cc97315578765c72194895ab59e1f765a0f41",
@@ -2887,7 +2957,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d2f/live/d0d80390-fcaf-11f1-be28-a1b0fc90eb15.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.554237+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a8e8ea01852687dc6a721fe0439c22829dab687a1a0ec8abb0e4d77065eb4c9c",
@@ -2901,7 +2971,7 @@
     "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0pt69w6.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.551971+00:00",
     "thin": true,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b7e23e2a3859e2aa9297fa37f0cdc64c3ff42d768081b670e20985af6010f809",
@@ -2915,7 +2985,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fa/live/1759eba0-fcc2-11f1-b63c-8d24fe593558.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.553485+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "947f66986ad91a247c05fc4ac4baea518811acab7c980199f622c45183bf83fe",
@@ -2929,7 +2999,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.553721+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e4024448b1d8378ce986a7a20786d6796a0ffe8289d2378e8900d67172fb5ba1",
@@ -2943,7 +3013,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.551743+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "57b9d06cb6d85a07d6fec7fe569a753a8d6e1cbf63311f67be6edf71fbeb21c7",
@@ -2957,7 +3027,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70a1/live/36abe1b0-fcaa-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.555105+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c9c5392798e50a82c4a9208e7c59c6ec1b24a15a667e763cf85f1c4273726446",
@@ -2971,7 +3041,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a770/live/18cd3a70-fcb1-11f1-be28-a1b0fc90eb15.png",
     "collection_timestamp": "2026-12-20T22:44:21.553997+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c2dc25b63c4039ba24ab7a9449a6344a8325ebe85f21be9abe32423bb42e3518",
@@ -2985,7 +3055,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a379/live/972cc5d0-fcb5-11f1-a102-e1456c8aa0f1.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.554564+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6d36525a89cf5a50ca7a21092726de0c52da671db4947adeab49a236b5222657",
@@ -2999,7 +3069,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7dc/live/56a7f870-fca8-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.554863+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7fdf14cb4856f65458a9996e763b04c19a3c0bff1810e3e7e4683e887cc4d810",
@@ -3013,7 +3083,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/781c/live/e6dff350-fc91-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.552964+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "217dc5bc4b60f4bcbf604f1bb715221fd99afd046201ae5e3cea29e96b583666",
@@ -3027,7 +3097,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.552215+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e32e668e338ad6b784a0581bdf15b66db193a194bf288383b3236583262d99fd",
@@ -3041,7 +3111,7 @@
     "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv8zrn.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.013466+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b421676edcdefd7be21c90197e0299be7a3730b6a3178e4191b3f14f4318f648",
@@ -3055,7 +3125,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.552462+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "119737634ebd9f7daca192280d8c766695ec142476e32eb3768b62b526b9bf7d",
@@ -3069,7 +3139,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d967/live/91664720-fc92-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.552721+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "82b63ce492097377b18671ccbfc9b3853304547bfd6ec7cc22b621d7762821ad",
@@ -3083,7 +3153,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b58/live/10437a10-fcaf-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.553217+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "fcb851d9a8afbe2399ce2aff7346bc3341f3aee158c2b39fc8a02884ebea22ff",
@@ -3097,7 +3167,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aae/live/3cccf690-fc98-11f1-8610-e764a7a3660d.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.010206+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "96021116e539403ce10998cdf34a1fdf3eb4fc62e0be4d175a091f1c6058d7eb",
@@ -3111,7 +3181,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e9f/live/bc6d3b20-fca3-11f1-b58d-1b7a227a3a13.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.009443+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5b5ade0f688a29ff59f4ecda148c4f314ebac96aae573242911c07cc480b3e65",
@@ -3125,7 +3195,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed08/live/4e0d0160-fca3-11f1-b58d-1b7a227a3a13.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.010672+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "17af947cbf6fcf984a1093c6d4f10603ff3b03832efadd95e3e8867167ecb443",
@@ -3139,7 +3209,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f40e/live/a8cd6a30-fc9f-11f1-b58d-1b7a227a3a13.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.010430+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ae085fa2e02e627f33ff4508ee483f1a0545ca512ead70318504776e5096c36a",
@@ -3153,7 +3223,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbbe/live/d598bdc0-fca0-11f1-b58d-1b7a227a3a13.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.556024+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5109e734d6391449f05ebe0012f840b16815ad6a1146f5dfcf44d66f0d90b9ff",
@@ -3167,7 +3237,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.009966+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6fcd57281ee61532df279c87d0d5e820b2cd02abea3c90a15f7f6ce77a24fc97",
@@ -3181,7 +3251,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/0eb13f20-fca0-11f1-b58d-1b7a227a3a13.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.011121+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5e5bd69d363e24e859c2102424dd4b428ce3c5db0ebe8516a2f94a51be32a378",
@@ -3195,7 +3265,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da5a/live/46eb7f30-fc83-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.011805+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3d0ecb44407aacc16e7f5fb0703005d82a39841a049eed8928257ba695aa4af3",
@@ -3209,7 +3279,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0c2/live/02591b00-fc85-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.012049+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8aae35ae98e8b89103fada85731bdb574a6048fcb2fb193f282ac44b8c87fe01",
@@ -3223,7 +3293,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aa5/live/18a88420-fca0-11f1-b58d-1b7a227a3a13.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.009166+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "5c2e1f7387fbc453db9c33b4222f046ca62edc401597dbc74d3ff05b5338e796",
@@ -3237,7 +3307,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f78/live/37831ef0-fc96-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.012296+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "fcc031cec8ecdffd1fd6b327818fa22b3e8c038de612ff974879729700d0c477",
@@ -3251,7 +3321,7 @@
     "image_url": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0312%2Fr1627538_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.573781+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Courtney Cronin"
   },
   {
@@ -3266,7 +3336,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1205%2Fr1755722_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.574240+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Kris Rhim"
   },
   {
@@ -3281,7 +3351,7 @@
     "image_url": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762423_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.574671+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Turron Davenport"
   },
   {
@@ -3296,7 +3366,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762425_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.575081+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Marc Raimondi"
   },
   {
@@ -3311,7 +3381,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-25T01:42:20.128148+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "John Keim and Nick Wagoner"
   },
   {
@@ -3326,7 +3396,7 @@
     "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762517_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.576410+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN Fantasy"
   },
   {
@@ -3341,7 +3411,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12ef/live/c56ebb00-fc8e-11f1-9ed3-398e6ca8259e.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.011525+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d80c1d9ed889e33be793488212bb93949ef9d190edf23fc8ae5b9b1def8c7d3a",
@@ -3355,7 +3425,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762448_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.575545+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "NFL Nation"
   },
   {
@@ -3370,7 +3440,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebab/live/36216180-fc95-11f1-8610-e764a7a3660d.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.010900+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "329900e6982e53404904e02b108469305016f6d61ee1d404c0673c9fce1a1b1a",
@@ -3384,7 +3454,7 @@
     "image_url": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762433_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T22:44:21.576881+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Mark Ogden"
   },
   {
@@ -3399,7 +3469,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/184a/live/53653d40-fc6b-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-20T15:12:09.207192+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "bdc50fdd88ba172ed04ce9a276878b968f435875157cda99341669b86544ef08",
@@ -3413,7 +3483,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3b/live/142cade0-fc7d-11f1-a601-dfcf3c550564.jpg",
     "collection_timestamp": "2026-12-20T15:12:09.206903+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d26cecbd1c88a7d9fa3f0c458d116834639faaf538ac65bc2a43ffbe711a076d",
@@ -3427,7 +3497,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9145/live/56922590-fbef-11f1-867a-df84f06698d8.jpg",
     "collection_timestamp": "2026-12-20T15:12:09.208890+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "cb6a1e6e2ffc84b3e8262fc37e21d292561cfc801bf4199c7bee549e0d9e55d6",
@@ -3441,7 +3511,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762425_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.030699+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Marc Raimondi"
   },
   {
@@ -3456,7 +3526,7 @@
     "image_url": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761639_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.031250+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Adam Schefter and Ian Rapoport"
   },
   {
@@ -3471,7 +3541,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762376_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.032206+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "David Purdum"
   },
   {
@@ -3486,7 +3556,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T19:33:05.032600+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a322bc9c254bb59e635e2aa68c145a27efa1ebb5eb3e5e0ba68eac02c047b187",
@@ -3500,7 +3570,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T19:33:05.033378+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN Staff"
   },
   {
@@ -3515,7 +3585,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T19:33:05.031769+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Mark Ogden"
   },
   {
@@ -3530,7 +3600,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T19:33:05.035157+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -3545,7 +3615,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T19:33:05.034322+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jake Trotter"
   },
   {
@@ -3560,7 +3630,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T19:33:05.033902+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "NFL Nation"
   },
   {
@@ -3575,7 +3645,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/752f/live/1f051700-fc70-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-20T15:12:09.209863+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3f7ab847a5ceb9b70e8c621d84550af222987ad9142b47dc21b125a10b1f9686",
@@ -3589,7 +3659,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95dc/live/4ec78b80-fc66-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-20T15:12:09.208555+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "4507a80897a3152d8d85de4fe17e1fb8a6e6135d52f00978415a92b8280f9a0d",
@@ -3603,7 +3673,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf23/live/2670e870-fc6b-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-20T15:12:09.208084+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "4f3ac75a0a1cf7e90c5007c94d80f70d77494a5fe21c1ece5820faf12f25343e",
@@ -3617,7 +3687,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a7d/live/87dd7d30-fc57-11f1-9f6d-4559d999607c.jpg",
     "collection_timestamp": "2026-12-20T15:12:09.208318+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "04692615218e8b11de47b66c1c5ded9b983f421871e5fd44eb7d5391822ae593",
@@ -3631,7 +3701,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.297482+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Dan Murphy"
   },
   {
@@ -3646,7 +3716,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.293937+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Adam Schefter and Ian Rapoport"
   },
   {
@@ -3661,7 +3731,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.299622+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -3676,7 +3746,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.295605+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jamal Collier"
   },
   {
@@ -3691,7 +3761,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.296917+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -3706,7 +3776,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.293472+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -3721,7 +3791,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
     "collection_timestamp": "2026-12-20T15:12:09.207465+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "822ec5714662accacddd18536fdfba67859850f51f0d6cdda2569c922c26f297",
@@ -3735,7 +3805,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73f1/live/52d2f930-fac7-11f1-ae35-e9a3296410f4.jpg",
     "collection_timestamp": "2026-12-20T15:12:09.207829+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8167e25c9b568c4133536ff1b9c6d701a78e0a2b92cb789b3b6e6d720eef2d44",
@@ -3749,7 +3819,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.298368+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Aishwarya Kumar"
   },
   {
@@ -3764,7 +3834,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe98/live/f7a7bd50-fc4e-11f1-a6aa-3337ec24d3a5.jpg",
     "collection_timestamp": "2026-12-20T08:42:01.149629+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2841bfa3a75c8057d40fc7e90ddc681950eeeb79da324e2413fb43cc0fa4680a",
@@ -3778,7 +3848,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg",
     "collection_timestamp": "2026-12-20T08:42:01.149277+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "0a46ec5ae3eb9e23243ba9d2aa7673616ef7584faa0a66b8e2adad1316fe1f45",
@@ -3792,7 +3862,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T15:12:09.299200+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN staff"
   },
   {
@@ -3807,7 +3877,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11c6/live/30e7cf70-fc44-11f1-8f49-6dba8d0f2a65.jpg",
     "collection_timestamp": "2026-12-20T08:42:01.150087+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c5596bacfadd3bbf7a3d5891be9de7fbc1f109baeea070e03ba205d029e12cee",
@@ -3821,7 +3891,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
     "collection_timestamp": "2026-12-20T08:42:01.148726+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "11005cec26b0d0c090c75c52b95cf0683a7137ab88b89167c70a2d0c4d7c1295",
@@ -3835,7 +3905,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f174/live/3292cf80-fbc4-11f1-9370-d5018922a27d.jpg",
     "collection_timestamp": "2026-12-20T08:42:01.149853+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "68f5c0cd1aba6b4201bb693a5bb59be679b0c2c227fd074e119b73cc69910108",
@@ -3849,7 +3919,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2FCFP%2DBracket%2D2026%2DMiami%2D16x9.png",
     "collection_timestamp": "2026-12-20T06:23:00.835550+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -3864,7 +3934,7 @@
     "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761651_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T06:23:00.832228+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jamal Collier"
   },
   {
@@ -3879,7 +3949,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762236_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T06:23:00.833295+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Brady Henderson"
   },
   {
@@ -3894,7 +3964,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762053_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T06:23:00.834216+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Dave Wilson"
   },
   {
@@ -3909,7 +3979,7 @@
     "image_url": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762081_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T06:23:00.835946+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Bill Connelly"
   },
   {
@@ -3924,7 +3994,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7764/live/2ac06250-fbf0-11f1-867a-df84f06698d8.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.420393+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e3da3567f7edc484fb70ad43585f86d377d2f1ebb741f2fb0d6813768a37cebc",
@@ -3938,7 +4008,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4365/live/ec3d0a70-fc07-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.421061+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6e1e27e327ac14846b206c4b0dd3d6cf0686a47ac70ed47ae3d96146f7ed6b11",
@@ -3952,7 +4022,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f8b/live/8fed6fc0-fc03-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.420802+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "25ab8d439e29fb5280003fbadb1054ddb00047aeff0d56fa6e298867e0340f8d",
@@ -3966,7 +4036,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b3/live/75314cf0-fc04-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.421569+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a047303f575522894d2e8442aef65011038bab4669d89b109829528b3938393c",
@@ -3980,7 +4050,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58f5/live/553e2c50-fc05-11f1-bf3e-87ac3690044f.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.420096+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "af4f4579d3cc2179bd1c728589356de6340526d570f0bbe636f3e979bf1203f2",
@@ -3994,7 +4064,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58f5/live/553e2c50-fc05-11f1-bf3e-87ac3690044f.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.422733+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "0a76d226e423c10ef060a50c375eb3773687d7b2087d92f68171ccf12df4ed48",
@@ -4008,7 +4078,7 @@
     "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptyp8n.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.138110+00:00",
     "thin": true,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a1c4aa7169eaf647b5636c4086f8030f48ba2100f233ddd3f19032dca4d6c95b",
@@ -4022,7 +4092,7 @@
     "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv6sf0.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.421291+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8d8f4a4533f8886e56fa0749fe974ede2e78666645d5d4c7dadcbc971bfd3c91",
@@ -4036,7 +4106,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png",
     "collection_timestamp": "2026-12-19T23:24:17.139558+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6ac83b54cdea9aadc4b9992669884401eb4d22e22aa9a4c228ce0e9fb77d03be",
@@ -4050,7 +4120,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8c/live/58424ef0-fbe1-11f1-8a11-ef5424b11305.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.140759+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ef4aabd27c57d1fc3ca3fb39ac2bad7ba566c2aea083d91317cb86d02c0e8719",
@@ -4064,7 +4134,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.139186+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f8ffd30fa6f0b7bf481ab9e2badc0ceddc534c1457710899eb9f962179a65cac",
@@ -4078,7 +4148,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.138310+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "1041c036b32e932fee4e2daa15f38df2c5f0a7b0c5aba7151ba2d6e5931f35ae",
@@ -4092,7 +4162,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7764/live/2ac06250-fbf0-11f1-867a-df84f06698d8.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.139010+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3b8384dd4e59682763514d85c21dd25448ece6caa6bdc2eb7768b8f250714429",
@@ -4106,7 +4176,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1904/live/eb62ce80-fbf0-11f1-867a-df84f06698d8.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.139364+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f308e8dcf8b4cf37b83e3eb2d45eb2bb148ee77e80278e05a67b350c7566a17f",
@@ -4120,7 +4190,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/Boxing-Devin-Haney-vs.-Liam-Paro-Getty-VR-Featured.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.187942+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Rudie Obias",
     "tags": [
       "News",
@@ -4144,7 +4214,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.138512+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a3a399b37303980aa04a7dfcd4436234145d157bacc5288f6558797d3817f5ef",
@@ -4158,7 +4228,7 @@
     "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762166_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T06:23:00.836343+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "NBA Insiders"
   },
   {
@@ -4173,7 +4243,7 @@
     "image_url": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762202_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T06:23:00.837304+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN staff"
   },
   {
@@ -4188,7 +4258,7 @@
     "image_url": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762205_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.494208+00:00",
     "thin": true,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "NFL Nation"
   },
   {
@@ -4203,7 +4273,7 @@
     "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1216%2Fr1760938_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.502035+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Shane Laflin"
   },
   {
@@ -4218,7 +4288,7 @@
     "image_url": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761244_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.493807+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder"
   },
   {
@@ -4233,7 +4303,7 @@
     "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761651_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.490201+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jamal Collier"
   },
   {
@@ -4248,7 +4318,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762053_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.490684+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "dc012c3337a7f47995afe38f770850192300b4984823316d012814e07ee54886",
@@ -4262,7 +4332,7 @@
     "image_url": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762133_1023x575_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.491153+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Adam Rittenberg"
   },
   {
@@ -4277,7 +4347,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1761978_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.492014+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Kalan Hooks"
   },
   {
@@ -4292,7 +4362,7 @@
     "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/eb7df470-bf32-46ca-95b3-5a061b35ccb5/eb7df470-bf32-46ca-95b3-5a061b35ccb5.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.492908+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jeff Borzello"
   },
   {
@@ -4307,7 +4377,7 @@
     "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762119_1024x576_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.493349+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Vincent Goodwill"
   },
   {
@@ -4322,7 +4392,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe4/live/404f4820-fbeb-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.139817+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6a3b6c776520c628eb540bb964c776656193030768af66fbe33c763a2ce3eb0a",
@@ -4336,7 +4406,7 @@
     "image_url": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762184_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.495425+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "NFL Nation"
   },
   {
@@ -4351,7 +4421,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png",
     "collection_timestamp": "2026-12-19T23:24:17.138799+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "30e417198512769e030113ccf48eacf43086620db106d739a471476d451080a7",
@@ -4365,7 +4435,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7ad/live/d65a9b50-fbe9-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.139987+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e90febba82a490e311cb1b60bdf77f26d13be76def4cb3e1b7a96ad0d18f02bc",
@@ -4379,7 +4449,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.137848+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "eb5f70f3a34f451420b1d26a10693281f1288e9243478a6d90ba0ee9921c78bd",
@@ -4393,7 +4463,7 @@
     "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv649b.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.634550+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "887c347d9c0cb647e0814f6f7008868675ac71deb2650a92efb1177dacb24c79",
@@ -4407,7 +4477,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89dd/live/e8172b20-fbde-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.625702+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "57cc0b93f1261cc802cb9345e618013329e28c909566d168a732e88efbb8a7a6",
@@ -4421,7 +4491,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53aa/live/5a76c380-fbd3-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.625017+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "1132c730d158a50568af62c5b9f9e4f548495d21211ad4d80d3869ab34ae108f",
@@ -4435,7 +4505,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.625309+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "1da6c7f2ac86a704928cc20c0dd1b9266d7c154a5a3ad0c42b670b50efc72c7b",
@@ -4449,7 +4519,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1641/live/bb0414a0-fbe7-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.624717+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9ed57578cde203325d21301a932b979f96ab43a97a50eb029a3307ee584fb9c2",
@@ -4463,7 +4533,7 @@
     "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2FCFP%2DBracket%2D2026%2DMiami%2D16x9.png",
     "collection_timestamp": "2026-12-20T02:17:10.494605+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -4478,7 +4548,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbd/live/ad5072a0-fbe1-11f1-8a11-ef5424b11305.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.628115+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "59e0e3da9cf7748d72a4195679965696e003b80faa7082f28a0f8c707ecfe450",
@@ -4492,7 +4562,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.627081+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "bec759120b772d6c3b0cafadab7ef0540f2a96e298b588bebe45dd5bde57a637",
@@ -4506,7 +4576,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09da/live/e67f8d70-fbd9-11f1-b5f9-8b264c658e18.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.627361+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "304fa192a41d43a9173c7732997d584460ef0a1364f17247f4172c226bcbc8ea",
@@ -4520,7 +4590,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.626284+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8aa880b72ed990738218b9d05746a12827778ef21f57cfaf401ad769ae57d408",
@@ -4534,7 +4604,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc07/live/ea8758e0-fbbf-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.629176+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "97a6dd4d72275a493f2df289cc2637a07cdcaf0dffbcc3c78c356fd944d6f28d",
@@ -4548,7 +4618,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34f2/live/cafb1d20-fbd0-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.628897+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "77595fcf538aee275233ae142bbdb6cd5848ddb0e1739232a7a204c447489050",
@@ -4562,7 +4632,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ab9/live/848b25b0-fbda-11f1-b5f9-8b264c658e18.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.634787+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8cea8a19bf89fa77877b986d434f4c9cfb26e364388d83b29553b7ed206093f7",
@@ -4576,7 +4646,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/50218ec0-fbcd-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.626001+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "fe3b898e4e128acf06fc16a0b74a7c631b8bbb7a0cba5f928f25b36929dc4297",
@@ -4590,7 +4660,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a2d/live/a2fcd340-fbd5-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.629451+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "59f66b0ee8cb206bb1b064fed59f6cc4a97792bfbe1a4d7604f28ad15eb054a7",
@@ -4604,7 +4674,7 @@
     "image_url": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761244_1296x729_16%2D9.jpg",
     "collection_timestamp": "2026-12-20T06:23:00.836798+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder"
   },
   {
@@ -4619,7 +4689,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.496253+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder"
   },
   {
@@ -4634,7 +4704,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.498762+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Beth Lindop"
   },
   {
@@ -4649,7 +4719,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.499184+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "James Olley"
   },
   {
@@ -4664,7 +4734,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.626830+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d04cd08a56ac7cb55a926fc31fcec3beba34815c8614fee5d2d55fcc6182d06a",
@@ -4678,7 +4748,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a88/live/cbcf0560-fbc4-11f1-9370-d5018922a27d.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.626549+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "765681d35d55e1c737472ebb6910f7b0d4d39621acc5035af4882c7423744a0e",
@@ -4692,7 +4762,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.496711+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Bill Connelly"
   },
   {
@@ -4707,7 +4777,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/710b/live/e1be6fd0-fbc1-11f1-9370-d5018922a27d.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.630247+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7d0cfe19947a14249c5b1cdd3296a30cc5122ab09c732959519843b657b62535",
@@ -4721,7 +4791,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a60f/live/dabcb860-fba6-11f1-9e45-9b61e08bd868.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.631348+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e36b264df6dc33485a46a0b26eaa1ffa4ec4ef493929ef1d31b8688069762f5e",
@@ -4735,7 +4805,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.498352+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -4750,7 +4820,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.502449+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Michael F. Florio"
   },
   {
@@ -4765,7 +4835,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a19/live/4a57c9d0-fbac-11f1-9e45-9b61e08bd868.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.631050+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "78eea04cdee3c79f537db2f1e9e1f4cead2a15d7e13de4ed42047cca7800ecf9",
@@ -4779,7 +4849,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.501218+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "J.J. Post"
   },
   {
@@ -4794,7 +4864,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.500801+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN staff"
   },
   {
@@ -4809,7 +4879,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.497109+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN staff"
   },
   {
@@ -4824,7 +4894,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.497533+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Sean Allen and Victoria Matiash"
   },
   {
@@ -4839,7 +4909,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.630745+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "0e2851e58e205b0b5fc227bc3cb65440ff91bb0f78cd0b1ba311ed6c67d199dd",
@@ -4853,7 +4923,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.503260+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Ben Solak and Matt Bowen and Seth Walder and Mike Clay"
   },
   {
@@ -4868,7 +4938,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/daac/live/9412fbd0-fb7a-11f1-867e-272f5974891f.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.632127+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8b0c86e5f8987f1c1caab410b8d2eae036770e31b61f28efc41c77eb623daecb",
@@ -4882,7 +4952,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb28/live/1f53ebe0-fb13-11f1-a65e-c357c97eeb8b.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.630497+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "0024b964d451eff2c94b88b4157460d5fed9a2d547dc342cdc599d8627f79cc1",
@@ -4896,7 +4966,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb41/live/2b6125e0-fb92-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.631615+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "6e07d49eb6010393930179b146fdc195b80f8b884278bdd9c2a798591d7de859",
@@ -4910,7 +4980,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.501632+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Charlotte Gibson"
   },
   {
@@ -4925,7 +4995,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.499575+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Michael Rothstein"
   },
   {
@@ -4940,7 +5010,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.503744+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "ESPN"
   },
   {
@@ -4955,7 +5025,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3033/live/f1b2ce50-f93b-11f1-a6e4-e9bb739c70df.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.632377+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "405f303d8f31cbf0ede6f384d4d63ecb888d88ff5bc7cc31c5087dc0b7573ab1",
@@ -4969,7 +5039,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png",
     "collection_timestamp": "2026-12-20T02:17:10.422425+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b3f3c2b3e4fbbaf63a86dc2933599542cf2288446c082594c37444316acb81e5",
@@ -4983,7 +5053,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.499974+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Brian Windhorst and Tim MacMahon"
   },
   {
@@ -4998,7 +5068,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b474/live/02d348d0-fb2c-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.629693+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "34dbcf9e6bf10c59d4da307b14fd803eec5a034a3e119c70dc6358ad10e7c945",
@@ -5012,7 +5082,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png",
     "collection_timestamp": "2026-12-19T20:11:54.628371+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "381f236700a0dcbc2659051db4896f40aa54f0fbf85e57f9b5c55df19f0d0d6b",
@@ -5026,7 +5096,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a17/live/ce9920f0-fb0b-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.633444+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "bb222d08efcb189a943f1f0c225c1a01e26ebbe173013cabf147ee5e78470f92",
@@ -5040,7 +5110,7 @@
     "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv01zn.png",
     "collection_timestamp": "2026-12-19T20:11:54.634274+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "386083c3b49b7ae1dbb4091160a2e52572198a9df76c7066a5975a833e6d2796",
@@ -5054,7 +5124,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56b5/live/9b11be90-fafc-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.629977+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "e0c9ab7a003fe27e558b0391c73ceee918a24a78c3f7e542af3338b854c82e9d",
@@ -5068,7 +5138,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/830c/live/1e361e70-fad4-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.633200+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "ada6e704983485db25aa442372e9fed47a11c0c62d008c5b80e10012011d119c",
@@ -5082,7 +5152,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
     "collection_timestamp": "2026-12-18T11:09:05.744728+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7738550bd67f35b19c95931e3122c577b2d0924ee3b8393230ae318db58a6d91",
@@ -5096,7 +5166,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg",
     "collection_timestamp": "2026-12-18T11:09:05.745753+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "c7e796e7582666919af502aab810947b6940701bed974739d11eb68dbbf164be",
@@ -5110,7 +5180,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
     "collection_timestamp": "2026-12-18T11:09:05.744982+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3fe93b50b58345d176cbc4aeef3f5ec86c94ef56b309ec263a7954f775ae3040",
@@ -5124,7 +5194,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-20T02:17:10.504164+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Brett Okamoto"
   },
   {
@@ -5139,7 +5209,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-18T11:09:05.744466+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d5a3f217fdb574be700690fcd15950031d5d34a3ec253331988e2494700cf372",
@@ -5153,7 +5223,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a8/live/78c8d5e0-fa33-11f1-83aa-1be806eb3ef7.png",
     "collection_timestamp": "2026-12-18T11:09:05.746643+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "82cc33f9a1fe06d52e7871c84f5fd346a3f87492a262939ea3660a2120ff526b",
@@ -5167,7 +5237,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/01/P1023JD0-e1770312008806.jpg?w=1024",
     "collection_timestamp": "2026-12-18T11:09:05.750780+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Melinda Newman",
     "tags": [
       "Country",
@@ -5187,7 +5257,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7bc/live/0439ddc0-fa68-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-17T23:48:52.503992+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "582d37c5eab7cfdcf49dceb9fbd606f319eb6effee586594b788c1a03a84d12d",
@@ -5201,7 +5271,7 @@
     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/07/GettyImages-2286186794-H-2026.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-17T23:48:52.617786+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Georg Szalai",
     "tags": [
       "Movie Features",
@@ -5227,7 +5297,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
     "collection_timestamp": "2026-12-17T23:48:52.504354+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "7cf2a24d47e77ab2e89e8f9caf6b33fd707def58b8a40d90208034747b78e738",
@@ -5241,7 +5311,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
     "collection_timestamp": "2026-12-17T23:48:52.508001+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "860364dba51b76b7df6c28f1ac403c647e348449451fefe83854bc014be62450",
@@ -5255,7 +5325,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
     "collection_timestamp": "2026-12-17T23:48:52.503610+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "92bb0a16192136a95ddfe12edaf316098364c1ca0e9c0b75aca80c85e192dc8a",
@@ -5269,7 +5339,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7313/live/943147a0-fa19-11f1-a380-ff5aea4ad335.jpg",
     "collection_timestamp": "2026-12-17T23:48:52.505537+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "b8e10f864525c64942da44ca7b05e4f9044bb531839b0128eb280c03690163ca",
@@ -5283,7 +5353,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-17T23:48:52.621411+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Alex Weprin",
     "tags": [
       "TV",
@@ -5305,7 +5375,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d124/live/1df07ba0-fa60-11f1-857b-116d6e26972c.png",
     "collection_timestamp": "2026-12-17T23:48:52.506294+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "3b607dc46fdd33c7d97bb9c4e26ebe140d09e75f30e8cdb90125af75cd74bb80",
@@ -5319,7 +5389,7 @@
     "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/P11GZZQ-e1797439129212.jpg?crop=0px%2C0px%2C1800px%2C1116px&resize=237%2C147",
     "collection_timestamp": "2026-12-17T23:48:52.518680+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Chris Eggertsen",
     "tags": [
       "Business",
@@ -5340,7 +5410,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16c2/live/10ef85a0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.713031+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "768aa27d081a6002a23f3657aa84696cb9124411c6064425cb2285dd3227c21c",
@@ -5354,7 +5424,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b206/live/5a1590d0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.713254+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "84af1fdb2d2a66d8856156f0bec9cc42d57cd74fc4cb8e46f2607393ef86c6dd",
@@ -5368,7 +5438,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b055/live/14b52e40-fa4d-11f1-9e1b-4d8e13ed65dd.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.714027+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "98db345cc629be8a1f7634808914b9732361392e35f3336813396015f8d84fbc",
@@ -5382,7 +5452,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aff5/live/af49a020-fa58-11f1-8842-a7f17367fb32.jpg",
     "collection_timestamp": "2026-12-17T23:48:52.505875+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "d43115c3c6cf327d619409425259ef2e539a9954109f69590c0eb7f20bd6382e",
@@ -5396,7 +5466,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa05/live/44a65710-fa47-11f1-b462-6bbda1ac84cb.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.713845+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "8b2c7db01503a86a14fc23848aa925f1b31afef179172c7a56473362058c6397",
@@ -5410,7 +5480,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eaf0/live/1cd41980-fa3c-11f1-9bf3-3358e77b22d3.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.715096+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "2bd7bf3917c4782326f89ce52252c614a9b5a1f00cbe7e4d52c9a82cd6d1c9b2",
@@ -5424,7 +5494,7 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.714831+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "543d6b0c22c80f60b7443e8aee18f1f09b75d01c40ca019f499619624e2d3daa",
@@ -5438,90 +5508,6 @@
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/241c/live/1152abb0-fa34-11f1-83aa-1be806eb3ef7.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.714379+00:00",
     "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "60860d3ff5ab8fae0a4c7614cdabb48d54caf2d9c4d7aa9606f2d82aca6b0e4b",
-    "title": "Better than Eriksson's start but ultras unhappy - Serie A's shock leaders",
-    "summary": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko",
-    "published_at": "2026-12-17T16:29:22+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
-    "collection_timestamp": "2026-12-18T11:09:05.746308+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "8147cccc74243c17d60acf682c04b1978a450156e4758fb2b142eda05e5c3c7d",
-    "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
-    "summary": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko",
-    "published_at": "2026-12-17T16:29:22+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
-    "collection_timestamp": "2026-12-17T23:48:52.504761+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "d4a0e490be8a8c1196f15c2189edbcafdb4f6c136fd3d0461011edd63b892432",
-    "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-    "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko",
-    "published_at": "2026-12-17T16:29:22+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
-    "collection_timestamp": "2026-12-17T20:28:37.713465+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "d0d4f43ed9393295930ddc98455bc24f70b31d076928c67d14290be1b31ed9d0",
-    "title": "High stakes for 'different animal' Cacace against Ball",
-    "summary": "The possibility of an undisputed super-featherweight showdown may be tantalisingly close, but Anthony Cacace and Nick Ball are focusing only on their title bout in Belfast.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o",
-    "published_at": "2026-12-17T16:22:48+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b92/live/acd5d640-fa32-11f1-b7e9-fba478f7680d.jpg",
-    "collection_timestamp": "2026-12-17T20:28:37.715662+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "5a2f62cece52b612e4360a33da38ac8e7ab48adc744692b90580ddbcb04efbdc",
-    "title": "High stakes for 'different animal' Cacace in Ball title bout",
-    "summary": "The possibility of an undisputed super-featherweight showdown may be tantalisingly close, but Anthony Cacace and Nick Ball are focusing only on their title bout in Belfast.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o",
-    "published_at": "2026-12-17T16:22:48+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b92/live/acd5d640-fa32-11f1-b7e9-fba478f7680d.jpg",
-    "collection_timestamp": "2026-12-17T20:28:37.716138+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "f444f9a918be4e9acae3e0fc6fb20032db4b2b27b3a02ead99e6810abd0aaba1",
-    "title": "Nortje derails England's solid start to Fleming era",
-    "summary": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o",
-    "published_at": "2026-12-17T15:43:03+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36c2/live/4969ffd0-fa2a-11f1-89f2-4ff09550d950.jpg",
-    "collection_timestamp": "2026-12-17T20:28:37.714622+00:00",
-    "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   }
 ]

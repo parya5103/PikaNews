@@ -11,7 +11,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-23T16:29:11.897009+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "europe",
     "image_policy": "none",
     "author": "Eurostat http://ec.europa.eu/eurostat"
@@ -28,7 +28,7 @@
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.752295+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "region": "us",
     "image_policy": "none",
     "author": "Loura Hall",
@@ -50,7 +50,7 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "9a3fc88c0f249c795609981f5b7483484062c7034acc0c463e0b73acdbd69672",
@@ -66,7 +66,7 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "a1f2d96a04dd9da0628d0ecc0a9cc4e5f6c642039dca6b5fbdcf165a22805143",
@@ -82,7 +82,7 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "f8b3736b7448a6c97cc675b2c1682fe07a71d68b37bd71e5235642b0e89c0dba",
@@ -98,6 +98,6 @@
     "thin": false,
     "region": "global",
     "image_policy": "none",
-    "classification_version": 2
+    "classification_version": 3
   }
 ]

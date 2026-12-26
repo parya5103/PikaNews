@@ -11,7 +11,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/c2135-climbing-wall.jpg",
     "collection_timestamp": "2026-12-26T01:36:51.729945+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Giovanni Colantonio",
     "tags": [
       "Wishlister",
@@ -30,7 +30,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-great-deku-tree-and-link.jpg",
     "collection_timestamp": "2026-12-26T01:36:51.730560+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Oli Welsh",
     "tags": [
       "What to Play",
@@ -50,7 +50,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg",
     "collection_timestamp": "2026-12-25T21:30:53.317987+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Matt Patches",
     "tags": [
       "Interview",
@@ -69,7 +69,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/persona-5-royal-gang.webp",
     "collection_timestamp": "2026-12-25T16:27:34.564287+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Rebecca Corgan",
     "tags": [
       "Polygon Lists",
@@ -88,7 +88,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/assassins-creed-black-flag-resynced-review.jpg",
     "collection_timestamp": "2026-12-25T16:27:34.565071+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Austin Manchester",
     "tags": [
       "Polygon Lists",
@@ -108,7 +108,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-ship-cursed-knife.jpg",
     "collection_timestamp": "2026-12-25T01:42:20.114639+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Josh Broadwell",
     "tags": [
       "Guides",
@@ -127,7 +127,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/infinite-hours_fn.jpg",
     "collection_timestamp": "2026-12-24T21:26:28.264720+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Johnny Yu",
     "tags": [
       "Guides",
@@ -146,7 +146,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/the-blood-of-dawnwalker-how-long-to-beat.jpg",
     "collection_timestamp": "2026-12-24T21:26:28.265965+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Willa Rowe",
     "tags": [
       "Gaming",
@@ -168,12 +168,31 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_20-1-1.jpg",
     "collection_timestamp": "2026-12-24T21:26:28.266257+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Oli Welsh",
     "tags": [
       "What to Play",
       "PlayStation 5",
       "PlayStation"
+    ]
+  },
+  {
+    "id": "2d62df15d6bc20c64103cd84aa000210958a1e6a5bda32eeaa810d94b92cba2a",
+    "title": "Where to find the Sotoyama Ski Resort in Forza Horizon 6",
+    "summary": "Here's where to find the Sotoyama Ski Resort in Forza Horizon 6 to earn credit in your Discovery journal and complete the #SkiHoliday photo challenge.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/forza-horizon-6-fh6-sotoyama-ski-resort-location-where-to-find",
+    "published_at": "2026-12-24T14:48:59+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/sotoyama-ski-resort_fh6.jpg",
+    "collection_timestamp": "2026-12-24T16:21:12.511663+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Johnny Yu",
+    "tags": [
+      "Guides",
+      "Forza Horizon 6"
     ]
   },
   {
@@ -188,7 +207,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alex_wolff_chess.jpg",
     "collection_timestamp": "2026-12-24T16:21:12.512334+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Matt Patches",
     "tags": [
       "Interview",
@@ -207,7 +226,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/volvy.jpg",
     "collection_timestamp": "2026-12-24T01:47:32.035036+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Matt Patches",
     "tags": [
       "Interview",
@@ -226,7 +245,7 @@
     "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/TravisandManni.jpg?w=1600&h=900&crop=1",
     "collection_timestamp": "2026-12-24T01:47:32.036435+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Althea Legaspi",
     "tags": [
       "Music",
@@ -248,7 +267,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/manni.JPG",
     "collection_timestamp": "2026-12-23T21:29:53.321859+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Patricia Hernandez",
     "tags": [
       "News",
@@ -268,7 +287,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22149022/two_towers_4k_eye_of_sauron.jpg",
     "collection_timestamp": "2026-12-23T21:29:53.322412+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Ashely Claudino",
     "tags": [
       "Gaming",
@@ -287,7 +306,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5_rucksack_blogpost_rappel-1-1024x576.png",
     "collection_timestamp": "2026-12-23T21:29:53.322979+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Matt Patches",
     "tags": [
       "Interview",
@@ -306,7 +325,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_horsesmystery_lead2.jpg",
     "collection_timestamp": "2026-12-23T21:29:53.323517+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Paulo Kawanishi",
     "tags": [
       "Guides",
@@ -325,7 +344,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-headliners-1.jpg",
     "collection_timestamp": "2026-12-23T21:29:53.326557+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Marloes Valentina Stella",
     "tags": [
       "Guides",
@@ -344,7 +363,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/nikki-freeman-obsession-1.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.971747+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Willa Rowe",
     "tags": [
       "News",
@@ -365,7 +384,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-tattoo-magazines-0.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.973222+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Marloes Valentina Stella",
     "tags": [
       "Guides",
@@ -384,7 +403,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/agefield-high-rock-the-school.jpg",
     "collection_timestamp": "2026-12-23T16:29:11.973760+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jen Glennon",
     "tags": [
       "Polygon Lists",
@@ -409,7 +428,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-23T21:29:53.333750+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Cameron Faulkner",
     "tags": [
       "Deals",
@@ -429,7 +448,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-23T16:29:11.978637+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Cameron Faulkner",
     "tags": [
       "Deals",
@@ -449,7 +468,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/Tomb-Raider-Legacy-of-Atlantis.png",
     "collection_timestamp": "2026-12-23T01:40:58.898434+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jennifer Maas",
     "tags": [
       "News",
@@ -469,7 +488,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg",
     "collection_timestamp": "2026-12-23T01:40:58.890744+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Giovanni Colantonio",
     "tags": [
       "Wishlister"
@@ -487,7 +506,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-cat-pet-sematery-easter-egg.jpg",
     "collection_timestamp": "2026-12-23T01:40:58.891092+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Josh Broadwell",
     "tags": [
       "Guides",
@@ -506,7 +525,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg",
     "collection_timestamp": "2026-12-23T01:40:58.891574+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Willa Rowe",
     "tags": [
       "News",
@@ -529,7 +548,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg",
     "collection_timestamp": "2026-12-23T01:40:58.891875+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Giovanni Colantonio",
     "tags": [
       "Best of the Year"
@@ -547,7 +566,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg",
     "collection_timestamp": "2026-12-22T21:24:07.341430+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Willa Rowe",
     "tags": [
       "News",
@@ -567,7 +586,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/xbox-new-logo.png",
     "collection_timestamp": "2026-12-22T15:46:39.110683+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Elijah Gonzalez",
     "tags": [
       "Gaming",
@@ -587,7 +606,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-22T21:24:07.353445+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jess Weatherbed",
     "tags": [
       "Gaming",
@@ -607,7 +626,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/09/zelda.jpg",
     "collection_timestamp": "2026-12-22T15:46:39.120485+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jordan Moreau",
     "tags": [
       "News",
@@ -626,7 +645,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/legend-of-zelda-movie-trailer.jpeg",
     "collection_timestamp": "2026-12-22T15:46:39.111371+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Michael McWhertor",
     "tags": [
       "Movies",
@@ -646,7 +665,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/04/Xbox.png",
     "collection_timestamp": "2026-12-22T15:46:39.122607+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Todd Spangler",
     "tags": [
       "News",
@@ -667,7 +686,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-22T21:24:07.354106+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Brandon Widder",
     "tags": [
       "Deals",
@@ -687,7 +706,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/image-24.png",
     "collection_timestamp": "2026-12-22T15:46:39.112015+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Patricia Hernandez",
     "tags": [
       "News",
@@ -708,7 +727,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-22T15:46:39.116690+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jess Weatherbed",
     "tags": [
       "Gaming",
@@ -728,7 +747,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-la-cascara-safe-code.jpg",
     "collection_timestamp": "2026-12-22T01:18:30.061912+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Josh Broadwell",
     "tags": [
       "Guides",
@@ -747,7 +766,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_lombank_lead.jpg",
     "collection_timestamp": "2026-12-22T01:18:30.063172+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Paulo Kawanishi",
     "tags": [
       "Guides",
@@ -766,30 +785,12 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/pokemon-legends-z-a-alpha-mega-charizard.png",
     "collection_timestamp": "2026-12-22T01:18:30.063783+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Patricia Hernandez",
     "tags": [
       "News",
       "Pokemon",
       "Pokemon Legends: Z-A"
-    ]
-  },
-  {
-    "id": "993b6a0226cce67555f82ce08123347f3fdc020713f62df307dedf36bf2528af",
-    "title": "A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
-    "summary": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the game's sword-combat mechanics thus far, but the way Onimusha uses sound also plays a key role in bringing its vision to life. As detailed by Jean-Luc Seipke in a new GameSpot video, Capcom's push for authenticity in audio came from wanting to recreate historically significant Japanese temples as accura",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good",
-    "published_at": "2026-12-21T19:18:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/08/onimusha.webp?w=300",
-    "collection_timestamp": "2026-12-22T01:18:29.965051+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Gabe Gurwin",
-    "tags": [
-      "Gaming,News"
     ]
   },
   {
@@ -804,7 +805,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/mario-christmas.jpg",
     "collection_timestamp": "2026-12-21T18:50:49.918939+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Austin Manchester",
     "tags": [
       "News",
@@ -825,7 +826,7 @@
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=300",
     "collection_timestamp": "2026-12-21T18:50:49.862402+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Darryn Bonthuys",
     "tags": [
       "Gaming,News"
@@ -843,7 +844,7 @@
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Soul-Calibur-6.jpg?w=300",
     "collection_timestamp": "2026-12-21T18:50:49.865895+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Darryn Bonthuys",
     "tags": [
       "Gaming,News"
@@ -861,7 +862,7 @@
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_14.jpg?w=300",
     "collection_timestamp": "2026-12-21T18:50:49.868270+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Eddie Makuch",
     "tags": [
       "Gaming,News"
@@ -879,26 +880,8 @@
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/PS.png?w=300",
     "collection_timestamp": "2026-12-21T18:50:49.870709+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Eddie Makuch",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "4a35cf69541da9948977cab49c2c9af6e5dc6d800604c9c783b79c4a642efb91",
-    "title": "Destiny: Rising Is Shutting Down Less Than Two Years After Launch",
-    "summary": "It's the end of the road for Destiny: Rising , the live-service mobile spin-off of Bungie's sci-fi shooter. Announced via an in-game notice, developer NetEase Games says that the game will officially \"cease operations\" in February 2027. \"Today, we regret to announce that Destiny: Rising will officially cease operations on February 21, 2027,\" NetEase wrote. \"At the start of this journey, we set out alongside all of you Lightbearers from the Old City Library, traversing Haven, Jiangshi Metro, and",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/destiny-rising-is-shutting-down-less-than-two-years-after-launch",
-    "published_at": "2026-12-21T12:21:33+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/original/1597/15976769/4557781-destiny-rising_2024_10-14-24_001.jpg?w=300",
-    "collection_timestamp": "2026-12-21T18:50:49.875033+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
     "tags": [
       "Gaming,News"
     ]
@@ -915,7 +898,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-21T18:50:49.934402+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Andrew Liszewski",
     "tags": [
       "Gadgets",
@@ -938,7 +921,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg",
     "collection_timestamp": "2026-12-20T19:33:05.090609+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jen Glennon",
     "tags": [
       "What to Play",
@@ -959,7 +942,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22014577/hhargreaves_201103_ecl1040_ps5_detail_26377.jpg",
     "collection_timestamp": "2026-12-20T15:12:09.279611+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Oli Welsh",
     "tags": [
       "Patch Notes",
@@ -980,7 +963,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg",
     "collection_timestamp": "2026-12-20T02:17:10.480086+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Ashely Claudino",
     "tags": [
       "News",
@@ -999,7 +982,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/phantom-blade-0.jpg",
     "collection_timestamp": "2026-12-19T23:24:17.185860+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Ashely Claudino",
     "tags": [
       "News",
@@ -1018,7 +1001,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/murals-campfire.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.790823+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Oli Welsh",
     "tags": [
       "Interview",
@@ -1037,7 +1020,7 @@
     "image_url": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
     "collection_timestamp": "2026-12-19T20:11:54.645312+00:00",
     "thin": false,
-    "classification_version": 2
+    "classification_version": 3
   },
   {
     "id": "900bca58838108b5fb53341474c55f17564b61b0473764769131c80ce9360dbc",
@@ -1051,7 +1034,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/amberglennheader.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.793528+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Matt Patches",
     "tags": [
       "Video",
@@ -1070,7 +1053,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-19T20:11:54.802171+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Andrew Webster",
     "tags": [
       "AI",
@@ -1092,7 +1075,7 @@
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?w=300",
     "collection_timestamp": "2026-12-19T20:11:54.716468+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Steve Watts",
     "tags": [
       "Gaming,News"
@@ -1110,7 +1093,7 @@
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=300",
     "collection_timestamp": "2026-12-19T20:11:54.718317+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Darryn Bonthuys",
     "tags": [
       "Gaming,News"
@@ -1128,7 +1111,7 @@
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Co-op-games-2026-Metacritic.jpg?w=300",
     "collection_timestamp": "2026-12-19T20:11:54.728382+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Darryn Bonthuys",
     "tags": [
       "Gaming,News"
@@ -1146,7 +1129,7 @@
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=300",
     "collection_timestamp": "2026-12-19T20:11:54.735691+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Eddie Makuch",
     "tags": [
       "Gaming,News"
@@ -1164,7 +1147,7 @@
     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
     "collection_timestamp": "2026-12-19T20:11:54.805683+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jay Peters",
     "tags": [
       "Entertainment",
@@ -1184,7 +1167,7 @@
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-pool.jpg?w=300",
     "collection_timestamp": "2026-12-19T20:11:54.740212+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Darryn Bonthuys",
     "tags": [
       "Gaming,News"
@@ -1202,7 +1185,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/palworld.jpg",
     "collection_timestamp": "2026-12-18T11:09:05.827118+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Ashely Claudino",
     "tags": [
       "News",
@@ -1221,7 +1204,7 @@
     "image_url": "https://variety.com/wp-content/uploads/2026/12/Premier-Vegas-2028_SponsorStack02.jpg",
     "collection_timestamp": "2026-12-18T05:02:17.171954+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Isabelle Farina",
     "tags": [
       "News",
@@ -1242,7 +1225,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25237368/astarion1.png",
     "collection_timestamp": "2026-12-17T23:48:52.627944+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Jason Venter",
     "tags": [
       "FYI",
@@ -1261,7 +1244,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.790716+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Patricia Hernandez",
     "tags": [
       "News",
@@ -1280,7 +1263,7 @@
     "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/PS5.png?w=300",
     "collection_timestamp": "2026-12-17T20:28:37.731325+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Eddie Makuch",
     "tags": [
       "Gaming,News"
@@ -1298,7 +1281,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason2.JPG",
     "collection_timestamp": "2026-12-17T20:28:37.792069+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Patricia Hernandez",
     "tags": [
       "News",
@@ -1319,7 +1302,7 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-take-steroids-decline-decision-1.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.792336+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Marloes Valentina Stella",
     "tags": [
       "Guides",
@@ -1338,90 +1321,11 @@
     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/screenshot-2026-05-06-at-3-53-56-pm.jpg",
     "collection_timestamp": "2026-12-17T20:28:37.793248+00:00",
     "thin": false,
-    "classification_version": 2,
+    "classification_version": 3,
     "author": "Elijah Gonzalez",
     "tags": [
       "Gaming",
       "Stranger Than Heaven"
-    ]
-  },
-  {
-    "id": "4c9eb3f6e6695fb0d9aea9881a670aa8543172f86bd06e9593e851b69e0072db",
-    "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
-    "summary": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase. But livestreaming the game is getting harder, as major platforms like Bilibili and Douyin issued a blanket ban on GTA 6 on December 12. Previously, GTA 6 was generally allowed to be livestreamed as enforcement was lax, and users are now looking for cunning workarounds to continue showing the game off to their audiences. As Niko Partners wrote , the ban might have something to do with the presence of a Taiwan",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy",
-    "published_at": "2026-12-17T16:36:54+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/1a284d0865d55-screenshotUrl.jpg?w=300",
-    "collection_timestamp": "2026-12-17T20:28:37.733738+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "9a0765a3b5086de069d2e8a5d3ddf97d265988fa23d23ea7b13068852cf5b956",
-    "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
-    "summary": "The Witcher 4 's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6 , but don't expect CD Projekt Red to try to replicate the game's scope and scale completely. Weber told Bloomberg that, \"As a game developer, you're in awe of what they're able to pull off.\" He added: \"For us, it’s about picking our battles, choosing the right things. We can’t do everything, so let’s do the things that are most important.” https://www.youtube.com/watch?v=7FuhcKLb_fA Game direc",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it",
-    "published_at": "2026-12-17T16:19:16+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/w4.png?w=300",
-    "collection_timestamp": "2026-12-17T20:28:37.735342+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Eddie Makuch",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "55aeb41e83b5e753aa7065d66a4495fb8a3b4cc45385e6e37984f099b4d4577e",
-    "title": "I’ve tested many Switch 2 controllers, and these are the best",
-    "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
-    "category": "gaming",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-    "published_at": "2026-12-17T16:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-17T23:48:52.640934+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Cameron Faulkner",
-    "tags": [
-      "Buying Guides",
-      "Entertainment",
-      "Gadgets",
-      "Gaming",
-      "Nintendo",
-      "Tech",
-      "Verge Shopping"
-    ]
-  },
-  {
-    "id": "dd432a9c3462ee13d24aff0379fce6f0adc4aaacb8744fae01ee5123d9c59327",
-    "title": "All new sprites in Fortnite Infinite Season 1",
-    "summary": "Sprites are back again in Fortnite Infinite Season 1. Here's a list of all the sprites, variants, and their abilities.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants",
-    "published_at": "2026-12-17T15:35:31+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261205_1001_fn_cis1sprites.jpg",
-    "collection_timestamp": "2026-12-17T15:45:28.364133+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Julia Lee",
-    "tags": [
-      "Guides",
-      "Fortnite"
     ]
   }
 ]
