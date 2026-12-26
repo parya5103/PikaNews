@@ -325,7 +325,7 @@ def test_legacy_science_feed_repairs_clear_bitcoin_and_forza_misclassifications(
         },
         {
             "id": "manual-science-correction",
-            "title": "A manual category correction must remain untouched",
+            "title": "Forza Horizon 6: a manual science category correction",
             "summary": "This is a manually assigned science label.",
             "category": "science",
             "source": "Polygon",
