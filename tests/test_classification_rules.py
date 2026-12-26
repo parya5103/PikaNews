@@ -271,7 +271,7 @@ def test_one_time_reclassification_preserves_manual_category_corrections(tmp_pat
     loaded = fetch_news.load_existing_articles()
 
     assert loaded[0]["category"] == "sports"
-    assert loaded[0]["classification_version"] == 3
+    assert loaded[0]["classification_version"] == 4
 
 
 def test_generic_who_word_does_not_misclassify_stories_as_health():
