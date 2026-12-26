@@ -18,7 +18,7 @@ TOPIC_RULES: Dict[str, Tuple[str, ...]] = {
     "science": (
         "scientist", "scientists", "researchers", "research study", "study finds",
         "nasa", "space agency", "astronomy", "exoplanet", "quantum",
-        "particle physics", "archaeology", "fossil", "discovery",
+        "particle physics", "archaeology", "fossil", "scientific discovery", "astronomical discovery", "archaeological discovery",
     ),
     "health": (
         "health", "healthcare", "hospital", "doctor", "doctors", "patient",
@@ -39,7 +39,7 @@ TOPIC_RULES: Dict[str, Tuple[str, ...]] = {
         "business", "economy", "economic", "central bank", "interest rate",
         "inflation", "stock market", "shares", "earnings", "revenue",
         "investment", "investor", "trade deal", "company", "startup",
-        "bank", "finance", "currency",
+        "bank", "finance", "currency", "bitcoin", "bitcoin network", "cryptocurrency", "crypto market", "digital asset", "rate hikes", "institutional demand",
     ),
     "sports": (
         "sports", "football", "soccer", "cricket", "basketball", "tennis",
@@ -49,7 +49,7 @@ TOPIC_RULES: Dict[str, Tuple[str, ...]] = {
     "gaming": (
         "video game", "video games", "gaming", "playstation", "xbox",
         "nintendo", "switch game", "steam", "esports", "game release",
-        "game update", "gta", "minecraft", "fortnite",
+        "game update", "gta", "minecraft", "fortnite", "forza", "forza horizon", "horizon 6",
     ),
     "bollywood": (
         "bollywood", "hindi cinema", "hindi film", "indian film industry",
