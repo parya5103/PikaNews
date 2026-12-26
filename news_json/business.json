@@ -1,5 +1,47 @@
 [
   {
+    "id": "b427fad8d57e9a4776851b9f3a14179ead7191101d4ae1b1a115a03fee167d67",
+    "title": "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
+    "summary": "Jamie Lee Curtis is sharing a special Christmas Day message for those who may have a woman in the family that seems awfully similar to her character from The Bear. In a Dec. 25 Instagram post, Curtis urged her followers to show some grace to those difficult relatives who are “struggling with so many things […]",
+    "category": "business",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/jamie-lee-curtis-shares-holiday-message-the-bear-donna-1237258693",
+    "published_at": "2026-12-25T23:46:33+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2024/08/Jamie-Lee-Curtis-The-Bear-01.jpg",
+    "collection_timestamp": "2026-12-26T01:36:51.641089+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Lynette Rice",
+    "tags": [
+      "News",
+      "Jamie Lee Curtis",
+      "NewlyWeds",
+      "The Bear"
+    ]
+  },
+  {
+    "id": "e3dbb6622250db270c982bedb3d6644d08b3314a931c6a6447de00b7e6dba309",
+    "title": "Russell Brand’s Company Could Be Dissolved Within Weeks",
+    "summary": "The U.K.'s corporate registry issued a strike-off notice after a filing deadline passed during his trial.",
+    "category": "business",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/general-news/russell-brand-company-dissolved-1236783978",
+    "published_at": "2026-12-25T22:03:32+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-02T115057.348.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-26T01:36:51.726840+00:00",
+    "thin": false,
+    "classification_version": 2,
+    "author": "Kevin Dolak",
+    "tags": [
+      "General News",
+      "News",
+      "international",
+      "Russell Brand"
+    ]
+  },
+  {
     "id": "d7008772895f5e42762f3718cb8f6f0d48b92d545446f986aaa71a704b09b469",
     "title": "Copper faces a $332 billion mining investment gap even as prices slide",
     "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
@@ -405,7 +447,7 @@
     "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
     "published_at": "2026-12-23T16:30:04+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108576418-1797969193145-gettyimages-1605008316-pi-2712991.jpeg?v=1797969205&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T21:29:53.210767+00:00",
     "thin": false,
     "classification_version": 2
@@ -483,7 +525,7 @@
     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
     "published_at": "2026-12-23T15:16:06+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108571366-1797373343281-gettyimages-2309437349-US_RETAIL_SALES.jpeg?v=1797373421&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.885768+00:00",
     "thin": false,
     "classification_version": 2
@@ -497,7 +539,7 @@
     "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
     "published_at": "2026-12-23T15:03:18+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108413955-1792066509537-gettyimages-2299722149-AFP_D3CD3AW.jpeg?v=1793742846&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.885998+00:00",
     "thin": false,
     "classification_version": 2
@@ -2392,67 +2434,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-17T14:10:33.341811+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "5e46cde7728c76c0b4cef07322edf2da80a1aaeebc31b2fec52a518fa1934543",
-    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-    "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-    "published_at": "2026-12-17T12:17:23+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T14:10:33.342490+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "24c0f0196d588b83022e18a95d7698fd5a02083a07ec9d6b855a056cbae47f80",
-    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-    "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-    "published_at": "2026-12-17T12:00:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T14:10:33.342329+00:00",
-    "thin": false,
-    "classification_version": 2
-  },
-  {
-    "id": "4417caaff8f398b1852e7bd83eccb6e334e4effc0964c077beee1c70fee03d14",
-    "title": "TikTok Hit With $2B European Union Fine Over ‘Addictive Features’",
-    "summary": "The European Union has slapped TikTok with a $2B ( €1.91B) fine and told to address “additive features” of the social media platform, which has some 189 million users in the 27-member political and economic bloc. A statement released by the European Commission pointed to the harmful nature of TikTok’s design features such as infinite […]",
-    "category": "business",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/tiktok-hit-2b-european-union-fine-addictive-features-1237253028",
-    "published_at": "2026-12-17T11:55:04+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2250456886.jpg",
-    "collection_timestamp": "2026-12-17T14:10:33.347248+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Melanie Goodfellow",
-    "tags": [
-      "News",
-      "tiktok"
-    ]
-  },
-  {
-    "id": "afcc38e6a066064acfca099c766c8823b92fd7dd6220424c3d8ff1c7edf79b63",
-    "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-    "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-    "published_at": "2026-12-17T11:40:02+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T14:10:33.343239+00:00",
     "thin": false,
     "classification_version": 2
   },

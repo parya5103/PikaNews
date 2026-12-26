@@ -136,7 +136,7 @@
     "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
     "published_at": "2026-12-23T15:46:24+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T16:29:11.886444+00:00",
     "thin": false,
     "classification_version": 2
@@ -862,28 +862,6 @@
     "collection_timestamp": "2026-12-17T14:10:33.343664+00:00",
     "thin": false,
     "classification_version": 2
-  },
-  {
-    "id": "91ac9837934457220a07a0dcd35b96dbeff01ea2ef2f4931194071c08aa10dfe",
-    "title": "Germany’s Far Right AfD Takes First Step Toward Dismantling Public Broadcasting System",
-    "summary": "Germany’s far-right political party AfD has taken its first step in dismantling the country’s public broadcasting system. Last week, AfD took control of the government for Saxony-Anhalt – the first time since the Nazi era that a far-right party has gained power in one of Germany’s 16 federal states. The state parliament in Magdeburg on […]",
-    "category": "politics",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/global/germany-afd-public-broadcasters-1236977837",
-    "published_at": "2026-12-17T12:38:57+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/GERMANY-POLITICS-PARLIAMENT-SAXONY-ANHALT-1000.jpg",
-    "collection_timestamp": "2026-12-17T14:10:33.374515+00:00",
-    "thin": false,
-    "classification_version": 2,
-    "author": "Leo Barraclough",
-    "tags": [
-      "Global",
-      "News",
-      "AfD",
-      "Ard",
-      "Zdf"
-    ]
   },
   {
     "id": "64c561d343cbf0936e6cefebb13da95aafe0f634a54e9903503b3e8f03451bc5",
