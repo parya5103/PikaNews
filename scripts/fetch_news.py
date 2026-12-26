@@ -1223,7 +1223,7 @@ def _reclassify_existing_articles(articles):
             "business": ("bitcoin", "cryptocurrency", "crypto market", "digital asset"),
             "gaming": ("forza", "video game", "video games", "gaming", "playstation", "xbox", "nintendo", "steam", "gta", "minecraft", "fortnite"),
         }
-        if current_category == "science" and updated_category in legacy_science_repair_signals:
+        if current_category == "science" and not article.get("category_override") and updated_category in legacy_science_repair_signals:
             should_update = any(
                 signal in title_text
                 for signal in legacy_science_repair_signals[updated_category]
