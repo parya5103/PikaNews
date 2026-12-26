@@ -236,7 +236,7 @@ def test_existing_articles_are_reclassified_once_using_the_updated_topic_rules(t
     loaded = fetch_news.load_existing_articles()
 
     assert loaded[0]["category"] == "entertainment"
-    assert loaded[0]["classification_version"] == 3
+    assert loaded[0]["classification_version"] == 4
     assert fetch_news.master_feed_needs_repair is True
 
 
@@ -272,6 +272,69 @@ def test_one_time_reclassification_preserves_manual_category_corrections(tmp_pat
 
     assert loaded[0]["category"] == "sports"
     assert loaded[0]["classification_version"] == 3
+
+
+def test_generic_who_word_does_not_misclassify_stories_as_health():
+    assert classify_article(
+        "Who am I? Plus today's other quizzes",
+        "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+        source_name="BBC Sport",
+        source_category="sports",
+    ) == "sports"
+    assert classify_article(
+        "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
+        "The British singer-songwriter, who released two albums in 2026, makes her fourth SNL musical guest appearance.",
+        source_name="Rolling Stone",
+        source_category="entertainment",
+    ) == "entertainment"
+
+
+def test_ball_knowledge_is_sports_topic_evidence():
+    assert classify_article(
+        "Who am I? Plus today's other quizzes",
+        "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+        source_category="entertainment",
+    ) == "sports"
+
+
+def test_legacy_health_false_positives_are_reclassified_from_configured_feed_topics(tmp_path, monkeypatch):
+    import json
+    from scripts import fetch_news
+
+    articles = [
+        {
+            "id": "bbc-football-quiz",
+            "title": "Who am I? Plus today's other quizzes",
+            "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+            "category": "health",
+            "source": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/example",
+            "published_at": "2026-12-26T06:27:25+00:00",
+            "classification_version": 3,
+        },
+        {
+            "id": "rolling-stone-music-performance",
+            "title": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
+            "summary": "The British singer-songwriter, who released two albums in 2026, makes her fourth SNL musical guest appearance.",
+            "category": "health",
+            "source": "Rolling Stone",
+            "url": "https://www.rollingstone.com/music/music-news/example",
+            "published_at": "2026-12-20T08:17:17+00:00",
+            "classification_version": 3,
+        },
+    ]
+    (tmp_path / "all_articles.json").write_text(json.dumps(articles), encoding="utf-8")
+    monkeypatch.setattr(fetch_news, "NEWS_JSON_DIR", str(tmp_path))
+    fetch_news.seen_hashes.clear()
+    fetch_news.master_feed_needs_repair = False
+
+    loaded = fetch_news.load_existing_articles()
+    by_id = {article["id"]: article for article in loaded}
+
+    assert by_id["bbc-football-quiz"]["category"] == "sports"
+    assert by_id["rolling-stone-music-performance"]["category"] == "entertainment"
+    assert all(article["classification_version"] == 4 for article in loaded)
+    assert fetch_news.master_feed_needs_repair is True
 
 
 def test_bitcoin_quantum_headlines_are_business_not_science():
@@ -346,5 +409,5 @@ def test_legacy_science_feed_repairs_clear_bitcoin_and_forza_misclassifications(
     assert by_id["legacy-bitcoin-science"]["category"] == "business"
     assert by_id["legacy-forza-science"]["category"] == "gaming"
     assert by_id["manual-science-correction"]["category"] == "science"
-    assert all(article["classification_version"] == 3 for article in loaded)
+    assert all(article["classification_version"] == 4 for article in loaded)
     assert fetch_news.master_feed_needs_repair is True
