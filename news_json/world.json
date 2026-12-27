@@ -1,5 +1,19 @@
 [
   {
+    "id": "3452b60ca75ac4c0407411cd62afe26ac6755e9e94626d950a9fbfd4ae0b083c",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o",
+    "published_at": "2026-12-27T06:21:42+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "collection_timestamp": "2026-12-27T09:21:03.255706+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "351743b12743f5e7ae1550afe2ceef42bdb923ab19aa837222a1d2150eaf68a3",
     "title": "11 Ways Star Wars Proved It’s Far From Dead in 2026",
     "summary": "Star Wars may not be the juggernaut it used to be, but as 2026 proves, Lucasfilm is still capable of delivering wins for a galaxy far, far away.",
@@ -3569,34 +3583,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-17T23:48:52.519865+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "dab4eaa5f6354fd326a7f53b8000e690334dd74b643f7c4060c4b7510897f362",
-    "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-    "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-    "published_at": "2026-12-17T20:54:19+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T23:48:52.522132+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "84d6d840928b6ecafdeaf290333cdf30da07c9260a526f4a5de38647f49ab477",
-    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-    "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-    "published_at": "2026-12-17T19:58:18+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-18T05:02:17.066345+00:00",
     "thin": false,
     "classification_version": 3
   },
