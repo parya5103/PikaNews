@@ -1,5 +1,82 @@
 [
   {
+    "id": "fd9a4d06be76c9ff856992f2e9ac4f7e9a5e983f2e9224dc794d4e5d51b2eca4",
+    "title": "The 9 Biggest Gaming Disappointments of 2026",
+    "summary": "From Sony killing physical games to the closure of BioWare and cancellation of Mass Effect, these are the worst gaming stories of the year",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/biggest-gaming-disappointments-2026",
+    "published_at": "2026-12-27T14:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/me-universe-liara-16-9.jpg",
+    "collection_timestamp": "2026-12-27T16:31:33.985856+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Oli Welsh",
+    "tags": [
+      "Analysis",
+      "Marvel's Wolverine",
+      "Fortnite",
+      "PlayStation",
+      "xbox",
+      "AI",
+      "Epic Games Publishing",
+      "Mass Effect Trilogy",
+      "Star Wars",
+      "Super Mario",
+      "Gang of Dragon",
+      "Steam Deck"
+    ]
+  },
+  {
+    "id": "38e320537ace5a5dfca5cb13ee0e9cde460fe9ea889981960f3183182a234f05",
+    "title": "The Best Video Game Music of 2026, Ranked",
+    "summary": "007 First Light, GTA 6, and Ace Combat 8 have a few of our favorite tracks in a banner year for video game music.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/best-video-game-music-2026",
+    "published_at": "2026-12-27T12:00:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/polygon-stock-art-gta-6-real-dimez-2.jpg",
+    "collection_timestamp": "2026-12-27T16:31:33.987042+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Jen Glennon",
+    "tags": [
+      "Best of the Year",
+      "Rhythm Heaven Groove",
+      "ZERO PARADES: For Dead Spies",
+      "Grand Theft Auto 6",
+      "Fire Emblem: Fortune's Weave",
+      "The Legend of Zelda: Ocarina of Time",
+      "Ace Combat 8: Wings of Theve",
+      "007 First Light",
+      "Music",
+      "Control Resonant"
+    ]
+  },
+  {
+    "id": "be9766ae36ca31b8c680c1d307e693e56d4951347feac187e80752eb82efb497",
+    "title": "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
+    "summary": "Kinji Fukasaku’s Battle Royale helped shape an entire video game genre. The brutal Japanese action thriller is free to watch on Tubi.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi",
+    "published_at": "2026-12-27T11:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25098985/battle_royale.jpg",
+    "collection_timestamp": "2026-12-27T16:31:33.987472+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Thomas Hindmarch",
+    "tags": [
+      "What to Watch",
+      "Battle Royale",
+      "Thriller",
+      "Fortnite"
+    ]
+  },
+  {
     "id": "2eb74187f523ed0d6ffc186da9eed9c1d080b2dff8d57f4e607602a98498ea81",
     "title": "2026’s Weirdest Little Guys in Video Games, Ranked",
     "summary": "From scholarly body-snatchers to killer clowns, games turned out a bumper crop of eccentric characters this year",
@@ -1253,25 +1330,6 @@
       "Blast",
       "Counter-Strike",
       "Las Vegas Major"
-    ]
-  },
-  {
-    "id": "8d8d6c667b8a3e7419385ec08f1403e62faf777d2416cdb82e923ed49e65ecb5",
-    "title": "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
-    "summary": "For people who like good RPGs, saving money, and spending time with their favorite characters, deals don’t get much better than this.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox",
-    "published_at": "2026-12-17T21:33:14+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25237368/astarion1.png",
-    "collection_timestamp": "2026-12-17T23:48:52.627944+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Jason Venter",
-    "tags": [
-      "FYI",
-      "Marvel's Midnight Suns"
     ]
   }
 ]

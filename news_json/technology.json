@@ -1,5 +1,41 @@
 [
   {
+    "id": "da2e6ad6cd2d4ad20251132e88e8113ad13d0985e4512fb8db997d41e4647390",
+    "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+    "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+    "published_at": "2026-12-27T14:17:41+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108575664-1797878586460-gettyimages-2310393861-ANTHROPIC_NASDAQ_100.jpeg?v=1797878709&w=1920&h=1080",
+    "collection_timestamp": "2026-12-27T16:31:33.924262+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "f01e0d8f09e46d7c357c14690641a34837a46997d0b70ff5a5e183f0fe64296d",
+    "title": "How China’s EVs became an existential threat to the US",
+    "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+    "published_at": "2026-12-27T07:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-27T16:31:33.990459+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Andrew J. Hawkins",
+    "tags": [
+      "Books",
+      "Electric Cars",
+      "Entertainment",
+      "Policy",
+      "Transportation"
+    ]
+  },
+  {
     "id": "612904ef68f6ff2bb6fe061a8defd64a55063fa07ac8689b480825e2b782a0cf",
     "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
     "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
@@ -2353,63 +2389,6 @@
       "Music",
       "apple tv",
       "Justin Timberlake"
-    ]
-  },
-  {
-    "id": "2fad2b5bb949f238921e93ff9565ad717e71885dd6993b1e9efe1dc8d149c1c6",
-    "title": "Charlamagne Tha God Talks AI, Midterm Politics and Trump, Media Consolidation and the Death of Monoculture: ‘All That Infrastructure Means Nothing if You Don’t Have the Creators’",
-    "summary": "Charlamagne Tha God has a 360-degree perspective on the year in media as a multihyphenate who works in front of and behind the microphone and is running a growing portfolio of media and consumer businesses. On the latest episode of Variety’s “Strictly Business” podcast, the “Breakfast Club” host weighs in on everything from AI to […]",
-    "category": "technology",
-    "source": "Variety",
-    "url": "https://variety.com/2026/biz/news/charlamagne-tha-god-ai-trump-druski-kai-cenat-strictly-1236978343",
-    "published_at": "2026-12-17T22:03:30+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/CTG-Headshot-e1797544059968.jpeg",
-    "collection_timestamp": "2026-12-17T23:48:52.648436+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Cynthia Littleton",
-    "tags": [
-      "News",
-      "Charlamagna Tha God",
-      "Strictly Business"
-    ]
-  },
-  {
-    "id": "385b108a79855d2f00bdd388cced7d7983fb31c9670575001f6edf4f873339d1",
-    "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-    "summary": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
-    "published_at": "2026-12-17T21:40:31+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-17T23:48:52.523116+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "bdc20c67dd3575851b1fec8db16c2f1e35c56eb21615358e9aceb3ed7a0cf7bb",
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "published_at": "2026-12-17T21:01:55-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-18T05:02:17.168654+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Justine Calma",
-    "tags": [
-      "AI",
-      "Energy",
-      "Environment",
-      "Meta",
-      "Science",
-      "Tech"
     ]
   }
 ]
