@@ -2411,26 +2411,5 @@
       "Science",
       "Tech"
     ]
-  },
-  {
-    "id": "b36acc4a1325db196688319b0a3acd2d152b392e17714123e84a34762fb34d6a",
-    "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-    "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-    "category": "technology",
-    "source": "Ars Technica Gadgets",
-    "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory",
-    "published_at": "2026-12-17T19:51:27+00:00",
-    "date_unverified": false,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
-    "collection_timestamp": "2026-12-17T20:28:37.803816+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Nick Indge",
-    "tags": [
-      "Tech",
-      "apple",
-      "manassas production facility",
-      "Micron"
-    ]
   }
 ]

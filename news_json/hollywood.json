@@ -1,5 +1,24 @@
 [
   {
+    "id": "1400cdfa7ddd918e81b0508ce10b1c11e050ad3b4e95c0daf6e053af58213713",
+    "title": "Italian Filmmaker Pier Paolo Pasolini’s Brutal Murder Is Being Investigated Again, 51 Years Later",
+    "summary": "A teenager confessed, then recanted. Prosecutors are now taking another look at one of the country's most notorious cold cases.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/general-news/pier-paolo-pasolinis-murder-investigated-51-years-later-1236784076",
+    "published_at": "2026-12-27T01:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-537125579.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-27T02:26:35.915875+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Kevin Dolak",
+    "tags": [
+      "General News",
+      "News"
+    ]
+  },
+  {
     "id": "e43888c0eba7a99bd8f96c1a7d6f76cefdef4c6fca04e7efbcd7a2c8575662d8",
     "title": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
     "summary": "'Werwulf,' 'Mr. Irrelevant' and 'Artificial' also opened in theaters over the festive frame.",
@@ -2247,52 +2266,6 @@
       "TV News",
       "how to watch",
       "iHeartRadio"
-    ]
-  },
-  {
-    "id": "cab070e72e5e6f684eaa1a6d7aa405c833b647a6b1414d9cfd520502185fc23a",
-    "title": "‘Frisco King’ Review: Samuel L. Jackson Lifts Paramount+’s ‘Tulsa King’ Spinoff Above Familiar Taylor Sheridan Flaws",
-    "summary": "A hitman starts a criminal enterprise in the suburbs of Dallas in this new crime comedy written entirely by Sheridan.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/tv/tv-reviews/frisco-king-review-samuel-l-jackson-paramount-1236778811",
-    "published_at": "2026-12-17T19:44:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FriscoKing_101_SS_0406_0403_RT-H-2026.jpg?w=1296&h=730&crop=1",
-    "collection_timestamp": "2026-12-17T20:28:37.774568+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Daniel Fienberg",
-    "tags": [
-      "TV",
-      "TV Reviews",
-      "Frisco King",
-      "Samuel L. Jackson",
-      "Sylvester Stallone",
-      "Taylor Sheridan",
-      "Tulsa King"
-    ]
-  },
-  {
-    "id": "ed36bb275ecaa5b97e167ec0e8ec25de4c86aae14d4cb66b7cebe2fa08ef86cb",
-    "title": "Robin Williams, Dustin Hoffman Told ‘Hook’ Child Actor to “Get Out” of Hollywood “While You Still Can”",
-    "summary": "\"I guess I ended up taking their advice,\" said Charlie Korsmo, who's now a lawyer, in a recent interview.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236779345",
-    "published_at": "2026-12-17T19:28:06+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/06/MSDHOOK_EC006-H-2026.jpg?w=1296&h=730&crop=1",
-    "collection_timestamp": "2026-12-17T20:28:37.774923+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Lexi Carson",
-    "tags": [
-      "Movie News",
-      "Movies",
-      "Dustin Hoffman",
-      "Hook",
-      "Robin Williams"
     ]
   }
 ]
