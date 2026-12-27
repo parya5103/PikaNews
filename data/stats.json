@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-27T16:31:27.740681+00:00",
+  "timestamp": "2026-12-27T20:56:44.772730+00:00",
   "total_fetched": 404,
-  "new_articles": 75,
-  "duplicates": 329,
+  "new_articles": 87,
+  "duplicates": 317,
   "errors": 1,
   "expired_articles": 0,
   "articles_without_valid_date": 10,
@@ -16,6 +16,7 @@
     "Eurostat Press Releases": 11,
     "GameSpot": 30,
     "Hollywood Reporter": 10,
+    "NASA News Releases": 10,
     "NOAA Climate.gov": 10,
     "Pinkvilla": 50,
     "Polygon": 10,
@@ -24,18 +25,18 @@
     "The Verge": 10,
     "UN Geneva": 10,
     "Variety": 10,
-    "NASA News Releases": 10,
     "Ars Technica Gadgets": 20
   },
   "by_category": {
-    "sports": 29,
-    "entertainment": 16,
-    "health": 4,
-    "business": 5,
-    "technology": 11,
+    "health": 6,
+    "sports": 34,
+    "entertainment": 27,
+    "hollywood": 2,
+    "business": 1,
     "world": 4,
-    "gaming": 4,
-    "science": 1,
+    "gaming": 2,
+    "bollywood": 1,
+    "technology": 9,
     "politics": 1
   }
 }
