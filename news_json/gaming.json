@@ -1,5 +1,63 @@
 [
   {
+    "id": "6efc0cc980e254b44af743b6c365f495cf57868699250e4b3e83ff16e6620245",
+    "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
+    "summary": "Sony's new privacy policy adds disclosure that PlayStation Account holders' personal information can be used to train AI.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info",
+    "published_at": "2026-12-28T17:20:11+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24674044/playstation_showcase_may_2023_logo.jpg",
+    "collection_timestamp": "2026-12-28T18:54:04.831560+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Michael McWhertor",
+    "tags": [
+      "News"
+    ]
+  },
+  {
+    "id": "7fc65940bfcb8067a5beb6f46268bb07aca9b7892275452d1c51d039c1b100a6",
+    "title": "GTA 6's Chapter 4 Comes With A Ragebaiting Catch",
+    "summary": "A critical PSA for anyone leaving chapter 3 in GTA 6 that's useful to know even if you're already in the middle of chapter 4",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout",
+    "published_at": "2026-12-28T16:47:28+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg",
+    "collection_timestamp": "2026-12-28T18:54:04.832112+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Patricia Hernandez",
+    "tags": [
+      "Grand Theft Auto",
+      "Grand Theft Auto",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
+    "id": "4db3f54a1596602c8f2d4b9fb57b846f4942b5089acedf4fbc103b5110788ff6",
+    "title": "Nintendo Was Practically Invincible in 2026",
+    "summary": "Nintendo had a great second year of Switch 2, with tons of games headlined by Tomodachi Life and the Zelda: Ocarina of Time remake",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/nintendo-2026-switch-2-year-in-review",
+    "published_at": "2026-12-28T13:00:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/switch-2-third-party-partner-games-february-direct.jpg",
+    "collection_timestamp": "2026-12-28T18:54:04.834708+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Oli Welsh",
+    "tags": [
+      "Analysis",
+      "Nintendo",
+      "Nintendo Switch 2"
+    ]
+  },
+  {
     "id": "f9517e39bc51407de31f16fa0b51ab0c06f2590dabb78b218b84b72c31701f95",
     "title": "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
     "summary": "Now free on Pluto TV, Harmony Korine’s Spring Breakers feels like a cinematic precursor to GTA 6’s neon-soaked Florida crime saga.",
@@ -1199,138 +1257,6 @@
     "tags": [
       "Video",
       "Shelf Quest"
-    ]
-  },
-  {
-    "id": "75f4ae57ceae683fa4c22b3ded281b90d0672d8acfbbe0f55720f4f1bd84686a",
-    "title": "Of course AI can’t make GTA VI",
-    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-    "category": "gaming",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "published_at": "2026-12-19T09:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-19T20:11:54.802171+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Andrew Webster",
-    "tags": [
-      "AI",
-      "Analysis",
-      "Entertainment",
-      "Gaming",
-      "Report"
-    ]
-  },
-  {
-    "id": "0c4f7546e546f0ad9efcbf0cc837899946080b482f162317e16f363cb8c46634",
-    "title": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
-    "summary": "The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through December 20. The regular price, which was briefly displayed before Poncle adjusted it to be free, appears to be $2. Vampire Party is a simple game modeled after classic N64 and PlayStation-era party games. You pick your survivor, pick a weapon, and run around a small arena throwing things at each other. Some objects inclu",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time",
-    "published_at": "2026-12-18T18:03:44+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?w=300",
-    "collection_timestamp": "2026-12-19T20:11:54.716468+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Steve Watts",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "555c8cc16bd64bb4f44ad87b049f371b8f47d1e38bb811e8608381bc830d6dd7",
-    "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-    "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're the Punisher , all the tools you need to enjoy this third space are waiting to be discovered, and for some players, the digital dream is to inhabit the Italian loafers of a Mafiaso-- capisce ? Lately, the GTA 6 forums and threads have seen a small number of well-groomed made men and la",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing",
-    "published_at": "2026-12-18T17:11:37+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=300",
-    "collection_timestamp": "2026-12-19T20:11:54.718317+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "5b72e797af7bd39c332c0b12138ad9fab852757d9ebcba85e76c5b2566ea3951",
-    "title": "The Best Co-Op Games Of 2026 According To Metacritic",
-    "summary": "Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever. Looking back at the year in co-op games, several trends have emerged. For starters, there was heavy reliance on upgrades, ports, and 1.0 graduations, as roughly half of the highest-rated co-op experiences aren't brand-new standalone releases. Instead, enhanced versions of Super Mario Bros. Wonder, Elden Ring, Ghost of Yot",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic",
-    "published_at": "2026-12-18T17:00:30+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Co-op-games-2026-Metacritic.jpg?w=300",
-    "collection_timestamp": "2026-12-19T20:11:54.728382+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "82b47239999ce24ab146c206657dfaf7b1bb0880a183cc07b99216f0156ca006",
-    "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
-    "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in November 2026. The game's predecessor, GTA 5, also saw a sales spike in November, surging up the charts, possibly due to its lower price. GTA 5 rose from No. 18 in October 2026 to No. 9 in November. Circana's Mat Piscatella told Kotaku that the game's average selling price in November was $23, and this relatively lower price--GTA 6 costs $80 to start--may have helped spur sales. People who got swe",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month",
-    "published_at": "2026-12-18T14:54:50+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=300",
-    "collection_timestamp": "2026-12-19T20:11:54.735691+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Eddie Makuch",
-    "tags": [
-      "Gaming,News"
-    ]
-  },
-  {
-    "id": "502612e199a24d0e13e98b1473d017950edb82a2a50f27fba403d6c4f04ade99",
-    "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-    "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
-    "category": "gaming",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-    "published_at": "2026-12-18T14:01:12-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-19T20:11:54.805683+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Jay Peters",
-    "tags": [
-      "Entertainment",
-      "Gaming",
-      "News"
-    ]
-  },
-  {
-    "id": "08da2553865ca92eaecb1c59beb64a0d76aeeaa1b216a653901f51cf6886ecb6",
-    "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
-    "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game. While the race to get the leaked Xbox Series X|S version of GTA 6 working smoothly on PC is still ongoing, modders have also been using that build to add new features to it, ranging from Fortnite-inspired emote wheels to an entire property purchasing system . Just don't expect those mods to appear on the largest repo",
-    "category": "gaming",
-    "source": "GameSpot",
-    "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill",
-    "published_at": "2026-12-18T13:27:06+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-pool.jpg?w=300",
-    "collection_timestamp": "2026-12-19T20:11:54.740212+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Darryn Bonthuys",
-    "tags": [
-      "Gaming,News"
     ]
   }
 ]

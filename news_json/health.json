@@ -1,5 +1,87 @@
 [
   {
+    "id": "43c1b55451af3225ed97862be372da76a374d8c101e96d877829e92a490429c0",
+    "title": "The Year in Charts: Billboard’s Top 5 Female Latin Artists of 2026",
+    "summary": "These are the leading ladies who topped the charts this year. Find out who made the cut below.",
+    "category": "health",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/lists/top-latin-artists-female-year-end-chart-2026",
+    "published_at": "2026-12-28T17:29:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/emmanuel-cortes-cr-alina-rojo-press-billboard-1800.jpg?w=237&h=147&crop=1",
+    "collection_timestamp": "2026-12-28T18:54:04.684603+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Isabela Raygoza",
+    "tags": [
+      "Latin",
+      "Music",
+      "Charts - Espanol",
+      "genre latin"
+    ]
+  },
+  {
+    "id": "25ef8b8c3316df5c4d33e24084ef789ffd31e073b6013da5737dfc5c99b34fe5",
+    "title": "The Musicians We Lost in 2026",
+    "summary": "Dolly Parton, Bob Weir, Glen Hansard, and Sonny Rollins were just some of the musical icons who died this past year",
+    "category": "health",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-lists/musicians-singers-who-died-in-2026-1235680622",
+    "published_at": "2026-12-28T17:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-28T18:54:04.837381+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Rolling Stone",
+    "tags": [
+      "Music",
+      "Music Lists",
+      "Bob Weir",
+      "Dolly Parton",
+      "Glen Hansard",
+      "Maceo Parker",
+      "Mike Love",
+      "Tribute",
+      "Year in Review"
+    ]
+  },
+  {
+    "id": "18bbe899c52525b459ceb872eaa046ebcee34790f4311b74e24a47d9df9ff1e0",
+    "title": "Pier Paolo Pasolini Murder Case New Investigation Prompts Hope Light Will Be Shed in 2027 After More Than Half a Century",
+    "summary": "Will 2027 be the year in which the still-mysterious 1975 murder of Italian filmmaker, poet and novelist Pier Paolo Pasolini finally gets solved? Pasolini, who is considered a towering figure of contemporary European cinema – known for “The Gospel According to Matthew” and “Salò – or the 120 Days of Sodom,” among other works – […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/global/pier-paolo-pasolini-murder-investigation-2027-1236984931",
+    "published_at": "2026-12-28T14:58:44+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/Pier-Paolo-Pasolini-1000.jpg",
+    "collection_timestamp": "2026-12-28T18:54:04.854168+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Nick Vivarelli",
+    "tags": [
+      "Global",
+      "News",
+      "Abel Ferrara",
+      "Pier Paolo Pasolini"
+    ]
+  },
+  {
+    "id": "9949d211b57123776a12ad0a1bfe6c7081d3c28a3d9c4f524de28202cff648c6",
+    "title": "The athlete who made history 11 seconds too late",
+    "summary": "Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o",
+    "published_at": "2026-12-28T11:14:28+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c67d/live/98e627f0-f499-11f1-95e4-7551c3b45a6e.jpg",
+    "collection_timestamp": "2026-12-28T18:54:04.668263+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "1e7b937f5b7f66ec57967f52123d0b2f4fe4ea138cc4e44b55250e0b0d951267",
     "title": "Who am I? Plus today's other quizzes",
     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -1527,20 +1609,6 @@
     "date_unverified": false,
     "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc92/live/26feab90-fb91-11f1-a1d8-b3d45388d01f.jpg",
     "collection_timestamp": "2026-12-19T20:11:54.631867+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "048cb81be81282866e03746b4c82f3beea30a19cc4f1926b6e9cbef7ade1314b",
-    "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-    "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-    "category": "health",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-    "published_at": "2026-12-19T06:00:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-19T20:11:54.644813+00:00",
     "thin": false,
     "classification_version": 3
   },
