@@ -1,5 +1,33 @@
 [
   {
+    "id": "1b0771747c3129e31971aa3627d236f628e93513e6f05c14507d915da0ddb27d",
+    "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+    "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+    "category": "health",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+    "published_at": "2026-12-27T23:54:57+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108575931-1797923082914-gettyimages-2309566648-SINGAPORE_BTS.jpeg?v=1797923103&w=1920&h=1080",
+    "collection_timestamp": "2026-12-28T00:54:06.409001+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "aa920872b0e2804f0542a8350595c05bc0622b008df1921760687e04b1f6d854",
+    "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+    "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+    "category": "health",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+    "published_at": "2026-12-27T22:45:36+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108576448-1797971109118-gettyimages-2310490307-ah709949.jpeg?v=1797971137&w=1920&h=1080",
+    "collection_timestamp": "2026-12-28T00:54:06.408534+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "4e5996b1be6ec78ab223c66c1f7775449af2917bc8cdc2eb985cd2b25654a157",
     "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
     "summary": "Denosh Bennett, a singer and dancer who competed on “Making the Band,” died Friday after a six-year battle with cancer. She was 50. Bennett’s husband, Greg Sieradzan, announced her death on social media. “With sorrow that will undoubtedly last ten lifetimes, yet with peace and gratitude in my heart, I said goodbye this morning to […]",
@@ -1498,46 +1526,6 @@
     "collection_timestamp": "2026-12-18T11:09:05.747241+00:00",
     "thin": false,
     "classification_version": 3
-  },
-  {
-    "id": "3b2c2e47b5e84d26d060803c84f1c96b851782cd9c0ad3aef4364839dce5f79b",
-    "title": "‘Avengers: Doomsday’ Russos On Robert Downey Jr.’s “Fine Line” Portrayal As Hero & Villain; Also Who’s More Evil: Thanos Or Doom?",
-    "summary": "Much has been marveled over James Cameron’s distinction of directing three of the top ten highest grossing movies of all-time, however, this season, Joe and Anthony Russo are poised to match that record as Avengers: Doomsday is bound to rack up records amounts of cash; the global opening this weekend pegged between a $950M-$980M worldwide […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/avengers-doomsday-russo-brothers-interview-1237253814",
-    "published_at": "2026-12-18T03:41:06+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/BUK_4227-e1797565288344.jpg",
-    "collection_timestamp": "2026-12-18T05:02:17.068583+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Anthony D'Alessandro",
-    "tags": [
-      "News",
-      "Anthony Russo",
-      "Avengers: Doomsday",
-      "Joe Russo"
-    ]
-  },
-  {
-    "id": "0249c6bc08416163540800bedff51510435d5fc43ab4e6abef89c888935490c8",
-    "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
-    "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” raises the death tolls significantly from “Infinity War” and “Endgame.” As always, death isn’t permanent in the MCU, but some of these fatalities in “Doomsday” sure look hard to recover from. “Infinity War” killed off Paul Bettany’s Vision (who […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man",
-    "published_at": "2026-12-18T03:30:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD064.jpg",
-    "collection_timestamp": "2026-12-18T05:02:17.171223+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Jordan Moreau",
-    "tags": [
-      "Lists",
-      "Avengers: Doomsday"
-    ]
   },
   {
     "id": "c3f6fd7c26975d1536e16c2175a6eee4a6213d04522d7aed21aa9c3faec0c763",

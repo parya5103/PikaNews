@@ -1,5 +1,19 @@
 [
   {
+    "id": "0821fc977992a885475985678fd5da70d7837784ea27c32db44b6eab75a30f40",
+    "title": "2 big things we're watching in the stock market in the week ahead",
+    "summary": "The Federal Reserve's December meeting minutes are the main event.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+    "published_at": "2026-12-27T22:30:10+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108568184-17969101172026-12-09t215135z_1979370475_rc2i4pa1th5h_rtrmadp_0_usa-markets-fed.jpeg?v=1796910138&w=1920&h=1080",
+    "collection_timestamp": "2026-12-28T00:54:06.409309+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "6b2409232ed20b4228b34b70ecac361140d5f2c875814d105ddd719dd019e3fb",
     "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
     "summary": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
@@ -2098,48 +2112,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-18T11:09:05.753134+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "cf5605a4607112dd14e01928ca5467dedcc741d62d0244666539977b09d8a1db",
-    "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-    "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-    "published_at": "2026-12-18T05:00:52+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/107226486-1681757677012-gettyimages-1482879204-0j5a6393_hz7tjqkp.jpeg?v=1784920798&w=1920&h=1080",
-    "collection_timestamp": "2026-12-18T05:02:17.066901+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "8f79a06cd090bd422ecf987476cf929a428d7f68d618dd507e778af26cd8ba7f",
-    "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-    "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-    "published_at": "2026-12-18T03:58:03+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
-    "collection_timestamp": "2026-12-18T05:02:17.065489+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "3fee57a9f9c18315345509db680443bdc386bbaa4c1855e21ef004044efb78e4",
-    "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-    "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-    "published_at": "2026-12-18T01:48:52+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108573467-1797527051300-108573467-1797526914080-gettyimages-2305215361-TOMORROWX_SUMMIT.jpeg?v=1797527068&w=1920&h=1080",
-    "collection_timestamp": "2026-12-18T05:02:17.065877+00:00",
     "thin": false,
     "classification_version": 3
   },

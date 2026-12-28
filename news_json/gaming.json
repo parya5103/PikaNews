@@ -1,5 +1,26 @@
 [
   {
+    "id": "f9517e39bc51407de31f16fa0b51ab0c06f2590dabb78b218b84b72c31701f95",
+    "title": "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
+    "summary": "Now free on Pluto TV, Harmony Korine’s Spring Breakers feels like a cinematic precursor to GTA 6’s neon-soaked Florida crime saga.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/spring-breakers-gta-6-a24-free-pluto-tv",
+    "published_at": "2026-12-27T23:00:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/springbreakers.jpg",
+    "collection_timestamp": "2026-12-28T00:54:06.474260+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Maria Loreto",
+    "tags": [
+      "What to Watch",
+      "Spring Breakers",
+      "Movies",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
     "id": "f00e026f33ec1f874875c34d4fe22bd62c9b3938167a292f5fcf499b5a8343d1",
     "title": "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
     "summary": "An insider claims that at least six Final Fantasy 7 Remake characters are coming to Fortnite in the upcoming collaboration.",
@@ -1329,27 +1350,6 @@
     "tags": [
       "News",
       "Fortnite"
-    ]
-  },
-  {
-    "id": "5a34f92388ddc8cdc7288c1b7f467b8895e4e2c192f16f64736aaaeaf97b8572",
-    "title": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
-    "summary": "The global competitive entertainment company Blast will host the Las Vegas Major, bringing three weeks of “Counter-Strike” to Las Vegas from Nov. 17 — Dec. 3, 2028. Blast says this competition will mark the largest esports event in North American history. “Counter-Strike” is a five-versus-five-player game where teams face off in an objective first-person shooter […]",
-    "category": "gaming",
-    "source": "Variety",
-    "url": "https://variety.com/2026/digital/news/blast-esports-event-las-vegas-2028-1236976074",
-    "published_at": "2026-12-18T03:30:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Premier-Vegas-2028_SponsorStack02.jpg",
-    "collection_timestamp": "2026-12-18T05:02:17.171954+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Isabelle Farina",
-    "tags": [
-      "News",
-      "Blast",
-      "Counter-Strike",
-      "Las Vegas Major"
     ]
   }
 ]
