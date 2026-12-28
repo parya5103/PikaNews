@@ -1,5 +1,19 @@
 [
   {
+    "id": "59e105a6b798ddda7308f675b2f4fd2c469e8206b95d5e8c00f1d19a46f6da76",
+    "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+    "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+    "published_at": "2026-12-28T06:00:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/107407507-1714396613622-gettyimages-1193063371-gusf02721.jpeg?v=1716232597&w=1920&h=1080",
+    "collection_timestamp": "2026-12-28T07:57:13.578052+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "b605aeba5b96b71190f8a5742aee27290dff6be086a463310ac02a563dc5f23b",
     "title": "Trump says he will let export-control bill become law without his signature",
     "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
@@ -1606,6 +1620,20 @@
     "date_unverified": false,
     "image_url": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
     "collection_timestamp": "2026-12-21T01:58:04.826781+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "2fab5cfbcef78a96ea4de1dee4ae04a2625b8305ad5af638abcf9cfc6baad907",
+    "title": "Almada scores delicate chip in River Plate's Champions Trophy win",
+    "summary": "Thiago Almada scores a lovely dink over the Belgrano goalkeeper in River Plate's 4-0 win in the Argentina Champions Trophy Final.",
+    "category": "technology",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cwddd7zqdjl3o",
+    "published_at": "2026-12-20T22:06:06+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81b2/live/44ea4440-fcc0-11f1-83aa-1be806eb3ef7.jpg",
+    "collection_timestamp": "2026-12-28T07:57:13.565365+00:00",
     "thin": false,
     "classification_version": 3
   },

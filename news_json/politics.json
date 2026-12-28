@@ -1,5 +1,29 @@
 [
   {
+    "id": "cea077016cf9cf9b5b1e08fa1a1c6166e1dc1db8fdb5484a61139a41c27851c6",
+    "title": "Trump Declares “Precision Strike Against Cuba”; BBC First With News, As POTUS Promises More To Come If Island State “Makes Any Offensive Moves”",
+    "summary": "After months of rising tensions and crippling sanctions against Cuba, the United States has struck Havana, Donald Trump declared late Sunday. “At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant,” Trump wrote […]",
+    "category": "politics",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/trump-cuba-attack-cable-news-1237259149",
+    "published_at": "2026-12-28T07:54:25+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/trump-xmas-2026.jpg",
+    "collection_timestamp": "2026-12-28T07:57:13.579454+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Dominic Patten",
+    "tags": [
+      "News",
+      "Politics",
+      "BBC",
+      "CNN",
+      "Cuba",
+      "Donald Trump",
+      "Fox News"
+    ]
+  },
+  {
     "id": "82fda294d79fd6a532d3a78ca881fa0ed47fdb75a510bb347d13d45b54521c6f",
     "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
     "summary": "The song has spent 14 non-consecutive weeks at the summit over the years.",
@@ -622,34 +646,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-19T20:11:54.647414+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "f248d236440a068ebc1d0e0666ba9bc80a529eb234712eabdf888f306b4ee4f2",
-    "title": "Why the Scottish Premiership is Europe's most entertaining league",
-    "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o",
-    "published_at": "2026-12-18T10:04:51+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png",
-    "collection_timestamp": "2026-12-19T20:11:54.634027+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "1045ad3484eb59b2ffce8d0e9f6267c0799ed19dbca3de4f49ab70655a85e591",
-    "title": "Arthur boys look to follow dad's footsteps to boxing summit",
-    "summary": "Alex Arthur's sons are looking to follow their father's footsteps by becoming world boxing champions.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n9007zy2gjo",
-    "published_at": "2026-12-18T09:11:20+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc6b/live/a54b8ca0-fac1-11f1-ae35-e9a3296410f4.jpg",
-    "collection_timestamp": "2026-12-18T11:09:05.746967+00:00",
     "thin": false,
     "classification_version": 3
   },
