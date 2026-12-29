@@ -22,7 +22,7 @@ TOPIC_RULES: Dict[str, Tuple[str, ...]] = {
     ),
     "health": (
         "health", "healthcare", "hospital", "doctor", "doctors", "patient",
-        "patients", "disease", "outbreak", "vaccine", "vaccination", "who",
+        "patients", "disease", "outbreak", "vaccine", "vaccination",
         "world health organization", "clinical trial", "medicine", "medical",
     ),
     "climate": (
@@ -44,7 +44,7 @@ TOPIC_RULES: Dict[str, Tuple[str, ...]] = {
     "sports": (
         "sports", "football", "soccer", "cricket", "basketball", "tennis",
         "champions league", "premier league", "world cup", "olympics",
-        "formula 1", "grand prix", "match", "tournament", "athlete",
+        "formula 1", "grand prix", "match", "tournament", "athlete", "ball knowledge",
     ),
     "gaming": (
         "video game", "video games", "gaming", "playstation", "xbox",

@@ -1165,7 +1165,7 @@ def _is_restricted_commercial_source(article: Dict[str, Any]) -> bool:
     return source in RESTRICTED_COMMERCIAL_SOURCE_ALIASES
 
 
-CLASSIFICATION_VERSION = 3
+CLASSIFICATION_VERSION = 4
 
 
 def _find_source_config(article):
@@ -1228,6 +1228,17 @@ def _reclassify_existing_articles(articles):
                 signal in title_text
                 for signal in legacy_science_repair_signals[updated_category]
             )
+        # Earlier rules treated the ordinary pronoun "who" as the WHO acronym,
+        # causing generic music and sports stories to be stored as Health. Once
+        # the ambiguous token is removed, repair only these two configured feed
+        # families when the corrected classifier agrees with the feed topic.
+        if (
+            current_category == "health"
+            and configured_category in {"sports", "entertainment"}
+            and updated_category == configured_category
+            and not article.get("category_override")
+        ):
+            should_update = True
         if should_update and updated_category and updated_category != current_category:
             article["category"] = updated_category
             log(
