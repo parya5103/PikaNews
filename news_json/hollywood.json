@@ -1,5 +1,132 @@
 [
   {
+    "id": "770975cb0229bd2ad0291909f0e6f4eb4fd4fc4ecb822c9c1b32f40491865d82",
+    "title": "Barry Cutler, the Parrot Man on ‘Days of Our Lives,’ Dies at 79",
+    "summary": "He showed up on everything from ‘Knots Landing,’ ‘Cheers’ and ‘Hill Street Blues’ to ‘Deuce Bigelow: Male Gigolo,’ ‘Roseanne’ and ‘Scrubs.’",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702",
+    "published_at": "2026-12-29T17:03:56+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/BarryCutlerobit.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-29T17:52:57.127324+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Mike Barnes",
+    "tags": [
+      "TV",
+      "TV News",
+      "Cheers",
+      "Obituaries",
+      "Roseanne",
+      "Seinfeld"
+    ]
+  },
+  {
+    "id": "bda39eee1a6853e1cb9e2b263f8c7e5a17964839fdaea84e4261f97f307e9b3c",
+    "title": "Macaulay Culkin and Catherine O’Hara Planned to Work Together Again Before Her Death: ‘We Were Talking’",
+    "summary": "Culkin looked back on the last-minute call he made to O'Hara ahead of his Hollywood Walk of Fame Ceremony in 2023 and how he was able to repay her with a tribute at the Emmy Awards",
+    "category": "hollywood",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/macaulay-culkin-catherine-ohara-planned-work-together-again-1235684597",
+    "published_at": "2026-12-29T15:30:10+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/macaulay-culkin-catherine-ohara.jpg?w=1600&h=900&crop=1",
+    "collection_timestamp": "2026-12-29T17:52:57.151354+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Larisha Paul",
+    "tags": [
+      "TV & Movies",
+      "TV & Movies News",
+      "Catherine O'Hara",
+      "Macaulay Culkin"
+    ]
+  },
+  {
+    "id": "0608a3eae031f32e8fedc26fb85b9198ebb09c3ff49cadb0fbf3c34000635306",
+    "title": "Six Flags Magic Mountain to Demolish X2 Coaster After Brain Injury Claims Forced Its Closure",
+    "summary": "The theme park giant said that it would \"permanently retire\" X2 in September.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/business/business-news/six-flags-magic-mountain-demolish-x2-coaster-brain-injury-1236786670",
+    "published_at": "2026-12-29T15:05:13+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T17:52:57.128291+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Alex Weprin",
+    "tags": [
+      "Business",
+      "Business News",
+      "Six Flags",
+      "theme parks"
+    ]
+  },
+  {
+    "id": "ffb5bc27bf0e9c584023992d11fc5ff36a8f2bd9dbcfcc7759118f1d87deca81",
+    "title": "Stephen Karpf, Co-Creator of the Soap Opera ‘Capitol,’ Dies at 86",
+    "summary": "He and his late wife, Elinor Karpf, also wrote ‘Adam at Six A.M.,’ starring Michael Douglas, and ‘The Jayne Mansfield Story,’ starring Loni Anderson.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577",
+    "published_at": "2026-12-29T15:03:28+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T17:52:57.128699+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Mike Barnes",
+    "tags": [
+      "TV",
+      "TV News",
+      "Obituaries"
+    ]
+  },
+  {
+    "id": "a6f5c7a5baa6851b54e6ae68066a616d15ba272d7204f3eeb68bf0ee5aafee67",
+    "title": "Oscars’ YouTube Future Recalls Wild West Past",
+    "summary": "The film Academy has ended its near-century-old romance with network broadcasting. Its long ago history could provide cues for its next, creator-driven chapter.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/business/digital/oscars-youtube-future-recalls-wild-west-1236786360",
+    "published_at": "2026-12-29T14:06:24+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T17:52:57.129129+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Thomas Doherty",
+    "tags": [
+      "Business",
+      "Digital",
+      "Hollywood History",
+      "Oscars"
+    ]
+  },
+  {
+    "id": "34a0597a26e9211384032547608c6ca2d3185aea331cc181aad937b367d2b526",
+    "title": "Acclaimed Cuba Documentarian: “It’s a Dystopia Down There Right Now”",
+    "summary": "Glenn Gebhard has made a slew of movies on the island. He sees a bleak outcome.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/politics-news/whats-happening-in-cuba-how-bad-is-it-invade-trump-1236786628",
+    "published_at": "2026-12-29T13:30:58+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T17:52:57.129642+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Steven Zeitchik",
+    "tags": [
+      "News",
+      "Politics News",
+      "Cuba",
+      "international"
+    ]
+  },
+  {
     "id": "fdfd158572e5a9e712bd4a4da6b8d3418ca7231d32de67cfd91bd2d6bf87b9f2",
     "title": "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
     "summary": "Craig Baldwin, the influential collage and experimental filmmaker, died Sunday in San Francisco after a battle with throat cancer. He was 74. “Craig Baldwin, our dear friend and comrade, died this morning in San Francisco after a long struggle with cancer,” read a statement shared to Baldwin’s Facebook page. “Craig was a brilliant filmmaker, artist, […]",
@@ -2018,144 +2145,6 @@
       "News",
       "MS NOW",
       "Willie Geist"
-    ]
-  },
-  {
-    "id": "abd31f2014a392473807dc11d3f4e92563c6d1f942e5d9ca6dd107c254fd3222",
-    "title": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”",
-    "summary": "As Colin Jost and Michael Che delivered the final ‘Weekend Update’ of the year, they toasted the end of 2026. While the pair’s annual joke swap didn’t happen as usual on tonight’s Saturday Night Live, it appeared Che played at least one prank on his co-host when Jost was made to take a shot of […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172",
-    "published_at": "2026-12-20T06:00:12+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-9.46.24-PM.png",
-    "collection_timestamp": "2026-12-20T06:16:25.274479+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Glenn Garner",
-    "tags": [
-      "Late Night TV",
-      "News",
-      "Colin Jost",
-      "FCC",
-      "Michael Che",
-      "Saturday Night Live",
-      "SNL",
-      "Weekend Update"
-    ]
-  },
-  {
-    "id": "751830f4f57a8857c76fcd03fb0be22cb73c68c22c8a7f58c06f2f5c018236ae",
-    "title": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
-    "summary": "Timothée Chalamet opened the last “Saturday Night Live” of 2026 by reliving his highs and lows of the year amid cameos from Michael B. Jordan, Tina Fey and Jason Momoa. “This is my fourth time hosting ‘SNL,’ and man, so much has happened since the last time I was here,” Chalamet said from the Studio […]",
-    "category": "hollywood",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439",
-    "published_at": "2026-12-20T05:12:52+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/SNL-Timothee-Chalamet.jpg",
-    "collection_timestamp": "2026-12-20T06:16:25.352501+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Jennifer Maas",
-    "tags": [
-      "News",
-      "SNL",
-      "Timothee Chalamet",
-      "Timothée Chalamet"
-    ]
-  },
-  {
-    "id": "e6fa8cf1113357ab5da16a908359c6c23ba8031fe9f2c71f59961c187042c340",
-    "title": "Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy ‘SNL’ Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos",
-    "summary": "Pete Davidson popped up in the cold open for a surprise appearance; he and Chalamet later reprised their viral SoundCloud rapper characters for a sketch.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797",
-    "published_at": "2026-12-20T04:53:58+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-8.44.45-PM-e1797741976858.png?w=1440&h=810&crop=1",
-    "collection_timestamp": "2026-12-20T06:16:25.342951+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "McKinley Franklin",
-    "tags": [
-      "TV",
-      "TV News",
-      "Charli XCX",
-      "saturday night live",
-      "SNL",
-      "Timothée Chalamet",
-      "Timothee Chalamet"
-    ]
-  },
-  {
-    "id": "2c2c51b41c3ca9ca4843f22c8cbaf298804a26e9a40c034ce18a4c53b46bd23c",
-    "title": "Danny Boyle Explains Sony Wants “A Little Bit Of A Gap” Before ’28 Years Later III’ After Releasing ‘Bone Temple’ “Too Quickly”",
-    "summary": "With a script completed for the concluding installment in his 28 Years Later trilogy, Danny Boyle hopes it won’t take another three decades to make. The Oscar winner noted that Alex Garland has written another “wonderful script” for the next sequel but Sony wants “a little bit of a gap” between this year’s 28 Weeks […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113",
-    "published_at": "2026-12-20T00:53:38+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/MCDTWEI_SP008.jpg",
-    "collection_timestamp": "2026-12-20T02:17:10.426148+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Glenn Garner",
-    "tags": [
-      "News",
-      "28 Years Later",
-      "28 Years Later III",
-      "28 Years Later: The Bone Temple",
-      "Danny Boyle",
-      "Sony"
-    ]
-  },
-  {
-    "id": "dcb468a2a6c6a21696ace71506d39287980e7c8c02f7dfd4d62d1295c23ed044",
-    "title": "Zendaya Felt “Inherently Protective” Playing Mother Of Teens In ‘Dune: Part Three’: “It Wasn’t Hard At All”",
-    "summary": "With a time jump in Dune: Part Three, Zendaya had to get in touch with her maternal side to reprise her role as Chani. The Golden Globe winner noted that it “wasn’t hard at all” playing a mother to teenage twin characters Ghanima (Ida Brooke) and Leto II (Nakoa-Wolf Momoa), despite being only 30 in […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102",
-    "published_at": "2026-12-19T23:34:37+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/MCDDUPA_WB128_5ac81b.jpg",
-    "collection_timestamp": "2026-12-20T02:17:10.427337+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Glenn Garner",
-    "tags": [
-      "News",
-      "Dune",
-      "Dune: Part Three",
-      "Ida Brooke",
-      "Nakoa-Wolf Momoa",
-      "Zendaya"
-    ]
-  },
-  {
-    "id": "d5367e5d52b1dfe0fc6062fe6578e6cbdb3d01c8c1938766032e161e837d38aa",
-    "title": "The Perfect K-pop Songs for Your Christmas Playlist",
-    "summary": "From the Red Velvet and aespa collaboration “Beautiful Christmas” to Stray Kids’ instant classic “Christmas EveL,” these are the best K-pop songs to add to your holiday playlist.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/lists/kpop-music-playlist-bts-aespa-exo-red-velvet",
-    "published_at": "2026-12-19T22:41:04+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2305531687-e1797721630207.jpg?w=1440&h=810&crop=1",
-    "collection_timestamp": "2026-12-19T23:24:17.184356+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Nicole Fell",
-    "tags": [
-      "Music",
-      "Music News",
-      "international",
-      "K-Pop News",
-      "music"
     ]
   }
 ]

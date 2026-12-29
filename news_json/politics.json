@@ -1,5 +1,19 @@
 [
   {
+    "id": "8a81621e3bd124ca7d95f0ce9d4088c962a9e18ff76a48e732d792fb11ef0514",
+    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+    "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+    "published_at": "2026-12-29T14:51:07+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T17:52:57.037420+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "efdc2665f039dac1310df3e66f01f806f7199acdedea38dcf4ba598c3713da7b",
     "title": "Jeff Deutchman Exiting President Post At Neon",
     "summary": "Jeff Deutchman is leaving his post as President of Acquisitions, Production and Development at Neon, Deadline can confirm. No reason for Deutchman’s exit was given, nor was a next destination. He had been with the celebrated indie studio since inception — for nearly a decade. Tom Quinn, the indie studio’s founder and CEO, called Deutchman […]",
@@ -704,72 +718,6 @@
       "Politics News",
       "controversy",
       "Donald Trump"
-    ]
-  },
-  {
-    "id": "de2320b9b43ab52d0e7073bf88eedf5f6aff7b8c35fcc32fa430c26185a94db8",
-    "title": "Senate passes college sports bill; NCAA calls it 'huge win' for athletes",
-    "summary": "The U.S. Senate voted 71-27 early Sunday morning to approve the Protect College Sports Act, sending the bill to President Donald Trump in a move the NCAA hailed as \"a huge win\" for student-athletes.",
-    "category": "politics",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
-    "published_at": "2026-12-20T09:34:35+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-20T15:12:09.294380+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Dan Murphy"
-  },
-  {
-    "id": "b85c9853a756e4efabde282563d48e8f9ceb51ec6f506286a55c479d35cd8838",
-    "title": "‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is",
-    "summary": "Pete Davidson plays the Commerce secretary under fire for the Nvidia scandal",
-    "category": "politics",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123",
-    "published_at": "2026-12-20T05:21:41+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-12.20.02-AM.png?w=1363&h=715&crop=1",
-    "collection_timestamp": "2026-12-20T06:16:25.349654+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "William Vaillancourt",
-    "tags": [
-      "TV & Movies",
-      "TV & Movies News",
-      "Howard Lutnick",
-      "Late-Night TV",
-      "Pete Davidson",
-      "Saturday Night Live",
-      "SNL"
-    ]
-  },
-  {
-    "id": "5d1436b76a8667735f54d4b5e9a5977536e334266266af96cae1d6df07b582fd",
-    "title": "Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
-    "summary": "Saturday Night Live returned to a Senate Banking Committee hearing for its cold open, this time featuring Pete Davidson as Secretary of Commerce Howard Lutnick as he tried to shift blame for the Nvidia scandal. The real Lutnick was in the hot seat on Thursday, with senators of both parties expressing skepticism as he pointed […]",
-    "category": "politics",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137",
-    "published_at": "2026-12-20T04:56:43+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-11.55.31-PM.png",
-    "collection_timestamp": "2026-12-20T06:16:25.276149+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Ted Johnson",
-    "tags": [
-      "Late Night TV",
-      "News",
-      "Politics",
-      "ElectionLine",
-      "Howard Lutnick",
-      "Nvidia",
-      "Pete Davidson",
-      "Saturday Night Live",
-      "Saturday Night Live cold open",
-      "SNL"
     ]
   },
   {

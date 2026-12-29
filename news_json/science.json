@@ -1,5 +1,39 @@
 [
   {
+    "id": "ae91bfb8f03acf17e40c93788c293ab9ce45b8761992480762d06b3e0157c3c5",
+    "title": "Dramatic, Colorful Scene in Orion A",
+    "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
+    "published_at": "2026-12-29T15:23:02+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T17:52:57.131494+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "author": "HQ Web Team",
+    "tags": [
+      "Chandra X-Ray Observatory"
+    ]
+  },
+  {
+    "id": "f07a0ced6ca403f5a12ceb1d904e45677f6975c2100aa77b82752fd270c78cb3",
+    "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+    "summary": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
+    "category": "science",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+    "published_at": "2026-12-29T14:12:06+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T17:52:57.037179+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "1672d72d7b823d4e4d4b3d4999a9fe4731f00e31c5b9ee496483526e3aed05a9",
     "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
     "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
@@ -666,22 +700,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-21T08:43:57.099344+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "region": "us",
-    "image_policy": "none"
-  },
-  {
-    "id": "3f415391dc5f82776e6cf00caa727133dcb1c9f3fd6335cfdcbd7a4c62f91ba3",
-    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-    "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
-    "published_at": "2026-12-20T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-20T06:16:25.344035+00:00",
     "thin": false,
     "classification_version": 3,
     "region": "us",
