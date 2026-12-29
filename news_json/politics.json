@@ -1,5 +1,47 @@
 [
   {
+    "id": "efdc2665f039dac1310df3e66f01f806f7199acdedea38dcf4ba598c3713da7b",
+    "title": "Jeff Deutchman Exiting President Post At Neon",
+    "summary": "Jeff Deutchman is leaving his post as President of Acquisitions, Production and Development at Neon, Deadline can confirm. No reason for Deutchman’s exit was given, nor was a next destination. He had been with the celebrated indie studio since inception — for nearly a decade. Tom Quinn, the indie studio’s founder and CEO, called Deutchman […]",
+    "category": "politics",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/jeff-deutchman-neon-exit-nearly-10-years-1237259474",
+    "published_at": "2026-12-29T02:10:27+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2022/05/pjimage-2-8.jpg",
+    "collection_timestamp": "2026-12-29T02:19:15.243892+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Matt Grobar",
+    "tags": [
+      "Executives",
+      "News",
+      "Jeff Deutchman",
+      "Neon"
+    ]
+  },
+  {
+    "id": "9904055f1cb6d4e997f643479f749601ba362f4bfc1bb59e9c2277e25bf3c13e",
+    "title": "Did Trump Just Trade Cuba for Taiwan?",
+    "summary": "The president's latest military attack is another sign that he and his authoritarian buddies are working to establish a new world disorder",
+    "category": "politics",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/politics/political-commentary/did-trump-just-trade-cuba-for-taiwan-strategy-1235684201",
+    "published_at": "2026-12-28T19:05:38+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T02:19:15.343314+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "John Avlon",
+    "tags": [
+      "Political Commentary",
+      "Politics",
+      "Cuba",
+      "trump"
+    ]
+  },
+  {
     "id": "dc02c802fab4fc8cbf793525db8fa928924d535ec7b09b861d46076a409ce38e",
     "title": "Surprise! Trump Can’t Explain Why We’re Bombing Cuba",
     "summary": "The country’s military is smaller than the NYPD, yet it’s the target of the president’s latest incoherent attack",
@@ -729,20 +771,6 @@
       "Saturday Night Live cold open",
       "SNL"
     ]
-  },
-  {
-    "id": "941da96e365ff3fb0f1e022c5190ca0c96ebc90a23af9406c4d8ec1c39a66f81",
-    "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-    "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-    "published_at": "2026-12-19T14:30:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108569277-1797006835670-gettyimages-2277874313-capitol-blue-skies-03.jpeg?v=1797007033&w=1920&h=1080",
-    "collection_timestamp": "2026-12-19T20:11:54.643827+00:00",
-    "thin": false,
-    "classification_version": 3
   },
   {
     "id": "64c561d343cbf0936e6cefebb13da95aafe0f634a54e9903503b3e8f03451bc5",

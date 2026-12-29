@@ -1,5 +1,58 @@
 [
   {
+    "id": "7b543af13ba850a9eca63b475efb4f44270ff58f72ba9bf359bf33d68730e181",
+    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+    "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+    "category": "gaming",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+    "published_at": "2026-12-28T22:02:35+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108313841-1780065358471-gettyimages-2260500263-img_8603.jpeg?v=1780065387&w=1920&h=1080",
+    "collection_timestamp": "2026-12-29T02:19:15.242045+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "8745c7196452abc8c393223c14e631cde4642934a83b520d386de3b0ba3f3a3d",
+    "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
+    "summary": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter",
+    "published_at": "2026-12-28T20:17:52+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vs-youtube-1gta6-mission20-dischargetimeps5pro4k-youtube-3-26-1.jpg",
+    "collection_timestamp": "2026-12-29T02:19:15.338947+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Sam Hill",
+    "tags": [
+      "Gaming",
+      "Grand Theft Auto 6",
+      "Grand Theft Auto"
+    ]
+  },
+  {
+    "id": "7d43b5dca6a0d6f130622ff1fe3c8e83e66e2f50d0d38e545479548e3cbbb678",
+    "title": "How to hunt animals in GTA 6",
+    "summary": "Here's how to unlock hunting in GTA 6, how hunting works, and how to sell animals you have hunted to earn money.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to",
+    "published_at": "2026-12-28T19:46:49+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_hunting_lead.jpg",
+    "collection_timestamp": "2026-12-29T02:19:15.339289+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Paulo Kawanishi",
+    "tags": [
+      "Guides",
+      "Grand Theft Auto 6"
+    ]
+  },
+  {
     "id": "6efc0cc980e254b44af743b6c365f495cf57868699250e4b3e83ff16e6620245",
     "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
     "summary": "Sony's new privacy policy adds disclosure that PlayStation Account holders' personal information can be used to train AI.",
@@ -1205,58 +1258,6 @@
     "tags": [
       "News",
       "Phantom Blade Zero"
-    ]
-  },
-  {
-    "id": "e7ceeaa8c1868c2ca8bd8f91c4195b3ca52759d291ec07ca12d774866b9a4a19",
-    "title": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
-    "summary": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/indie-release-date-gta-6-murals",
-    "published_at": "2026-12-19T16:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/murals-campfire.jpg",
-    "collection_timestamp": "2026-12-19T20:11:54.790823+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Oli Welsh",
-    "tags": [
-      "Interview",
-      "Murals"
-    ]
-  },
-  {
-    "id": "4d7586a760d0297310f42f60b2e948df6153520024d6ea394364c8b7450a8a8b",
-    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-    "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-    "category": "gaming",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-    "published_at": "2026-12-19T14:59:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
-    "collection_timestamp": "2026-12-19T20:11:54.645312+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "900bca58838108b5fb53341474c55f17564b61b0473764769131c80ce9360dbc",
-    "title": "Amber Glenn is serious about Magic: The Gathering | Shelf Quest",
-    "summary": "Team USA figure skater and Dancing With the Stars finalist Amber Glenn finally has time to play video games. After a childhood spent competing at the highest level, she just bought a gaming PC and she's sitting down to play.Glenn loves to find new things to watch and play through friends and family. She played some of her first games alongside her dad (probably holding an unplugged controller, she says), and fell in love with Star Wars after a friend realized she had never seen the movies.But it",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/video/amber-glenn-is-serious-about-magic-the-gathering-shelf-quest",
-    "published_at": "2026-12-19T14:36:21+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/amberglennheader.jpg",
-    "collection_timestamp": "2026-12-19T20:11:54.793528+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Matt Patches",
-    "tags": [
-      "Video",
-      "Shelf Quest"
     ]
   }
 ]

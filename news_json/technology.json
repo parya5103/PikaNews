@@ -1,5 +1,28 @@
 [
   {
+    "id": "dfdf1ac3fefc89731891f21d7bc39c7070fe7a89fb4cfe1e02c0c3683386d1ef",
+    "title": "‘The Only Living Pickpocket In New York’: Read The Screenplay For Noah Segan’s Bite Of A Changing Big Apple",
+    "summary": "Deadline’s Read the Screenplay series spotlighting the scripts behind the awards season’s buzziest films continues with The Only Living Pickpocket in New York, the latest film from writer-director Noah Segan. The indie crime thriller made its world premiere at this year’s Sundance Film Festival, after which Sony Pictures Classics scooped up rights from producers MRC […]",
+    "category": "technology",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/the-only-living-pickpocket-in-new-york-script-noah-segan-1237258879",
+    "published_at": "2026-12-28T22:45:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/The-Only-Living-Pickpocket-In-New-York.jpg",
+    "collection_timestamp": "2026-12-29T02:19:15.245837+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Patrick Hipes",
+    "tags": [
+      "News",
+      "Noah Segan",
+      "novid",
+      "Read The Screenplay",
+      "Sony Pictures Classics",
+      "The Only Living Pickpocket in New York"
+    ]
+  },
+  {
     "id": "088e122fbeed950d5d7a69415499c04ba9dc936436a3d0c947704f029d90c572",
     "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
     "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
@@ -2251,85 +2274,6 @@
     "collection_timestamp": "2026-12-20T06:23:00.832785+00:00",
     "thin": false,
     "classification_version": 3
-  },
-  {
-    "id": "169ae92d9a6498f5b9eca4d38d10a44507d313b1ec288c77e93703dc35037b71",
-    "title": "Connelly: Breaking down the keys to victory for Saturday's CFP's first-round games",
-    "summary": "We cover all the angles for Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
-    "category": "technology",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
-    "published_at": "2026-12-19T19:26:39+00:00",
-    "date_unverified": false,
-    "image_url": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760464_1296x729_16%2D9.jpg",
-    "collection_timestamp": "2026-12-20T02:17:10.495006+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Bill Connelly"
-  },
-  {
-    "id": "87339de8eaf491927751985e2413e9046faec3408c1ab1a33cf9af2bd0dd8468",
-    "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-    "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-    "published_at": "2026-12-19T13:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-19T20:11:54.800398+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Verge Staff",
-    "tags": [
-      "Deals",
-      "Gadgets",
-      "Verge Shopping"
-    ]
-  },
-  {
-    "id": "12ddf4659aa444f1e6a7539ba7692c69ea205f65d24913a562e8c18f4f9db6d6",
-    "title": "The Verge’s 2026 holiday gift guide for kids",
-    "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-    "published_at": "2026-12-19T10:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-19T20:11:54.800894+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Brad Bourque",
-    "tags": [
-      "Gadgets",
-      "Gift Guides",
-      "Verge Shopping"
-    ]
-  },
-  {
-    "id": "f585f8abb0c7b980fea1f5e0875af3c894040913e9afda1ebabc06b0bc4639c5",
-    "title": "The year AI got better, and the backlash got worse",
-    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "published_at": "2026-12-19T10:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-19T20:11:54.801560+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Nilay Patel",
-    "tags": [
-      "AI",
-      "Anthropic",
-      "Decoder",
-      "Nvidia",
-      "OpenAI",
-      "Podcasts",
-      "Tech"
-    ]
   },
   {
     "id": "5ccfb031258ddda7653b75b78a0a82272b4ac09767466421b5b1ab3667eeb986",

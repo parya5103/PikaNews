@@ -1,5 +1,27 @@
 [
   {
+    "id": "aebe5ef2789c85eee255611eaca2f5c5284b9ba9a611180014a5cea0a5cb3362",
+    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+    "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+    "published_at": "2026-12-28T20:58:44+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T02:19:15.335795+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Elizabeth Shaw",
+    "tags": [
+      "Artemis Accords",
+      "General",
+      "Office of International and Interagency Relations (OIIR)"
+    ]
+  },
+  {
     "id": "847372e12d6a0ea8d43e41e46199055380f8fff82b4748a9dbadc37d3e1c9acf",
     "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
     "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
