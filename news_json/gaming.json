@@ -1,5 +1,24 @@
 [
   {
+    "id": "1925885343732d33c38663e6b984e4a9ab495d3372ab5e3d9b842c02b9f3ef5d",
+    "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
+    "summary": "Tom Holland's Uncharted movie is leaving Hulu soon, so here's what to know before it goes and where you can rent the video game adaptation afterward.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027",
+    "published_at": "2026-12-29T20:06:31+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23243771/uncharted_action_scene.jpg",
+    "collection_timestamp": "2026-12-29T23:26:34.699626+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Sam Hill",
+    "tags": [
+      "Movies",
+      "Uncharted"
+    ]
+  },
+  {
     "id": "2b245a8f73d8abbb681ad7298dccfb08854ed1a26c127700d57217df113f187b",
     "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
     "summary": "GTA 6's Boobie has attracted fan backlash and is now at the heart of a lawsuit between a voice actor and Rockstar Games",
@@ -1232,27 +1251,6 @@
       "News",
       "Tech",
       "Xbox"
-    ]
-  },
-  {
-    "id": "ca9c00166c822a95706088d06601e93c8a4f2f96e0ff2914f824905eb89f217a",
-    "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
-    "summary": "If you're a fan of video games about video games and have a strong tolerance for horror, this cult classic is well worth checking out.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club",
-    "published_at": "2026-12-20T19:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg",
-    "collection_timestamp": "2026-12-20T19:33:05.090609+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Jen Glennon",
-    "tags": [
-      "What to Play",
-      "Doki Doki Literature Club!",
-      "Doki Doki Literature Club Plus!",
-      "xbox"
     ]
   }
 ]

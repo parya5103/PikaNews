@@ -1,5 +1,93 @@
 [
   {
+    "id": "620bf6a8db4a46fba4f83f6e43fd8df94abc478e8d7a506548452fbe73ef95d7",
+    "title": "Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction",
+    "summary": "Judge's decision comes after her lawyers claim to have found millions of documents they allege the government suppressed at trial",
+    "category": "politics",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/culture/culture-news/elizabeth-holmes-new-hearing-overturning-conviction-1235684938",
+    "published_at": "2026-12-29T22:58:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/elizabeth-holmes-bid-to-overturn-continues.jpg?w=1600&h=900&crop=1",
+    "collection_timestamp": "2026-12-29T23:26:34.701364+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Kory Grow",
+    "tags": [
+      "(Sub)Culture News",
+      "Culture",
+      "courts and crime",
+      "elizabeth holmes",
+      "Theranos"
+    ]
+  },
+  {
+    "id": "6fbd2ad76ffb804236fb66c939d0767a23aa82849f530850dbf35d66de7fc08f",
+    "title": "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
+    "summary": "President Trump’s role was lessened this year.",
+    "category": "politics",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/awards/kennedy-center-honors-2026-viewership-1236414742",
+    "published_at": "2026-12-29T22:17:45+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/P1090MJX-e1796739417886.jpg?crop=0px%2C77px%2C1800px%2C1117px&resize=237%2C147",
+    "collection_timestamp": "2026-12-29T23:26:34.581872+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Paul Grein",
+    "tags": [
+      "Awards",
+      "Music",
+      "Kennedy Center Honors"
+    ]
+  },
+  {
+    "id": "52af8fee2e09fc96b30d6409a21b8af28b2ccd45da6607dc2e7b9c64d58d51af",
+    "title": "Judge Finds Sale Of Faster Access To Donald Trump’s Truth Social Posts Likely Violates First And Fifth Amendments",
+    "summary": "A federal judge concluded on Tuesday that the sale of faster access to President Donald Trump’s Truth Social posts likely violated the First and Fifth Amendments. In his ruling, U.S. District Judge J. Paul Oetken also called for additional briefing on the precise scope of an anticipated preliminary injunction, something that could halt the Trump […]",
+    "category": "politics",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/truth-truth-social-posts-first-amendment-violation-1237259806",
+    "published_at": "2026-12-29T22:10:33+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/trump-xmas-2026.jpg",
+    "collection_timestamp": "2026-12-29T23:26:34.588336+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Ted Johnson",
+    "tags": [
+      "News",
+      "Politics",
+      "Donald Trump",
+      "ElectionLine",
+      "Freedom of the Press Foundation",
+      "The INtercept",
+      "Trump Media and Technology Group",
+      "Truth Social."
+    ]
+  },
+  {
+    "id": "f1d0ae6180a2beeb9c6df0993d8074d30bca15eda96876705d4cd257fb27c65a",
+    "title": "Judge Rules Trump Media’s Service Offering ‘Preferential’ Access to President’s Truth Social Posts Is Likely Unconstitutional",
+    "summary": "Trump Media & Technology Group’s service selling “real-time” access to posts on Truth Social — including messages by President Donald Trump — likely violates the First and Fifth Amendments to the U.S. Constitution, a federal judge ruled Tuesday. In August, TMTG launched a service, priced at $100,000 per month, to provide “immediate, verified access” to […]",
+    "category": "politics",
+    "source": "Variety",
+    "url": "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660",
+    "published_at": "2026-12-29T21:14:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/09/Donald-Trump-2.jpg",
+    "collection_timestamp": "2026-12-29T23:26:34.708715+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Todd Spangler",
+    "tags": [
+      "News",
+      "Donald Trump",
+      "Trump Media & Technology Group",
+      "Truth Social"
+    ]
+  },
+  {
     "id": "8a81621e3bd124ca7d95f0ce9d4088c962a9e18ff76a48e732d792fb11ef0514",
     "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
     "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
@@ -683,41 +771,6 @@
       "Donald Trump",
       "Hakeem Jeffries",
       "Trump Administration"
-    ]
-  },
-  {
-    "id": "a5e589ac7a9e0a6854647ef6dabed9ce6243b9938eb4a12ad9562d784d0f85bd",
-    "title": "Annual defense bill fails for first time in over six decades",
-    "summary": "Senators voted 56-42 on advancing the National Defense Authorization Act, falling short of the 60-vote majority needed to overcome the filibuster.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
-    "published_at": "2026-12-20T20:07:09+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T08:43:57.047668+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "9fe189b7838ee5c96687b293c543d40379635b19442b9b564f0be8f718310902",
-    "title": "Trump Says He’s More Popular Than Ever. New Polling Says the Opposite",
-    "summary": "The president has dug in on all of the positions that tanked the Republican Party in the midterms. His approval is cratering",
-    "category": "politics",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/politics/politics-news/trump-polling-numbers-cratering-midterms-1235679915",
-    "published_at": "2026-12-20T15:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/trump-approval-ratings-drop.jpg?w=1600&h=900&crop=1",
-    "collection_timestamp": "2026-12-20T15:12:09.281341+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Tessa Stuart",
-    "tags": [
-      "Politics",
-      "Politics News",
-      "controversy",
-      "Donald Trump"
     ]
   },
   {

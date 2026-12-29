@@ -1,5 +1,240 @@
 [
   {
+    "id": "620bf6a8db4a46fba4f83f6e43fd8df94abc478e8d7a506548452fbe73ef95d7",
+    "title": "Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction",
+    "summary": "Judge's decision comes after her lawyers claim to have found millions of documents they allege the government suppressed at trial",
+    "category": "politics",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/culture/culture-news/elizabeth-holmes-new-hearing-overturning-conviction-1235684938",
+    "published_at": "2026-12-29T22:58:18+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/elizabeth-holmes-bid-to-overturn-continues.jpg?w=1600&h=900&crop=1",
+    "collection_timestamp": "2026-12-29T23:26:34.701364+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Kory Grow",
+    "tags": [
+      "(Sub)Culture News",
+      "Culture",
+      "courts and crime",
+      "elizabeth holmes",
+      "Theranos"
+    ]
+  },
+  {
+    "id": "ae41f163e30c9a20f87216a74daef60b2347855eae774cdc687baec7d3a05e47",
+    "title": "The Moguls Who Saw Their Wealth Soar or Collapse in 2026",
+    "summary": "Larry Ellison and fashion mogul Bernard Arnault saw their fortunes fall this year, while Barry Diller, Charlie Ergen and tech titans like Jeff Bezos and Mark Zuckerberg saw their wealth soar.",
+    "category": "health",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/business/business-news/media-moguls-billionaire-list-2026-lost-money-gained-1236786953",
+    "published_at": "2026-12-29T22:40:31+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Larry-Ellison-Barry-Diller-Jeff-Bezos-Getty-H-2026.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2026-12-29T23:26:34.691981+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Alex Weprin",
+    "tags": [
+      "Business",
+      "Business News",
+      "amazon",
+      "Skydance"
+    ]
+  },
+  {
+    "id": "6fbd2ad76ffb804236fb66c939d0767a23aa82849f530850dbf35d66de7fc08f",
+    "title": "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
+    "summary": "President Trump’s role was lessened this year.",
+    "category": "politics",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/awards/kennedy-center-honors-2026-viewership-1236414742",
+    "published_at": "2026-12-29T22:17:45+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/P1090MJX-e1796739417886.jpg?crop=0px%2C77px%2C1800px%2C1117px&resize=237%2C147",
+    "collection_timestamp": "2026-12-29T23:26:34.581872+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Paul Grein",
+    "tags": [
+      "Awards",
+      "Music",
+      "Kennedy Center Honors"
+    ]
+  },
+  {
+    "id": "52af8fee2e09fc96b30d6409a21b8af28b2ccd45da6607dc2e7b9c64d58d51af",
+    "title": "Judge Finds Sale Of Faster Access To Donald Trump’s Truth Social Posts Likely Violates First And Fifth Amendments",
+    "summary": "A federal judge concluded on Tuesday that the sale of faster access to President Donald Trump’s Truth Social posts likely violated the First and Fifth Amendments. In his ruling, U.S. District Judge J. Paul Oetken also called for additional briefing on the precise scope of an anticipated preliminary injunction, something that could halt the Trump […]",
+    "category": "politics",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/truth-truth-social-posts-first-amendment-violation-1237259806",
+    "published_at": "2026-12-29T22:10:33+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/trump-xmas-2026.jpg",
+    "collection_timestamp": "2026-12-29T23:26:34.588336+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Ted Johnson",
+    "tags": [
+      "News",
+      "Politics",
+      "Donald Trump",
+      "ElectionLine",
+      "Freedom of the Press Foundation",
+      "The INtercept",
+      "Trump Media and Technology Group",
+      "Truth Social."
+    ]
+  },
+  {
+    "id": "7515f7ac2b00ac80650f3dab4ab5572f483c0609fb8bfcfa868657b5cd26da71",
+    "title": "Every kid had this experience",
+    "summary": "Sometimes you just want to be included.",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/video/every-kid-had-this-experience",
+    "published_at": "2026-12-29T21:51:07+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/every-kid-had-this-experience-f991722debc18d12b0337f9ca59530b6.png",
+    "collection_timestamp": "2026-12-29T23:26:34.699239+00:00",
+    "thin": true,
+    "classification_version": 3,
+    "author": "Simone de Rochefort",
+    "tags": [
+      "No social",
+      "Shelf Quest"
+    ]
+  },
+  {
+    "id": "f1d0ae6180a2beeb9c6df0993d8074d30bca15eda96876705d4cd257fb27c65a",
+    "title": "Judge Rules Trump Media’s Service Offering ‘Preferential’ Access to President’s Truth Social Posts Is Likely Unconstitutional",
+    "summary": "Trump Media & Technology Group’s service selling “real-time” access to posts on Truth Social — including messages by President Donald Trump — likely violates the First and Fifth Amendments to the U.S. Constitution, a federal judge ruled Tuesday. In August, TMTG launched a service, priced at $100,000 per month, to provide “immediate, verified access” to […]",
+    "category": "politics",
+    "source": "Variety",
+    "url": "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660",
+    "published_at": "2026-12-29T21:14:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/09/Donald-Trump-2.jpg",
+    "collection_timestamp": "2026-12-29T23:26:34.708715+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Todd Spangler",
+    "tags": [
+      "News",
+      "Donald Trump",
+      "Trump Media & Technology Group",
+      "Truth Social"
+    ]
+  },
+  {
+    "id": "a024b21ba10127a5facea1a30406a25aa2171fcd0b3a5311d123d0a9f486db34",
+    "title": "‘The Good Daughter’s Rose Byrne & Meghann Fahy On Who’s Truly Worthy Of The Title; Plus, Author Karin Slaughter Addresses Sequel Hopes",
+    "summary": "The title of Peacock’s exhilarating limited series The Good Daughter seems to suggest that only one of the two main characters is worthy of patriarchal praise. But stars Rose Byrne and Meghann Fahy hope that viewers don’t take the story by Karin Slaughter too literally while watching the six-episode thriller. “I understand how it could […]",
+    "category": "health",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/the-good-daughter-rose-byrne-meghann-fahy-interview-1237255844",
+    "published_at": "2026-12-29T19:15:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/09/NUP_211706_00001.jpg",
+    "collection_timestamp": "2026-12-29T23:26:34.592047+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Lynette Rice",
+    "tags": [
+      "News",
+      "Karin Slaughter",
+      "Meghann Fahy",
+      "Peacock",
+      "Rose Byrne",
+      "The Good Daughter"
+    ]
+  },
+  {
+    "id": "2be6046e9dca81b4ec0d4312ff42642ea2ca7d28cde5dd507380b2327f143776",
+    "title": "Jay-Z Demands Tony Buzbee’s Cellphone, Seeks Polygraph Results for Accuser Who Recanted",
+    "summary": "The music mogul, who is suing Buzbee for malicious prosecution, says discovery has confirmed his rape accuser took a lie detector test before publicly recanting",
+    "category": "health",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-news/jay-z-tony-buzbee-cellphone-polygraph-accuser-recanted-1235684663",
+    "published_at": "2026-12-29T19:11:46+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T23:26:34.705261+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Nancy Dillon",
+    "tags": [
+      "Music",
+      "Music News",
+      "controversy",
+      "courts and crime",
+      "Jay-Z",
+      "Sean Combs",
+      "tony buzbee"
+    ]
+  },
+  {
+    "id": "4b5c94d1f9b968ab5a95835201466e728ccf2933f86b15871dacd270b51c0e80",
+    "title": "Mazzy Star Founding Member Suki Ewers Dies at 66",
+    "summary": "Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66. The death was announced on the band’s Facebook account Monday, with no cause of death given. “We have lost a true artist,” the statement said of Ewers, who played keyboards, […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554",
+    "published_at": "2026-12-29T19:02:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-142884211-e1798567638530.jpg",
+    "collection_timestamp": "2026-12-29T23:26:34.710110+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Chris Willman",
+    "tags": [
+      "News",
+      "Obituaries",
+      "People News",
+      "Mazzy Star"
+    ]
+  },
+  {
+    "id": "edb2cf9f88d81652826ffd485f34fc2b0c6ce3bf608c8d07720b10ea974fd36e",
+    "title": "Pokémon Go 'New Year's 2027' event and Timed Research guide",
+    "summary": "Should you choose Aipom, Abra, or Popplio for the Pokémon Go \"New Year's 2027\" event Timed Research? We detail the rewards in our guide.",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio",
+    "published_at": "2026-12-29T18:58:43+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed2.jpg",
+    "collection_timestamp": "2026-12-29T23:26:34.699998+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Julia Lee",
+    "tags": [
+      "Guides",
+      "Pokemon GO"
+    ]
+  },
+  {
+    "id": "39fd01790f6a038ec34fec2b40d11228c7e2d8b3270aa2112a9c118a63e11516",
+    "title": "Visionquest Showrunner Says He’s Far From Done With Marvel",
+    "summary": "VisionQuest showrunner Terry Matalas teases more Marvel projects on the horizon in a post-Doomsday MCU",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas",
+    "published_at": "2026-12-29T18:46:58+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/visionquest-1.jpg",
+    "collection_timestamp": "2026-12-29T23:26:34.700385+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Willa Rowe",
+    "tags": [
+      "News",
+      "Marvel",
+      "VisionQuest"
+    ]
+  },
+  {
     "id": "fe7e9f24eae152d83f898eb82088d57f85a151cb6cc1d79a24e323a76bf4eda1",
     "title": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
     "summary": "Sean “Diddy” Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of 2028. The 57-year-old mogul, who is currently serving a 50-month sentence, is slated to be released from prison on January 7, 2028, up from his previous date of […]",
@@ -59,6 +294,21 @@
       "international",
       "united kingdom"
     ]
+  },
+  {
+    "id": "91da62e182e49f61a8b4dad4b1e21baa4741a039a3b579112ff67a2f4570e9b8",
+    "title": "NFL awards: Allen closes MVP gap on Purdy, OPOY and DPOY races remain tight",
+    "summary": "Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach",
+    "published_at": "2026-12-29T15:44:20+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-29T23:26:34.607450+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Doug Greenberg"
   },
   {
     "id": "1662aafae9d13219f2df635a0f7e42f4afdfda37db81e091fca42a032ebf4787",
@@ -3554,162 +3804,6 @@
       "GRIS",
       "Mixtape",
       "Oxenfree"
-    ]
-  },
-  {
-    "id": "a5e589ac7a9e0a6854647ef6dabed9ce6243b9938eb4a12ad9562d784d0f85bd",
-    "title": "Annual defense bill fails for first time in over six decades",
-    "summary": "Senators voted 56-42 on advancing the National Defense Authorization Act, falling short of the 60-vote majority needed to overcome the filibuster.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
-    "published_at": "2026-12-20T20:07:09+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T08:43:57.047668+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "96c36f617167a23b1064a34d6334737d05b82b6e6d321fe3a5508fe74bebb930",
-    "title": "Denis Villeneuve Used “No AI” In Making ‘Dune: Part Three’ But Says “I Don’t Judge Filmmakers” Who Do",
-    "summary": "As Hollywood continues to embrace AI, Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way. While discussing Dune: Part Three, the 4x Oscar nominee ensured that although there’s “a lot of computer-generated images” in the concluding installment of his cinematic saga, “there’s no AI in the film.” “I don’t judge filmmakers who are […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242",
-    "published_at": "2026-12-20T17:20:22+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Dune-Three.jpg",
-    "collection_timestamp": "2026-12-20T19:33:05.020311+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Glenn Garner",
-    "tags": [
-      "News",
-      "AI",
-      "Artificial Intelligence",
-      "Denis Villeneuve",
-      "Dune",
-      "Dune: Part Three",
-      "gen AI"
-    ]
-  },
-  {
-    "id": "ce5f2d232327a455fc80ccc35b2c6b513318b7418e36d1995b6bf6b1e7099583",
-    "title": "We Used to Be a Proper Country With Glorious Arcades — Here’s Proof",
-    "summary": "Atlas Arcadia co-founder David Bishop talks to Polygon about preserving the arcade culture of the '90s and '00s",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades",
-    "published_at": "2026-12-20T17:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sandy-ut-from-right-side_aawatermark.jpg",
-    "collection_timestamp": "2026-12-20T19:33:05.091419+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Matt Patches",
-    "tags": [
-      "Culture",
-      "Arcade",
-      "History"
-    ]
-  },
-  {
-    "id": "ae4505c04a2793f9065f62790851fef23b33cc3c6bab7b9f03b500d5dc45e072",
-    "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
-    "summary": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
-    "category": "health",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
-    "published_at": "2026-12-20T16:30:02+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108574856-1797620958488-108349990-1786738594789-20260702_192510.jpg?v=1797630960&w=1920&h=1080",
-    "collection_timestamp": "2026-12-20T19:33:05.017465+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "ebbacc570809237886757239a5165d65d6f41de523334bad76a240c669ba1a79",
-    "title": "What free games are on Epic Games Store today (Dec. 20)?",
-    "summary": "The Epic Games Store is giving away a new free PC game each day until the end of the year.",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download",
-    "published_at": "2026-12-20T16:10:23+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-graphic-free-game-sale-banner-epic-games.jpg",
-    "collection_timestamp": "2026-12-20T19:33:05.092189+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Austin Manchester",
-    "tags": [
-      "News",
-      "PC",
-      "Epic Games Publishing"
-    ]
-  },
-  {
-    "id": "08a666996439984d88f48de241c06e791c99fda1eb24feed60300f8441ad3508",
-    "title": "Chainsaw Man Anime Returns For The Thrilling Assassins Arc Next Summer",
-    "summary": "Chainsaw Man - Assassins Arc is less than a year away",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/chainsaw-man-assassins-arc-release-window",
-    "published_at": "2026-12-20T15:43:05+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/chainsaw-man-assassins-arc.png",
-    "collection_timestamp": "2026-12-20T19:33:05.092538+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Tomas Franzese",
-    "tags": [
-      "Anime",
-      "Chainsaw Man"
-    ]
-  },
-  {
-    "id": "76bd3859609f6a600682a63b34c582524c098751826b9598b916760d1d238069",
-    "title": "5 Most Unsettling Christmas Horror Movies of All Time, Ranked",
-    "summary": "Some of the best horror movies that subvert everything you associate with Christmas.",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/best-christmas-horror-movies-ranked",
-    "published_at": "2026-12-20T15:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/00002-mpls_snapshot_00-52-52-219.png",
-    "collection_timestamp": "2026-12-20T15:12:09.277386+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Debopriyaa Dutta",
-    "tags": [
-      "Polygon Lists",
-      "Movies",
-      "Dead End",
-      "The Lodge",
-      "The Children",
-      "Inside",
-      "Black Christmas"
-    ]
-  },
-  {
-    "id": "9fe189b7838ee5c96687b293c543d40379635b19442b9b564f0be8f718310902",
-    "title": "Trump Says He’s More Popular Than Ever. New Polling Says the Opposite",
-    "summary": "The president has dug in on all of the positions that tanked the Republican Party in the midterms. His approval is cratering",
-    "category": "politics",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/politics/politics-news/trump-polling-numbers-cratering-midterms-1235679915",
-    "published_at": "2026-12-20T15:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/trump-approval-ratings-drop.jpg?w=1600&h=900&crop=1",
-    "collection_timestamp": "2026-12-20T15:12:09.281341+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Tessa Stuart",
-    "tags": [
-      "Politics",
-      "Politics News",
-      "controversy",
-      "Donald Trump"
     ]
   },
   {

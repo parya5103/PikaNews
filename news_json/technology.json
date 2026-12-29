@@ -1,5 +1,47 @@
 [
   {
+    "id": "290e85cb7282352f90652afbd73861d0548ab5b1ea77bb209122c9c75fc82ed2",
+    "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "published_at": "2026-12-29T18:24:45-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-29T23:26:34.706373+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Justine Calma",
+    "tags": [
+      "Energy",
+      "News",
+      "Policy",
+      "Science"
+    ]
+  },
+  {
+    "id": "cc3bc3b73ebc745cbce9b2563ae046c23b0e7d723de6c01b89a8d4c7fdf56e98",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "published_at": "2026-12-29T17:44:41-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-29T23:26:34.706890+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Richard Lawler",
+    "tags": [
+      "AI",
+      "Meta",
+      "News",
+      "Tech"
+    ]
+  },
+  {
     "id": "0153e59c0bcf91e1c6bf99aff579906e59b95aebc979c416fda2955da7f9fa09",
     "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
     "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
@@ -2133,79 +2175,6 @@
       "News",
       "OpenAI"
     ]
-  },
-  {
-    "id": "30cdb8dfb8fbd0ddad1abd78fb3cc72937aa988d7b62dcf43154ea2d5c647f19",
-    "title": "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
-    "summary": "\"As long as it is a tool, an extension of human creativity, that’s OK. But if it replaces human creativity, then there’s a problem,\" the filmmaker said.",
-    "category": "technology",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988",
-    "published_at": "2026-12-20T20:18:16+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/07/GettyImages-2187927257.jpg?crop=0px%2C88px%2C3744px%2C2095px&resize=1440%2C810",
-    "collection_timestamp": "2026-12-20T22:44:21.628174+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Carly Thomas",
-    "tags": [
-      "Movie News",
-      "Movies",
-      "AI",
-      "Artifical Intelligence",
-      "Denis Villeneuve",
-      "dune",
-      "Dune: Part Three"
-    ]
-  },
-  {
-    "id": "0279667dc9951d6e7a8f36f9fa9f7d6cee30d8f7986b5681e1c49a5df32f801a",
-    "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’",
-    "summary": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timothée Chalamet’s seemingly impromptu plea against artificial intelligence as he closed out his hosting duties on the final “Saturday Night Live” episode of the year. “Hey, I want to say one thing,” Chalamet said […]",
-    "category": "technology",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724",
-    "published_at": "2026-12-20T20:17:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309344349.jpg",
-    "collection_timestamp": "2026-12-20T22:44:21.634075+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Payton Turkeltaub",
-    "tags": [
-      "News",
-      "Elizabeth Warren",
-      "SNL",
-      "Timothée Chalamet"
-    ]
-  },
-  {
-    "id": "57ff8e9ae4bdf0d396c530019a4921cef2d0b8831801a4c31ef36ce6b9564dca",
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-    "published_at": "2026-12-20T19:30:58+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
-    "collection_timestamp": "2026-12-20T19:33:05.016893+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "774e0b15d7c49a1361b279e8a4544c13f4f4827a4940d3bd10e127a0b0b9a7d0",
-    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-    "published_at": "2026-12-20T19:06:43+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
-    "collection_timestamp": "2026-12-20T19:33:05.016692+00:00",
-    "thin": false,
-    "classification_version": 3
   },
   {
     "id": "5ccfb031258ddda7653b75b78a0a82272b4ac09767466421b5b1ab3667eeb986",
