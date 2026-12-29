@@ -1,5 +1,42 @@
 [
   {
+    "id": "9d3776224838ff376cdd1e6d4260b005f280777576d6a6707ce93ee639405397",
+    "title": "Lucas Wong, Ning Chang and Tsao Jui-yuan on ‘A Time,’ a Boy Frozen at 18 and the Friends Who Grow Old Without Him",
+    "summary": "The boy Lucas Wong plays in “A Time” is 18, adored by everyone around him and about to dive into a swimming pool with no water in it. He will spend the next four decades in a coma. As first acting jobs go, it is a lot to take on. “I honestly hadn’t given it […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440",
+    "published_at": "2026-12-29T07:58:03+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/A-Time.jpg",
+    "collection_timestamp": "2026-12-29T09:56:37.055806+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Naman Ramachandran",
+    "tags": [
+      "Asia",
+      "Global",
+      "News",
+      "A Time",
+      "Lucas Wong",
+      "Ning Chang"
+    ]
+  },
+  {
+    "id": "25ef3b343ed61257d6922c281668c66ec5dad7b8ccda82d383a4996def21f771",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro",
+    "published_at": "2026-12-29T06:35:48+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "collection_timestamp": "2026-12-29T09:56:36.948722+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "a61cef91dc394787878c8908c6be304cb45b02f8597aa6c79ed1b5785301f49f",
     "title": "Frankie Valli’s Brother Recalls Their Final Conversation: ‘He Was Really Suffering’",
     "summary": "Bobby Valli reflected on the Four Seasons singer’s declining health and their emotional goodbye in his first interview since his brother’s death",
@@ -1570,36 +1607,6 @@
     "thin": false,
     "classification_version": 3,
     "author": "Nick Suss and Courtney Cronin"
-  },
-  {
-    "id": "980e3b3e6cbd0c58efbbbefde142ce174156363c5635956d56b89d005120a83c",
-    "title": "Montana QB Ah Yat taking 9,509 passing yards, 96 TDs to transfer portal",
-    "summary": "Montana quarterback Keali'i Ah Yat, who has 9,509 career passing yards and 96 touchdowns in four seasons, plans to enter the transfer portal.",
-    "category": "health",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/story/_/id/50829758/montana-qb-kealii-ah-yat-enter-transfer-portal",
-    "published_at": "2026-12-19T20:44:07+00:00",
-    "date_unverified": false,
-    "image_url": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762052_1296x729_16%2D9.jpg",
-    "collection_timestamp": "2026-12-20T02:17:10.491590+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Max Olson"
-  },
-  {
-    "id": "adb2474468ae0987d96f1d4ae7424b3d29b9c9421f0107a12735e93669c1f0ff",
-    "title": "'Got his back': Vols come to Staley's defense after crucial drop in CFP loss",
-    "summary": "Vols players and coaches came to the defense of receiver Braylon Staley, who dropped a go-ahead touchdown pass with one minute left in Iowa's 25-24 win over Tennessee.",
-    "category": "health",
-    "source": "ESPN",
-    "url": "https://www.espn.com/college-football/story/_/id/50831842/vols-back-wr-staley-crucial-drop-cfp-loss-iowa",
-    "published_at": "2026-12-19T20:44:07+00:00",
-    "date_unverified": false,
-    "image_url": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1219%2Fr1762151_1296x729_16%2D9.jpg",
-    "collection_timestamp": "2026-12-20T02:17:10.492468+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Alex Scarborough"
   },
   {
     "id": "c3f6fd7c26975d1536e16c2175a6eee4a6213d04522d7aed21aa9c3faec0c763",

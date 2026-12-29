@@ -1,5 +1,67 @@
 [
   {
+    "id": "d4cf83e44a869d1d80f31e4486111b81b2563a6b18b80580597f43bac250ce65",
+    "title": "Treasury yields rise as investors await Fed Minutes",
+    "summary": "",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+    "published_at": "2026-12-29T09:23:15+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
+    "collection_timestamp": "2026-12-29T09:56:36.955559+00:00",
+    "thin": true,
+    "classification_version": 3
+  },
+  {
+    "id": "55f699bdbd80ee14d9d25c1cd65f7ac211e3b31baa1d857b5e0b5e8206084649",
+    "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+    "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+    "category": "business",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o",
+    "published_at": "2026-12-29T06:53:11+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg",
+    "collection_timestamp": "2026-12-29T09:56:36.948490+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "fcb6ab9ae08ad4af90f76bf075af95e64dc3cb616a4bbb56f943be52a994fc48",
+    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+    "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+    "category": "business",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+    "published_at": "2026-12-29T05:17:31+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108577794-1798476917876-gettyimages-2312017018-tkr13826_3eygli62.jpeg?v=1798476971&w=1920&h=1080",
+    "collection_timestamp": "2026-12-29T09:56:36.955050+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "eaeceaeeface3a672ded8a71d1c04ee940297b5ca67cbcc5a22c51660db76f78",
+    "title": "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’",
+    "summary": "Duncan Jones posted a 2002 of Bowie having a lively discussion about the Yorkshire accent, parenthood, and more",
+    "category": "business",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-news/david-bowie-son-shares-interview-least-masking-1235684569",
+    "published_at": "2026-12-29T04:26:04+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/david-bowie-son.jpg?w=1600&h=900&crop=1",
+    "collection_timestamp": "2026-12-29T09:56:37.054361+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Charisma Madarang",
+    "tags": [
+      "Music",
+      "Music News",
+      "David Bowie"
+    ]
+  },
+  {
     "id": "8bf6a8554699fdc4b0b77c0effcb1afcf6511ed2d5789f1e56dd54dbc1776967",
     "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
     "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
