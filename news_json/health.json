@@ -1,5 +1,25 @@
 [
   {
+    "id": "8213c4a81273947b9ff3b50709254af16ae9133aef771c401440da1c235b808a",
+    "title": "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
+    "summary": "Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the appearance as he was still recovering from earlier health issues. The comedian shared a screenshot of the story on Instagram the same day, further confirming his absence. […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828",
+    "published_at": "2026-12-29T23:52:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/01/GettyImages-1462589247.jpg",
+    "collection_timestamp": "2026-12-30T03:42:14.202404+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Payton Turkeltaub",
+    "tags": [
+      "News",
+      "Chevy Chase",
+      "National Lampoon"
+    ]
+  },
+  {
     "id": "ae41f163e30c9a20f87216a74daef60b2347855eae774cdc687baec7d3a05e47",
     "title": "The Moguls Who Saw Their Wealth Soar or Collapse in 2026",
     "summary": "Larry Ellison and fashion mogul Bernard Arnault saw their fortunes fall this year, while Barry Diller, Charlie Ergen and tech titans like Jeff Bezos and Mark Zuckerberg saw their wealth soar.",
@@ -52,7 +72,7 @@
     "url": "https://www.rollingstone.com/music/music-news/jay-z-tony-buzbee-cellphone-polygraph-accuser-recanted-1235684663",
     "published_at": "2026-12-29T19:11:46+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/jay-z-buzbee-records.jpg?w=1600&h=900&crop=1",
     "collection_timestamp": "2026-12-29T23:26:34.705261+00:00",
     "thin": false,
     "classification_version": 3,
@@ -1649,26 +1669,6 @@
       "Movies",
       "Avengers: Doomsday",
       "marvel"
-    ]
-  },
-  {
-    "id": "3fbceccc0ced0947379881275440b4f0752c53183d7bb2f24da7f2a3becb6731",
-    "title": "‘RHOBH’ Star Bozoma Saint John Airlifted to Hospital After “Devastating’ Fall During Honeymoon",
-    "summary": "\"Every doctor and nurse has said that it's a miracle I survived the fall at all,\" she said on social media.",
-    "category": "health",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012",
-    "published_at": "2026-12-20T22:14:41+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Bozoma-Saint-John-getty-H-2026.png?w=1296&h=730&crop=1",
-    "collection_timestamp": "2026-12-20T22:44:21.627176+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Carly Thomas",
-    "tags": [
-      "General News",
-      "Bozoma Saint John",
-      "The Real Housewives of Beverly Hills"
     ]
   },
   {
