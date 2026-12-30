@@ -1,5 +1,39 @@
 [
   {
+    "id": "db154c8280621ec19453d3d29ba5577b7b7930247c653daa1fc1a21b13fd71dc",
+    "title": "Chevy Chase Pulls Out of National Lampoon Event Due to Health Concerns",
+    "summary": "The comedian's wife recently confirmed he has been \"recovering from a small heart issue\"",
+    "category": "health",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/chevy-chase-national-lampoon-event-health-issues-recovery-1235685037",
+    "published_at": "2026-12-30T08:05:23+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2200060347-1.jpg?w=1600&h=900&crop=1",
+    "collection_timestamp": "2026-12-30T11:45:10.508030+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Emily Zemler",
+    "tags": [
+      "TV & Movies",
+      "TV & Movies News",
+      "Chevy Chase"
+    ]
+  },
+  {
+    "id": "f7babd3dfd8f11ba1dd2ca5a95e3680711cce7bf8ab4ecb3640dbc8f410979cc",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o",
+    "published_at": "2026-12-30T06:15:54+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "collection_timestamp": "2026-12-30T11:45:10.332498+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "8213c4a81273947b9ff3b50709254af16ae9133aef771c401440da1c235b808a",
     "title": "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
     "summary": "Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the appearance as he was still recovering from earlier health issues. The comedian shared a screenshot of the story on Instagram the same day, further confirming his absence. […]",
@@ -1593,83 +1627,6 @@
     "collection_timestamp": "2026-12-21T18:50:49.749804+00:00",
     "thin": false,
     "classification_version": 3
-  },
-  {
-    "id": "1892c591661e848dedd321230a2ecfd68b1c58e352f90c94c3aa6bb18786dca4",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
-    "category": "health",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro",
-    "published_at": "2026-12-21T07:18:55+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "collection_timestamp": "2026-12-21T08:43:57.042608+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "be8a9ba15355f2cb1e26f1f828d18009096842b4deedb257a3b8fc7c0588bb52",
-    "title": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
-    "summary": "Singer Frankie Valli, whose three-and-a-half-octave range and skyrocketing falsetto animated a lengthy run of hits by the New Jersey vocal group the Four Seasons, has died. He was 92. No cause of death was given. Valli’s family released a statement on Dec. 20 on his official social media accounts announcing the news. “Frankie lived his […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048",
-    "published_at": "2026-12-21T04:15:10+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2020/04/GettyImages-1462923099.jpg",
-    "collection_timestamp": "2026-12-21T08:43:57.120722+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Chris Morris",
-    "tags": [
-      "News",
-      "Obituaries",
-      "People News",
-      "Frankie Valli",
-      "The Four Seasons"
-    ]
-  },
-  {
-    "id": "5e7b4281dfeee6f020faf8061d5c6b414f37bd11d747e4c5a8c4ee02b82f12fb",
-    "title": "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?",
-    "summary": "Doctor Doom's victory leaves the MCU in ruins and most characters dead, but some heroes have a new home waiting for them on Battleworld.",
-    "category": "health",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives",
-    "published_at": "2026-12-21T04:00:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-072026-c32e54dc0c884527bec953d8a23aaf8d.jpg",
-    "collection_timestamp": "2026-12-21T08:43:57.116145+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Ryan Epps",
-    "tags": [
-      "Feature",
-      "Avengers: Doomsday",
-      "Marvel"
-    ]
-  },
-  {
-    "id": "af74e9861c0da18cdb7dc01a035966f7eb8c098339b341780e692ac94f9e949a",
-    "title": "‘Avengers: Doomsday’: Who Dies in the Marvel Blockbuster",
-    "summary": "But is anyone ever really dead in the MCU?",
-    "category": "health",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died",
-    "published_at": "2026-12-21T00:32:15+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/RDS1480_comp_FRA_v0189.1037-H-2026.jpg?w=1296&h=730&crop=1",
-    "collection_timestamp": "2026-12-21T01:58:04.879905+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Kimberly Nordyke",
-    "tags": [
-      "Movie News",
-      "Movies",
-      "Avengers: Doomsday",
-      "marvel"
-    ]
   },
   {
     "id": "c3f6fd7c26975d1536e16c2175a6eee4a6213d04522d7aed21aa9c3faec0c763",

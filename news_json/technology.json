@@ -1,5 +1,49 @@
 [
   {
+    "id": "8abd4bc8db69ff3d17c20b6f9fdee44c1ee4f55e6c19f1afaf49dd989d60e136",
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "published_at": "2026-12-30T06:00:48-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-30T11:45:10.510691+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Jess Weatherbed",
+    "tags": [
+      "AI",
+      "Google",
+      "Google Pixel",
+      "News",
+      "Tech"
+    ]
+  },
+  {
+    "id": "8939065f9642b8b8b6e5e7fda6ed2c1902430f93777056a63982bf3b4ffe35f5",
+    "title": "Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”",
+    "summary": "Alexandr Wang allegedly called humans \"retards\" and \"stupid\" while speaking to startup founders at the private event.",
+    "category": "technology",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/business/digital/meta-chief-ai-officer-apologizes-slur-private-tech-retreat-1236787249",
+    "published_at": "2026-12-30T04:14:26+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-30T11:45:10.475856+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Carly Thomas",
+    "tags": [
+      "Business",
+      "Digital",
+      "AI",
+      "artificial intelligence",
+      "Meta"
+    ]
+  },
+  {
     "id": "0d6f6acd2b69e40e9cc9b29105fbc8ce3dfc4c142292811221367ce55d70cd57",
     "title": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
     "summary": "Alexandr Wang, chief AI officer at Meta, issued an apology on X after the New York Times published a report that stated Wang called humans “retards” while speaking to startup founders at a private retreat. “Hey everyone, I apologize for language I used at a private event last summer,” Wang wrote. “It was totally dumb […]",
@@ -2065,56 +2109,6 @@
       "News",
       "Tech"
     ]
-  },
-  {
-    "id": "7b1d13a7fd7a29e91041c0d3aa53cf7efd5d1c4aacbe2e32e6e359d04724bd94",
-    "title": "When we look at AI all we see is ourselves",
-    "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-    "published_at": "2026-12-21T07:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-21T18:50:49.937502+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Elizabeth Lopatto",
-    "tags": [
-      "AI",
-      "Culture",
-      "Entertainment",
-      "Internet Culture",
-      "Tech"
-    ]
-  },
-  {
-    "id": "3b8b14f6c27e57df69c1a875bcc41e142d1877bbb8576fbf01b399702c70ff4c",
-    "title": "Nvidia customer Megaspeed could face further action in Singapore",
-    "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-    "published_at": "2026-12-21T03:38:01+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T08:43:57.047449+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "e77b29819dc4121d1c6f8c337453f492ce2a5517479db21d1d08f93660d79cf1",
-    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-    "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-    "published_at": "2026-12-21T01:35:58+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
-    "collection_timestamp": "2026-12-21T01:58:04.826781+00:00",
-    "thin": false,
-    "classification_version": 3
   },
   {
     "id": "5ccfb031258ddda7653b75b78a0a82272b4ac09767466421b5b1ab3667eeb986",

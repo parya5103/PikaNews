@@ -1,5 +1,58 @@
 [
   {
+    "id": "e942a003c90648a99d450f7c8565387a6866c201b14a05a0c778f960dd39bb11",
+    "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+    "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+    "category": "science",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+    "published_at": "2026-12-30T10:13:40+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108571348-1797372257155-gettyimages-914514540-AFP_YU2BA.jpeg?v=1797372393&w=1920&h=1080",
+    "collection_timestamp": "2026-12-30T11:45:10.344201+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "22c3dfc333377bd1b0f688f91a1376abbeb23e2147787aff6c8c01f993660759",
+    "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+    "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year",
+    "published_at": "2026-12-30T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-30T11:45:10.476481+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
+    "id": "cb8a7f5d3bf31838e31e1d41f5ddf08bf67acb9f3388e5f10a95d4d6de7f4c29",
+    "title": "Counting Down to 2027: Two",
+    "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
+    "published_at": "2026-12-30T05:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-30T11:45:10.476920+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Earth Observatory",
+      "Surface Water"
+    ]
+  },
+  {
     "id": "46171b6045c0d651c9bd32c3f31a6a51d811153ee47080642342fb625e9c019b",
     "title": "NASA Awards Program Analysis, Support Services Contract",
     "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
@@ -705,22 +758,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-21T18:50:49.886423+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "region": "us",
-    "image_policy": "none"
-  },
-  {
-    "id": "d9a310ce98a650a6f3e04808068bed73b8d93b9698674dfc35f3789db1defe06",
-    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-    "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
-    "published_at": "2026-12-21T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T08:43:57.099344+00:00",
     "thin": false,
     "classification_version": 3,
     "region": "us",
