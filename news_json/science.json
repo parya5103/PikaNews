@@ -1,5 +1,92 @@
 [
   {
+    "id": "595593c943204d2d08c705cf94fdeeb09fcb49d2d4eecc439a4a8edc45d8550f",
+    "title": "2026 NASA Engineering & Safety Center Honor Awards",
+    "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+    "published_at": "2026-12-30T20:20:27+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-30T23:29:40.008685+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Alexandra Walker",
+    "tags": [
+      "NASA Engineering and Safety Center"
+    ]
+  },
+  {
+    "id": "b8660ad161af0fe12e92dd61618e1c7c5c6f1f198ae7f45452e195c65fcb1385",
+    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+    "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+    "published_at": "2026-12-30T19:21:39+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-30T23:29:40.009269+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Antonia Jaramillo",
+    "tags": [
+      "Artemis",
+      "Andre Douglas",
+      "Artemis 3",
+      "Frank Rubio",
+      "Kennedy Space Center",
+      "Randolph J. Bresnik",
+      "Space Launch System (SLS)"
+    ]
+  },
+  {
+    "id": "5ce96bb939c8279497a5d567fdd2496776facb2378152d56d65913b7b4442eaf",
+    "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+    "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+    "category": "climate",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+    "published_at": "2026-12-30T19:07:59+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-30T23:29:40.009635+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Alexandra Walker",
+    "tags": [
+      "NASA Engineering and Safety Center"
+    ]
+  },
+  {
+    "id": "9a3c0df60bad90d2af486c970f6f8b215b3cfdcb3c6d46e64b8b6161915af1d9",
+    "title": "Snowy Chicago",
+    "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/image-article/snowy-chicago",
+    "published_at": "2026-12-30T16:33:12+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-30T23:29:40.010019+00:00",
+    "thin": true,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "author": "HQ Web Team",
+    "tags": [
+      "Earth",
+      "International Space Station (ISS)"
+    ]
+  },
+  {
     "id": "e942a003c90648a99d450f7c8565387a6866c201b14a05a0c778f960dd39bb11",
     "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
     "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
@@ -701,67 +788,6 @@
       "Artemis",
       "Kennedy Space Center"
     ]
-  },
-  {
-    "id": "ca0338c1c49b3fe4a8c16857111b09368ec48e0bbd8bd24b331e6ff72bc413e7",
-    "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-    "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape",
-    "published_at": "2026-12-21T16:36:57+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.886080+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Jet Propulsion Laboratory",
-    "tags": [
-      "Mars Odyssey",
-      "Jet Propulsion Laboratory",
-      "Mars",
-      "Mars Exploration Program"
-    ]
-  },
-  {
-    "id": "d5c0dba82932a765c1e4d3f728cfbad73ec624f82b474079544fae210d4af992",
-    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]",
-    "category": "science",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-    "published_at": "2026-12-21T15:50:41-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-22T01:18:30.074989+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Andrew Liszewski",
-    "tags": [
-      "NASA",
-      "News",
-      "Science",
-      "Space",
-      "Tech"
-    ]
-  },
-  {
-    "id": "d107367fd75814f2559498305987834de242ecd1a8665a3e777cc5893d209a03",
-    "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-    "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior",
-    "published_at": "2026-12-21T15:00:28+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.886423+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "region": "us",
-    "image_policy": "none"
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",

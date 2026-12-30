@@ -1,5 +1,41 @@
 [
   {
+    "id": "941b7a640eee3746da95b8e94d665257c9363830996028e9b34286a9826f41e4",
+    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+    "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+    "published_at": "2026-12-30T13:48:53+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-30T23:29:39.909730+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "7a67421e6c437cf1b3a43eb7e253e76a0ca6faf785695c2f5b0b94eb56263a35",
+    "title": "Trump signs ban on prediction market gambling involving war and death",
+    "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]",
+    "category": "politics",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "published_at": "2026-12-30T13:25:25-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-30T23:29:40.036431+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Richard Lawler",
+    "tags": [
+      "Business",
+      "Law",
+      "News",
+      "Policy",
+      "Politics"
+    ]
+  },
+  {
     "id": "620bf6a8db4a46fba4f83f6e43fd8df94abc478e8d7a506548452fbe73ef95d7",
     "title": "Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction",
     "summary": "Judge's decision comes after her lawyers claim to have found millions of documents they allege the government suppressed at trial",
@@ -723,55 +759,6 @@
     "collection_timestamp": "2026-12-22T01:18:29.943437+00:00",
     "thin": false,
     "classification_version": 3
-  },
-  {
-    "id": "3133d595486aa6ccc30f5e4c04e9925cf0941777de9fc410da9a11cb208edd8c",
-    "title": "Congress approves warrantless surveillance — but swears change is coming",
-    "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]",
-    "category": "politics",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-    "published_at": "2026-12-21T17:37:01-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-22T01:18:30.073296+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Gaby Del Valle",
-    "tags": [
-      "Analysis",
-      "Policy",
-      "Politics",
-      "Privacy",
-      "Report",
-      "Tech"
-    ]
-  },
-  {
-    "id": "b5a4b9a849f5efa040623f5f04201881e8846cfb66ff6ac78df6a6ca97f4dfe0",
-    "title": "The Democrats Need a Straight-A Agenda",
-    "summary": "It’s Affordability, Accountability and AI, stupid – that’s the mandate for the new Democratic Congress",
-    "category": "politics",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/politics/political-commentary/the-democrats-straight-a-agenda-1235680488",
-    "published_at": "2026-12-21T16:50:57+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-21T18:50:49.926923+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "John Avlon",
-    "tags": [
-      "Political Commentary",
-      "Politics",
-      "Artificial intelligence",
-      "Chuck Schumer",
-      "Congresss",
-      "corruption",
-      "Donald Trump",
-      "Hakeem Jeffries",
-      "Trump Administration"
-    ]
   },
   {
     "id": "64c561d343cbf0936e6cefebb13da95aafe0f634a54e9903503b3e8f03451bc5",

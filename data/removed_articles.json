@@ -953,6 +953,15 @@
       "source": "Filmfare",
       "url": "https://www.filmfare.com/news/bollywood/javed-akhtar-says-essence-of-ram-runs-in-every-indians-blood-reveals-zoya-akhtar-liked-ramayana-87225.html",
       "article_id": "cb235419370f8a480345844ca6a7fa7f6a8abdfc266bf6bba2869377a953a95b"
+    },
+    "d5e7a21f77dd302094f4f5e93dc949c336cf21038a2038afb74e011b524c8502": {
+      "action": "auto-expire",
+      "reason": "older than 30 days (automatic news retention policy)",
+      "timestamp_utc": "2026-12-30T23:29:32.582418+00:00",
+      "title": "Committee against Torture Adopts Reports on Follow-Up to Concluding Observations, Individual Communications and Reprisals",
+      "source": "UN Geneva",
+      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/committee-against-torture-adopts-reports-follow-concluding",
+      "article_id": "d5e7a21f77dd302094f4f5e93dc949c336cf21038a2038afb74e011b524c8502"
     }
   }
 }
