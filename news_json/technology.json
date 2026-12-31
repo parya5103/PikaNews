@@ -2006,34 +2006,6 @@
     "classification_version": 3
   },
   {
-    "id": "277cbf2fe9abf274ee2673283a73a6ab202cf686d7d540330e63cb684dc9401f",
-    "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-    "published_at": "2026-12-21T20:03:45+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-22T01:18:29.944503+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "e5c16f42929e49ea28c2e28c3c8bb485877d3918b7d17f6f1b8a96977736e885",
-    "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-    "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-    "published_at": "2026-12-21T18:45:08+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108109123-1740757749271-gettyimages-2201402825-AFP_36YN7YR.jpeg?v=1797878315&w=1920&h=1080",
-    "collection_timestamp": "2026-12-21T18:50:49.764489+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
     "id": "cd15b8e828e182d5ffd9f80da0c232e6989a233225dd5636ed3e7d7b43bc0a81",
     "title": "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development",
     "summary": "Game developer Ken Levine has shared his thoughts on the hot-button issue of artificial intelligence in game development. In an interview, Levine said he is using AI for mundane, data-driven tasks like identifying and solving bugs or to analyze story scripts to help make games more efficiently. In the context of testing a game like Levine's upcoming Judas , which has \"so many states\" that players can reach through its \"narrative Lego\" structure, AI has been useful, he told IGN . \"We've developed",

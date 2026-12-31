@@ -1,5 +1,25 @@
 [
   {
+    "id": "527d6838695725935aa40f6705b03f647ca16353375e312c38d4c00773e3bcdf",
+    "title": "Rose Parade Postponed for First Time as Powerful Storm Batters California",
+    "summary": "The organizers of the annual New Year's Day tradition say that they will aim to host the parade on Jan. 2.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/2027-rose-parade-postponed-first-time-storms-california-1236787672",
+    "published_at": "2026-12-31T00:13:25+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2254295387.jpg?crop=0px%2C212px%2C7745px%2C4334px&resize=1440%2C810",
+    "collection_timestamp": "2026-12-31T00:37:53.305155+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Alex Weprin",
+    "tags": [
+      "TV",
+      "TV News",
+      "The Rose Parade"
+    ]
+  },
+  {
     "id": "1b4ff2b544a359bfde3fa14763ee234e8aacab6bd0b5ef07eb4084c8bea7adc6",
     "title": "Donald Trump Takes One Last Swipe At Soon-To-Be Ex-Governor Gavin Newsom With ICE Suit",
     "summary": "Parting can be such sweet sorrow, or, if you are Donald Trump trying to stick it to Gavin Newsom one more time before the California governor leaves office in a few days, parting can be another rangy lawsuit over ICE actions in the Golden State. Just a few days before the potential 2028 POTUS candidate […]",
@@ -143,7 +163,7 @@
     "url": "https://www.hollywoodreporter.com/gallery/hollywood-reporter-best-photos-2026-1236786718",
     "published_at": "2026-12-30T20:43:49+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/260821_ES_THR_05_0110_04_RGB-H-2026.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-30T23:29:40.006479+00:00",
     "thin": false,
     "classification_version": 3,
