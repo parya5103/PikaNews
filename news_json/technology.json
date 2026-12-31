@@ -1924,51 +1924,6 @@
     ]
   },
   {
-    "id": "2bbf04fa28619bab1c1403833fb1c4ac66c04fab886df5c324c758994d6c6079",
-    "title": "Britney Spears Responds to ‘Timberlake’ Docuseries, Asks for People to “Leave Justin Alone”",
-    "summary": "Spears took to Instagram to defend Timberlake, whom she famously dated from 1999 to 2002, as his docuseries revisiting their relationship, among other things, is rolling out on Apple.",
-    "category": "technology",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/tv/tv-news/britney-spears-justin-timberlake-doc-response-1236781762",
-    "published_at": "2026-12-22T00:05:21+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2018/01/gettyimages-76235990_-_embed_2018.jpg?w=928&h=619&crop=1",
-    "collection_timestamp": "2026-12-22T01:18:30.048896+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Jackie Strause",
-    "tags": [
-      "TV",
-      "TV News",
-      "Apple",
-      "Britney Spears",
-      "Fisher Stevens",
-      "Justin Timberlake",
-      "music"
-    ]
-  },
-  {
-    "id": "d0217d30c5995bb2fd77527b244d9c562962eb7216c5a9756c6c81d392604119",
-    "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027",
-    "summary": "Hollywood started 2026 with fears about AI’s potential to replace human workers — and ended it with a three-time Oscar nominee pleading on national television for the country’s leaders to prevent an AI-fueled apocalypse. In the final minutes of Saturday’s holiday episode, actor and host Timothée Chalamet highlighted the threats over reckless care for AI […]",
-    "category": "technology",
-    "source": "Variety",
-    "url": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860",
-    "published_at": "2026-12-21T22:31:21+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/gettyimages-2310191975-594x594-1.jpg",
-    "collection_timestamp": "2026-12-22T01:18:30.079087+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Corbin Bolies",
-    "tags": [
-      "News",
-      "AI",
-      "Hollywood",
-      "Timothée Chalamet"
-    ]
-  },
-  {
     "id": "c4f8aa6686e4e8543b4522815d0179920b0f0a749d96a70524f99a6fa2aeb2d6",
     "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
     "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
@@ -1990,20 +1945,6 @@
       "google",
       "Just the links"
     ]
-  },
-  {
-    "id": "a59239e8a1ce04a22a9092afd3fbed4220aff0c2bd19fb61233086df5738e8d9",
-    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-    "published_at": "2026-12-21T22:08:11+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-22T01:18:29.942050+00:00",
-    "thin": false,
-    "classification_version": 3
   },
   {
     "id": "cd15b8e828e182d5ffd9f80da0c232e6989a233225dd5636ed3e7d7b43bc0a81",

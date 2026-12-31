@@ -1,5 +1,34 @@
 [
   {
+    "id": "79d1bfb5137f6138cc9eb2bfc63641c19406b604f81639c4afc289c67b508565",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o",
+    "published_at": "2026-12-31T06:29:03+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "collection_timestamp": "2026-12-31T07:52:48.920066+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "cde075654fe54f50fc90a05082723809f4fd21ae5ae43f832b69ff7060c08e0b",
+    "title": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
+    "summary": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers, who say the Rose Bowl game between Wake Forest and Texas will be played as scheduled.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
+    "published_at": "2026-12-31T02:28:18+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-31T07:52:49.052587+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Paolo Uggetti"
+  },
+  {
     "id": "67682ca83e4f433b453eb6caf1799e496930e770d41768b64e20acb8d36986e5",
     "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
     "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
@@ -110,6 +139,21 @@
     "collection_timestamp": "2026-12-30T23:29:39.910755+00:00",
     "thin": false,
     "classification_version": 3
+  },
+  {
+    "id": "246635c3524478fff187444f985d1f5dc664ecdc8cd68ebedac5274c3cbe3555",
+    "title": "Which fighters will hold the 11 UFC championships at the end of 2027?",
+    "summary": "Jeff Wagenheim makes his annual predictions on the UFC stars who will end 2027 wearing gold.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/mma/story/_/id/50902564/predicting-11-ufc-champions-end-2027",
+    "published_at": "2026-12-30T08:20:02+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-31T07:52:49.063820+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Jeff Wagenheim"
   },
   {
     "id": "db154c8280621ec19453d3d29ba5577b7b7930247c653daa1fc1a21b13fd71dc",
@@ -1588,72 +1632,6 @@
       "CBS Broadcast Group",
       "Dan Rather",
       "Gene Jankowski"
-    ]
-  },
-  {
-    "id": "a836ce54b2a56c195b07a726b7c94751dc97045b112f6afea925dca26bcc6d76",
-    "title": "Peter Sorel Dies: Set Photographer For ‘Cuckoo’s Next,’ ‘Close Encounters,’ ‘Die Hard,’ ‘Easy Rider’ & 100-Plus Other Pics Was 88",
-    "summary": "Peter Sorel, a longtime set photographer who shot stills for Oscar winner One Flew Over the Cuckoo’s Nest, and such favorites as Die Hard, Close Encounters of the Third Kind, The Blues Brothers and scores of other films, died December 15 in Chicago. He was 88. The International Cinematographers Guild confirmed the news but did […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/peter-sorel-dead-set-photographer-1237256101",
-    "published_at": "2026-12-21T23:58:14+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Peter-Sorel-obit.jpg",
-    "collection_timestamp": "2026-12-22T01:18:29.949486+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Erik Pedersen",
-    "tags": [
-      "News",
-      "Obituaries",
-      "Die Hard",
-      "Easy Rider",
-      "novid",
-      "Obituary",
-      "One Flew Over The Cuckoo's Nest",
-      "Peter Sorel"
-    ]
-  },
-  {
-    "id": "34f00b378d7c6b3d3fae9c17f6cff410dd5729606df78e3f9e895eb0de5535f7",
-    "title": "‘Doomsday’ Post Credits Scene Now Included On Standard Non-Infinity Vision Screens",
-    "summary": "EXCLUSIVE: Disney may want to go back and conduct a new round of audience exits for Marvel’s Avengers: Doomsday. Why’s that? Because starting today we hear from exhibition sources, that Disney is allowing the post credits scene to run on all Doomsday showtimes, not just Infinity Vision. Over the weekend, those fans who watched the […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088",
-    "published_at": "2026-12-21T23:00:28+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD062.jpg",
-    "collection_timestamp": "2026-12-22T01:18:29.952919+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Anthony D'Alessandro",
-    "tags": [
-      "News",
-      "Avengers: Doomsday",
-      "Infinity Vision"
-    ]
-  },
-  {
-    "id": "97a40b44bcc1a1cd68901a2f324b3da4b1b23d4e68a2811fef4ce2b148f095b7",
-    "title": "Frankie Valli’s Cause Of Death Revealed",
-    "summary": "The cause of death has been confirmed for legendary singer Frankie Valli. Valli died of “pneumonia due to respiratory failure,” his rep confirmed to People. He was 92. The singer who led The Four Seasons to become one of early rock ‘n’ roll’s biggest groups died on Sunday, December 20. He had been admitted to […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/frankie-valli-cause-of-death-1237255942",
-    "published_at": "2026-12-21T20:24:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/08/GettyImages-2275253670.jpg",
-    "collection_timestamp": "2026-12-22T01:18:29.957990+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Denise Petski",
-    "tags": [
-      "News",
-      "Obituaries",
-      "Frankie Valli",
-      "Obituary"
     ]
   },
   {

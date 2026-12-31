@@ -1,5 +1,54 @@
 [
   {
+    "id": "79d1bfb5137f6138cc9eb2bfc63641c19406b604f81639c4afc289c67b508565",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o",
+    "published_at": "2026-12-31T06:29:03+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "collection_timestamp": "2026-12-31T07:52:48.920066+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "8e4fa269730cea2fc8a8accd739a4126e45a6e108ca8caec9ee6e26906bb50eb",
+    "title": "New Year’s In L.A.: Torrential Rain, 60 MPH Wind Gusts, Flash Flooding & Maybe Tornadoes",
+    "summary": "UPDATED: Amid ongoing rain, specifics pertaining to the peak of the coming wave of storms are coming into focus. “Severe weather, including tornados, 60+ mph winds, and lightning are possible,” a National Weather Service forecast warned this evening. “In fact, this could be the most favorable severe weather pattern in this area in a very […]",
+    "category": "climate",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916",
+    "published_at": "2026-12-31T03:24:32+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2307203991.jpg",
+    "collection_timestamp": "2026-12-31T07:52:48.930816+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Tom Tapp",
+    "tags": [
+      "News",
+      "Local L.A",
+      "Weather"
+    ]
+  },
+  {
+    "id": "cde075654fe54f50fc90a05082723809f4fd21ae5ae43f832b69ff7060c08e0b",
+    "title": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
+    "summary": "The Rose Parade in Pasadena, scheduled for New Year's Day, has been postponed by organizers, who say the Rose Bowl game between Wake Forest and Texas will be played as scheduled.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
+    "published_at": "2026-12-31T02:28:18+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-31T07:52:49.052587+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Paolo Uggetti"
+  },
+  {
     "id": "527ecf104e56601497e592046f3003ec480e20a9184aebf76dd9718cb5a3fe6d",
     "title": "Water Temple dungeon walkthrough in Ocarina of Time",
     "summary": "In this walkthrough, we'll guide you through the Water Temple in Ocarina of Time, including how to beat the boss.",
@@ -308,6 +357,21 @@
       "The Howling",
       "Movies"
     ]
+  },
+  {
+    "id": "246635c3524478fff187444f985d1f5dc664ecdc8cd68ebedac5274c3cbe3555",
+    "title": "Which fighters will hold the 11 UFC championships at the end of 2027?",
+    "summary": "Jeff Wagenheim makes his annual predictions on the UFC stars who will end 2027 wearing gold.",
+    "category": "health",
+    "source": "ESPN",
+    "url": "https://www.espn.com/mma/story/_/id/50902564/predicting-11-ufc-champions-end-2027",
+    "published_at": "2026-12-30T08:20:02+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-31T07:52:49.063820+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Jeff Wagenheim"
   },
   {
     "id": "db154c8280621ec19453d3d29ba5577b7b7930247c653daa1fc1a21b13fd71dc",
@@ -3661,108 +3725,6 @@
       "CBS Broadcast Group",
       "Dan Rather",
       "Gene Jankowski"
-    ]
-  },
-  {
-    "id": "a836ce54b2a56c195b07a726b7c94751dc97045b112f6afea925dca26bcc6d76",
-    "title": "Peter Sorel Dies: Set Photographer For ‘Cuckoo’s Next,’ ‘Close Encounters,’ ‘Die Hard,’ ‘Easy Rider’ & 100-Plus Other Pics Was 88",
-    "summary": "Peter Sorel, a longtime set photographer who shot stills for Oscar winner One Flew Over the Cuckoo’s Nest, and such favorites as Die Hard, Close Encounters of the Third Kind, The Blues Brothers and scores of other films, died December 15 in Chicago. He was 88. The International Cinematographers Guild confirmed the news but did […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/peter-sorel-dead-set-photographer-1237256101",
-    "published_at": "2026-12-21T23:58:14+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Peter-Sorel-obit.jpg",
-    "collection_timestamp": "2026-12-22T01:18:29.949486+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Erik Pedersen",
-    "tags": [
-      "News",
-      "Obituaries",
-      "Die Hard",
-      "Easy Rider",
-      "novid",
-      "Obituary",
-      "One Flew Over The Cuckoo's Nest",
-      "Peter Sorel"
-    ]
-  },
-  {
-    "id": "1ba6293eaa9e8e6d023d6e60df4d885dce9d433d786d560c7894eaf1440dda8f",
-    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-    "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-    "published_at": "2026-12-21T23:37:11+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108130775-1744379250381-gettyimages-2194898632-rollins_hearing_162_012325.jpeg?v=1745598225&w=1920&h=1080",
-    "collection_timestamp": "2026-12-22T01:18:29.943437+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "34f00b378d7c6b3d3fae9c17f6cff410dd5729606df78e3f9e895eb0de5535f7",
-    "title": "‘Doomsday’ Post Credits Scene Now Included On Standard Non-Infinity Vision Screens",
-    "summary": "EXCLUSIVE: Disney may want to go back and conduct a new round of audience exits for Marvel’s Avengers: Doomsday. Why’s that? Because starting today we hear from exhibition sources, that Disney is allowing the post credits scene to run on all Doomsday showtimes, not just Infinity Vision. Over the weekend, those fans who watched the […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088",
-    "published_at": "2026-12-21T23:00:28+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD062.jpg",
-    "collection_timestamp": "2026-12-22T01:18:29.952919+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Anthony D'Alessandro",
-    "tags": [
-      "News",
-      "Avengers: Doomsday",
-      "Infinity Vision"
-    ]
-  },
-  {
-    "id": "7b48ab25ee3d6477dbe8a68af758f9c19309fe54f24ae0057908975f2d787445",
-    "title": "What We Know about Every Witcher and Cyberpunk Game in Active Development",
-    "summary": "CD Projekt Red has multiple Witcher games in the works, as well as a Cyberpunk 2077 sequel. Here's everything we know about them.",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/witcher-cyberpunk-cd-projekt-red-games-all-updates-release-dates",
-    "published_at": "2026-12-21T22:00:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/the-witcher-3-songs-of-the-past-key-art-cropped.png",
-    "collection_timestamp": "2026-12-22T01:18:30.062633+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Austin Manchester",
-    "tags": [
-      "Analysis",
-      "The Witcher",
-      "The Witcher 4",
-      "The Witcher 3: Wild Hunt - Songs of the Past",
-      "Cyberpunk 2077"
-    ]
-  },
-  {
-    "id": "97a40b44bcc1a1cd68901a2f324b3da4b1b23d4e68a2811fef4ce2b148f095b7",
-    "title": "Frankie Valli’s Cause Of Death Revealed",
-    "summary": "The cause of death has been confirmed for legendary singer Frankie Valli. Valli died of “pneumonia due to respiratory failure,” his rep confirmed to People. He was 92. The singer who led The Four Seasons to become one of early rock ‘n’ roll’s biggest groups died on Sunday, December 20. He had been admitted to […]",
-    "category": "health",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/frankie-valli-cause-of-death-1237255942",
-    "published_at": "2026-12-21T20:24:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/08/GettyImages-2275253670.jpg",
-    "collection_timestamp": "2026-12-22T01:18:29.957990+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Denise Petski",
-    "tags": [
-      "News",
-      "Obituaries",
-      "Frankie Valli",
-      "Obituary"
     ]
   },
   {
