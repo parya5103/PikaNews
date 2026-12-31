@@ -1,5 +1,19 @@
 [
   {
+    "id": "3c672f6f28f7d0d032681a30e0ecf6dce3cc03863be435bcbb383c9b876707c1",
+    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "published_at": "2026-12-31T15:12:39+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
+    "collection_timestamp": "2026-12-31T16:17:38.790193+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "941b7a640eee3746da95b8e94d665257c9363830996028e9b34286a9826f41e4",
     "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
     "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
@@ -675,76 +689,6 @@
     "collection_timestamp": "2026-12-22T15:46:39.030772+00:00",
     "thin": false,
     "classification_version": 3
-  },
-  {
-    "id": "718e1607d5fa20b7d688df1c653754761f0ac291a086068e323669302ea310d9",
-    "title": "Gene Jankowski, Former CBS President, Dies at 92",
-    "summary": "Jankowski ran the network from 1977 to 1989 and helped propel CBS to No. 1 with hit like 'M*A*S*H' and 'Dallas.'",
-    "category": "politics",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/news/general-news/gene-jankowski-former-cbs-president-dead-92-1236781892",
-    "published_at": "2026-12-22T04:30:39+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Gene-Jankowski.jpg?w=1296&h=730&crop=1",
-    "collection_timestamp": "2026-12-22T07:54:54.288544+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Abid Rahman",
-    "tags": [
-      "General News",
-      "News",
-      "CBS Corporation",
-      "Obituaries"
-    ]
-  },
-  {
-    "id": "2a3efa113c1a75c64a3ca0541ac8bc9634a7629bec91f24ec28487de50c28ce4",
-    "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-    "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-    "published_at": "2026-12-22T04:04:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108544604-1794070382463-gettyimages-2303241126-nikoubazl-antitrum261105_npznO.jpeg?v=1794070406&w=1920&h=1080",
-    "collection_timestamp": "2026-12-22T07:54:54.232411+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "4a296119700349086cc750baa0e40d655f3e8d7edfcd5da4dcc289de4ee32929",
-    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-    "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-    "published_at": "2026-12-22T02:48:32+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108072563-1733499230878-gettyimages-2188546807-14.jpeg?v=1735836712&w=1920&h=1080",
-    "collection_timestamp": "2026-12-22T07:54:54.233364+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "d22d87839bb131992973982ba0f07c2856fc2bafb372f217e50fbba63e307530",
-    "title": "Gene Jankowski Dies: Former CBS President Was 92",
-    "summary": "Top 1980s television executive Gene Jankowski, who served as President of the CBS Broadcast Group from 1977 to 1989, died on December 15, 2026 at his home in Gulf Stream, FL. He was 92. During his tenure as President, Jankowski led CBS’ ascent from third to first place in primetime with such hits as M*A*S*H […]",
-    "category": "politics",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/gene-jankowski-dead-cbs-president-1237256258",
-    "published_at": "2026-12-22T02:00:10+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Larry-Herbert.jpg",
-    "collection_timestamp": "2026-12-22T07:54:54.236328+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Nellie Andreeva",
-    "tags": [
-      "News",
-      "Obituaries",
-      "CBS",
-      "Gene Jankowski"
-    ]
   },
   {
     "id": "64c561d343cbf0936e6cefebb13da95aafe0f634a54e9903503b3e8f03451bc5",

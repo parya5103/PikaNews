@@ -1,5 +1,26 @@
 [
   {
+    "id": "5682d0a2f0d2e216a1bf8d175029813d70ccb371f34b62ed18171a33c554d35a",
+    "title": "Artemis III SLS Short Stack Rolls Out",
+    "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out",
+    "published_at": "2026-12-31T15:38:20+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-31T16:17:38.928375+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "author": "HQ Web Team",
+    "tags": [
+      "Artemis 3",
+      "Kennedy Space Center"
+    ]
+  },
+  {
     "id": "f383d5a2a2e90d2613953698b55b79c245d3352c09978fcc6912387ac5391d32",
     "title": "APOD: 2026 December 31 – A Year of Launches",
     "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year […]",
@@ -698,22 +719,6 @@
     "region": "us",
     "image_policy": "none",
     "author": "HQ Web Team"
-  },
-  {
-    "id": "9bbb991b0cf934dfb2f360177c555cda35f2805cd33bbb31b753969260ff120c",
-    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-    "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia",
-    "published_at": "2026-12-22T05:05:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-22T07:54:54.290761+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "region": "us",
-    "image_policy": "none"
   },
   {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",
