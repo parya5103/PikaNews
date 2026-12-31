@@ -1,5 +1,92 @@
 [
   {
+    "id": "d3458a0c4208b5942c6a5ac69a24e5fbde69b837aeba4300350304925b7dbd29",
+    "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+    "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+    "category": "health",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+    "published_at": "2026-12-31T21:18:51+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108579759-1798751313160-gettyimages-2294811386-G20_ENERGY.jpeg?v=1798751348&w=1920&h=1080",
+    "collection_timestamp": "2026-12-31T22:06:54.790709+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "c5074643ef7fe214671e7d318076b55817c2afd5d10694109656b140134d9093",
+    "title": "The Year of Pangram and the Researcher Who Made It So",
+    "summary": "Tuhin Chakrabarty led some groundbreaking research on AI writing in 2026. Where does he think it’s all going?",
+    "category": "health",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/news/general-news/pangram-ai-tool-race-tuhin-chakrabarty-roxane-gay-1236787991",
+    "published_at": "2026-12-31T20:49:23+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/AIWriting.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2026-12-31T22:06:54.875476+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Steven Zeitchik",
+    "tags": [
+      "General News",
+      "AI",
+      "Literature",
+      "Pangram",
+      "Race",
+      "technology"
+    ]
+  },
+  {
+    "id": "5d75eafd4169b2dea2a664f7f8247380c8a2d2af824b99c30cf7bfef3903dd79",
+    "title": "The men's footballers who could be on the move in January",
+    "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no",
+    "published_at": "2026-12-31T19:07:30+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
+    "collection_timestamp": "2026-12-31T22:06:54.781147+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "664d2cd216a56fd2e1198765ef66171acf2c6d409d287084b9df90d0c8cf16e3",
+    "title": "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
+    "summary": "Screenwriter Caroline Thompson, who penned Tim Burton’s “Edward Scissorhands” and “The Nightmare Before Christmas,” died of ALS on Dec. 29 at her ranch in Santa Ynez, California. She was 70. Thompson also collaborated with Burton on “Corpse Bride.” Her additional credits include “The Addams Family,” “The Secret Garden” and “Homeward Bound: The Incredible Journey.” She […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097",
+    "published_at": "2026-12-31T19:03:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/IMG_5806-rotated.jpeg",
+    "collection_timestamp": "2026-12-31T22:06:54.895053+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Isabelle Farina",
+    "tags": [
+      "Obituaries",
+      "People News",
+      "Edward Scissorhands",
+      "The Nightmare Before Christmas",
+      "Tim Burton"
+    ]
+  },
+  {
+    "id": "4d9e841c98ab02321c9400af1bbce4035de96e95aff26e767a1342d2fff9d028",
+    "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+    "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+    "category": "health",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+    "published_at": "2026-12-31T16:20:58+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-31T22:06:54.791451+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "abf242acc9816d9ef01d41202d17bd159acb1951dde1ba39d0f389762b2151c7",
     "title": "Celebrities Who Have Died in 2026",
     "summary": "It’s been a year of heavy losses in Hollywood, after fans said goodbye to numerous beloved names in film, television and music. Dolly Parton’s death on Aug. 25 caused an outpouring of grief across the country for the beloved singer, actress and philanthropist. Movie fans mourned actor and Oscar-winning director Clint Eastwood, a giant of […]",
@@ -1591,48 +1678,6 @@
     "collection_timestamp": "2026-12-22T21:24:07.200879+00:00",
     "thin": false,
     "classification_version": 3
-  },
-  {
-    "id": "fc87f02bd054f5f53f1c18558b8f865e386dbece4368d5c9cc859cb53af0066f",
-    "title": "Beau Willimon to Receive WGA East’s Richard B. Jablow Award for Devoted Service (EXCLUSIVE)",
-    "summary": "The Writers Guild of America East will present Beau Willimon with the Richard B. Jablow Award for Devoted Service to the Guild during the 79th annual WGA ceremony in February. The award was created in honor of Richard B. Jablow, who helped found the WGAE, authored its constitution and served as its first counsel. The […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/beau-willimon-honored-79th-annual-writers-guild-awards-1236981628",
-    "published_at": "2026-12-22T14:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2024/04/GettyImages-1424146818-e1712350299755.jpg",
-    "collection_timestamp": "2026-12-22T15:46:39.121803+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Mya Copeland",
-    "tags": [
-      "News",
-      "Beau Willimon",
-      "WGAE",
-      "Writers Guild of America East"
-    ]
-  },
-  {
-    "id": "843270696e066ea3f772792b0e3c3b0bbc606de682747a3e51d2a7bde82970e5",
-    "title": "‘Harry Potter’ Movies Graphics Duo MinaLima Launching Their Own Original IP ‘An Owl Called Maxwell’ (EXCLUSIVE)",
-    "summary": "Miraphora Mina and Eduardo Lima, who make up the MinaLima graphic design duo behind iconic props in the Harry Potter films franchise, are venturing into their first original story, titled “An Owl Called Maxwell: Being the Story of a Knight, a Lost Voice, and the Biggest Tree in New York.” In 2020, they read a […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/global/harry-potter-graphics-minalima-original-owl-called-maxwell-1236982397",
-    "published_at": "2026-12-22T13:52:17+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Owl-Called-Maxwell.jpg",
-    "collection_timestamp": "2026-12-22T15:46:39.122207+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Nick Vivarelli",
-    "tags": [
-      "Global",
-      "News",
-      "Harry Potter",
-      "MinaLima"
-    ]
   },
   {
     "id": "38655aa9df9f041a33c4660b6b9c8c19200eb9fa0b4d89d90cab1da69caa873f",

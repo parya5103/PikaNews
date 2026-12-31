@@ -1,5 +1,30 @@
 [
   {
+    "id": "209ddef3fdce37fe7c53b1c111565f4af1849161bb16faa007e5fa81cc2f9867",
+    "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+    "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+    "published_at": "2026-12-31T17:00:05+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-31T22:06:54.878035+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Earth's Moon",
+      "Meteor Showers",
+      "Quadrantids",
+      "Skywatching",
+      "Skywatching Tips",
+      "The Solar System",
+      "Venus"
+    ]
+  },
+  {
     "id": "5682d0a2f0d2e216a1bf8d175029813d70ccb371f34b62ed18171a33c554d35a",
     "title": "Artemis III SLS Short Stack Rolls Out",
     "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
@@ -18,6 +43,26 @@
     "tags": [
       "Artemis 3",
       "Kennedy Space Center"
+    ]
+  },
+  {
+    "id": "6950885bed1647a13afaaeb970dfd96ee05234ee51947bdfaee4e17ae15b17d6",
+    "title": "What made California storms bad enough to postpone the Rose Parade",
+    "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]",
+    "category": "climate",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+    "published_at": "2026-12-31T14:24:54-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2026-12-31T22:06:54.891609+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Justine Calma",
+    "tags": [
+      "Environment",
+      "News",
+      "Science"
     ]
   },
   {

@@ -1,5 +1,19 @@
 [
   {
+    "id": "9d7cedb5cbd8a461323e5e175c1f20bb0679ebadbd7e9477e75db40505c10660",
+    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+    "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "published_at": "2026-12-31T20:07:56+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2026-12-31T22:06:54.791077+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "3c672f6f28f7d0d032681a30e0ecf6dce3cc03863be435bcbb383c9b876707c1",
     "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
     "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
@@ -645,48 +659,6 @@
     "date_unverified": false,
     "image_url": null,
     "collection_timestamp": "2026-12-22T21:24:07.216413+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "dfafe903d0d6b16439df0fcef83e441c726a5a9c30dfd3a26e683c20f78691f1",
-    "title": "Rangers hit with ticket sanctions over fans' pyro use",
-    "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo",
-    "published_at": "2026-12-22T15:42:35+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg",
-    "collection_timestamp": "2026-12-22T21:24:07.202484+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "7a38324486feae749edc4ea66b255a54f9dddb9f875113b91e8bb9a0fbe83783",
-    "title": "Rangers hit with immediate ticket sanctions after pyro use",
-    "summary": "Rangers will have their away allocation for next month's Scottish Premiership match at St Johnstone reduced by more than 1,000 after being issued with two immediate ticket sanctions following the use of pyrotechnics by some of the club's fans.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo",
-    "published_at": "2026-12-22T15:42:35+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg",
-    "collection_timestamp": "2026-12-22T15:46:39.035123+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "7f4acb2876466586cd0417ecbb6abb75014a692e9181b96c693f849ef2bce962",
-    "title": "With Smith set to return, what are England's options?",
-    "summary": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
-    "category": "politics",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo",
-    "published_at": "2026-12-22T10:52:44+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/598a/live/61e17560-fdf0-11f1-aeca-836e7cd560a6.jpg",
-    "collection_timestamp": "2026-12-22T15:46:39.030772+00:00",
     "thin": false,
     "classification_version": 3
   },

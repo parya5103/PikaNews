@@ -1,5 +1,44 @@
 [
   {
+    "id": "c04fb58c72250c0c86b86e7103a23018e10f291a655b201a92b967ea32079312",
+    "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+    "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+    "published_at": "2026-12-31T21:18:13+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080",
+    "collection_timestamp": "2026-12-31T22:06:54.790526+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "343671463430e3145d445605350e8e3a4f66a7e2b066c3a890cc46f239e0673a",
+    "title": "A Look Ahead: What’s Next For Politics & Media In 2027",
+    "summary": "It was kind of fitting that 2026 would end with a wave of stories about AI and the very imminent warning that without some kind of aggressive intervention, we’re all doomed. The year was filled with all sorts of anxieties about what’s next, largely driven by a tone-deaf class of tech titans who must be […]",
+    "category": "technology",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/politics-media-2027-whats-ahead-1237260098",
+    "published_at": "2026-12-31T18:45:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Ted-Johnson-.jpg",
+    "collection_timestamp": "2026-12-31T22:06:54.794180+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Ted Johnson",
+    "tags": [
+      "News",
+      "Politics",
+      "2027 Look Ahead",
+      "Congress",
+      "Democrats",
+      "Donald Trump",
+      "ElectionLine",
+      "Elon Musk"
+    ]
+  },
+  {
     "id": "fae5075efb6de830937aea77b2f2bde0591517c887ef826b8873187fbdbbad83",
     "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
     "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
@@ -1753,20 +1792,6 @@
     ]
   },
   {
-    "id": "9b59f0f9db1851387de78d4b92ef18c25cef2d3a94fb9d5fc626d3d721121de1",
-    "title": "Chip stocks fall after House passes bill tightening AI export controls",
-    "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-    "published_at": "2026-12-22T15:04:08+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/107424722-17176127832024-06-05t103157z_1642672601_rc2v48ab8fg0_rtrmadp_0_taiwan-computex.jpeg?v=1719332827&w=1920&h=1080",
-    "collection_timestamp": "2026-12-22T15:46:39.040066+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
     "id": "88bded4710879c7ff0f652842bdba78bf3370ede6db1233afadb459bfe5c7497",
     "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
     "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
@@ -1789,40 +1814,6 @@
       "privacy",
       "smart glasses",
       "syndication"
-    ]
-  },
-  {
-    "id": "b53092b0647fca6ac53e20e4014e9451c9327c18d3315bc7252e96ed132f6041",
-    "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-    "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-    "published_at": "2026-12-22T12:54:40+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-22T15:46:39.040270+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "bbc8f00e5de833e8ecaba9d0624ebe7e18479e549820d779e2d3b157d7f09add",
-    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-    "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-    "published_at": "2026-12-22T10:19:40-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-22T15:46:39.114995+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Stevie Bonifield",
-    "tags": [
-      "Gaming",
-      "News",
-      "Policy"
     ]
   },
   {
