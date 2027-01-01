@@ -1,5 +1,52 @@
 [
   {
+    "id": "482b674df411dcdd511065d42df2e1210187336e3e5930e711403252a5176275",
+    "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
+    "summary": "As the New Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played a game of “Agree or Disagree” with guest Bridget Everett, who […]",
+    "category": "technology",
+    "source": "Deadline",
+    "url": "https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189",
+    "published_at": "2027-01-01T05:04:58+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/P118CD4V-e1798779875421.jpg",
+    "collection_timestamp": "2027-01-01T10:54:30.061726+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Glenn Garner",
+    "tags": [
+      "News",
+      "AI",
+      "Andy Cohen",
+      "Artificial Intelligence",
+      "gen AI",
+      "New Year’s Eve Live with Anderson Cooper and Andy Cohen"
+    ]
+  },
+  {
+    "id": "943cced7fa8f6cdbe45ab6886efc2b81682b4584746371defa36d3ee82a80211",
+    "title": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
+    "summary": "The Bravo mainstay had the journalist laughing again on CNN's holiday special, 'New Year’s Eve Live.'",
+    "category": "technology",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/anderson-cooper-laughs-andy-cohen-suggests-sparring-ai-nye-1236788424",
+    "published_at": "2027-01-01T04:05:55+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anderson-Cooper-Andy-Cohen-getty-H-2026.png?w=1296&h=730&crop=1",
+    "collection_timestamp": "2027-01-01T10:54:30.141814+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Carly Thomas",
+    "tags": [
+      "TV",
+      "TV News",
+      "Anderson Cooper",
+      "Andy Cohen",
+      "artificial intelligence",
+      "CNN",
+      "new year's eve"
+    ]
+  },
+  {
     "id": "c04fb58c72250c0c86b86e7103a23018e10f291a655b201a92b967ea32079312",
     "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
     "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
@@ -1761,34 +1808,6 @@
       "security",
       "Ubuntu"
     ]
-  },
-  {
-    "id": "af2beeb45b7c5c72e2c342eff2414ef7112c029912c35ca48bec090ea86d4308",
-    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-    "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-    "published_at": "2026-12-22T20:17:23+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-22T21:24:07.217047+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "0315aad27b273ece8c7971d876dd592f3494f27d89b6685431e3a5c663363d84",
-    "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-    "summary": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-    "published_at": "2026-12-22T19:14:27+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-22T21:24:07.218815+00:00",
-    "thin": false,
-    "classification_version": 3
   },
   {
     "id": "88bded4710879c7ff0f652842bdba78bf3370ede6db1233afadb459bfe5c7497",

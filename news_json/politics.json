@@ -1,5 +1,19 @@
 [
   {
+    "id": "03e5af4ff2ce0329a0559a6d9eded7adbc082919f097552533b0371b55b2b4ab",
+    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+    "published_at": "2027-01-01T08:05:30+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108568870-1796971802913-gettyimages-2270296232-aw1a0094_zokagd31.jpeg?v=1798790721&w=1920&h=1080",
+    "collection_timestamp": "2027-01-01T10:54:30.060577+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "9d7cedb5cbd8a461323e5e175c1f20bb0679ebadbd7e9477e75db40505c10660",
     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
     "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
@@ -625,42 +639,6 @@
       "News",
       "Roblox"
     ]
-  },
-  {
-    "id": "09940b5c0513680063c911bff57b743459df18dafae178740f940141989843e6",
-    "title": "Phoebe Bridgers: ‘The Things I Want to Say About Trump Are a Felony’",
-    "summary": "The star discussed the president, AI and Ryan Adams in a new interview.",
-    "category": "politics",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/music/music-news/phoebe-bridgers-donald-trump-things-i-want-to-say-felony-1236411992",
-    "published_at": "2026-12-22T19:08:20+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/phoebe-bridgers-electric-lady-screenshot-billboard-1800.jpg?w=237&h=147&crop=1",
-    "collection_timestamp": "2026-12-22T21:24:07.213397+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Hannah Dailey",
-    "tags": [
-      "Music",
-      "Music News",
-      "genre rock",
-      "nsfs",
-      "politics"
-    ]
-  },
-  {
-    "id": "d13a0dd4225ba79a06b00d39fda86dd54840d6ac7dab38707aad939b02a71a15",
-    "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-    "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-    "category": "politics",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-    "published_at": "2026-12-22T18:44:50+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-22T21:24:07.216413+00:00",
-    "thin": false,
-    "classification_version": 3
   },
   {
     "id": "64c561d343cbf0936e6cefebb13da95aafe0f634a54e9903503b3e8f03451bc5",

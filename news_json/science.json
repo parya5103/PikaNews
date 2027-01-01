@@ -1,5 +1,70 @@
 [
   {
+    "id": "5aeac81fa480202f88cbc92c88614855a88532a0beca590992093eba6b63708b",
+    "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+    "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+    "published_at": "2027-01-01T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2027-01-01T10:54:30.142148+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
+    "id": "76f5e31b2410db8086d455aae040f46af34b5929f87e17a82b56b9a54b5587b1",
+    "title": "2027 and Still Counting",
+    "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+    "published_at": "2027-01-01T05:00:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2027-01-01T10:54:30.142496+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "Aqua",
+      "Earth Observatory",
+      "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
+      "Landsat 9",
+      "NOAA-20 (JPSS-1)",
+      "Terra"
+    ]
+  },
+  {
+    "id": "0037a1d1ab65c393c0d01f4ce57c9e37c19bda46acf2ac83651aaf5bf726d997",
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://www.nasa.gov/news-release/nasa",
+    "published_at": "2027-01-01T03:02:03+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2027-01-01T10:54:30.142834+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "author": "Jennifer M. Dooren",
+    "tags": [
+      "NASA Headquarters",
+      "Missions",
+      "Moon Base"
+    ]
+  },
+  {
     "id": "209ddef3fdce37fe7c53b1c111565f4af1849161bb16faa007e5fa81cc2f9867",
     "title": "What’s Up: January 2027 Skywatching Tips from NASA",
     "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
@@ -705,47 +770,6 @@
     "tags": [
       "Humans in Space",
       "International Space Station (ISS)"
-    ]
-  },
-  {
-    "id": "87b3826ff95c3b81cc254bfdac4cd45e6226a4f5a384ea662a9d10605e0d0dd3",
-    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-    "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
-    "published_at": "2026-12-22T20:29:55+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-22T21:24:07.326205+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Jessica Taveau",
-    "tags": [
-      "General",
-      "Ames Research Center",
-      "Armstrong Flight Research Center",
-      "Glenn Research Center",
-      "Goddard Institute for Space Studies",
-      "Goddard Space Flight Center",
-      "Human Spaceflight Mission Directorate",
-      "Jet Propulsion Laboratory",
-      "Johnson Space Center",
-      "Katherine Johnson IV and V Facility",
-      "Kennedy Space Center",
-      "Langley Research Center",
-      "Marshall Space Flight Center",
-      "Michoud Assembly Facility",
-      "Mission Support Directorate",
-      "Missions",
-      "NASA Headquarters",
-      "Research and Technology Mission Directorate",
-      "Science Mission Directorate",
-      "Stennis Space Center",
-      "Wallops Flight Facility",
-      "White Sands Test Facility"
     ]
   },
   {
