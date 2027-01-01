@@ -1,5 +1,24 @@
 [
   {
+    "id": "d0f9a990fa5cd06d925b4e4709f12e740fc71eea8d94bd2a0a4db64c65cb2175",
+    "title": "Los Lobos Cofounder Louis Pérez Dies at 73",
+    "summary": "Louie Pérez, the songwriter, guitarist, acoustic multi-instrumentalist and original drummer who led the East Los Angeles band Los Lobos to international prominence over the course of 53 years, died Thursday after suffering a stroke. He was 73. Perez had been sidelined by a heart attack earlier this year. “It is with heavy hearts that we […]",
+    "category": "health",
+    "source": "Variety",
+    "url": "https://variety.com/2026/music/news/los-lobos-louis-perez-dead-1236987295",
+    "published_at": "2027-01-01T00:45:33+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/GettyImages-933485554-e1798764298369.jpg",
+    "collection_timestamp": "2027-01-01T02:41:08.558438+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Chris Morris",
+    "tags": [
+      "News",
+      "Los Lobos"
+    ]
+  },
+  {
     "id": "d3458a0c4208b5942c6a5ac69a24e5fbde69b837aeba4300350304925b7dbd29",
     "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
     "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
@@ -45,7 +64,7 @@
     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
     "published_at": "2026-12-31T20:07:56+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108369309-1790685904761-gettyimages-2297099853-US_DIESEL.jpeg?v=1790685980&w=1920&h=1080",
     "collection_timestamp": "2026-12-31T22:06:54.791077+00:00",
     "thin": false,
     "classification_version": 3
@@ -3697,78 +3716,6 @@
     "collection_timestamp": "2026-12-22T21:24:07.216413+00:00",
     "thin": false,
     "classification_version": 3
-  },
-  {
-    "id": "bf2c838ded221d9f8549b1edf5458e2d438d469b676b15cb082e75201662dda3",
-    "title": "Skydance Sent a Handful of Employees Who Took Buyout Offers Too Much Money — and Asked Them to Send It Back",
-    "summary": "Skydance mistakenly overpaid a few employees who took voluntary buyout packages following the completion of David Ellison’s megamerger of Paramount and Warner Bros. Discovery. And subsequently, the media giant has asked those staffers to send the money back. Earlier in December, Skydance’s human-resources department emailed a group of former employees who took buyout offers to […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/2026/tv/news/skydance-employees-asked-to-return-money-buyout-offers-1236982831",
-    "published_at": "2026-12-22T18:00:39+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Skydance-NYC-Headquarters.jpg",
-    "collection_timestamp": "2026-12-22T21:24:07.362084+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Todd Spangler",
-    "tags": [
-      "News",
-      "Skydance"
-    ]
-  },
-  {
-    "id": "29bec2285073f1e748f2495d17956f392e02dbc9a869d35b46cffa6596955908",
-    "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "category": "health",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
-    "published_at": "2026-12-22T17:58:06+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "collection_timestamp": "2026-12-22T21:24:07.200879+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "630d4e73cdec3cac34467d2db33965ff8693ae1d35eaf41f0e0b694ee7445774",
-    "title": "Jason Statham's The Beekeeper 2 Is Officially Expanding Its Universe Before Release",
-    "summary": "A Beekeeper ARG has launched and Polygon exclusively has the first cipher clue.",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/beekeeper-2-arg-cipher-1",
-    "published_at": "2026-12-22T17:01:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bk2_tp_00001.png",
-    "collection_timestamp": "2026-12-22T21:24:07.343009+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Matt Patches",
-    "tags": [
-      "No social",
-      "The Beekeeper 2"
-    ]
-  },
-  {
-    "id": "233da4f24a04b9295ad0e361ea539a65825c3aceb06d8d5565e3759c5b1c6271",
-    "title": "Is There an ‘Avengers: Doomsday’ Extended Cut? Here’s What We Actually Know",
-    "summary": "From confirmed deleted fight scenes to rumors of a longer cut, here's what we know about the Avengers: Doomsday extended cut.",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/avengers-doomsday-extended-cut-deleted-scenes",
-    "published_at": "2026-12-22T17:01:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-magneto-shuri-copy.jpg",
-    "collection_timestamp": "2026-12-22T21:24:07.343643+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Ryan Epps",
-    "tags": [
-      "Analysis",
-      "Avengers: Doomsday",
-      "Marvel"
-    ]
   },
   {
     "id": "38655aa9df9f041a33c4660b6b9c8c19200eb9fa0b4d89d90cab1da69caa873f",

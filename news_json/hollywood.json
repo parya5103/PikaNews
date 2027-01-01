@@ -1,5 +1,90 @@
 [
   {
+    "id": "e72119987318ad35b30e3c2153963c783210354367fcecae78dc4977614e56aa",
+    "title": "With the Winter Classic, Hockey’s Ready for Its Fashion Moment",
+    "summary": "Inside the Utah Mammoth's après-ski-inspired looks ahead of the 2026 NHL Winter Classic.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/lifestyle/style/winter-classic-style-utah-mammoth-arrival-outfits-1236787841",
+    "published_at": "2027-01-01T02:18:22+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/DSC09763.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2027-01-01T02:41:08.547162+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Nicole Fell",
+    "tags": [
+      "Lifestyle",
+      "Style",
+      "fashion",
+      "NHL",
+      "style",
+      "Utah Mammoth"
+    ]
+  },
+  {
+    "id": "cd19fc428301a60fd9503c56e3c6aa8a5ef597dedfb6ed8e916dc98a49799fe3",
+    "title": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+    "summary": "Kiefer Sutherland has been charged by the Los Angeles City Attorney with three misdemeanor counts of criminal threats, battery and assault likely to produce great bodily injury. The charges stem from Sutherland’s arrest last Jan. 12, after an alleged assault on a rideshare driver in Hollywood. On Dec. 24, the Los Angeles County District Attorney […]",
+    "category": "hollywood",
+    "source": "Variety",
+    "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268",
+    "published_at": "2027-01-01T01:17:36+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2026/12/2293629398.jpg",
+    "collection_timestamp": "2027-01-01T02:41:08.557804+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Pat Saperstein",
+    "tags": [
+      "News",
+      "Kiefer Sutherland"
+    ]
+  },
+  {
+    "id": "11f40d2860d1718fb4abaf114970bcf90ff09ed79a745e10c42df1e51d6db1c6",
+    "title": "The Best Horror Movies of 2026",
+    "summary": "From the films that dominated the headlines for months to the ones that flew under the radar, these were the essential watches of the year.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/lists/the-best-horror-movies-2026",
+    "published_at": "2026-12-31T23:48:22+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDTESE_K3001-H-2026.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2027-01-01T02:41:08.549980+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Richard Newby",
+    "tags": [
+      "Movie Features",
+      "Movies",
+      "Godzilla Minus Zero",
+      "Obsession",
+      "Werwulf"
+    ]
+  },
+  {
+    "id": "fc0e57e9f4f2c2b216d9eedd5de1d9e5e079334d7dfe6287ef6a34a02d6caaee",
+    "title": "Parke Rings in 2027 by Relaunching Classics: Shop OG Varsity Mockneck, Vintage Denim and More",
+    "summary": "When the first of the month doubles as the first of the year, it calls for a return to your roots.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/lifestyle/shopping/parke-january-2027-fotm-core-mockneck-restock-discount-code-1236787880",
+    "published_at": "2026-12-31T23:18:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Parke-Rings-in-2027-by-Relaunching-Its-Classics-OG-Varsity-Mockneck-Vintage-Denim-and-More-MAIN.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2027-01-01T02:41:08.550649+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Erin Lassner",
+    "tags": [
+      "Lifestyle",
+      "Shopping",
+      "fashion",
+      "shopping"
+    ]
+  },
+  {
     "id": "eba6f79f43e341b1d4bb2229f5efd5b0c4c0718320408ffc5711cf5e44968c46",
     "title": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty",
     "summary": "In the last 24 hours the end of 2026 and the start of 2027 aren’t looking so celebratory for Kiefer Sutherland. Just days after the L.A. County Distract Attorney declined to pursue felony charges against the 24 star over an alleged assault of an Uber driver in Hollywood at the beginning of this year, the […]",
@@ -138,7 +223,7 @@
     "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-live-nashvilles-big-bash-2027-cbs-free-1236787515",
     "published_at": "2026-12-31T19:55:00+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/How-to-Watch-New-Years-Eve-Live-Nashvilles-Big-Bash-2027-Online-MAIN.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2026-12-31T22:06:54.876772+00:00",
     "thin": false,
     "classification_version": 3,
@@ -2264,75 +2349,6 @@
       "News",
       "Baywatch",
       "Fox"
-    ]
-  },
-  {
-    "id": "75a61b7245cfe5dfe1d3b4044e08d7a2950757e5453c9a90680da0f1a7abf54d",
-    "title": "‘Nobody Wants This’ Star Tovah Feldshuh Says Hollywood Pro-Israel Supporters Are on “Right Side of History”",
-    "summary": "The stage and screen actor criticizes social media coverage of the ongoing Israeli-Palestinian conflict: “There are no limits on the stories one can weave.”",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/news/general-news/nobody-wants-this-tovah-feldshuh-pro-israel-hollywood-1236782267",
-    "published_at": "2026-12-22T17:52:36+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-22T21:24:07.321531+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Etan Vlessing",
-    "tags": [
-      "General News",
-      "Adam Brody",
-      "Israeli-Palestinian conflict",
-      "Nobody Wants This",
-      "Tovah Feldshuh"
-    ]
-  },
-  {
-    "id": "58d848bb851e41e5a30fe43b5ce1e0988d42e116dc89d458626c13de5b516eb6",
-    "title": "The Best Red Carpet Looks of 2026",
-    "summary": "From Zendaya’s method dressing to Robert Pattinson’s Bond-worthy duds, THR’s fashion czar picks the sartorial standouts of the year.",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/lifestyle/style/hollywood-best-red-carpet-looks-2026-1236777421",
-    "published_at": "2026-12-22T17:30:00+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-22T21:24:07.324368+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Alison Edmond",
-    "tags": [
-      "Lifestyle",
-      "Style",
-      "Best Of",
-      "Best of 2026",
-      "Red Carpet"
-    ]
-  },
-  {
-    "id": "eccf2f2ab896882621f08357af3d429143525c43bdd90c57ee5df6a6cff88163",
-    "title": "‘Jumanji: Open World’ Review: This Dull Fantasy Franchise Reboot Threequel Must Have Seemed Like A Good Idea At The Time…",
-    "summary": "The original Jumanji arrived in 1995, at the peak of Hollywood’s imperial Robin Williams phase. His manic man-boy energy was, for once, a good fit with the material, playing Alan Parrish, a kid who gets spirited away into a spooky board game for 26 years. When he is finally released, the jungle-themed contents of the […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/jumanji-open-world-review-franchise-reboot-threequel-1237256603",
-    "published_at": "2026-12-22T17:30:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Jumanji.jpg",
-    "collection_timestamp": "2026-12-22T21:24:07.230788+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Damon Wise",
-    "tags": [
-      "Reviews",
-      "Alex Wolff",
-      "Dwayne Johnson",
-      "Jack Black",
-      "Jumanji: Open World",
-      "Karen Gillan",
-      "Kevin Hart",
-      "Sony Pictures"
     ]
   }
 ]
