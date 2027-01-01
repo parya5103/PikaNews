@@ -727,52 +727,6 @@
     "image_policy": "none"
   },
   {
-    "id": "2eef7e23d5fb89674118f2a744dd001a38c2eefe14a434b0e390c061b7672043",
-    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-    "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
-    "published_at": "2026-12-22T22:28:49+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-23T01:40:58.888591+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Jennifer M. Dooren",
-    "tags": [
-      "Space Launch System (SLS)",
-      "Artemis",
-      "Artemis 3",
-      "Human Spaceflight Mission Directorate",
-      "Kennedy Space Center",
-      "Missions"
-    ]
-  },
-  {
-    "id": "0476b4e99c41844d8dce5c5ed33d1fd0442eba1603eeed011ccc2dc0ed9cee0e",
-    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-    "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
-    "category": "science",
-    "source": "NASA News Releases",
-    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
-    "published_at": "2026-12-22T21:57:06+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-23T01:40:58.888986+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "region": "us",
-    "image_policy": "none",
-    "author": "Jessica Taveau",
-    "tags": [
-      "Humans in Space",
-      "International Space Station (ISS)"
-    ]
-  },
-  {
     "id": "4e4c91af0f0e39d90c7901563d4c1062b973e1b1fec4dca8c3baa9ffc5d400d3",
     "title": "New study demonstrates the impacts of multiple stressors on reef-building corals",
     "summary": "New research shows Staghorn Coral may prove resilient to a single environmental stressor, but prove less resilient when facing a combination of stressors simultaneously.",

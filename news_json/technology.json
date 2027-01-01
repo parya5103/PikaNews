@@ -1,5 +1,82 @@
 [
   {
+    "id": "f81edaa9bff1083a91dffa76342020f867caa1a036afd9898aa707b2d60f933c",
+    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+    "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "published_at": "2027-01-01T17:22:10+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
+    "collection_timestamp": "2027-01-01T18:49:18.053817+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "4c8b6a5d9023f20a2c7cf3c89482fe2f6a95803b0abe9143c0da45a1d2a239f9",
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "published_at": "2027-01-01T13:03:32-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2027-01-01T18:49:18.184128+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Emma Roth",
+    "tags": [
+      "Google",
+      "Google Pixel",
+      "Mobile",
+      "Tech"
+    ]
+  },
+  {
+    "id": "a24b80d2a719cb9e276d9e7ed3131fbd13e2b83ec415ff42c477179696bff5bf",
+    "title": "Meet the new tech laws of 2027",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "published_at": "2027-01-01T08:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2027-01-01T18:49:18.186766+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Lauren Feiner",
+    "tags": [
+      "AI",
+      "Policy",
+      "Politics",
+      "Report",
+      "Social Media",
+      "Tech"
+    ]
+  },
+  {
+    "id": "95bf4296d50742bec829eae5ed7308f8c9198fa41d3c2e5d8ed7413022d52944",
+    "title": "What to expect at CES 2027",
+    "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+    "published_at": "2027-01-01T08:00:00-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2027-01-01T18:49:18.187464+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Antonio G. Di Benedetto",
+    "tags": [
+      "CES",
+      "Tech"
+    ]
+  },
+  {
     "id": "482b674df411dcdd511065d42df2e1210187336e3e5930e711403252a5176275",
     "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
     "summary": "As the New Year’s drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. During CNN’s New Year’s Eve Live broadcast on Thursday, the Emmy winner declared “that bitch is not our friend” as he and co-host Anderson Cooper played a game of “Agree or Disagree” with guest Bridget Everett, who […]",
@@ -1676,111 +1753,6 @@
       "Electronics",
       "Meta",
       "noads"
-    ]
-  },
-  {
-    "id": "48f7308b6f79fe4346a796df0f7c33fe6cddc759b54aa8c91620da58b34a6684",
-    "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-    "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-    "published_at": "2026-12-22T23:56:51+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
-    "collection_timestamp": "2026-12-23T01:40:58.827880+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "f48691d1cd5410a9e837ad7440df37691a77c27d96d067f446b685970c74649a",
-    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-    "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-    "published_at": "2026-12-22T22:38:03+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080",
-    "collection_timestamp": "2026-12-23T01:40:58.827399+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "783a63489bf80d415d09827a79d82830b799e48fdc93fec5aaff22d47a811e0c",
-    "title": "Holiday Deals 2026: Here’s How to Shop T-Mobile’s New Apple iPhone 18 Pro ‘On Us’ Deals",
-    "summary": "For the holidays, give the gift of upgrading to Apple's latest pro smartphone.",
-    "category": "technology",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/culture/product-recommendations/t-mobile-on-us-iphone-18-pro-best-holiday-deals-online-1236407805",
-    "published_at": "2026-12-22T22:31:25+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.billboard.com/wp-content/uploads/2025/06/063025-E-COMM-T-Mobile-2025-billboard-1548.jpg?w=1024",
-    "collection_timestamp": "2026-12-23T01:40:58.825420+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Rudie Obias",
-    "tags": [
-      "Culture",
-      "Product Recommendations",
-      "NOADS",
-      "sponsored"
-    ]
-  },
-  {
-    "id": "cfe30a37f4c8ac338948cdac5c2e764d4af19071f310b53f5244b351b9fd79e4",
-    "title": "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
-    "summary": "Crusader Kings 3 developer Paradox Interactive is getting slammed by players for openly embracing generative AI.",
-    "category": "technology",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry",
-    "published_at": "2026-12-22T21:24:01+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/crusader-kings-3-1.jpg",
-    "collection_timestamp": "2026-12-23T01:40:58.892243+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Elijah Gonzalez",
-    "tags": [
-      "PC",
-      "Crusader Kings",
-      "Crusader Kings 3"
-    ]
-  },
-  {
-    "id": "b0e9254a283f42478cacfd669020cfe78b8403e9a2e98a92cb3a76b4e6b64e00",
-    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-    "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-    "published_at": "2026-12-22T20:56:26+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108561747-1796152380599-108561747-1796152324907-gettyimages-2307232391-AFP_D97T7NU.jpg?v=1796152391&w=1920&h=1080",
-    "collection_timestamp": "2026-12-22T21:24:07.216728+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "41b59c645121cbcdc073e65811a1e5038d47e15e0c155e19bf054e7adda4e0d8",
-    "title": "Lionsgate Used AI to Redub ‘Michael’ After Third Act Was Retooled to Remove Abuse Allegations",
-    "summary": "Lionsgate needed to retool its Michael Jackson biopic to let the King of Pop shine — and avoid the legal issue the film’s initial third act presented because it referenced child sex abuse allegations. So it brought in AI to fix the problems. The studio had the AI firm Flawless help dub over — that […]",
-    "category": "technology",
-    "source": "Variety",
-    "url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055",
-    "published_at": "2026-12-22T20:52:04+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Michael-Movie.jpg",
-    "collection_timestamp": "2026-12-22T21:24:07.356003+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Corbin Bolies",
-    "tags": [
-      "News",
-      "Antonie Fuqua",
-      "Flawless AI",
-      "Lionsgate",
-      "Michael"
     ]
   },
   {

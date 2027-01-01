@@ -1,5 +1,26 @@
 [
   {
+    "id": "b2116f0d5e7a4037b1d6d745239f5cc31843fab60677d0e25c5147adf03fa195",
+    "title": "Watch Carly Rae Jepsen Perform ‘GTA 6’ Hit ‘Run Away With Me’ for ‘New Year’s Rockin’ Eve’",
+    "summary": "The musician closes out a stellar year, releasing new album Day and Night and having an older song climb the charts",
+    "category": "gaming",
+    "source": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289",
+    "published_at": "2027-01-01T14:11:52+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2027-01-01T18:49:18.183088+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Althea Legaspi",
+    "tags": [
+      "Music",
+      "Music News",
+      "Carly Rae Jepsen",
+      "New Years Rockin Eve"
+    ]
+  },
+  {
     "id": "4b988c3376a8dc7d0132bae634bd0d8615629e050775c90b4d8b2984306ec08a",
     "title": "The Biggest New Game Releases Of January 2027",
     "summary": "It's the start of a new year, and typically, January is a sparse month when it comes to new releases. With the festive dust settling and a number of big games lined up for February and March releases, this is the month for smaller titles to shine before things get hectic. That doesn't mean that there aren't any big games arriving, but if there's one trend that you'll spot below, it's that publishers are banking on nostalgia to attract audiences in January. Between a reimagining of Danganronpa 2",
@@ -998,104 +1019,6 @@
       "Deals",
       "Gadgets",
       "Verge Shopping"
-    ]
-  },
-  {
-    "id": "4e4dd86291adbd1a780dd0c75501e45ffe3b87c9caaafb8baacfa66505e6077e",
-    "title": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
-    "summary": "“Tomb Raider” fans are less than two months away from the release of “Legacy of Atlantis,” a reimagined version of the iconic video game franchise’s original 1996 title. And just a few weeks ago, gamers were treated to a big reveal: this remake will directly tie in to the present-day storyline planned for the next […]",
-    "category": "gaming",
-    "source": "Variety",
-    "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098",
-    "published_at": "2026-12-22T23:32:46+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Tomb-Raider-Legacy-of-Atlantis.png",
-    "collection_timestamp": "2026-12-23T01:40:58.898434+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Jennifer Maas",
-    "tags": [
-      "News",
-      "Tomb Raider",
-      "Tomb Raider: Legacy of Atlantis"
-    ]
-  },
-  {
-    "id": "88be02e7aeb26408416568f1fde3cfacea3f3f9863115baf68da23a3418dca14",
-    "title": "6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later",
-    "summary": "Freshly announced at The Game Awards, these six promising new Steam games are coming from some of gaming's best indie developers.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/wishlister-dec-22",
-    "published_at": "2026-12-22T22:47:31+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-kids-attacking.jpg",
-    "collection_timestamp": "2026-12-23T01:40:58.890744+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Giovanni Colantonio",
-    "tags": [
-      "Wishlister"
-    ]
-  },
-  {
-    "id": "c93bd821b43fd2116d29610abbaab97f9fffaadf5e302943368c95e98de6f5f4",
-    "title": "Where to find the ghost cats and pet cemetary in GTA 6",
-    "summary": "GTA 6's ghost cats are part of its Pet Sematary Easter egg. Here's where to find the ghost cats in GTA 6 and what to do at the pet cemetery",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg",
-    "published_at": "2026-12-22T22:30:28+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-cat-pet-sematery-easter-egg.jpg",
-    "collection_timestamp": "2026-12-23T01:40:58.891092+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Josh Broadwell",
-    "tags": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ]
-  },
-  {
-    "id": "19f5dca54fc99bb79d1f30e293384bcd9ec0901ff9a3b2d61b00a56383f6a3b7",
-    "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
-    "summary": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go",
-    "published_at": "2026-12-22T21:51:30+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg",
-    "collection_timestamp": "2026-12-23T01:40:58.891574+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Willa Rowe",
-    "tags": [
-      "News",
-      "Avengers: Doomsday",
-      "Marvel",
-      "Fortnite",
-      "Marvel Rivals",
-      "Monopoly Go!"
-    ]
-  },
-  {
-    "id": "4b503f53237cdac32ee8cc5e72d7b3159a08518566a6146e7be68e84072cc780",
-    "title": "The 11 Best Video Game Hidden Gems of 2026",
-    "summary": "2026 brought us a long list of deep cuts and hidden gems that will keep you playing catch-up well into 2027.",
-    "category": "gaming",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/best-gaming-hidden-gems-2026",
-    "published_at": "2026-12-22T21:30:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/people-note-best-rpg.jpg",
-    "collection_timestamp": "2026-12-23T01:40:58.891875+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Giovanni Colantonio",
-    "tags": [
-      "Best of the Year"
     ]
   },
   {
