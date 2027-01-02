@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-02T07:00:06.681650+00:00",
-  "total_fetched": 390,
-  "new_articles": 62,
-  "duplicates": 328,
+  "timestamp": "2027-01-02T14:23:07.257477+00:00",
+  "total_fetched": 387,
+  "new_articles": 75,
+  "duplicates": 312,
   "errors": 1,
-  "expired_articles": 0,
+  "expired_articles": 2,
   "articles_without_valid_date": 10,
   "by_source": {
-    "BBC Sport": 64,
+    "BBC Sport": 61,
     "Billboard": 10,
     "BuzzFeed World": 50,
     "CNBC": 30,
@@ -28,16 +28,13 @@
     "Ars Technica Gadgets": 20
   },
   "by_category": {
-    "sports": 15,
+    "sports": 19,
+    "politics": 4,
     "health": 3,
-    "climate": 1,
-    "entertainment": 15,
-    "business": 2,
-    "world": 3,
-    "gaming": 11,
-    "technology": 9,
-    "hollywood": 1,
-    "science": 1,
-    "politics": 1
+    "entertainment": 22,
+    "business": 4,
+    "technology": 10,
+    "world": 4,
+    "gaming": 9
   }
 }

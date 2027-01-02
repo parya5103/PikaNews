@@ -1,5 +1,19 @@
 [
   {
+    "id": "602f5edfb11edd599ca7f8e9405e9e9e3189458b09e7a086658bd6d5212abc4f",
+    "title": "Domain experts: How industry experience can help you land your dream AI job",
+    "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
+    "category": "technology",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+    "published_at": "2027-01-02T05:01:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108579832-1798795561042-gettyimages-1398879410-doner5_21872retocada.jpeg?v=1798795592&w=1920&h=1080",
+    "collection_timestamp": "2027-01-02T14:23:13.675361+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "f81edaa9bff1083a91dffa76342020f867caa1a036afd9898aa707b2d60f933c",
     "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
     "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
@@ -1590,134 +1604,6 @@
       "AI",
       "Anthropic",
       "News"
-    ]
-  },
-  {
-    "id": "81d4cafd954d9149794915a7d765d878df4bf9c221e931a2ee92a038538df1ef",
-    "title": "2026, shipped",
-    "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in October […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-    "published_at": "2026-12-23T11:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-23T16:29:11.978201+00:00",
-    "thin": true,
-    "classification_version": 3,
-    "author": "Danielle Steussy",
-    "tags": [
-      "Verge Product Updates"
-    ]
-  },
-  {
-    "id": "c377a2354cbcc7dbd3a4b8018bd1790ecea6e32f0f6b16f7309bd29accba73d1",
-    "title": "Claude is refusing to do a ton of math now",
-    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "published_at": "2026-12-23T10:13:22-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-23T16:29:11.979117+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Robert Hart",
-    "tags": [
-      "AI",
-      "Anthropic",
-      "Report",
-      "Science"
-    ]
-  },
-  {
-    "id": "6f1f3369576afc2d10ea9f6652ae83eda72838637908e532b6a4b52d106239ab",
-    "title": "Friend’s AI pendant is now $999 per month",
-    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    "published_at": "2026-12-23T09:03:21-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-23T16:29:11.980079+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Jess Weatherbed",
-    "tags": [
-      "AI",
-      "Gadgets",
-      "News"
-    ]
-  },
-  {
-    "id": "174ac6cae14dd8b232ab11b1de5479147432919e6006208e7bc2351afe86345a",
-    "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-    "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and cut corners everywhere. […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-    "published_at": "2026-12-23T08:30:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-23T16:29:11.980839+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Antonio G. Di Benedetto",
-    "tags": [
-      "Apple",
-      "Asus",
-      "Dell",
-      "Gadgets",
-      "HP",
-      "Laptop Reviews",
-      "Laptops",
-      "Lenovo",
-      "Microsoft",
-      "Reviews",
-      "Tech",
-      "Windows"
-    ]
-  },
-  {
-    "id": "f24b10432c7554b790850a9e677cc2cd5eb87ddf54baa1f3fd51bacd8836855f",
-    "title": "The year wearables got creepy",
-    "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-    "published_at": "2026-12-23T08:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/WEARABLES.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-23T16:29:11.981407+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Victoria Song",
-    "tags": [
-      "Column",
-      "Gadgets",
-      "Report",
-      "Tech"
-    ]
-  },
-  {
-    "id": "b0429a608e2006c0b99e4ae42ab19980d4ffd184042561336617cdbf1b847afe",
-    "title": "No human in the loop",
-    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
-    "category": "technology",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-    "published_at": "2026-12-23T07:00:00-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2026-12-23T16:29:11.982386+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Benjamin Riley",
-    "tags": [
-      "AI",
-      "Features"
     ]
   },
   {
