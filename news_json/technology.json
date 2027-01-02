@@ -1721,20 +1721,6 @@
     ]
   },
   {
-    "id": "b0b1d0b1c389414a4deb29b8e90a1dc2c29b8aeac2fd586ff13ff4393ed90c47",
-    "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-    "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-    "category": "technology",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-    "published_at": "2026-12-23T04:45:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://image.cnbcfm.com/api/v1/image/108410314-1792006490122-gettyimages-2297502760-boivin-photoill261001_npTPF.jpeg?v=1792024446&w=1920&h=1080",
-    "collection_timestamp": "2026-12-23T08:40:22.557760+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
     "id": "7ad4ee4b046d92c715ba895a19162bd6ccd983f4aa92b9dc6b2733c85b905955",
     "title": "An 8-year-old Linux kernel flaw gives attackers root access",
     "summary": "The privilege escalation flaw dates back to December 2018.",

@@ -1,5 +1,283 @@
 [
   {
+    "id": "e19908f7f973ce74bf43efbc2e463a3df5c1ddbc09107095ea66703d0b3087ab",
+    "title": "The sidearm men - meet England's secret weapons",
+    "summary": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo",
+    "published_at": "2027-01-02T06:41:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/627d4020-0607-11f2-9482-1fe8b740ebf2.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.652770+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "faba2a8d6d9a67c288b3303e1827ceac7c6adde62b95f22075a96ac1263ce62a",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo",
+    "published_at": "2027-01-02T06:37:08+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "collection_timestamp": "2027-01-02T07:00:11.653287+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "c3532976ce298e3f3512f34b185cd35aeabd2547ced4d5b235eeb00869a9933c",
+    "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+    "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o",
+    "published_at": "2027-01-02T06:33:31+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.652412+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "791daba1807402beea5e1748dc02807c4ddc8954543abcb3cfaeb3e438bf60ab",
+    "title": "APOD: 2027 January 2 – Galaxies in Space",
+    "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]",
+    "category": "science",
+    "source": "NASA News Releases",
+    "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space",
+    "published_at": "2027-01-02T05:05:00+00:00",
+    "date_unverified": false,
+    "image_url": null,
+    "collection_timestamp": "2027-01-02T07:00:11.796289+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "region": "us",
+    "image_policy": "none",
+    "tags": [
+      "APOD"
+    ]
+  },
+  {
+    "id": "c9c46e21c9bd9710bf90ae3a959b0d34a2cba74185a69a465ab53517e0064e21",
+    "title": "James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+    "summary": "James Cameron’s 1986 film Aliens is now on Peacock. Watch it and relive the epic final battle with the alien queen.",
+    "category": "entertainment",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/aliens-james-cameron-peacock-streaming",
+    "published_at": "2027-01-02T04:47:56+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bishop-the-android-from-aliens.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.798296+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Brian VanHooker",
+    "tags": [
+      "What to Watch",
+      "Aliens",
+      "Alien",
+      "Sci-Fi",
+      "New to Streaming"
+    ]
+  },
+  {
+    "id": "1b1f2e9e4ede825bbac16f9d105d178bc086d0b57a6f9502951539183b3c6af4",
+    "title": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+    "summary": "Ryan Gosling and Harrison Ford’s Blade Runner 2049 struggled in theaters but found a second life on streaming. Now, Denis Villeneuve’s sci-fi epic is",
+    "category": "entertainment",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027",
+    "published_at": "2027-01-02T04:28:31+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/blade-runner-2049-ryan-gosling.png",
+    "collection_timestamp": "2027-01-02T07:00:11.799069+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Jenna Anderson",
+    "tags": [
+      "FYI",
+      "Blade Runner 2049",
+      "Blade Runner",
+      "Movies",
+      "New to Streaming"
+    ]
+  },
+  {
+    "id": "6d4a759465c5fb94838b89c7bc6cf2ce199f2976ae45aa4355c24a335bf78ce5",
+    "title": "When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay",
+    "summary": "For the first time since the inaugural 1890 parade and 1902 game, both events were postponed due to weather.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-rose-parade-rose-bowl-game-2027-free-saturday-jan-2-1236788285",
+    "published_at": "2027-01-02T04:27:53+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/rose-parade.jpg?crop=0px%2C503px%2C5000px%2C2798px&resize=1440%2C810",
+    "collection_timestamp": "2027-01-02T07:00:11.795625+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Erin Lassner",
+    "tags": [
+      "TV",
+      "TV News",
+      "how to watch",
+      "Rose Bowl",
+      "The Rose Parade"
+    ]
+  },
+  {
+    "id": "285474eef88b682a1a70757d6e7010a4bbe7e1c96a8a97a883c8f10d71e291d8",
+    "title": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+    "summary": "Remakes and remasters are all the rage, but five classics from Nintendo are good enough that no one ever needs to bother trying to improve them.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/classic-nintendo-games-no-remakes",
+    "published_at": "2027-01-02T04:07:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-4.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.799619+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Jason Venter",
+    "tags": [
+      "Polygon Lists",
+      "Nintendo"
+    ]
+  },
+  {
+    "id": "d157d513b23a68716709635357c1d3387fa1b5a9732dcd8fc96df95cc86c1f98",
+    "title": "10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream",
+    "summary": "There are plenty of 'Star Trek' films to watch. But there is one that stands apart as one of the best and it is now streaming on Tubi!",
+    "category": "entertainment",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/star-trek-beyond-streaming-tubi-january-2027",
+    "published_at": "2027-01-02T04:03:35+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/star-trek-beyond-1.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.800258+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Rachel Leishman",
+    "tags": [
+      "FYI",
+      "Star Trek Beyond",
+      "Star Trek"
+    ]
+  },
+  {
+    "id": "dbe93e4be45d157da880c1c65f3ed7b89f3bd0f6bd8b750a77794093bd81881f",
+    "title": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+    "summary": "Edmund McMillen and Tyler Glaiel explain how a rain bug left Mewgenics’ Radical Rat boss with nothing to throw, and what it taught them.",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat",
+    "published_at": "2027-01-02T03:17:23+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/mewgenics.JPG",
+    "collection_timestamp": "2027-01-02T07:00:11.800908+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Rebecca Corgan",
+    "tags": [
+      "Interview",
+      "Mewgenics",
+      "Tyler Glaiel"
+    ]
+  },
+  {
+    "id": "28e71c3e7093bbab42552a47537b94a89443bae61e2fb1128095f3fa70a67dc0",
+    "title": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
+    "summary": "Two former Nintendo marketing leads said that The Legend of Zelda series was in rough shape before Breath of the Wild.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series",
+    "published_at": "2027-01-02T03:15:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar4sz-1.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.801515+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Elijah Gonzalez",
+    "tags": [
+      "Gaming"
+    ]
+  },
+  {
+    "id": "5da1fde2090975e3ba59317aba5360af7fac3a86ff3c2e030706e1014a51420c",
+    "title": "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
+    "summary": "id Software and MachineGames are working on new games for Xbox, including a proper Wolfenstein 3.",
+    "category": "gaming",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games",
+    "published_at": "2027-01-02T02:30:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25487321/doom_dark_ages.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.802009+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Ashely Claudino",
+    "tags": [
+      "News"
+    ]
+  },
+  {
+    "id": "87e2b868b3548ba396b7b0023d9ffe2b3fbc5f7b1c829c0089546adb7ce60d30",
+    "title": "Pokémon Go Treecko Community Day Classic guide",
+    "summary": "Here's everything you need to know about Pokémon Go's Treecko Community Day Classic event, including Sceptile's best moveset and the event bonuses.",
+    "category": "world",
+    "source": "Polygon",
+    "url": "https://www.polygon.com/pokemon-go-treecko-community-day-classic-sceptile-moveset",
+    "published_at": "2027-01-02T02:01:21+00:00",
+    "date_unverified": false,
+    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261221_1001_pogo_treeckocd.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.802555+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Julia Lee",
+    "tags": [
+      "Guides",
+      "Pokemon GO"
+    ]
+  },
+  {
+    "id": "43c47e38d9017b4dc57dc6ce7685c7cd521bf138f7d2ece3fc9846d83c6d32c2",
+    "title": "Fox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon",
+    "summary": "Fox 11’s Ross Palombo is clearly no fan of Reno 911! While doing a live weather update from the Hancock Park area Jan. 1, he turned to ask a man waiting in his car if he witnessed the heavy flooding on nearby Rossmore Avenue. That man turned out to be actor Thomas Lennon, but Palombo […]",
+    "category": "climate",
+    "source": "Deadline",
+    "url": "https://deadline.com/2027/01/fox-11-ross-palombo-interviews-thomas-lennon-hancock-park-1237261334",
+    "published_at": "2027-01-02T01:44:17+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2024/02/GettyImages-633610842.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.660956+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Lynette Rice",
+    "tags": [
+      "News",
+      "Thomas Lennon"
+    ]
+  },
+  {
+    "id": "eb148d30e70c2bdde1e382597af4966f19b42e7876aa9f447b9a657a60930c4f",
+    "title": "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
+    "summary": "Small Town Trouble: Texas has gone missing. The Texas-based reality series that follows a group of conservatives with supposed small-town values was reportedly pulled from Peacock and Bravo on Demand after the first season finale aired Dec. 23. No announcement of its sudden departure was made. The series debuted Nov. 18 on Bravo, and then […]",
+    "category": "entertainment",
+    "source": "Deadline",
+    "url": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327",
+    "published_at": "2027-01-02T00:53:01+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/10/small-town-trouble-texas-bravo-cast-photo.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.661509+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Lynette Rice",
+    "tags": [
+      "News"
+    ]
+  },
+  {
     "id": "07c9440a8dc8c71c2b03937162d12afc2e10c1157e99807c345dfc95e893a785",
     "title": "Trump says the U.S. has launched airstrikes against Iran",
     "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
@@ -10,6 +288,20 @@
     "date_unverified": false,
     "image_url": "https://image.cnbcfm.com/api/v1/image/108579872-1798846681268-2027-01-01T232355Z_156052137_RC2ZJPAPC5T5_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL.JPG?v=1798846884&w=1920&h=1080",
     "collection_timestamp": "2027-01-02T00:35:02.510356+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "51885e8071430bf5d5f86b0a1193c7da4ba38ada3b3911229ef53dac8a675d09",
+    "title": "Littler to face Humphries in titanic semi-final tie",
+    "summary": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+    "category": "sports",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
+    "published_at": "2027-01-02T00:03:42+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
+    "collection_timestamp": "2027-01-02T07:00:11.652021+00:00",
     "thin": false,
     "classification_version": 3
   },
@@ -702,25 +994,6 @@
     ]
   },
   {
-    "id": "3c71513896dd2e1b8b8590b8bcbd73cc2cd3561655d0122462a721bae38c0cf4",
-    "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
-    "summary": "Here is Deadline’s annual list of premiere dates for new and returning TV series. Updated daily, the roster covers hundreds of broadcast, cable and streaming programs debuting in 2027, many still listed as TBA (to be announced). It includes series premieres, season debuts, shows returning from hiatus and some one-offs such as live sports and […]",
-    "category": "entertainment",
-    "source": "Deadline",
-    "url": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974",
-    "published_at": "2027-01-01T18:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/2027-premiere-dates-1.jpg",
-    "collection_timestamp": "2027-01-01T18:49:18.055648+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Erik Pedersen",
-    "tags": [
-      "News",
-      "premiere dates"
-    ]
-  },
-  {
     "id": "d776ad8f6910a458c394a20e91163d6a5448077ffec5183f6e551442936e5ee3",
     "title": "Peach Bowl Livestream: Where To Watch Georgia Bulldogs vs. BYU Cougars Game Online",
     "summary": "The No. 8 Cougars face the No. 1 Bulldogs for this year's showdown in Atlanta.",
@@ -742,6 +1015,25 @@
       "how to watch",
       "ncaa",
       "Sports"
+    ]
+  },
+  {
+    "id": "3c71513896dd2e1b8b8590b8bcbd73cc2cd3561655d0122462a721bae38c0cf4",
+    "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+    "summary": "Here is Deadline’s annual list of premiere dates for new and returning TV series. Updated daily, the roster covers hundreds of broadcast, cable and streaming programs debuting in 2027, many still listed as TBA (to be announced). It includes series premieres, season debuts, shows returning from hiatus and some one-offs such as live sports and […]",
+    "category": "entertainment",
+    "source": "Deadline",
+    "url": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974",
+    "published_at": "2027-01-01T18:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2026/12/2027-premiere-dates-1.jpg",
+    "collection_timestamp": "2027-01-01T18:49:18.055648+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Erik Pedersen",
+    "tags": [
+      "News",
+      "premiere dates"
     ]
   },
   {
@@ -1303,27 +1595,6 @@
     ]
   },
   {
-    "id": "a7f24ba6870adc10b92ff495e3ddde14f9faaf2271e597958fa0b6886dec16d2",
-    "title": "Rosalía Donates Her LUX Tour Ballet Shoes for Charity & More Uplifting Moments in Latin Music",
-    "summary": "Plus, Wisin gives fans a Three Kings Day treat, Bobby Cruz is immortalized in Cali and Latin stars ring in 2027.",
-    "category": "entertainment",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/music/latin/rosalia-ballet-shoes-charity-new-years-eve-2027-latin-music-1236415230",
-    "published_at": "2027-01-01T15:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/rosalia-lux-tour-2026-billboard-1800.jpg?w=1024",
-    "collection_timestamp": "2027-01-01T18:49:18.052423+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Isabela Raygoza",
-    "tags": [
-      "Latin",
-      "Music",
-      "genre latin",
-      "Uplifting Moments"
-    ]
-  },
-  {
     "id": "eea7b9b4da6756612cb275877fb7d86d1687fa7103da31a7e6b78adc28178ea8",
     "title": "The Great Authors We’ve Lost to Social Media",
     "summary": "Stephen King, J.K. Rowling, Joyce Carol Oates and the unwritten stories we might have gotten if not for the lure of X.",
@@ -1388,6 +1659,27 @@
       "The Simpsons",
       "Timothée Chalamet",
       "tom hanks"
+    ]
+  },
+  {
+    "id": "a7f24ba6870adc10b92ff495e3ddde14f9faaf2271e597958fa0b6886dec16d2",
+    "title": "Rosalía Donates Her LUX Tour Ballet Shoes for Charity & More Uplifting Moments in Latin Music",
+    "summary": "Plus, Wisin gives fans a Three Kings Day treat, Bobby Cruz is immortalized in Cali and Latin stars ring in 2027.",
+    "category": "entertainment",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/latin/rosalia-ballet-shoes-charity-new-years-eve-2027-latin-music-1236415230",
+    "published_at": "2027-01-01T15:00:00+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/rosalia-lux-tour-2026-billboard-1800.jpg?w=1024",
+    "collection_timestamp": "2027-01-01T18:49:18.052423+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Isabela Raygoza",
+    "tags": [
+      "Latin",
+      "Music",
+      "genre latin",
+      "Uplifting Moments"
     ]
   },
   {
@@ -1674,261 +1966,5 @@
       "Melanie Lynskey",
       "Yellowjackets"
     ]
-  },
-  {
-    "id": "b2654d0336d3bdbfa5b7b6d27a06e7f4bb9e7c1d5dec9a43eeb215bd269bbd76",
-    "title": "Netflix’s New Releases Coming in January 2027",
-    "summary": "Take a look at the movies and TV shows that are hitting the streaming service this month.",
-    "category": "entertainment",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-january-2027-new-releases-movies-tv-1236788525",
-    "published_at": "2027-01-01T13:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2027/01/Netflix-January-2027.jpg?w=1296&h=730&crop=1",
-    "collection_timestamp": "2027-01-01T18:49:18.156060+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Abid Rahman",
-    "tags": [
-      "TV",
-      "TV News",
-      "Netflix"
-    ]
-  },
-  {
-    "id": "49f1b4dd90eb5c5f6e6886c4a8865d43762ae87676265133dbcce8deeb40a1e3",
-    "title": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
-    "summary": "Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined “The Tropic Sun and His Eyes,” a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers. The film is the directorial debut of Haitian American filmmaker Elisee Junior St Preux, who also wrote and produced it. At Tribeca, the jury gave […]",
-    "category": "entertainment",
-    "source": "Variety",
-    "url": "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827",
-    "published_at": "2027-01-01T13:00:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2026/12/Tropic-Sun-collage.jpg",
-    "collection_timestamp": "2027-01-01T18:49:18.192730+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Naman Ramachandran",
-    "tags": [
-      "Global",
-      "News",
-      "Elisee Junior St Preux",
-      "Madeline Nelson",
-      "The Tropic Sun and His Eyes",
-      "Wyclef Jean"
-    ]
-  },
-  {
-    "id": "80c107357f30adae23f1842e35c2d39940774640e764afa3d0b0d3d1a5227b6f",
-    "title": "Irandu Vaanam Opening Week India Box Office: Vishnu Vishal and Mamitha Baiju starrer refuses to slow down, grosses Rs 78 crore in 7 days",
-    "summary": "Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju in the lead roles, collected Rs. 15.50 crore on Thursday, registering another spike of 5 per cent over the previous day. The Tamil movie wrapped up its opening week at Rs. 78.25 crore gross at the Indian box office. The Vishnu Vishal film has grown every single day since it was released, with the seventh day being the best day of the run. It will continue the streak today, and who knows for the next two days as well. The Day Wise Box Office",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/box-office/irandu-vaanam-opening-week-india-box-office-vishnu-vishal-and-mamitha-baiju-starrer-refuses-to-slow-down-grosses-rs-78-crore-in-7-days-1407230",
-    "published_at": "2027-01-01T12:59:33+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2027-01/1535653335_irandu-vaanam-1.webp",
-    "collection_timestamp": "2027-01-01T10:54:30.148873+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "1136981"
-  },
-  {
-    "id": "f8353945a171f5cd2c0f271ef104be28a6b94caa60ac6d2fb9daa9b3efd4f372",
-    "title": "We discussed following legends - Maresca on Moyes chat",
-    "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
-    "published_at": "2027-01-01T12:50:54+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
-    "collection_timestamp": "2027-01-01T18:49:18.046257+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "bf2c844964240bb9217339732e01484b1f8aa674ecbee14039265cfa821f991d",
-    "title": "King Opening Week Box Office Collections: Shah Rukh Khan-led action thriller collects Rs 211 crore in 8 days in India",
-    "summary": "Shah Rukh Khan's action thriller, King, directed by Siddharth Anand, collected Rs. 10 crore on its Day 8 (2nd Thursday) and closed its extended opening week at Rs. 211 crore nett at the Indian box office. The movie should hold well in the second weekend since there is no competition from new releases. Based on current trends, the movie has good potential to hit over Rs. 250 crore nett in its full run in Hindi. Though the fate of King is already sealed, it's definitely a respectable figure. The d",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/box-office/king-opening-week-box-office-collections-shah-rukh-khan-led-action-thriller-collects-rs-210-crore-in-8-days-in-india-1407229",
-    "published_at": "2027-01-01T12:41:00+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2027-01/944490565_king-_3_-1.webp",
-    "collection_timestamp": "2027-01-01T18:49:18.169265+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "1136981"
-  },
-  {
-    "id": "1af9ad4ba95b8763a23c8e088a8d142097cfc5dc53d88224b23957cb9e6b085d",
-    "title": "King Opening Week Box Office Collections: Shah Rukh Khan-led action thriller collects Rs 210 crore in 8 days in India",
-    "summary": "Shah Rukh Khan's action thriller, King, directed by Siddharth Anand, collected Rs. 10 crore on its Day 8 (2nd Thursday) and closed its extended opening week at Rs. 210 crore nett at the Indian box office. The movie should hold well in the second weekend since there is no competition from new releases. Based on current trends, the movie has good potential to hit over Rs. 250 crore nett in its full run in Hindi. Though the fate of King is already sealed, it's definitely a respectable figure. The d",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/box-office/king-opening-week-box-office-collections-shah-rukh-khan-led-action-thriller-collects-rs-210-crore-in-8-days-in-india-1407229",
-    "published_at": "2027-01-01T12:41:00+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2027-01/944490565_king-_3_-1.webp",
-    "collection_timestamp": "2027-01-01T10:54:30.150475+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "1136981"
-  },
-  {
-    "id": "d153442fac1ff4b4d3115d86c57ab9971900d554264dc1bf6254fc713c49a628",
-    "title": "Patterson-White can handle decider - Atkinson",
-    "summary": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
-    "category": "entertainment",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro",
-    "published_at": "2027-01-01T12:36:19+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d86b/live/f1c924c0-05d9-11f2-8284-810c579fb08b.jpg",
-    "collection_timestamp": "2027-01-01T18:49:18.045775+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "5362eea76b6ccbaf35bfa39a3c0076b1b78f0f36d54d96f1605ed3dc5f2c9f66",
-    "title": "Glasgow's Brown agrees shock Edinburgh move",
-    "summary": "Gregor Brown looked to be heading to France, but the Glasgow Warriors forward has instead agreed to join Scottish rivals Edinburgh.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm5yygedxn7no",
-    "published_at": "2027-01-01T12:17:38+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e9d/live/346f76c0-05e0-11f2-8a05-a59d269f810f.jpg",
-    "collection_timestamp": "2027-01-01T18:49:18.047082+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "f3dec4d8ef5dd3e359fb2cddac44a2c04942c232f5642f9cc7f595e485874083",
-    "title": "Dragon First Look Out: Jr NTR is all set to be seen in an intense avatar in Prashanth Neel's action drama",
-    "summary": "Jr NTR has kick-started 2027 with an exciting surprise for fans! The makers of Dragon release the much-awaited first look poster of the actor from Prashanth Neel's upcoming action drama on January 1, 2027. Sporting a blo*d-soaked appearance, the actor makes a powerful impression, offering a glimpse into the intense world of his character. Dragon First Look: Jr NTR to be seen in a fierce avatar Unveiled by Mythri Movie Makers on January 1, the poster features Jr NTR covered in blo*d, with a ring",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/south/dragon-first-look-out-jr-ntr-is-all-set-to-be-seen-in-an-intense-avatar-in-prashanth-neels-action-drama-1407228",
-    "published_at": "2027-01-01T12:17:23+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2027-01/42862658_dragon-first-look-out.webp",
-    "collection_timestamp": "2027-01-01T10:54:30.151668+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "930549"
-  },
-  {
-    "id": "917f243b2284bc37dc3ff3ec1e203130fece73ffa7cfc806a3ce389eb91da8e6",
-    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
-    "category": "business",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-    "published_at": "2027-01-01T11:56:47-05:00",
-    "date_unverified": false,
-    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-    "collection_timestamp": "2027-01-01T18:49:18.185038+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Emma Roth",
-    "tags": [
-      "AI",
-      "Anthropic",
-      "News",
-      "Security",
-      "Tech"
-    ]
-  },
-  {
-    "id": "b0103e8fdbb1c44e50d339f04a53ef551a72646bd3a124bafb8a1d101a881f60",
-    "title": "Burrow & Chase inspire Bengals to win over Ravens",
-    "summary": "NFL highlights: Cincinnati Bengals 37-30 Baltimore Ravens",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo",
-    "published_at": "2027-01-01T11:39:16+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbed/live/642c1ee0-05d6-11f2-857b-116d6e26972c.jpg",
-    "collection_timestamp": "2027-01-01T18:49:18.046722+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "9ac1ab3910150ad3467790703ebc8d62e99a5f1b9adeaedc455faeee90b8168d",
-    "title": "Spirit Pre Teaser: Prabhas and Triptii Dimri share an intense emotional reunion in upcoming action drama film",
-    "summary": "Prabhas starrer Spirit has kicked off the New Year on an exciting note! The makers of the much-awaited film unveiled a special pre-teaser at midnight, offering fans the first glimpse of Prabhas and Triptii Dimri. The short yet intriguing video captures an emotional reunion between the lead actors. Prabhas and Triptii Dimri's emotional moment steals the spotlight The pre-teaser opens with Prabhas making a striking entry into a room where several officers are stationed. The moment he walks in, the",
-    "category": "entertainment",
-    "source": "Pinkvilla",
-    "url": "https://www.pinkvilla.com/entertainment/south/spirit-pre-teaser-prabhas-and-triptii-dimri-share-an-intense-emotional-reunion-in-upcoming-action-drama-film-1407227",
-    "published_at": "2027-01-01T11:27:14+05:30",
-    "date_unverified": false,
-    "image_url": "https://www.pinkvilla.com/images/2027-01/973319220_spirit-pre-teaser.webp",
-    "collection_timestamp": "2027-01-01T10:54:30.152761+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "930549"
-  },
-  {
-    "id": "8824d3a6064f90b6f14503a4b4f134b222a49cb1819e9fdc2646ea4f4d742c77",
-    "title": "The 50 Most Anticipated Games of 2027",
-    "summary": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/most-anticipated-games-2027",
-    "published_at": "2027-01-01T11:00:21+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg",
-    "collection_timestamp": "2027-01-01T18:49:18.174623+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Ari Notis",
-    "tags": [
-      "Previews"
-    ]
-  },
-  {
-    "id": "64c14cee2514b52095f2ffa5f46bcec48c2d39ce090df146943c49efb354e233",
-    "title": "MVP release 'hundreds' of fighters as PFL brand dropped",
-    "summary": "Most Valuable Promotions release a number of fighters with the organisation \"reshaping the roster\" after phasing out the PFL brand.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw622vrdng14o",
-    "published_at": "2027-01-01T10:53:25+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4426/live/c93f2ff0-05ce-11f2-8bbd-7fc3ccdec2af.jpg",
-    "collection_timestamp": "2027-01-01T18:49:18.047308+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "879105c6b61d998612e45f89873fd16cb98b8ff93d0813a62c8a9bb20a16914a",
-    "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
-    "summary": "An Australian basketball coach is facing a potential year-long ban after \"threatening or putting a game official in fear of impending violence\" following an expletive-laden rant at a referee.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/basketball/articles/cm7006wplwjyo",
-    "published_at": "2027-01-01T10:32:32+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efc2/live/e1ad6f50-05c6-11f2-a0fd-d55129ceb920.jpg",
-    "collection_timestamp": "2027-01-01T10:54:30.055312+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "6ee2603756167c18ba8c3904de0f0c4e6510bb37c940554f9281ad1737932958",
-    "title": "England face Ireland, France and Italy in World Cup warm-ups",
-    "summary": "England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.",
-    "category": "sports",
-    "source": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo",
-    "published_at": "2027-01-01T10:00:07+00:00",
-    "date_unverified": false,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2c1/live/69c42740-05bc-11f2-86e8-45d32d4a2c92.jpg",
-    "collection_timestamp": "2027-01-01T10:54:30.053425+00:00",
-    "thin": false,
-    "classification_version": 3
   }
 ]
