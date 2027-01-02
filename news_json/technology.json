@@ -14,6 +14,30 @@
     "classification_version": 3
   },
   {
+    "id": "9742a7544863042848c41d09b864d910ce8fb62c10cda5babea1e0a23aee7565",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+    "category": "technology",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "published_at": "2027-01-01T16:08:31-05:00",
+    "date_unverified": false,
+    "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+    "collection_timestamp": "2027-01-02T00:35:02.658992+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Sean Hollister",
+    "tags": [
+      "AI",
+      "Gadgets",
+      "News",
+      "Privacy",
+      "Security",
+      "Tech",
+      "Wearable"
+    ]
+  },
+  {
     "id": "4c8b6a5d9023f20a2c7cf3c89482fe2f6a95803b0abe9143c0da45a1d2a239f9",
     "title": "Google raises Pixel 11 prices by up to $350",
     "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
@@ -1709,51 +1733,6 @@
     "collection_timestamp": "2026-12-23T08:40:22.557760+00:00",
     "thin": false,
     "classification_version": 3
-  },
-  {
-    "id": "fb8cd022b66595b9e8c0a179d891cda813102fcc4626955358548d0a99a2adbb",
-    "title": "This Metro by T-Mobile Holiday Deal Gets You a Free 5G Phone — Here’s How",
-    "summary": "Still searching for the perfect gift? Metro by T-Mobile is offering a free phone, including the new Samsung Galaxy A37 5G, on an eligible plan",
-    "category": "technology",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/product-recommendations/lifestyle/best-metro-by-t-mobile-deals-get-free-devices-1235682216",
-    "published_at": "2026-12-23T00:30:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/get-metro-by-tmobile.jpg?w=1534&h=900&crop=1",
-    "collection_timestamp": "2026-12-23T01:40:58.892801+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Alexis Mikulski Ruiz",
-    "tags": [
-      "Lifestyle",
-      "RS Recommends",
-      "Deals",
-      "Holiday Gift Guide",
-      "noads",
-      "Shopping"
-    ]
-  },
-  {
-    "id": "43513616aaa08aceae231e9042977ddb50c270cca29c94396af015bd501595ed",
-    "title": "From Cute AI Devices to VR Glasses, Here are Four of the Best Things Unveiled at Meta Connect 2026",
-    "summary": "Meta showed off a bunch of cool new tech, including a slew of new Ray-Ban Meta glasses, an AI device, and lightweight VR glasses",
-    "category": "technology",
-    "source": "Rolling Stone",
-    "url": "https://www.rollingstone.com/product-recommendations/tech/meta-connect-2026-products-muse-vr-glasses-ray-bans-1235682513",
-    "published_at": "2026-12-23T00:24:02+00:00",
-    "date_unverified": false,
-    "image_url": "https://www.rollingstone.com/wp-content/uploads/2026/12/meta-museconnect.png?w=1600&h=900&crop=1",
-    "collection_timestamp": "2026-12-23T01:40:58.893236+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Oscar Hartzog",
-    "tags": [
-      "RS Recommends",
-      "Tech",
-      "Electronics",
-      "Meta",
-      "noads"
-    ]
   },
   {
     "id": "7ad4ee4b046d92c715ba895a19162bd6ccd983f4aa92b9dc6b2733c85b905955",

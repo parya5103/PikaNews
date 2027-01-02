@@ -1,5 +1,19 @@
 [
   {
+    "id": "07c9440a8dc8c71c2b03937162d12afc2e10c1157e99807c345dfc95e893a785",
+    "title": "Trump says the U.S. has launched airstrikes against Iran",
+    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    "published_at": "2027-01-02T00:25:40+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108579872-1798846681268-2027-01-01T232355Z_156052137_RC2ZJPAPC5T5_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL.JPG?v=1798846884&w=1920&h=1080",
+    "collection_timestamp": "2027-01-02T00:35:02.510356+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "03e5af4ff2ce0329a0559a6d9eded7adbc082919f097552533b0371b55b2b4ab",
     "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
     "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",

@@ -1,5 +1,27 @@
 [
   {
+    "id": "8515b662b6b64585cb385e6731be0c86c18f8531cd0f244b5e0477a2f533f8b4",
+    "title": "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
+    "summary": "The pop star's post follows a year-end email update she sent to fans on New Year’s Eve.",
+    "category": "business",
+    "source": "Billboard",
+    "url": "https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918",
+    "published_at": "2027-01-01T19:15:22+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.billboard.com/wp-content/uploads/2026/12/chappell-roan-oct-2026-billboard-1800.jpg?w=237&h=147&crop=1",
+    "collection_timestamp": "2027-01-02T00:35:02.509059+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Mitchell Peters",
+    "tags": [
+      "Music",
+      "Pop",
+      "genre pop",
+      "lifestyle",
+      "Music News"
+    ]
+  },
+  {
     "id": "917f243b2284bc37dc3ff3ec1e203130fece73ffa7cfc806a3ce389eb91da8e6",
     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
@@ -2002,20 +2024,6 @@
     "date_unverified": false,
     "image_url": "https://image.cnbcfm.com/api/v1/image/108575376-1797854008958-gettyimages-536044240-mumbai1431.jpeg?v=1797854019&w=1920&h=1080",
     "collection_timestamp": "2026-12-23T08:40:22.558072+00:00",
-    "thin": false,
-    "classification_version": 3
-  },
-  {
-    "id": "b40f1ea2d78d828915d8c6f804a151709e75861e50f3cfb78c55904e66fc8ceb",
-    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-    "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-    "category": "business",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-    "published_at": "2026-12-23T00:08:53+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-23T16:29:11.887513+00:00",
     "thin": false,
     "classification_version": 3
   },

@@ -1,5 +1,72 @@
 [
   {
+    "id": "cb09da71ecdba4e39d377a0e9a564c9a93b3d4d1001beec8092849d41033c9a6",
+    "title": "The Most Anticipated Horror Movies of 2027",
+    "summary": "From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases",
+    "published_at": "2027-01-01T23:00:16+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Play-House-The-Exorcist-Martyrs-Anything-But-Ghosts-and-River-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+    "collection_timestamp": "2027-01-02T00:35:02.650503+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Lexi Carson",
+    "tags": [
+      "Movie Features",
+      "Movies",
+      "Curry Barker",
+      "Horror",
+      "James Wan",
+      "Jason Blum",
+      "John Krasinski",
+      "M. Night Shyamalan",
+      "Mike Flanagan",
+      "Osgood Perkins",
+      "Parker Finn"
+    ]
+  },
+  {
+    "id": "3f39d3462ff5465d4b64f7d97d6ebff7910b44128682b6375eec57b8b03aa398",
+    "title": "Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California",
+    "summary": "Kickoff is now scheduled for 1 p.m. PT / 4 p.m. ET on Saturday.",
+    "category": "hollywood",
+    "source": "Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587",
+    "published_at": "2027-01-01T19:33:53+00:00",
+    "date_unverified": false,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2027/01/GettyImages-2312517524.jpg?w=1440&h=810&crop=1",
+    "collection_timestamp": "2027-01-02T00:35:02.651118+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Lexi Carson",
+    "tags": [
+      "TV",
+      "TV News",
+      "Rose Bowl"
+    ]
+  },
+  {
+    "id": "0af91a9771f9226beee32d677a05969c31db380435229b624c69a66e8aad5101",
+    "title": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+    "summary": "The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game will now take place on Saturday, Jan. 2, per an official statement posted online, with kickoff scheduled for 1 p.m. PT/4 p.m. ET. It will also still be broadcast on ABC. Per the statement, […]",
+    "category": "hollywood",
+    "source": "Variety",
+    "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547",
+    "published_at": "2027-01-01T18:53:21+00:00",
+    "date_unverified": false,
+    "image_url": "https://variety.com/wp-content/uploads/2027/01/GettyImages-2312510941.jpg",
+    "collection_timestamp": "2027-01-02T00:35:02.661708+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Joe Otterson",
+    "tags": [
+      "News",
+      "Rose Bowl"
+    ]
+  },
+  {
     "id": "cd602a199ae179ac4241badcb9c7d9fc419f3182be0dad1375d9c5cdaee50fdb",
     "title": "Just South of Milan, a Curated Vision of Shopping Unfolds With Fidenza Village",
     "summary": "Fidenza Village has become a shopping stop both in-the-know locals and tourists alike, with designer boutiques and restaurants nestled amongst a charming setting inspired by European hamlets",
@@ -81,7 +148,7 @@
     "url": "https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417",
     "published_at": "2027-01-01T15:00:00+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Stephen-King-JK-Rowling-Joyce-Carol-Oates-Split-Getty-H-2026.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2027-01-01T18:49:18.153316+00:00",
     "thin": false,
     "classification_version": 3,
@@ -102,7 +169,7 @@
     "url": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027",
     "published_at": "2027-01-01T15:00:00+00:00",
     "date_unverified": false,
-    "image_url": null,
+    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/The-Summer-I-Turned-Pretty-Spider-Man-Beyond-the-Spider-Verse-The-Thomas-Crown-Affair-and-Spaceballs-The-New-One-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
     "collection_timestamp": "2027-01-01T18:49:18.155508+00:00",
     "thin": false,
     "classification_version": 3,
@@ -2352,112 +2419,6 @@
       "Movies",
       "Clint Eastwood",
       "Steven Spielberg"
-    ]
-  },
-  {
-    "id": "ff5381a90e3c871c23c645be64c0a34356d22429c412e0e9ea395f581b194a9b",
-    "title": "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More",
-    "summary": "Hollywood has lost one of its shining stars with the news of Clint Eastwood’s death at 96. “It is with deepest sorrow that today we announce the death of Clint Eastwood of natural causes at age 96,” a rep for Eastwood said in a statement. “He passed away peacefully at his ranch in Carmel, California, […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090",
-    "published_at": "2026-12-23T02:50:33+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood.jpg",
-    "collection_timestamp": "2026-12-23T08:40:22.561329+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Armando Tinoco",
-    "tags": [
-      "News",
-      "Clint Eastwood"
-    ]
-  },
-  {
-    "id": "979839680760d8e683932abfb95fb1c00fa58adab4f505f29329cb645d053000",
-    "title": "Sweating It Out: The Best Home Saunas to Try Out The Latest Wellness Craze",
-    "summary": "Home saunas, once relegated to the Hollywood elite, have become increasingly more mainstream alongside the popularity of the overarching wellness industry. And for those that can afford it, and have enough space, an at-home sauna is the easiest way to enjoy the spa without leaving the house — and incorporate heat sessions into their daily routines. Saunas have long been used as a recovery ritual, […]",
-    "category": "hollywood",
-    "source": "Variety",
-    "url": "https://variety.com/2026/shopping/news/best-home-saunas-buy-online-1235955729",
-    "published_at": "2026-12-23T01:53:54+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2024/03/Screen-Shot-2024-03-29-at-3.42.07-PM.png",
-    "collection_timestamp": "2026-12-23T08:40:22.678531+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Anna Tingley",
-    "tags": [
-      "News",
-      "NOADS",
-      "Shopping",
-      "wellness"
-    ]
-  },
-  {
-    "id": "4f19d323f758dc4dbac44aaf847c198934cc911e1247884c6c00f2728b816ce0",
-    "title": "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
-    "summary": "Clint Eastwood, who rose from uncredited acting roles in schlocky 1950s sci-fi drive-in fare like Revenge of the Creature and Tarantula to Spaghetti Westerns and Dirty Harry films to become one of the rare Hollywood actor-directors worthy of the word “iconic,” died today. He was 96-years-old. The acclaimed Unforgiven director and star “passed away peacefully […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065",
-    "published_at": "2026-12-23T01:49:00+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/07/Clint-Eastwood.jpg",
-    "collection_timestamp": "2026-12-23T08:40:22.562802+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Greg Evans",
-    "tags": [
-      "News",
-      "Obituaries",
-      "Clint Eastwood",
-      "Obituary"
-    ]
-  },
-  {
-    "id": "506a4933aaf51900728809d53a96542776d21553a4f3cf3dd52f44a2a1f3b6f8",
-    "title": "Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96",
-    "summary": "The four-time Oscar winner played Harry Callahan, the Man With No Name and Josey Wales and directed ‘Play Misty for Me,’ ‘Mystic River,’ ‘Unforgiven’ and ‘Million Dollar Baby.’",
-    "category": "hollywood",
-    "source": "Hollywood Reporter",
-    "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-unforgiven-dirty-harry-1236782665",
-    "published_at": "2026-12-23T01:43:56+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-23T08:40:22.649537+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Mike Barnes",
-    "tags": [
-      "Movie News",
-      "Movies",
-      "Akira Kurosawa",
-      "American Sniper",
-      "Clint Eastwood",
-      "John Huston",
-      "Obituaries",
-      "Richard Burton",
-      "The Mule"
-    ]
-  },
-  {
-    "id": "361d73a10117741f3131f3269a8efcec59cdd302ff72a6ee6bf1945982a55bfb",
-    "title": "Taylor Sheridan Says Hollywood Has A “Corrupting, Superficial Nature” & The Reason He Won’t Attend Premieres In Los Angeles",
-    "summary": "Taylor Sheridan is a Hollywood staple, creating some of Paramount’s most popular shows, but you won’t catch him at a premiere in that town. The creator, writer, producer, and director of shows like Yellowstone, Mayor of Kingstown, Lioness, Landman, and The Madison recently explained why he refuses to attend premieres. “I won’t do premieres in that […]",
-    "category": "hollywood",
-    "source": "Deadline",
-    "url": "https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028",
-    "published_at": "2026-12-23T01:00:13+00:00",
-    "date_unverified": false,
-    "image_url": "https://deadline.com/wp-content/uploads/2026/12/taylor-sheridan-los-angeles-california.jpg",
-    "collection_timestamp": "2026-12-23T01:40:58.829095+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Armando Tinoco",
-    "tags": [
-      "News",
-      "Taylor Sheridan"
     ]
   }
 ]

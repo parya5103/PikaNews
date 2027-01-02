@@ -1,5 +1,52 @@
 [
   {
+    "id": "07c9440a8dc8c71c2b03937162d12afc2e10c1157e99807c345dfc95e893a785",
+    "title": "Trump says the U.S. has launched airstrikes against Iran",
+    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+    "category": "politics",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    "published_at": "2027-01-02T00:25:40+00:00",
+    "date_unverified": false,
+    "image_url": "https://image.cnbcfm.com/api/v1/image/108579872-1798846681268-2027-01-01T232355Z_156052137_RC2ZJPAPC5T5_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL.JPG?v=1798846884&w=1920&h=1080",
+    "collection_timestamp": "2027-01-02T00:35:02.510356+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "c07a3eb12649f2d62dce9932b352d3b6e9a9ac35ea52b130482521c58731a851",
+    "title": "I'm happy to have Calvert-Lewin - Farke",
+    "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
+    "published_at": "2027-01-01T22:46:49+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
+    "collection_timestamp": "2027-01-02T00:35:02.499537+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
+    "id": "941aacc3009f9cf9db9663606586cd8412126c75d841203eb52ed967e047d161",
+    "title": "Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain",
+    "summary": "This year’s Rose Bowl Game in Pasadena, originally set for tonight, has been delayed until Saturday, January 2, due to the heavy rains soaking Southern California and prompting flash flood and tornado warnings. The postponement – the first in the event’s 125-year history – was just announced in a joint statement by College Football Playoff, […]",
+    "category": "climate",
+    "source": "Deadline",
+    "url": "https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235",
+    "published_at": "2027-01-01T19:13:20+00:00",
+    "date_unverified": false,
+    "image_url": "https://deadline.com/wp-content/uploads/2027/01/GettyImages-2312517524.jpg",
+    "collection_timestamp": "2027-01-02T00:35:02.513633+00:00",
+    "thin": false,
+    "classification_version": 3,
+    "author": "Greg Evans",
+    "tags": [
+      "News",
+      "Rose Bowl"
+    ]
+  },
+  {
     "id": "5e1fd7d1eef978bc759878cbbb58c7e395959cd0511ce9e17038a17850e60242",
     "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
     "summary": "From epic fantasy adventures to ambitious sci-fi dramas, these are the 10 best science fiction and fantasy TV shows of 2026, ranked.",
@@ -3635,65 +3682,6 @@
     "collection_timestamp": "2026-12-23T08:40:22.556667+00:00",
     "thin": false,
     "classification_version": 3
-  },
-  {
-    "id": "7af5ea657aa322d3321eaafd799c4c571f8963adc72c4e95fc3d8cc5906bc4f4",
-    "title": "Gone But Not Forgotten: Musicians We Lost in 2026",
-    "summary": "From Dolly Parton and Don McLean to Frankie Valli, Mike Love and beyond, Billboard remembers the artists who left us this year.",
-    "category": "health",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186",
-    "published_at": "2026-12-23T02:39:09+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-23T08:40:22.552291+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Anna Chan",
-    "tags": [
-      "Music",
-      "Music News",
-      "obituary"
-    ]
-  },
-  {
-    "id": "c7afd66abdc8afd85e7847f382a8790e0967c2b3161e1768aeea4bd78bc9a1f3",
-    "title": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
-    "summary": "Across eight decades, from the 1950s to the 2020s, Clint Eastwood — who died Tuesday at the age of 96 — played some of the most macho and memorable characters on screen. From The Man With No Name to “Dirty” Henry Callahan, Eastwood was one of the most enduring titans of cinema, having revolutionized the […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry",
-    "published_at": "2026-12-23T02:16:42+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2022/11/ClintEastwood1.jpg",
-    "collection_timestamp": "2026-12-23T08:40:22.676276+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Jordan Moreau",
-    "tags": [
-      "Lists",
-      "American Sniper",
-      "Clint Eastwood"
-    ]
-  },
-  {
-    "id": "01e0221ef42e81037ffab80a24a8516af41c12b1708faed2daa0603517b672d6",
-    "title": "5 Most Pointless Marvel Character Deaths in ‘Avengers: Doomsday,’ Ranked From Bad to Worst",
-    "summary": "Many marvel heroes die in Avngers Doomsday. While some deaths were glorious, these five were wasted",
-    "category": "world",
-    "source": "Polygon",
-    "url": "https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths",
-    "published_at": "2026-12-23T01:00:18+00:00",
-    "date_unverified": false,
-    "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thor-odinforce.jpeg",
-    "collection_timestamp": "2026-12-23T01:40:58.890414+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Brian VanHooker",
-    "tags": [
-      "Analysis",
-      "Avengers: Doomsday"
-    ]
   },
   {
     "id": "a46d773682ecd78ef988469600b8ca75193fdc2483e569a72186874cf1981fe8",

@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-01T18:49:13.309404+00:00",
-  "total_fetched": 388,
-  "new_articles": 109,
-  "duplicates": 279,
+  "timestamp": "2027-01-02T00:34:51.786359+00:00",
+  "total_fetched": 390,
+  "new_articles": 78,
+  "duplicates": 312,
   "errors": 1,
   "expired_articles": 0,
   "articles_without_valid_date": 10,
   "by_source": {
-    "BBC Sport": 62,
+    "BBC Sport": 64,
     "Billboard": 10,
     "BuzzFeed World": 50,
     "CNBC": 30,
@@ -29,13 +29,14 @@
   },
   "by_category": {
     "sports": 22,
-    "entertainment": 47,
-    "health": 4,
-    "technology": 13,
+    "health": 3,
+    "entertainment": 24,
     "business": 3,
-    "world": 5,
+    "politics": 2,
+    "climate": 1,
+    "world": 1,
     "gaming": 9,
-    "hollywood": 5,
-    "politics": 1
+    "technology": 10,
+    "hollywood": 3
   }
 }

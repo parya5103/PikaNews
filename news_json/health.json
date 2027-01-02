@@ -1,5 +1,19 @@
 [
   {
+    "id": "c07a3eb12649f2d62dce9932b352d3b6e9a9ac35ea52b130482521c58731a851",
+    "title": "I'm happy to have Calvert-Lewin - Farke",
+    "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+    "category": "health",
+    "source": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
+    "published_at": "2027-01-01T22:46:49+00:00",
+    "date_unverified": false,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
+    "collection_timestamp": "2027-01-02T00:35:02.499537+00:00",
+    "thin": false,
+    "classification_version": 3
+  },
+  {
     "id": "76e11bcf3676c963d32d0c40820b43aa294696fd64b8a9b2506e266b6ce46b42",
     "title": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
     "summary": "The musician co-founded the popular Latin group, who released 17 albums, in Los Angeles in 1973",
@@ -1588,46 +1602,6 @@
     "collection_timestamp": "2026-12-23T08:40:22.542968+00:00",
     "thin": false,
     "classification_version": 3
-  },
-  {
-    "id": "7af5ea657aa322d3321eaafd799c4c571f8963adc72c4e95fc3d8cc5906bc4f4",
-    "title": "Gone But Not Forgotten: Musicians We Lost in 2026",
-    "summary": "From Dolly Parton and Don McLean to Frankie Valli, Mike Love and beyond, Billboard remembers the artists who left us this year.",
-    "category": "health",
-    "source": "Billboard",
-    "url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186",
-    "published_at": "2026-12-23T02:39:09+00:00",
-    "date_unverified": false,
-    "image_url": null,
-    "collection_timestamp": "2026-12-23T08:40:22.552291+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Anna Chan",
-    "tags": [
-      "Music",
-      "Music News",
-      "obituary"
-    ]
-  },
-  {
-    "id": "c7afd66abdc8afd85e7847f382a8790e0967c2b3161e1768aeea4bd78bc9a1f3",
-    "title": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
-    "summary": "Across eight decades, from the 1950s to the 2020s, Clint Eastwood — who died Tuesday at the age of 96 — played some of the most macho and memorable characters on screen. From The Man With No Name to “Dirty” Henry Callahan, Eastwood was one of the most enduring titans of cinema, having revolutionized the […]",
-    "category": "health",
-    "source": "Variety",
-    "url": "https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry",
-    "published_at": "2026-12-23T02:16:42+00:00",
-    "date_unverified": false,
-    "image_url": "https://variety.com/wp-content/uploads/2022/11/ClintEastwood1.jpg",
-    "collection_timestamp": "2026-12-23T08:40:22.676276+00:00",
-    "thin": false,
-    "classification_version": 3,
-    "author": "Jordan Moreau",
-    "tags": [
-      "Lists",
-      "American Sniper",
-      "Clint Eastwood"
-    ]
   },
   {
     "id": "a46d773682ecd78ef988469600b8ca75193fdc2483e569a72186874cf1981fe8",
